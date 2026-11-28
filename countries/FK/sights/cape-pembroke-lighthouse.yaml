@@ -1,0 +1,16 @@
+id: sight-fk-cape-pembroke-lighthouse
+name: "Cape Pembroke Lighthouse and Coastal Walking Trails"
+location:
+  country_code: FK
+  latitude: -51.682
+  longitude: -57.718
+scores:
+  impact: 8.5
+  uniqueness: 8.3
+  significance: 8.3
+  experience: 8.7
+  depth: 8.2
+  categories:
+    photography: 9.0
+    nature: 8.9
+    history: 8.7

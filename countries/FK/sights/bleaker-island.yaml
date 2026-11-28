@@ -1,0 +1,16 @@
+id: sight-fk-bleaker-island
+name: "Bleaker Island Penguin Colonies and Coastal Wildlife Walks"
+location:
+  country_code: FK
+  latitude: -52.2
+  longitude: -58.85
+scores:
+  impact: 9.2
+  uniqueness: 9.1
+  significance: 9.1
+  experience: 9.2
+  depth: 9.0
+  categories:
+    nature: 9.5
+    wildlife: 9.6
+    photography: 9.5

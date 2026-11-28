@@ -1,16 +1,17 @@
 id: sight-fk-new-island
-name: "New Island (authorized visitor sector)"
+name: "New Island Authorized Seabird Colonies and Settlement Rookery"
 location:
   country_code: FK
   latitude: -51.724
   longitude: -61.299
 scores:
-  impact: 8.9
-  uniqueness: 9.0
-  significance: 9.0
+  impact: 9.3
+  uniqueness: 9.4
+  significance: 9.2
   experience: 8.5
-  depth: 8.6
+  depth: 8.9
   categories:
-    wildlife: 9.2
-    nature: 9.1
+    wildlife: 9.7
+    nature: 9.6
+    photography: 9.5
     history: 8.5

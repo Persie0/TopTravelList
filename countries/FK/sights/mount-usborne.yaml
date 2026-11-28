@@ -1,0 +1,16 @@
+id: sight-fk-mount-usborne
+name: "Mount Usborne Highest Peak and Upland Hiking"
+location:
+  country_code: FK
+  latitude: -51.7
+  longitude: -58.84
+scores:
+  impact: 8.4
+  uniqueness: 8.3
+  significance: 8.2
+  experience: 8.5
+  depth: 8.5
+  categories:
+    adventure: 9.1
+    nature: 9.0
+    photography: 9.0

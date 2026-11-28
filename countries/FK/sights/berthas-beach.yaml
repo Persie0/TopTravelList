@@ -1,0 +1,17 @@
+id: sight-fk-berthas-beach
+name: "Bertha’s Beach Gentoo Penguin and Coastal Wildlife Viewing"
+location:
+  country_code: FK
+  latitude: -51.89
+  longitude: -58.4
+scores:
+  impact: 8.8
+  uniqueness: 8.7
+  significance: 8.5
+  experience: 8.7
+  depth: 8.2
+  categories:
+    wildlife: 9.3
+    nature: 9.2
+    photography: 9.2
+    beaches: 9.0
