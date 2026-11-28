@@ -1,16 +1,16 @@
 id: sight-ms-volcano-observatory
-name: "Montserrat Volcano Observatory and Soufrière Hills viewpoint"
+name: "Montserrat Volcano Observatory and Soufrière Hills Volcano Viewpoint"
 location:
   country_code: MS
   latitude: 16.736
   longitude: -62.217
 scores:
-  impact: 8.9
-  uniqueness: 9.1
-  significance: 9.2
-  experience: 8.6
-  depth: 8.3
+  impact: 9.1
+  uniqueness: 9.4
+  significance: 9.4
+  experience: 8.8
+  depth: 8.8
   categories:
-    nature: 9.1
-    history: 8.9
-    photography: 9.1
+    nature: 9.4
+    photography: 9.3
+    history: 9.2

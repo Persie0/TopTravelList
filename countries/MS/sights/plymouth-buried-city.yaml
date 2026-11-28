@@ -1,14 +1,16 @@
 id: sight-ms-plymouth-buried-city
-name: "Plymouth buried town (restricted land site)"
+name: "Plymouth Buried Capital Volcanic Disaster Heritage (authorized guided access only)"
 location:
   country_code: MS
   latitude: 16.706
   longitude: -62.215
 scores:
-  impact: 8.9
-  uniqueness: 9.3
-  significance: 9.2
-  experience: 8.0
-  depth: 7.4
+  impact: 9.6
+  uniqueness: 9.8
+  significance: 9.5
+  experience: 9.0
+  depth: 8.9
   categories:
-    history: 9.2
+    history: 9.6
+    photography: 9.6
+    nature: 9.3
