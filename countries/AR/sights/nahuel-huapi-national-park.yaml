@@ -1,16 +1,16 @@
 id: sight-ar-nahuel-huapi-national-park
-name: "Nahuel Huapi National Park"
+name: "Nahuel Huapi National Park Andean Lakes Forests and Mountain Refuge Trails"
 location:
   country_code: AR
-  latitude: -41.0500
-  longitude: -71.5000
+  latitude: -41.05
+  longitude: -71.5
 scores:
-  impact: 9.2
-  uniqueness: 8.8
-  significance: 8.7
-  experience: 9.1
-  depth: 9.2
+  impact: 9.3
+  uniqueness: 9.0
+  significance: 9.3
+  experience: 9.2
+  depth: 9.5
   categories:
-    nature: 9.5
+    nature: 9.6
     photography: 9.5
-    adventure: 9.4
+    adventure: 9.5

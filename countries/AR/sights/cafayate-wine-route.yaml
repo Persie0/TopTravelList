@@ -1,0 +1,16 @@
+id: sight-ar-cafayate-wine-route
+name: "Cafayate High Altitude Wine Route and Museo de la Vid y el Vino"
+location:
+  country_code: AR
+  latitude: -26.073
+  longitude: -65.976
+scores:
+  impact: 8.8
+  uniqueness: 9.1
+  significance: 8.8
+  experience: 9.1
+  depth: 8.9
+  categories:
+    food: 9.5
+    culture: 9.2
+    photography: 9.2

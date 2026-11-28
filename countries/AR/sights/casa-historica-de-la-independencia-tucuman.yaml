@@ -1,15 +1,15 @@
 id: sight-ar-casa-historica-de-la-independencia-tucuman
-name: "Casa Histórica de la Independencia (Tucumán)"
+name: "Tucumán Casa Histórica de la Independencia National Independence Museum"
 location:
   country_code: AR
-  latitude: -26.8320
-  longitude: -65.2040
+  latitude: -26.832
+  longitude: -65.204
 scores:
-  impact: 7.4
-  uniqueness: 8.3
-  significance: 9.3
-  experience: 8.1
-  depth: 6.9
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 9.6
+  experience: 8.6
+  depth: 8.1
   categories:
-    history: 9.6
-    culture: 8.9
+    history: 9.7
+    culture: 9.2

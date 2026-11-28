@@ -1,15 +1,15 @@
 id: sight-ar-esma-museum-and-site-of-memory
-name: "ESMA Museum and Site of Memory"
+name: "ESMA Museum and Site of Memory UNESCO Human Rights Heritage"
 location:
   country_code: AR
-  latitude: -34.5370
-  longitude: -58.4630
+  latitude: -34.537
+  longitude: -58.463
 scores:
-  impact: 8.1
-  uniqueness: 8.6
-  significance: 9.5
-  experience: 8.4
-  depth: 7.7
+  impact: 8.7
+  uniqueness: 9.2
+  significance: 9.7
+  experience: 8.8
+  depth: 8.6
   categories:
-    history: 9.7
-    culture: 9.1
+    history: 9.8
+    culture: 9.3

@@ -1,0 +1,16 @@
+id: sight-ar-cordoba-palacio-ferreyra
+name: "Córdoba Museo Evita Palacio Ferreyra Fine Arts and Historic Mansion"
+location:
+  country_code: AR
+  latitude: -31.427
+  longitude: -64.186
+scores:
+  impact: 8.6
+  uniqueness: 8.7
+  significance: 8.9
+  experience: 8.8
+  depth: 8.7
+  categories:
+    architecture: 9.4
+    culture: 9.3
+    history: 8.9
