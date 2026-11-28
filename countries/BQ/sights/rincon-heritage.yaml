@@ -1,0 +1,16 @@
+id: sight-bq-rincon-heritage
+name: "Bonaire Rincon Historic Village and Mangazina di Rei Cultural Heritage"
+location:
+  country_code: BQ
+  latitude: 12.24
+  longitude: -68.33
+scores:
+  impact: 8.1
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 8.6
+  depth: 8.6
+  categories:
+    history: 9.3
+    culture: 9.4
+    architecture: 8.7

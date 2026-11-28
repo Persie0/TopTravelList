@@ -1,16 +1,17 @@
 id: sight-bq-bonaire-salt-pans
-name: "Bonaire Salt Pans (public viewpoints)"
+name: "Bonaire Salt Pans and Pekelmeer Flamingo Sanctuary Public Viewpoints"
 location:
   country_code: BQ
   latitude: 12.075
   longitude: -68.255
 scores:
-  impact: 8.7
-  uniqueness: 8.8
-  significance: 8.2
-  experience: 8.1
-  depth: 7.3
+  impact: 8.9
+  uniqueness: 9.1
+  significance: 9.0
+  experience: 8.5
+  depth: 8.2
   categories:
-    photography: 9.1
-    nature: 8.5
-    history: 8.4
+    photography: 9.5
+    nature: 9.3
+    wildlife: 9.4
+    history: 8.6

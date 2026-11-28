@@ -1,0 +1,16 @@
+id: sight-bq-bonaire-regatta
+name: "Bonaire International Sailing Regatta and Waterfront Celebrations"
+location:
+  country_code: BQ
+  latitude: 12.15
+  longitude: -68.277
+scores:
+  impact: 8.4
+  uniqueness: 8.6
+  significance: 8.6
+  experience: 8.9
+  depth: 8.4
+  categories:
+    adventure: 9.2
+    culture: 9.1
+    photography: 9.0

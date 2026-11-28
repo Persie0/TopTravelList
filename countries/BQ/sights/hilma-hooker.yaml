@@ -1,0 +1,16 @@
+id: sight-bq-hilma-hooker
+name: "Bonaire Hilma Hooker Cargo Shipwreck Scuba Diving"
+location:
+  country_code: BQ
+  latitude: 12.105
+  longitude: -68.289
+scores:
+  impact: 8.8
+  uniqueness: 8.7
+  significance: 8.3
+  experience: 9.0
+  depth: 8.5
+  categories:
+    adventure: 9.4
+    photography: 9.3
+    nature: 9.0
