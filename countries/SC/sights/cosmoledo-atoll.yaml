@@ -1,15 +1,17 @@
 id: sight-sc-cosmoledo-atoll
-name: "Cosmoledo Atoll"
+name: "Cosmoledo Atoll Seabird Colonies Remote Reef Diving and Guided Catch-and-release Fishing"
 location:
   country_code: SC
-  latitude: -9.7210
-  longitude: 47.5790
+  latitude: -9.721
+  longitude: 47.579
 scores:
-  impact: 9.0
-  uniqueness: 9.1
-  significance: 8.5
-  experience: 8.8
-  depth: 8.7
+  impact: 9.4
+  uniqueness: 9.5
+  significance: 9.2
+  experience: 9.2
+  depth: 9.2
   categories:
-    nature: 9.0
-    wildlife: 9.0
+    nature: 9.7
+    wildlife: 9.6
+    adventure: 9.7
+    photography: 9.5

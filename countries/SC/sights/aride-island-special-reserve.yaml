@@ -1,16 +1,16 @@
 id: sight-sc-aride-island-special-reserve
-name: "Aride Island Special Reserve"
+name: "Aride Island Special Reserve Globally Significant Seabird Colonies and Guided Wildlife Trails"
 location:
   country_code: SC
-  latitude: -4.2120
-  longitude: 55.6670
+  latitude: -4.212
+  longitude: 55.667
 scores:
-  impact: 8.5
-  uniqueness: 9.1
-  significance: 9.0
-  experience: 8.4
-  depth: 8.0
+  impact: 9.2
+  uniqueness: 9.5
+  significance: 9.5
+  experience: 8.8
+  depth: 8.9
   categories:
-    wildlife: 9.4
-    nature: 9.2
-    photography: 8.7
+    wildlife: 9.8
+    nature: 9.6
+    photography: 9.5

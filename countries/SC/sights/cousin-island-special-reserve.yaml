@@ -1,15 +1,16 @@
 id: sight-sc-cousin-island-special-reserve
-name: "Cousin Island Special Reserve"
+name: "Cousin Island Special Reserve Endemic Bird Recovery and Warden-guided Wildlife Walks"
 location:
   country_code: SC
-  latitude: -4.3310
-  longitude: 55.6620
+  latitude: -4.331
+  longitude: 55.662
 scores:
-  impact: 8.1
-  uniqueness: 9.1
-  significance: 9.0
-  experience: 8.5
-  depth: 7.6
+  impact: 8.9
+  uniqueness: 9.4
+  significance: 9.5
+  experience: 8.9
+  depth: 8.8
   categories:
-    wildlife: 9.4
-    nature: 9.1
+    wildlife: 9.8
+    nature: 9.6
+    photography: 9.4

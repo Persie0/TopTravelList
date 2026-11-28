@@ -1,15 +1,16 @@
 id: sight-sc-bird-island
-name: "Bird Island"
+name: "Bird Island Seasonal Sooty Tern Megacolony and Wildlife Conservation"
 location:
   country_code: SC
-  latitude: -3.7240
-  longitude: 55.2060
+  latitude: -3.724
+  longitude: 55.206
 scores:
-  impact: 8.5
-  uniqueness: 8.8
-  significance: 8.2
-  experience: 8.4
-  depth: 7.7
+  impact: 9.3
+  uniqueness: 9.4
+  significance: 9.1
+  experience: 8.9
+  depth: 8.8
   categories:
-    wildlife: 9.2
-    nature: 8.9
+    wildlife: 9.8
+    nature: 9.5
+    photography: 9.6
