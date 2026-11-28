@@ -1,16 +1,17 @@
 id: sight-mz-ibo-historic-town
-name: "Ibo Historic Town"
+name: "Ibo Historic Town Swahili Maritime Heritage Forts and Silversmith Workshops"
 location:
   country_code: MZ
   latitude: -12.3416
   longitude: 40.58639
 scores:
-  impact: 8.2
-  uniqueness: 8.7
-  significance: 9.0
-  experience: 8.0
-  depth: 8.1
+  impact: 8.7
+  uniqueness: 9.2
+  significance: 9.4
+  experience: 8.5
+  depth: 8.8
   categories:
-    history: 9.2
-    architecture: 8.9
-    culture: 8.8
+    history: 9.6
+    architecture: 9.4
+    culture: 9.5
+    photography: 9.2

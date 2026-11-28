@@ -1,0 +1,15 @@
+id: sight-mz-marrabenta-festival
+name: "Marracuene Marrabenta Music and Cultural Festival"
+location:
+  country_code: MZ
+  latitude: -25.74
+  longitude: 32.67
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 8.9
+  experience: 9.0
+  depth: 8.6
+  categories:
+    culture: 9.5
+    nightlife: 9.3

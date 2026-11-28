@@ -1,0 +1,16 @@
+id: sight-mz-feima-craft-market
+name: "Maputo FEIMA Craft Flower and Gastronomy Market"
+location:
+  country_code: MZ
+  latitude: -25.97
+  longitude: 32.59
+scores:
+  impact: 7.8
+  uniqueness: 8.4
+  significance: 8.2
+  experience: 8.7
+  depth: 8.2
+  categories:
+    culture: 9.0
+    food: 9.0
+    relaxation: 8.4
