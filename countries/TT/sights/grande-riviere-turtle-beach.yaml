@@ -1,16 +1,16 @@
 id: sight-tt-grande-riviere-turtle-beach
-name: "Grande Rivière Leatherback Turtle Nesting Beach"
+name: "Grande Rivière Leatherback Turtle Nesting Beach Authorized Seasonal Observation"
 location:
   country_code: TT
   latitude: 10.834
   longitude: -61.049
 scores:
-  impact: 8.7
-  uniqueness: 8.8
-  significance: 8.8
-  experience: 8.6
-  depth: 7.5
+  impact: 9.4
+  uniqueness: 9.3
+  significance: 9.4
+  experience: 9.3
+  depth: 8.9
   categories:
-    wildlife: 9.4
-    nature: 9.0
-    photography: 8.7
+    wildlife: 9.8
+    nature: 9.6
+    photography: 9.1
