@@ -1,16 +1,17 @@
 id: sight-tz-udzungwa-mountains-national-park
-name: "Udzungwa Mountains National Park"
+name: "Udzungwa Mountains National Park Sanje Falls Hiking and Endemic Primate Forests"
 location:
   country_code: TZ
   latitude: -7.8
   longitude: 36.75
 scores:
-  impact: 8.9
-  uniqueness: 9.1
-  significance: 9.3
-  experience: 8.8
-  depth: 8.8
+  impact: 9.2
+  uniqueness: 9.4
+  significance: 9.5
+  experience: 9.1
+  depth: 9.2
   categories:
-    nature: 9.4
-    wildlife: 9.1
-    adventure: 9.0
+    nature: 9.7
+    wildlife: 9.6
+    adventure: 9.5
+    photography: 9.5

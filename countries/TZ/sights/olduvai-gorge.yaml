@@ -1,15 +1,16 @@
 id: sight-tz-olduvai-gorge
-name: "Olduvai Gorge and Museum"
+name: "Olduvai Gorge Museum Early Human Evolution and Laetoli Footprint Replicas"
 location:
   country_code: TZ
   latitude: -2.99593
   longitude: 35.35215
 scores:
-  impact: 8.5
-  uniqueness: 9.5
-  significance: 9.8
-  experience: 8.7
-  depth: 8.4
+  impact: 8.9
+  uniqueness: 9.7
+  significance: 9.9
+  experience: 8.9
+  depth: 9.1
   categories:
-    history: 9.7
-    nature: 8.6
+    history: 9.9
+    culture: 9.3
+    nature: 8.9
