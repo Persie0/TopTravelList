@@ -1,0 +1,16 @@
+id: sight-jm-boston-bay-surfing
+name: "Boston Bay Beach and Surfing Experience"
+location:
+  country_code: JM
+  latitude: 18.16
+  longitude: -76.356
+scores:
+  impact: 8.5
+  uniqueness: 8.4
+  significance: 8.1
+  experience: 9.0
+  depth: 8.2
+  categories:
+    adventure: 9.2
+    beaches: 9.1
+    culture: 8.8

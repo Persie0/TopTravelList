@@ -1,0 +1,16 @@
+id: sight-jm-blue-mountain-coffee-festival
+name: "Jamaica Blue Mountain Coffee Festival"
+location:
+  country_code: JM
+  latitude: 18.022
+  longitude: -76.748
+scores:
+  impact: 8.7
+  uniqueness: 8.9
+  significance: 8.9
+  experience: 9.1
+  depth: 8.6
+  categories:
+    food: 9.5
+    culture: 9.1
+    history: 8.7

@@ -1,0 +1,16 @@
+id: sight-jm-calabash-literary-festival
+name: "Calabash International Literary Festival"
+location:
+  country_code: JM
+  latitude: 17.879
+  longitude: -77.763
+scores:
+  impact: 8.9
+  uniqueness: 9.1
+  significance: 9.2
+  experience: 9.2
+  depth: 9.0
+  categories:
+    culture: 9.5
+    history: 8.9
+    relaxation: 8.8
