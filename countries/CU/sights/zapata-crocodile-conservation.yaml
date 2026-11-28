@@ -1,0 +1,16 @@
+id: sight-cu-zapata-crocodile-conservation
+name: "Zapata Cuban Crocodile Conservation Centre (La Boca)"
+location:
+  country_code: CU
+  latitude: 22.365
+  longitude: -81.153
+scores:
+  impact: 8.3
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 8.4
+  depth: 8.6
+  categories:
+    wildlife: 9.2
+    nature: 8.9
+    family: 8.5

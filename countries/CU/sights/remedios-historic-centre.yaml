@@ -1,0 +1,16 @@
+id: sight-cu-remedios-historic-centre
+name: "Historic Centre of Remedios and San Juan Bautista Church"
+location:
+  country_code: CU
+  latitude: 22.494
+  longitude: -79.545
+scores:
+  impact: 8.6
+  uniqueness: 8.5
+  significance: 8.8
+  experience: 8.7
+  depth: 8.6
+  categories:
+    architecture: 9.1
+    history: 9.0
+    culture: 9.0

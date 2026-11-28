@@ -2406,3 +2406,213 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: 82.95/100.
 - High-score challenge: More limited global distinction or visitor depth relative to peers.
 - Remaining verification: exact coordinates, quantitative peers, Python validation, current access and operating conditions.
+
+## sight-cu-chorro-de-maita — El Chorro de Maíta Archaeological Site and Museum — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/chorro-de-maita.yaml)
+- Action: new (pass 462)
+- Precise subject: Indigenous settlement and exceptional burial concentration with evidence of early colonial interaction; museum interpretation and adjacent reconstruction grouped, with respectful treatment of human remains.
+- Location check: 21.089, -75.827; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; retrieved search excerpts consulted.
+- Sources consulted: https://www.cambridge.org/core/journals/latin-american-antiquity/article/diverse-and-dynamic-dietary-patterns-in-early-colonial-cuba-new-insights-from-multiple-isotope-analyses/1EB28D4C8382BFA9D04EF7E7A6408ED9; https://academic.oup.com/florida-scholarship-online/book/14922/chapter-abstract/169258328; https://www.visitarcuba.org/museo-chorro-de-maita-banes
+- Worldwide peers (qualitative, numerical comparison outstanding): Cueva de las Manos (AR): different art and archaeology; Tamtoc (MX): more monumental settlement; La Isabela (DO): different colonial contact context; Baní Museum (CU): focused collection.
+- Individual scores: impact 8.8, uniqueness 9.4, significance 9.5, experience 8.8, depth 9.1.
+- Categories: history 9.5, culture 9.3.
+- Overall: 91.20/100.
+- High-score challenge: Documented unusual archaeological evidence and international scientific significance; visitor scope limits score. No perfect score proposed.
+- Remaining verification: coordinates, numerical international peer comparisons, Python validation and current access.
+
+## sight-cu-manaca-iznaga — Manaca Iznaga Plantation and Historic Watchtower — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/manaca-iznaga.yaml)
+- Action: new (pass 462)
+- Precise subject: Specific plantation complex and tower, not entire Valley of the Sugar Mills; interpretation centers on coerced labor and historical context rather than romanticizing plantation life.
+- Location check: 21.846, -79.865; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; retrieved search excerpts consulted.
+- Sources consulted: https://whc.unesco.org/en/list/460/; https://visitcuba.com/destinations/valley-of-the-sugar-mills/
+- Worldwide peers (qualitative, numerical comparison outstanding): La Isabelica (CU): coffee rather than sugar; San Isidro (CU): excavated plantation remains; Sotuta de Peón (MX): distinct industrial interpretation; Whitney Plantation (US): different slavery interpretation.
+- Individual scores: impact 8.9, uniqueness 8.9, significance 9.3, experience 8.7, depth 8.6.
+- Categories: history 9.4, architecture 9.1, photography 9.2.
+- Overall: 89.20/100.
+- High-score challenge: Narrower global distinction or visitor scope. No perfect score proposed.
+- Remaining verification: coordinates, numerical international peer comparisons, Python validation and current access.
+
+## sight-cu-san-isidro-destiladeros — San Isidro de los Destiladeros Sugar Plantation Ruins — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/san-isidro-destiladeros.yaml)
+- Action: new (pass 462)
+- Precise subject: Distinct plantation ruins with dwelling, barracks and former bell tower, within the wider UNESCO valley; public access not verified.
+- Location check: 21.82, -79.88; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; retrieved search excerpts consulted.
+- Sources consulted: https://visitcuba.com/destinations/valley-of-the-sugar-mills/; https://whc.unesco.org/en/list/460/
+- Worldwide peers (qualitative, numerical comparison outstanding): Manaca Iznaga (CU): more prominent tower; La Isabelica (CU): different plantation crop; Hacienda San Gabriel (MX): mining estate; Whitney Plantation (US): focused interpretation.
+- Individual scores: impact 8.5, uniqueness 8.8, significance 9.2, experience 8.5, depth 8.8.
+- Categories: history 9.3, architecture 8.9, culture 8.8.
+- Overall: 87.45/100.
+- High-score challenge: Narrower global distinction or visitor scope. No perfect score proposed.
+- Remaining verification: coordinates, numerical international peer comparisons, Python validation and current access.
+
+## sight-cu-baracoa-cacao-route — Baracoa Cacao and Traditional Chocolate Heritage Route — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/baracoa-cacao-route.yaml)
+- Action: new (pass 462)
+- Precise subject: Specific farm and cacao processing demonstrations at Rancho Duaba area; distinct from mountain and river excursions; representative point.
+- Location check: 20.361, -74.54; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; retrieved search excerpts consulted.
+- Sources consulted: https://www.cuba.travel/en/destinations/baracoa-guantanamo/what-to-do/ecotourism; https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1367632/full
+- Worldwide peers (qualitative, numerical comparison outstanding): Cacao routes in Tabasco (MX); coffee landscape (CO); Tequila landscape (MX); Vuelta Abajo (CU).
+- Individual scores: impact 8.7, uniqueness 9.0, significance 8.9, experience 9.2, depth 9.0.
+- Categories: food 9.4, culture 9.2, nature 8.9.
+- Overall: 89.20/100.
+- High-score challenge: Narrower global distinction or visitor scope. No perfect score proposed.
+- Remaining verification: coordinates, numerical international peer comparisons, Python validation and current access.
+
+## sight-cu-bani-indocuban-museum — Indocuban Baní Archaeology Museum (Banes) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/bani-indocuban-museum.yaml)
+- Action: new (pass 462)
+- Precise subject: Specialist Indigenous Caribbean archaeology collections, distinct from El Chorro's in-situ context.
+- Location check: 20.963, -75.716; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; retrieved search excerpts consulted.
+- Sources consulted: https://www.tripcuba.org/indocuban-bani-museum-banes
+- Worldwide peers (qualitative, numerical comparison outstanding): El Chorro (CU); Museum of Maya Culture (MX); National Anthropology Museum (MX); regional archaeology collections in the Caribbean.
+- Individual scores: impact 8.2, uniqueness 8.7, significance 9.0, experience 8.6, depth 8.9.
+- Categories: history 9.2, culture 9.1.
+- Overall: 86.15/100.
+- High-score challenge: Narrower global distinction or visitor scope. No perfect score proposed.
+- Remaining verification: coordinates, numerical international peer comparisons, Python validation and current access.
+
+## sight-cu-national-botanical-garden-havana — National Botanical Garden of Cuba (Havana) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/national-botanical-garden-havana.yaml)
+- Action: new (pass 462)
+- Precise subject: Large botanical garden, tropical greenhouses and Japanese garden; assessment concerns public visitor experience, not the full scientific collection.
+- Location check: 22.99, -82.34; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; retrieved search excerpts consulted.
+- Sources consulted: https://www.tripcuba.org/national-botanic-garden
+- Worldwide peers (qualitative, numerical comparison outstanding): Kew (GB); Singapore Botanic Gardens (SG); Oaxaca garden (MX); Soroa (CU).
+- Individual scores: impact 8.6, uniqueness 8.6, significance 8.7, experience 8.8, depth 9.1.
+- Categories: nature 9.3, photography 9.0, relaxation 9.0.
+- Overall: 87.00/100.
+- High-score challenge: Narrower global distinction or visitor scope. No perfect score proposed.
+- Remaining verification: coordinates, numerical international peer comparisons, Python validation and current access.
+
+## sight-cu-cienfuegos-botanical-garden — Cienfuegos Botanical Garden (Soledad) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/cienfuegos-botanical-garden.yaml)
+- Action: new (pass 462)
+- Precise subject: Historic scientific botanical garden, formerly associated with a sugar estate; provisional overview assessment.
+- Location check: 22.126, -80.327; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general overview only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative, numerical comparison outstanding): Havana National Botanical Garden (CU); Soroa (CU); Vallarta Botanical Garden (MX); Kew (GB).
+- Individual scores: impact 8.6, uniqueness 8.6, significance 8.9, experience 8.7, depth 8.9.
+- Categories: nature 9.2, photography 9.0, relaxation 8.9.
+- Overall: 87.05/100.
+- High-score challenge: Narrower global distinction or visitor scope. No perfect score proposed.
+- Remaining verification: coordinates, numerical international peer comparisons, Python validation and current access.
+
+## sight-cu-jagua-fortress — Castillo de Jagua and Cienfuegos Bay Fortification — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/jagua-fortress.yaml)
+- Action: new (pass 462)
+- Precise subject: Specific colonial fortress at the bay entrance, separate from Cienfuegos historic centre; provisional.
+- Location check: 22.06, -80.457; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general overview only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative, numerical comparison outstanding): Morro–Cabaña (CU); San Pedro de la Roca (CU); Castillo Real Fuerza (CU); San Juan de Ulúa (MX).
+- Individual scores: impact 8.5, uniqueness 8.5, significance 8.8, experience 8.6, depth 8.4.
+- Categories: history 9.0, architecture 9.0, photography 8.9.
+- Overall: 85.65/100.
+- High-score challenge: Narrower global distinction or visitor scope. No perfect score proposed.
+- Remaining verification: coordinates, numerical international peer comparisons, Python validation and current access.
+
+## sight-cu-remedios-historic-centre — Historic Centre of Remedios and San Juan Bautista Church — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/remedios-historic-centre.yaml)
+- Action: new (pass 462)
+- Precise subject: Historic urban ensemble and church visit distinct from annual Parrandas festivities; provisional.
+- Location check: 22.494, -79.545; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general overview only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative, numerical comparison outstanding): Camagüey (CU); Cienfuegos (CU); Trinidad (CU); Tlacotalpan (MX).
+- Individual scores: impact 8.6, uniqueness 8.5, significance 8.8, experience 8.7, depth 8.6.
+- Categories: architecture 9.1, history 9.0, culture 9.0.
+- Overall: 86.30/100.
+- High-score challenge: Narrower global distinction or visitor scope. No perfect score proposed.
+- Remaining verification: coordinates, numerical international peer comparisons, Python validation and current access.
+
+## sight-cu-bayamo-historic-centre — Bayamo Historic Centre and Birthplace of Carlos Manuel de Céspedes — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/bayamo-historic-centre.yaml)
+- Action: new (pass 462)
+- Precise subject: Public historic centre and birthplace museum, specific independence heritage circuit; provisional.
+- Location check: 20.379, -76.643; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general overview only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative, numerical comparison outstanding): Santiago historical settings (CU); Remedios (CU); Pátzcuaro (MX); historic Camagüey (CU).
+- Individual scores: impact 8.2, uniqueness 8.5, significance 9.0, experience 8.6, depth 8.6.
+- Categories: history 9.3, culture 8.9, architecture 8.7.
+- Overall: 85.35/100.
+- High-score challenge: Narrower global distinction or visitor scope. No perfect score proposed.
+- Remaining verification: coordinates, numerical international peer comparisons, Python validation and current access.
+
+## sight-cu-baracoa-colonial-fortifications — Baracoa Historic Centre and Colonial Fortifications — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/baracoa-colonial-fortifications.yaml)
+- Action: new (pass 462)
+- Precise subject: Historic centre and fortification circuit, separate from surrounding nature sites and city-level ranking; provisional.
+- Location check: 20.349, -74.498; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general overview only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative, numerical comparison outstanding): Old Havana (CU); Campeche (MX); Cienfuegos (CU); Remedios (CU).
+- Individual scores: impact 8.6, uniqueness 8.5, significance 8.9, experience 8.7, depth 8.6.
+- Categories: history 9.2, architecture 9.0, photography 9.0.
+- Overall: 86.50/100.
+- High-score challenge: Narrower global distinction or visitor scope. No perfect score proposed.
+- Remaining verification: coordinates, numerical international peer comparisons, Python validation and current access.
+
+## sight-cu-hanabanilla-lake — Lake Hanabanilla and Mountain Waterfall Excursions — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/hanabanilla-lake.yaml)
+- Action: new (pass 462)
+- Precise subject: Mountain reservoir and boat and hiking experience, distinct from Topes de Collantes; provisional.
+- Location check: 22.095, -80.085; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general overview only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative, numerical comparison outstanding): Lake Chapala (MX); Lagunas de Montebello (MX); Topes de Collantes (CU); Río Toa (CU).
+- Individual scores: impact 8.7, uniqueness 8.4, significance 8.0, experience 8.8, depth 8.6.
+- Categories: nature 9.1, photography 9.1, adventure 8.8.
+- Overall: 84.90/100.
+- High-score challenge: Narrower global distinction or visitor scope. No perfect score proposed.
+- Remaining verification: coordinates, numerical international peer comparisons, Python validation and current access.
+
+## sight-cu-lomas-de-banao — Lomas de Banao Ecological Reserve and Forest Trails — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/lomas-de-banao.yaml)
+- Action: new (pass 462)
+- Precise subject: Forest reserve and guided trails, distinct from western Escambray waterfalls; provisional and access-dependent.
+- Location check: 21.86, -79.68; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general overview only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative, numerical comparison outstanding): Sierra del Rosario (CU); Pico Cristal (CU); El Cielo (MX); Topes de Collantes (CU).
+- Individual scores: impact 8.6, uniqueness 8.7, significance 8.7, experience 8.5, depth 8.8.
+- Categories: nature 9.2, wildlife 9.1, adventure 8.9.
+- Overall: 86.50/100.
+- High-score challenge: Narrower global distinction or visitor scope. No perfect score proposed.
+- Remaining verification: coordinates, numerical international peer comparisons, Python validation and current access.
+
+## sight-cu-zapata-crocodile-conservation — Zapata Cuban Crocodile Conservation Centre (La Boca) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/zapata-crocodile-conservation.yaml)
+- Action: new (pass 462)
+- Precise subject: Specific conservation interpretation for the endemic Cuban crocodile. Managed animals are not equivalent to wild sightings; no handling or feeding promoted. Species conservation status documented, facility details provisional.
+- Location check: 22.365, -81.153; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; retrieved search excerpts consulted.
+- Sources consulted: https://nationalzoo.si.edu/animals/cuban-crocodile
+- Worldwide peers (qualitative, numerical comparison outstanding): Cayo Largo conservation centre (CU); Zapata birding (CU); La Ventanilla (MX); Crocodile conservation centres worldwide.
+- Individual scores: impact 8.3, uniqueness 8.8, significance 9.0, experience 8.4, depth 8.6.
+- Categories: wildlife 9.2, nature 8.9, family 8.5.
+- Overall: 86.10/100.
+- High-score challenge: Narrower global distinction or visitor scope. No perfect score proposed.
+- Remaining verification: coordinates, numerical international peer comparisons, Python validation and current access.

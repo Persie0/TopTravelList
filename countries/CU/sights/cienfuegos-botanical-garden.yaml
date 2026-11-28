@@ -1,0 +1,16 @@
+id: sight-cu-cienfuegos-botanical-garden
+name: "Cienfuegos Botanical Garden (Soledad)"
+location:
+  country_code: CU
+  latitude: 22.126
+  longitude: -80.327
+scores:
+  impact: 8.6
+  uniqueness: 8.6
+  significance: 8.9
+  experience: 8.7
+  depth: 8.9
+  categories:
+    nature: 9.2
+    photography: 9.0
+    relaxation: 8.9

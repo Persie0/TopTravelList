@@ -1,0 +1,16 @@
+id: sight-cu-hanabanilla-lake
+name: "Lake Hanabanilla and Mountain Waterfall Excursions"
+location:
+  country_code: CU
+  latitude: 22.095
+  longitude: -80.085
+scores:
+  impact: 8.7
+  uniqueness: 8.4
+  significance: 8.0
+  experience: 8.8
+  depth: 8.6
+  categories:
+    nature: 9.1
+    photography: 9.1
+    adventure: 8.8
