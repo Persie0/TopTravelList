@@ -1,0 +1,16 @@
+id: sight-sx-simpson-bay-food-nightlife
+name: "Simpson Bay Village Fish Fry and Caribbean Nightlife"
+location:
+  country_code: SX
+  latitude: 18.041
+  longitude: -63.094
+scores:
+  impact: 8.2
+  uniqueness: 8.1
+  significance: 8.0
+  experience: 9.0
+  depth: 8.3
+  categories:
+    food: 9.1
+    nightlife: 9.3
+    culture: 8.7
