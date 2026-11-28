@@ -1,0 +1,16 @@
+id: sight-do-pico-diego-de-ocampo
+name: "Pico Diego de Ocampo Mountain Hiking"
+location:
+  country_code: DO
+  latitude: 19.57
+  longitude: -70.74
+scores:
+  impact: 8.5
+  uniqueness: 8.3
+  significance: 8.2
+  experience: 8.8
+  depth: 8.5
+  categories:
+    nature: 9.0
+    adventure: 9.0
+    photography: 8.9

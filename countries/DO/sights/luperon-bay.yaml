@@ -1,0 +1,16 @@
+id: sight-do-luperon-bay
+name: "Luperón Bay Mangrove Wildlife Refuge and Sailing Harbour"
+location:
+  country_code: DO
+  latitude: 19.902
+  longitude: -70.956
+scores:
+  impact: 8.3
+  uniqueness: 8.4
+  significance: 8.5
+  experience: 8.5
+  depth: 8.4
+  categories:
+    nature: 9.0
+    wildlife: 8.9
+    relaxation: 8.8

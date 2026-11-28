@@ -1,0 +1,16 @@
+id: sight-do-fortaleza-san-luis
+name: "Fortaleza San Luis and Santiago Historical Museum"
+location:
+  country_code: DO
+  latitude: 19.449
+  longitude: -70.703
+scores:
+  impact: 7.9
+  uniqueness: 8.1
+  significance: 8.8
+  experience: 8.0
+  depth: 8.2
+  categories:
+    history: 9.1
+    culture: 8.6
+    architecture: 8.4
