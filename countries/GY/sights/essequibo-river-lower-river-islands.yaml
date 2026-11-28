@@ -1,16 +1,17 @@
 id: sight-gy-essequibo-river-lower-river-islands
-name: "Essequibo River (Lower River Islands)"
+name: "Essequibo River Lower River Islands Guided Boat and Colonial Heritage Circuit"
 location:
   country_code: GY
-  latitude: 6.8500
-  longitude: -58.5000
+  latitude: 6.85
+  longitude: -58.5
 scores:
-  impact: 7.9
-  uniqueness: 8.1
-  significance: 7.7
-  experience: 8.4
-  depth: 8.2
+  impact: 8.5
+  uniqueness: 8.4
+  significance: 8.6
+  experience: 8.8
+  depth: 8.8
   categories:
-    nature: 8.5
-    photography: 8.6
-    adventure: 8.1
+    nature: 9.1
+    history: 9.2
+    adventure: 9.0
+    photography: 9.2
