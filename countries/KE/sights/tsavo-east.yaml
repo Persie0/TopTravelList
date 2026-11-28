@@ -1,15 +1,16 @@
 id: sight-ke-tsavo-east
-name: "Tsavo East National Park"
+name: "Tsavo East National Park Red Elephant Herds Galana River and Yatta Plateau"
 location:
   country_code: KE
   latitude: -2.78
   longitude: 38.78
 scores:
-  impact: 9.1
-  uniqueness: 9.1
-  significance: 9.2
-  experience: 9.0
+  impact: 9.3
+  uniqueness: 9.2
+  significance: 9.4
+  experience: 9.2
   depth: 9.3
   categories:
-    nature: 9.3
-    wildlife: 9.4
+    wildlife: 9.8
+    nature: 9.5
+    photography: 9.7

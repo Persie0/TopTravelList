@@ -1,0 +1,15 @@
+id: sight-ke-bisanadi-national-reserve
+name: "Bisanadi National Reserve Remote Savanna and Riverine Wildlife"
+location:
+  country_code: KE
+  latitude: 0.22
+  longitude: 38.38
+scores:
+  impact: 8.1
+  uniqueness: 8.4
+  significance: 8.4
+  experience: 7.7
+  depth: 8.1
+  categories:
+    wildlife: 9.0
+    nature: 8.9
