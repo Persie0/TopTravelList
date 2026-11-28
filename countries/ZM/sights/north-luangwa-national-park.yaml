@@ -1,16 +1,17 @@
 id: sight-zm-north-luangwa-national-park
-name: "North Luangwa National Park"
+name: "North Luangwa National Park Remote Walking Safaris and Rhino Conservation"
 location:
   country_code: ZM
   latitude: -12.1111
   longitude: 32.1056
 scores:
-  impact: 9.0
-  uniqueness: 9.1
-  significance: 9.2
-  experience: 8.8
-  depth: 8.8
+  impact: 9.1
+  uniqueness: 9.3
+  significance: 9.4
+  experience: 9.0
+  depth: 9.2
   categories:
-    nature: 9.3
-    wildlife: 9.4
-    adventure: 9.0
+    wildlife: 9.7
+    nature: 9.5
+    adventure: 9.6
+    photography: 9.3

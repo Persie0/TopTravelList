@@ -1,15 +1,17 @@
 id: sight-zm-kafue-national-park
-name: "Kafue National Park"
+name: "Kafue National Park Busanga Plains Predator Safaris and Seasonal Balloon Flights"
 location:
   country_code: ZM
   latitude: -14.7209
   longitude: 26.2161
 scores:
-  impact: 9.2
-  uniqueness: 9.3
+  impact: 9.4
+  uniqueness: 9.4
   significance: 9.5
-  experience: 9.1
-  depth: 9.4
+  experience: 9.3
+  depth: 9.5
   categories:
-    nature: 9.5
-    wildlife: 9.5
+    wildlife: 9.8
+    nature: 9.6
+    photography: 9.7
+    adventure: 9.5
