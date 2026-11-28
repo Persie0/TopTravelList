@@ -1286,3 +1286,283 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Indexed source excerpts reviewed 2026-11-28: https://whc.unesco.org/en/tentativelists/6750/
 - Qualitative comparison leads for the primary category (not individually recalibrated): Galapagos (Ecuador), Namib Sand Sea (Namibia), Plitvice (Croatia), Cocos Island (Costa Rica).
 - Core overall 90.35/100 retained; all other fields unchanged. Unselected categories are not asserted applicable. No current access or encounter guarantee.
+
+## sight-cu-jardines-de-la-reina — Jardines de la Reina Marine National Park — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/jardines-de-la-reina.yaml)
+- Action: new (pass 457)
+- Precise subject: Distinct marine park and regulated diving, not entire Cuban reef system. Gold Blue Park recognition; high shark abundance documented, sightings not guaranteed.
+- Location check: 20.83, -78.92; approximate representative point; not independently verified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://marine-conservation.org/blueparks/awardees/jardines-de-la-reina/; https://sharkrayareas.org/portfolio-item/jardines-de-la-reina-isra/
+- Worldwide peers (qualitative; numerical values where already known, not independently refetched):
+  - Revillagigedo (MX): 94.90, comparable pelagic diving
+  - Cabo Pulmo (MX): 92.05, different reef ecology
+  - Cocos Island (CR): greater pelagic specialization
+  - Belize Barrier Reef (BZ): wider reef system.
+- Individual scores: impact 9.6, uniqueness 9.5, significance 9.5, experience 9.3, depth 9.3.
+- Categories: wildlife 9.7, nature 9.6, adventure 9.5, photography 9.4.
+- Overall: 94.80/100.
+- High-score challenge: Documented cultural, historical or ecological distinction; scope and global comparators constrain the rating. No perfect score proposed.
+- Earlier decision: none.
+- Remaining verification: coordinates, quantitative peer comparisons, full Python validation; current admission not verified.
+
+## sight-cu-parrandas-remedios — Las Parrandas de Remedios — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/parrandas-remedios.yaml)
+- Action: new (pass 457)
+- Precise subject: Specific annual Remedios celebration within UNESCO-recognized regional tradition originating in 1820; community festivities, floats and music.
+- Location check: 22.494, -79.545; approximate representative point; not independently verified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://www.unesco.org/en/intangible-cultural-heritage/list?hub=413&query=&sort=sort_country_asc; https://ich.unesco.org/en/state/cuba-CU?cp=CU&topic=es-estado
+- Worldwide peers (qualitative; numerical values where already known, not independently refetched):
+  - Guelaguetza (MX): broader Indigenous festival
+  - Xantolo (MX): 93.30, different ritual traditions
+  - Las Fallas (ES): greater monumental street art
+  - Noche de Rábanos (MX): narrower craft focus.
+- Individual scores: impact 9.3, uniqueness 9.4, significance 9.4, experience 9.2, depth 9.0.
+- Categories: culture 9.6, photography 9.4, nightlife 9.2.
+- Overall: 93.00/100.
+- High-score challenge: Documented cultural, historical or ecological distinction; scope and global comparators constrain the rating. No perfect score proposed.
+- Earlier decision: none.
+- Remaining verification: coordinates, quantitative peer comparisons, full Python validation; current admission not verified.
+
+## sight-cu-tumba-francesa-santiago — La Caridad de Oriente Tumba Francesa Tradition (Santiago de Cuba) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/tumba-francesa-santiago.yaml)
+- Action: new (pass 457)
+- Precise subject: Public or expressly invited performances of historic Afro-Haitian music and dance; representative city point. No assumption of private ceremonial access.
+- Location check: 20.025, -75.821; approximate representative point; not independently verified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://ich.unesco.org/en/RL/la-tumba-francesa-00052; https://ich.unesco.org/en/projects/action-plan-for-the-safeguarding-of-la-tumba-francesa-00023
+- Worldwide peers (qualitative; numerical values where already known, not independently refetched):
+  - Zacán Pirekua (MX): 91.85, distinct song tradition
+  - Garifuna drumming (BZ): related diasporic heritage
+  - Guelaguetza (MX): larger public spectacle
+  - Casa de la Trova (CU): distinct music.
+- Individual scores: impact 8.7, uniqueness 9.5, significance 9.5, experience 8.8, depth 8.7.
+- Categories: culture 9.6, history 9.3.
+- Overall: 90.75/100.
+- High-score challenge: Documented cultural, historical or ecological distinction; scope and global comparators constrain the rating. No perfect score proposed.
+- Earlier decision: none.
+- Remaining verification: coordinates, quantitative peer comparisons, full Python validation; current admission not verified.
+
+## sight-cu-casa-de-la-trova-santiago — Casa de la Trova Pepe Sánchez and Cuban Son Experience — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/casa-de-la-trova-santiago.yaml)
+- Action: new (pass 457)
+- Precise subject: Specific live traditional music venue. UNESCO inscription applies to Cuban Son as a practice, not the venue; programme variable.
+- Location check: 20.021, -75.829; approximate representative point; not independently verified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://ich.unesco.org/en/state/cuba-CU?cp=CU&topic=es-estado; https://www.salsavida.com/event/cuba/santiago-de-cuba/casa-de-la-trova-pepe-sanchez-live-cuban-music-dancing/
+- Worldwide peers (qualitative; numerical values where already known, not independently refetched):
+  - Garibaldi Mariachi (MX): different public music
+  - Alfama fado (PT): comparable live music heritage
+  - Tumba Francesa (CU): more rare tradition
+  - Tropicana (CU): staged cabaret.
+- Individual scores: impact 8.9, uniqueness 9.1, significance 9.3, experience 9.3, depth 8.7.
+- Categories: culture 9.5, nightlife 9.4, history 9.1.
+- Overall: 90.70/100.
+- High-score challenge: Documented cultural, historical or ecological distinction; scope and global comparators constrain the rating. No perfect score proposed.
+- Earlier decision: none.
+- Remaining verification: coordinates, quantitative peer comparisons, full Python validation; current admission not verified.
+
+## sight-cu-morro-cabana-havana — Morro–Cabaña Fortification Complex and Ceremonial Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/morro-cabana-havana.yaml)
+- Action: new (pass 457)
+- Precise subject: Two harbor fortresses and public ceremonial tradition as one specific visit, not whole Old Havana property.
+- Location check: 23.147, -82.354; approximate representative point; not independently verified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://whc.unesco.org/en/list/204; https://www.cuba.travel/en/wheretogo/havana/whattodo/culture
+- Worldwide peers (qualitative; numerical values where already known, not independently refetched):
+  - Hohensalzburg (AT): 91.65, different fortification
+  - San Juan de Ulúa (MX): related colonial defense
+  - Cartagena (CO): broader ensemble
+  - San Pedro de la Roca (CU): distinct bay.
+- Individual scores: impact 9.2, uniqueness 9.0, significance 9.4, experience 9.0, depth 9.2.
+- Categories: architecture 9.4, history 9.5, photography 9.4, culture 9.0.
+- Overall: 91.60/100.
+- High-score challenge: Documented cultural, historical or ecological distinction; scope and global comparators constrain the rating. No perfect score proposed.
+- Earlier decision: none.
+- Remaining verification: coordinates, quantitative peer comparisons, full Python validation; current admission not verified.
+
+## sight-cu-finca-vigia — Finca Vigía Ernest Hemingway Museum — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/finca-vigia.yaml)
+- Action: new (pass 457)
+- Precise subject: Preserved author's house, possessions and grounds, with visitor scope restricted to public areas.
+- Location check: 23.067, -82.297; approximate representative point; not independently verified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://fincafoundation.org/about-us/mission/; https://www.cuba.travel/en/wheretogo/havana/whattodo/culture
+- Worldwide peers (qualitative; numerical values where already known, not independently refetched):
+  - Frida Kahlo Museum (MX): similar preserved home
+  - Shakespeare Birthplace (GB): longer literary history
+  - Yasnaya Polyana (RU): larger estate
+  - Luis Barragán House (MX): 90.65, architectural distinction.
+- Individual scores: impact 8.8, uniqueness 9.3, significance 9.4, experience 8.8, depth 8.9.
+- Categories: history 9.4, culture 9.5, architecture 8.7.
+- Overall: 90.55/100.
+- High-score challenge: Documented cultural, historical or ecological distinction; scope and global comparators constrain the rating. No perfect score proposed.
+- Earlier decision: none.
+- Remaining verification: coordinates, quantitative peer comparisons, full Python validation; current admission not verified.
+
+## sight-cu-matanzas-rumba — Matanzas Afro-Cuban Rumba Performance Tradition — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/matanzas-rumba.yaml)
+- Action: new (pass 457)
+- Precise subject: Public rumba in a historic center of the tradition; city representative point, specific performance not guaranteed.
+- Location check: 23.045, -81.577; approximate representative point; not independently verified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://ich.unesco.org/en/RL/rumba-in-cuba-a-festive-combination-of-music-and-dances-and-all-the-practices-associated-01185
+- Worldwide peers (qualitative; numerical values where already known, not independently refetched):
+  - Garifuna drumming (BZ): related diaspora heritage
+  - flamenco (ES): different tradition
+  - Casa de la Trova (CU): contrasting son
+  - Tumba Francesa (CU): rarer tradition.
+- Individual scores: impact 8.7, uniqueness 9.1, significance 9.3, experience 9.0, depth 8.6.
+- Categories: culture 9.5, nightlife 9.1, history 9.2.
+- Overall: 89.55/100.
+- High-score challenge: Narrower distinction or visitor depth relative to global peers. No perfect score proposed.
+- Earlier decision: none.
+- Remaining verification: coordinates, quantitative peer comparisons, full Python validation; current admission not verified.
+
+## sight-cu-sierra-del-rosario-las-terrazas — Sierra del Rosario Biosphere Reserve and Las Terrazas — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/sierra-del-rosario-las-terrazas.yaml)
+- Action: new (pass 457)
+- Precise subject: Mountain biosphere reserve, community tourism, trails and preserved coffee-processing heritage.
+- Location check: 22.85, -82.94; approximate representative point; not independently verified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://www.unesco.org/en/mab/sierra-del-rosario; https://www.cuba.travel/en/wheretogo/artemisa/aboutartemisa/nature
+- Worldwide peers (qualitative; numerical values where already known, not independently refetched):
+  - Viñales (CU): stronger karst
+  - Sierra Gorda (MX): wider mountain ecology
+  - Topes de Collantes (CU): waterfall focus
+  - Monteverde (CR): distinctive cloud forest.
+- Individual scores: impact 8.9, uniqueness 8.8, significance 9.1, experience 9.0, depth 9.1.
+- Categories: nature 9.3, wildlife 9.1, culture 9.0, adventure 9.0.
+- Overall: 89.50/100.
+- High-score challenge: Narrower distinction or visitor depth relative to global peers. No perfect score proposed.
+- Earlier decision: none.
+- Remaining verification: coordinates, quantitative peer comparisons, full Python validation; current admission not verified.
+
+## sight-cu-santiago-carnival — Santiago de Cuba Carnival — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/santiago-carnival.yaml)
+- Action: new (pass 457)
+- Precise subject: Annual public carnival distinct from Fiesta del Fuego and everyday music venues.
+- Location check: 20.02, -75.83; approximate representative point; not independently verified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://www.cuba.travel/en/wheretogo/santiagodecuba/aboutthedestination/culturalscenario/traditionsandcustom; https://www.roughguides.com/cuba/santiago-cuba-granma/
+- Worldwide peers (qualitative; numerical values where already known, not independently refetched):
+  - Rio Carnival (BR): much greater global scale
+  - Oruro (BO): distinctive ritual
+  - Mazatlán (MX): comparable carnival
+  - Parrandas (CU): different community competition.
+- Individual scores: impact 9.0, uniqueness 8.8, significance 9.0, experience 9.1, depth 8.9.
+- Categories: culture 9.4, photography 9.3, nightlife 9.3.
+- Overall: 89.55/100.
+- High-score challenge: Narrower distinction or visitor depth relative to global peers. No perfect score proposed.
+- Earlier decision: none.
+- Remaining verification: coordinates, quantitative peer comparisons, full Python validation; current admission not verified.
+
+## sight-cu-fiesta-del-fuego — Festival del Caribe (Fiesta del Fuego), Santiago de Cuba — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/fiesta-del-fuego.yaml)
+- Action: new (pass 457)
+- Precise subject: Annual Caribbean arts and cultural exchange festival, distinct from Santiago Carnival.
+- Location check: 20.02, -75.82; approximate representative point; not independently verified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://www.cuba.travel/destinos/santiago-de-cuba/espacios-culturales; https://www.roughguides.com/cuba/santiago-cuba-granma/
+- Worldwide peers (qualitative; numerical values where already known, not independently refetched):
+  - Cervantino (MX): broader arts programme
+  - CARIFESTA (Caribbean): comparable regional exchange
+  - Santiago Carnival (CU): street spectacle
+  - Guelaguetza (MX): specific dances.
+- Individual scores: impact 8.7, uniqueness 8.9, significance 9.0, experience 9.0, depth 9.0.
+- Categories: culture 9.3, photography 9.1, nightlife 9.1.
+- Overall: 88.85/100.
+- High-score challenge: Narrower distinction or visitor depth relative to global peers. No perfect score proposed.
+- Earlier decision: none.
+- Remaining verification: coordinates, quantitative peer comparisons, full Python validation; current admission not verified.
+
+## sight-cu-topes-de-collantes — Topes de Collantes Waterfall and Forest Trails — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/topes-de-collantes.yaml)
+- Action: new (pass 457)
+- Precise subject: Protected mountains, Caburní and Vegas Grandes waterfalls and trails grouped as a circuit.
+- Location check: 21.91, -80.02; approximate representative point; not independently verified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://www.cuba.travel/en/destinations/trinidad/natural-attractions
+- Worldwide peers (qualitative; numerical values where already known, not independently refetched):
+  - Sierra del Rosario (CU): community heritage
+  - El Chiflón (MX): more monumental waterfall
+  - Kuang Si (LA): striking pools
+  - Viñales (CU): karst.
+- Individual scores: impact 9.0, uniqueness 8.6, significance 8.6, experience 9.1, depth 9.0.
+- Categories: nature 9.3, adventure 9.2, photography 9.2.
+- Overall: 88.35/100.
+- High-score challenge: Narrower distinction or visitor depth relative to global peers. No perfect score proposed.
+- Earlier decision: none.
+- Remaining verification: coordinates, quantitative peer comparisons, full Python validation; current admission not verified.
+
+## sight-cu-soroa-orchid-garden — Soroa Orchid Garden and Waterfall — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/soroa-orchid-garden.yaml)
+- Action: new (pass 457)
+- Precise subject: Specific orchid garden and waterfall visit within Sierra del Rosario; provisional overview assessment.
+- Location check: 22.797, -83.007; approximate representative point; not independently verified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://www.cuba.travel/en/wheretogo/artemisa/aboutartemisa/geography
+- Worldwide peers (qualitative; numerical values where already known, not independently refetched):
+  - Vallarta Botanical Garden (MX): 91.00, broader botanical visit
+  - Singapore Orchid Garden (SG): stronger collection
+  - Las Terrazas (CU): broader forest
+  - Cosmovitral (MX): distinctive stained glass.
+- Individual scores: impact 8.5, uniqueness 8.6, significance 8.4, experience 8.8, depth 8.4.
+- Categories: nature 9.0, photography 9.0, relaxation 8.9.
+- Overall: 85.40/100.
+- High-score challenge: Narrower distinction or visitor depth relative to global peers. No perfect score proposed.
+- Earlier decision: none.
+- Remaining verification: coordinates, quantitative peer comparisons, full Python validation; current admission not verified.
+
+## sight-cu-punta-del-este-rock-art — Punta del Este Prehistoric Rock Art Caves — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/punta-del-este-rock-art.yaml)
+- Action: new (pass 457)
+- Precise subject: Indigenous cave pictographs, provisional overview assessment; access and archaeology not independently confirmed.
+- Location check: 21.56, -82.54; approximate representative point; not independently verified.
+- Evidence status: preliminary editorial; general overview only.
+- Sources consulted: None in this pass; provisional sub-90 rating.
+- Worldwide peers (qualitative; numerical values where already known, not independently refetched):
+  - Sierra de San Francisco (MX): 92.40, larger monumental art
+  - Boca de Potrerillos (MX): 92.50, more extensive engravings
+  - Cueva de las Manos (AR): greater documented corpus
+  - El Vallecito (MX): different shelters.
+- Individual scores: impact 8.3, uniqueness 8.9, significance 9.0, experience 7.9, depth 8.2.
+- Categories: history 9.1, culture 9.0, nature 8.5.
+- Overall: 85.20/100.
+- High-score challenge: Narrower distinction or visitor depth relative to global peers. No perfect score proposed.
+- Earlier decision: none.
+- Remaining verification: coordinates, quantitative peer comparisons, full Python validation; current admission not verified.
+
+## sight-cu-buenavista-biosphere — Buenavista Biosphere Reserve and Coastal Wetlands — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/buenavista-biosphere.yaml)
+- Action: new (pass 457)
+- Precise subject: Wider coastal wetland mosaic including unique karst mound formations; distinguish from nested Caguanes and cays.
+- Location check: 22.48, -79.36; approximate representative point; not independently verified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://biodiversity.unesco.org/profile/site/CUBu2000; https://www.ramsar.org/news/cuba-names-five-new-ramsar-sites
+- Worldwide peers (qualitative; numerical values where already known, not independently refetched):
+  - Zapata (CU): stronger wetland
+  - Caguanes (CU): nested focused park
+  - Marismas Nacionales (MX): migration specialization
+  - Everglades (US): globally iconic wetland.
+- Individual scores: impact 8.6, uniqueness 8.7, significance 9.0, experience 8.5, depth 8.9.
+- Categories: nature 9.1, wildlife 9.2, photography 8.9.
+- Overall: 87.20/100.
+- High-score challenge: Narrower distinction or visitor depth relative to global peers. No perfect score proposed.
+- Earlier decision: none.
+- Remaining verification: coordinates, quantitative peer comparisons, full Python validation; current admission not verified.

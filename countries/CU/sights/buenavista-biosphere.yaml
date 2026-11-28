@@ -1,0 +1,16 @@
+id: sight-cu-buenavista-biosphere
+name: "Buenavista Biosphere Reserve and Coastal Wetlands"
+location:
+  country_code: CU
+  latitude: 22.48
+  longitude: -79.36
+scores:
+  impact: 8.6
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 8.5
+  depth: 8.9
+  categories:
+    nature: 9.1
+    wildlife: 9.2
+    photography: 8.9

@@ -1,0 +1,16 @@
+id: sight-cu-santiago-carnival
+name: "Santiago de Cuba Carnival"
+location:
+  country_code: CU
+  latitude: 20.02
+  longitude: -75.83
+scores:
+  impact: 9.0
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 9.1
+  depth: 8.9
+  categories:
+    culture: 9.4
+    photography: 9.3
+    nightlife: 9.3
