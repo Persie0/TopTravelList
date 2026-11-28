@@ -1,0 +1,17 @@
+id: sight-pr-vieques-wildlife-refuge
+name: "Vieques National Wildlife Refuge and Puerto Ferro Coastal Trails"
+location:
+  country_code: PR
+  latitude: 18.113
+  longitude: -65.396
+scores:
+  impact: 9.1
+  uniqueness: 8.9
+  significance: 9.2
+  experience: 8.8
+  depth: 9.2
+  categories:
+    nature: 9.5
+    wildlife: 9.4
+    beaches: 9.4
+    adventure: 9.1

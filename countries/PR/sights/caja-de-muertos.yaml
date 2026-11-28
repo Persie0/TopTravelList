@@ -1,0 +1,17 @@
+id: sight-pr-caja-de-muertos
+name: "Caja de Muertos Island Nature Reserve and Historic Lighthouse"
+location:
+  country_code: PR
+  latitude: 17.895
+  longitude: -66.519
+scores:
+  impact: 8.9
+  uniqueness: 8.8
+  significance: 8.8
+  experience: 8.5
+  depth: 8.5
+  categories:
+    nature: 9.3
+    beaches: 9.2
+    photography: 9.3
+    history: 8.8

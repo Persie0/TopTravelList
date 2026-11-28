@@ -1,0 +1,16 @@
+id: sight-pr-cayo-icacos
+name: "Cayo Icacos and Cordillera Reef Snorkeling Excursions"
+location:
+  country_code: PR
+  latitude: 18.389
+  longitude: -65.583
+scores:
+  impact: 8.9
+  uniqueness: 8.4
+  significance: 8.1
+  experience: 9.1
+  depth: 8.4
+  categories:
+    beaches: 9.4
+    adventure: 9.1
+    nature: 9.2

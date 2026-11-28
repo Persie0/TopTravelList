@@ -1,0 +1,16 @@
+id: sight-pr-teatro-tapia
+name: "Teatro Tapia Historic Opera House and Performing Arts"
+location:
+  country_code: PR
+  latitude: 18.465
+  longitude: -66.111
+scores:
+  impact: 8.5
+  uniqueness: 8.8
+  significance: 9.2
+  experience: 8.8
+  depth: 8.8
+  categories:
+    architecture: 9.2
+    culture: 9.4
+    history: 9.3

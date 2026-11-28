@@ -1,0 +1,17 @@
+id: sight-pr-culebrita-island
+name: "Culebrita Island Lighthouse, Beaches and Reef Snorkeling"
+location:
+  country_code: PR
+  latitude: 18.317
+  longitude: -65.228
+scores:
+  impact: 9.1
+  uniqueness: 8.8
+  significance: 8.5
+  experience: 9.0
+  depth: 8.5
+  categories:
+    beaches: 9.5
+    nature: 9.3
+    photography: 9.4
+    adventure: 9.1

@@ -1,0 +1,16 @@
+id: sight-pr-teatro-la-perla
+name: "Teatro La Perla and Ponce Performing Arts Heritage"
+location:
+  country_code: PR
+  latitude: 18.011
+  longitude: -66.612
+scores:
+  impact: 8.3
+  uniqueness: 8.5
+  significance: 9.0
+  experience: 8.7
+  depth: 8.5
+  categories:
+    culture: 9.3
+    architecture: 9.0
+    history: 9.1

@@ -1,0 +1,16 @@
+id: sight-pr-casa-pueblo-bosque-del-pueblo
+name: "Casa Pueblo Solar Cultural Centre and Bosque del Pueblo Community Forest"
+location:
+  country_code: PR
+  latitude: 18.162
+  longitude: -66.724
+scores:
+  impact: 8.7
+  uniqueness: 9.4
+  significance: 9.5
+  experience: 8.8
+  depth: 9.2
+  categories:
+    culture: 9.5
+    nature: 9.3
+    history: 9.2
