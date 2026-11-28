@@ -1584,3 +1584,103 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: **87.50**. No perfect 10.
 - Limitations: Representative factory street point https://virtualglobetrotting.com/map/la-aurora-cigar-factory-street-view/; current access and admission restrictions not verified.
 
+## Pass 483 — Dominican sporting heritage, cultural collections and adventure landscapes (2026-11-28)
+
+### sight-do-lidom-winter-baseball — Estadio Quisqueya and LIDOM Winter Baseball Experience — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/lidom-winter-baseball.yaml)
+- Action: new
+- Precise subject: Public professional baseball games at the shared capital stadium, representative of national winter-league culture; no duplicate rating for each club.
+- Location: 18.48843, -69.92618; representative point.
+- Evidence status: source-linked provisional; search excerpts and selected coordinate pages inspected, current operations not independently verified.
+- Evidence: MLB documents the league's history and distinctive musical fan culture; the league and MLB publish 2026–27 schedules. — [source 1](https://www.mlb.com/news/featured/the-history-of-baseball-in-the-dominican-republic), [source 2](https://lidom.com/lidom/junta-de-directores-aprueba-calendario-y-reglamentos-para-campeonato-2026-2027-90160.html); accessed 2026-11-28.
+- Worldwide peers: Koshien (Japan), Fenway Park (USA), Sabina Park (Jamaica), CHAMPS (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.2 / 9.3 / 9.5 / 9.4 / 8.9. Live atmosphere and sporting heritage give impact; local fan traditions distinguish the league; longstanding international baseball contributions support significance; established spectator experience and seasonal variety support experience and depth. Culture 9.5 reflects distinctive public fan culture, not stadium architecture.
+- Categories: culture: 9.5, history: 9.3, nightlife: 9.1.
+- Overall: **92.85**. High-score challenge: distinctive visitor experience and documented national significance justify 90+, while worldwide peers exceed the subject in scale or scope. No perfect 10.
+- Limitations: Mapped stadium https://mapcarta.com/W111187823; current ticket availability not checked. MLB fan context https://www.mlb.com/news/2022-lidom-games-streaming-on-mlb-tv.
+
+### sight-do-cabarete-watersports — Cabarete Bay and Kite Beach Windsports Experience — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/cabarete-watersports.yaml)
+- Action: new
+- Precise subject: Wind-driven watersports at Cabarete Bay and adjacent Kite Beach grouped as one visitor experience.
+- Location: 19.75609, -70.418; representative point.
+- Evidence status: source-linked provisional; search excerpts and selected coordinate pages inspected, current operations not independently verified.
+- Evidence: National tourism and International Kiteboarding Organization identify Cabarete as an established windsurfing and kiteboarding hub with consistent winds and multiple riding disciplines. — [source 1](https://www.godominicanrepublic.com/things-to-do/playa-cabarete), [source 2](https://app.ikointl.com/destinations/kitesurfing-dominican-republic/spots/cabarete); accessed 2026-11-28.
+- Worldwide peers: Tarifa (Spain), Jericoacoara (Brazil), Le Morne (Mauritius), Jamnesia (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9 / 9.2 / 8.9 / 9.4 / 9. Coastal spectacle and sports action support impact; established Caribbean windsports specialization gives distinctiveness; international sport relevance is substantial but not unique; schools and multiple disciplines support experience and depth. Adventure 9.5 reflects documented sport infrastructure and varied skill opportunities.
+- Categories: adventure: 9.5, beaches: 9.1, photography: 9.1.
+- Overall: **90.90**. High-score challenge: distinctive visitor experience and documented national significance justify 90+, while worldwide peers exceed the subject in scale or scope. No perfect 10.
+- Limitations: Representative mapped watersports facility https://mapcarta.com/W279038472, not endorsement of a specific operator; current wind, sea safety and access unverified.
+
+### sight-do-centro-leon — Centro León Museum of Dominican Art and Cultural Identity — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/centro-leon.yaml)
+- Action: new
+- Precise subject: Museum of art, archaeology and ethnography in Santiago; factory-related exhibition not treated as an additional factory tour.
+- Location: 19.46327, -70.67065; representative point.
+- Evidence status: source-linked provisional; search excerpts and selected coordinate pages inspected, current operations not independently verified.
+- Evidence: Museum documents multisensory archaeology and ethnography exhibitions, permanent and temporary galleries; government museum directory confirms its national and Caribbean cultural mission. — [source 1](https://centroleon.org.do/category/exposiciones-permanentes/), [source 2](https://museosrd.gob.do/museos/centro-leon/); accessed 2026-11-28.
+- Worldwide peers: Museo del Caribe (Colombia), National Museum of Anthropology (Mexico), Jamaica Music Museum, National Museum of Fine Arts (Cuba).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 9.1 / 9.3 / 9 / 9.3. Multiple curated exhibits support impact and depth; Dominican-specific material culture distinguishes it; national art and cultural interpretation support significance; sensory and rotating exhibitions give experience.
+- Categories: culture: 9.4, history: 9.3, nature: 8.8.
+- Overall: **90.55**. High-score challenge: distinctive visitor experience and documented national significance justify 90+, while worldwide peers exceed the subject in scale or scope. No perfect 10.
+- Limitations: Mapped museum https://mapcarta.com/W191565997; current individual exhibits not verified.
+
+### sight-do-padre-nuestro-cave-trail — Padre Nuestro Ecological Trail and Chicho Cave — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/padre-nuestro-cave-trail.yaml)
+- Action: new
+- Precise subject: Specific ecological trail and freshwater cave system within Cotubanamá; separate visitor route but non-additive with park and nationwide rock art.
+- Location: 18.37542, -68.80863; representative point.
+- Evidence status: source-linked provisional; search excerpts and selected coordinate pages inspected, current operations not independently verified.
+- Evidence: Tourism board describes Chicho's freshwater pool and licensed specialist diving; regional travel guide describes the ecological and archaeological trail. — [source 1](https://www.godominicanrepublic.com/things-to-do/cueva-del-chicho), [source 2](https://www.visitdominicanrepublic.org/padre-nuestro-ecological-and-archeological-trail); accessed 2026-11-28.
+- Worldwide peers: Dos Ojos (Mexico), Green Grotto (Jamaica), Cueva de Saturno (Cuba), Cueva de las Maravillas (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.9 / 8.7 / 8.8 / 8.8. Freshwater cave scenery and trail support impact; ecology and archaeology combination gives rarity; regional heritage supports significance; walking and lawful surface observation support experience; multiple features give depth.
+- Categories: nature: 9.1, adventure: 9.2, history: 8.8, photography: 9.
+- Overall: **88.05**. No perfect 10.
+- Limitations: Mapped cave https://mapcarta.com/N5364680822; no technical cave diving advice or assumed unrestricted access; current rules and water conditions unverified.
+
+### sight-do-jarabacoa-yaque-del-norte-rafting — Jarabacoa Yaque del Norte River Rafting — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/jarabacoa-yaque-del-norte-rafting.yaml)
+- Action: new
+- Precise subject: Guided river rafting on Yaque del Norte near Jarabacoa, distinct from the Jimenoa and Baiguate waterfalls.
+- Location: 19.12, -70.65; representative point.
+- Evidence status: source-linked provisional; search excerpts and selected coordinate pages inspected, current operations not independently verified.
+- Evidence: Official tourism and municipality describe rafting as a leading adventure experience. — [source 1](https://www.godominicanrepublic.com/things-to-do/yaque-del-norte), [source 2](https://ayuntamientojarabacoa.gob.do/turismo/); accessed 2026-11-28.
+- Worldwide peers: Pacuare (Costa Rica), Rio Grande (Jamaica), Río Tampaón (Mexico), Soča (Slovenia).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 8.4 / 8 / 9.1 / 8.5. Mountain river setting supports impact; similar rafting rivers limit uniqueness; primarily regional natural and recreational significance; active experience and river scenery support experience and depth.
+- Categories: adventure: 9.2, nature: 8.8, photography: 8.7.
+- Overall: **85.25**. No perfect 10.
+- Limitations: Approximate Jarabacoa locality, not launch point; river levels, qualified operators and current access unverified.
+
+### sight-do-isabel-de-torres — Loma Isabel de Torres Mountain and Summit Gardens — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/isabel-de-torres.yaml)
+- Action: new
+- Precise subject: Mountain panorama, summit gardens and landmark statue; no assumption of functioning cable car.
+- Location: 19.764341, -70.710497; representative point.
+- Evidence status: source-linked provisional; search excerpts and selected coordinate pages inspected, current operations not independently verified.
+- Evidence: Official tourism identifies the protected promontory as a principal Puerto Plata landmark; regional protected-area description establishes scenic road and cableway context. — [source 1](https://www.godominicanrepublic.com/things-to-do/mount-isabel-de-torres), [source 2](https://visitrepublicadominicana.com/ecoturismo/loma-isabel-de-torres?lang=en); accessed 2026-11-28.
+- Worldwide peers: Corcovado (Brazil), Mount Victoria (New Zealand), Mystic Mountain (Jamaica), Mount Lycabettus (Greece).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.5 / 8.5 / 8.8 / 8.5. Panoramic elevation supplies impact; combination of forest and summit landmark adds distinction; regional protected landscape gives significance; summit walk and gardens offer experience; compact scope limits depth.
+- Categories: nature: 9, photography: 9.2, relaxation: 8.8.
+- Overall: **86.35**. No perfect 10.
+- Limitations: Summit point https://www.peakbagger.com/peak.aspx?pid=64928; cable car operational status and mountain access unverified.
+
+### sight-do-salto-aguas-blancas — Salto de Aguas Blancas Highland Waterfall — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/salto-aguas-blancas.yaml)
+- Action: new
+- Precise subject: Specific high-elevation waterfall excursion, distinct from Valle Nuevo broad highland landscape; parent and component non-additive.
+- Location: 18.84292, -70.67709; representative point.
+- Evidence status: source-linked provisional; search excerpts and selected coordinate pages inspected, current operations not independently verified.
+- Evidence: Official tourism describes forested approach and cold highland conditions; municipality reports an 83-metre waterfall. — [source 1](https://www.godominicanrepublic.com/things-to-do/salto-de-aguas-blancas), [source 2](https://ayuntamientoconstanza.gob.do/turismo/); accessed 2026-11-28.
+- Worldwide peers: El Limón (Dominican Republic), Nonsuch (Jamaica), Salto del Guayabo (Cuba), La Fortuna (Costa Rica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 8.7 / 8.3 / 8.6 / 8.3. Mountain cascade and forested approach provide impact; unusual Caribbean highland setting supports distinctiveness; regional natural importance; excursion and viewpoint support experience; focused waterfall limits depth.
+- Categories: nature: 9.2, photography: 9.2, adventure: 8.8.
+- Overall: **86.25**. No perfect 10.
+- Limitations: Mapped waterfall https://mapcarta.com/N1858097932; no claim of absolute Caribbean height record; road and water safety unverified.
+

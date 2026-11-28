@@ -1,0 +1,16 @@
+id: sight-do-jarabacoa-yaque-del-norte-rafting
+name: "Jarabacoa Yaque del Norte River Rafting"
+location:
+  country_code: DO
+  latitude: 19.12
+  longitude: -70.65
+scores:
+  impact: 8.7
+  uniqueness: 8.4
+  significance: 8.0
+  experience: 9.1
+  depth: 8.5
+  categories:
+    adventure: 9.2
+    nature: 8.8
+    photography: 8.7

@@ -1,0 +1,16 @@
+id: sight-do-centro-leon
+name: "Centro León Museum of Dominican Art and Cultural Identity"
+location:
+  country_code: DO
+  latitude: 19.46327
+  longitude: -70.67065
+scores:
+  impact: 8.8
+  uniqueness: 9.1
+  significance: 9.3
+  experience: 9.0
+  depth: 9.3
+  categories:
+    culture: 9.4
+    history: 9.3
+    nature: 8.8
