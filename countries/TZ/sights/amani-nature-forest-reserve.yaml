@@ -1,0 +1,17 @@
+id: sight-tz-amani-nature-forest-reserve
+name: "Amani Nature Forest Reserve Endemic Wildlife and Guided Rainforest Walks"
+location:
+  country_code: TZ
+  latitude: -5.1
+  longitude: 38.63
+scores:
+  impact: 8.8
+  uniqueness: 9.2
+  significance: 9.4
+  experience: 8.8
+  depth: 9.0
+  categories:
+    nature: 9.6
+    wildlife: 9.5
+    adventure: 9.1
+    photography: 9.2

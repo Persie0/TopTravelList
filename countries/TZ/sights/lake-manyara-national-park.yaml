@@ -1,16 +1,17 @@
 id: sight-tz-lake-manyara-national-park
-name: "Lake Manyara National Park"
+name: "Lake Manyara National Park Forest Canopy Walk and Wildlife Safaris"
 location:
   country_code: TZ
   latitude: -3.5395
   longitude: 35.7818
 scores:
-  impact: 8.9
-  uniqueness: 9
+  impact: 9.0
+  uniqueness: 9.1
   significance: 9.1
-  experience: 8.8
-  depth: 8.6
+  experience: 9.1
+  depth: 9.0
   categories:
-    nature: 9.2
-    wildlife: 9.2
-    photography: 9
+    nature: 9.5
+    wildlife: 9.5
+    photography: 9.4
+    adventure: 9.2
