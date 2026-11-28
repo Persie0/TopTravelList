@@ -1,16 +1,16 @@
 id: sight-mu-ebony-forest-chamarel
-name: "Ebony Forest Chamarel"
+name: "Ebony Forest Chamarel Endemic Birdwatching and Forest Restoration Trails"
 location:
   country_code: MU
-  latitude: -20.4390
-  longitude: 57.3690
+  latitude: -20.439
+  longitude: 57.369
 scores:
-  impact: 8.4
-  uniqueness: 8.7
-  significance: 8.5
-  experience: 8.5
-  depth: 7.8
+  impact: 8.8
+  uniqueness: 9.1
+  significance: 9.3
+  experience: 9.0
+  depth: 8.8
   categories:
-    nature: 9.1
-    wildlife: 8.7
-    photography: 8.8
+    wildlife: 9.6
+    nature: 9.5
+    photography: 9.2

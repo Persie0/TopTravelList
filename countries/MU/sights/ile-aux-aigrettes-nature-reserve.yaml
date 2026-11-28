@@ -1,15 +1,16 @@
 id: sight-mu-ile-aux-aigrettes-nature-reserve
-name: "Ile aux Aigrettes Nature Reserve"
+name: "Île aux Aigrettes Nature Reserve Endemic Wildlife and Forest Restoration Guided Tour"
 location:
   country_code: MU
-  latitude: -20.4200
-  longitude: 57.7320
+  latitude: -20.42
+  longitude: 57.732
 scores:
-  impact: 8.0
-  uniqueness: 8.9
-  significance: 9.0
-  experience: 8.5
-  depth: 7.6
+  impact: 8.9
+  uniqueness: 9.4
+  significance: 9.5
+  experience: 9.0
+  depth: 8.8
   categories:
-    wildlife: 9.3
-    nature: 9.1
+    wildlife: 9.7
+    nature: 9.6
+    photography: 9.2

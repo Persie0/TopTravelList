@@ -1,16 +1,16 @@
 id: sight-mu-tamarind-falls-seven-cascades
-name: "Tamarind Falls (Seven Cascades)"
+name: "Tamarind Falls Seven Cascades Hiking and Guided Canyoning"
 location:
   country_code: MU
-  latitude: -20.3490
-  longitude: 57.4670
+  latitude: -20.349
+  longitude: 57.467
 scores:
-  impact: 8.9
-  uniqueness: 8.6
-  significance: 7.3
-  experience: 9.0
-  depth: 8.3
+  impact: 9.2
+  uniqueness: 9.0
+  significance: 8.6
+  experience: 9.5
+  depth: 9.0
   categories:
-    nature: 9.0
-    adventure: 9.2
-    photography: 9.0
+    adventure: 9.7
+    nature: 9.5
+    photography: 9.4
