@@ -1,0 +1,15 @@
+id: sight-jm-jamaica-music-museum
+name: "Jamaica Music Museum (JaMM)"
+location:
+  country_code: JM
+  latitude: 17.967056
+  longitude: -76.78944
+scores:
+  impact: 8.7
+  uniqueness: 9.2
+  significance: 9.4
+  experience: 8.8
+  depth: 9.0
+  categories:
+    culture: 9.5
+    history: 9.3

@@ -1,0 +1,16 @@
+id: sight-jm-hope-zoo
+name: "Hope Zoo and Jamaican Wildlife Conservation Interpretation"
+location:
+  country_code: JM
+  latitude: 18.024895
+  longitude: -76.746284
+scores:
+  impact: 8.2
+  uniqueness: 8.8
+  significance: 9.2
+  experience: 8.1
+  depth: 8.5
+  categories:
+    wildlife: 9.1
+    nature: 8.8
+    family: 8.8

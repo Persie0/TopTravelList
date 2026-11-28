@@ -1519,3 +1519,103 @@ Initial inventory, not exhaustive. Numeric ratings are provisional editorial dec
 
 Scope decisions: Seville Emancipation Jubilee is a major public vigil (https://jis.gov.jm/seville-emancipation-jubilee-tickets-available-from-july-20/) already conceptually within the existing Emancipendence festival entry; no duplicate until scopes are narrowed. Wassi Art pottery tour identified (https://www.visitjamaica.com/discover-jamaica/music-culture/art/); representative coordinate not yet independently established, next pass.
 
+## Pass 477 — Jamaican conservation, pottery and museum heritage (2026-11-28)
+
+### sight-jm-oracabessa-turtle-conservation — Oracabessa Sea Turtle Conservation and Seasonal Guided Observation — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/oracabessa-turtle-conservation.yaml)
+- Action: new
+- Precise subject: Community-led conservation education and permitted seasonal wildlife observation, not unsupervised nesting beach access.
+- Location: 18.40319, -76.94641; representative point.
+- Evidence status: source-linked-unverified (pages and/or search excerpts inspected, full independent verification incomplete).
+- Evidence: The project describes its founding in 2005, local turtle monitors and seasonal visitor tours. UNDP documents the conservation project and community livelihood model. — [source 1](https://seaturtlesjamaica.com/projects/), [source 2](https://sgp.undp.org/resources-155/our-stories/629-a-bay-in-jamaica-comes-back-to-life.html); accessed 2026-11-28.
+- Worldwide peers: Tortuguero (Costa Rica): greater nesting landscape scale; Ras Al Jinz (Oman): more established visitor facilities; Guanahacabibes (Cuba): wider protected coastal ecosystem; Treasure Beach (Jamaica): distinct south-coast community programme.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.1 / 9.2 / 9.4 / 9 / 8.8. Seasonal hatchling and nesting observation gives impact; community recovery model adds distinction; threatened hawksbill conservation supports significance; documented guided education supports experience; focused conservation subject provides depth. Wildlife 9.5 reflects conservation-led encounters with a critically endangered species, not guaranteed sightings.
+- Categories: wildlife: 9.5, nature: 9.3, culture: 8.8.
+- Overall: **91.40**. High-score challenge: distinctive documented heritage and visitor experience support 90+; international peers exceed this site in scale or breadth. No perfect 10.
+- Limitations: General town point https://www.geodatos.net/en/coordinates/jamaica/oracabessa, deliberately not a nest location. No handling, lights, interference or guarantee of sightings; comply with authorised guides and wildlife protection law.
+
+### sight-jm-treasure-beach-turtle-conservation — Treasure Beach Turtle Conservation and Natural History Experience — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/treasure-beach-turtle-conservation.yaml)
+- Action: new
+- Precise subject: Community conservation education and supervised seasonal observation, distinct from beach recreation at Calabash Bay and Oracabessa project.
+- Location: 17.89, -77.78; representative point.
+- Evidence status: source-linked-unverified (pages and/or search excerpts inspected, full independent verification incomplete).
+- Evidence: The Treasure Beach Turtle Group describes its conservation tours and museum; independent local tour operator documents guided observation and conservation fundraising, with strict restrictions on lights. — [source 1](https://www.treasurebeachturtlegroup.com/), [source 2](https://treasuretoursjamaica.com/tour/better-than-a-bonfire/); accessed 2026-11-28.
+- Worldwide peers: Tortuguero (Costa Rica): much greater nesting ecosystem; Ras Al Jinz (Oman): more established infrastructure; Oracabessa (Jamaica): another distinct community recovery model; Guanahacabibes (Cuba): broader reserve.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9.1 / 9.3 / 9 / 8.9. Rare seasonal observations support impact and distinctiveness; hawksbill conservation provides significance; guided experience supports engagement; museum and conservation interpretation support depth.
+- Categories: wildlife: 9.4, nature: 9.2, culture: 8.8.
+- Overall: **90.45**. High-score challenge: distinctive documented heritage and visitor experience support 90+; international peers exceed this site in scale or breadth. No perfect 10.
+- Limitations: General Billy Bay locality proxy rounded from https://mapcarta.com/19328410, not nesting site. Current operations not verified; observation only in permitted conditions, no interference or handling.
+
+### sight-jm-jamaica-music-museum — Jamaica Music Museum (JaMM) — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/jamaica-music-museum.yaml)
+- Action: new
+- Precise subject: National music archive and exhibition programme, separate from individual performer museums and live festivals.
+- Location: 17.967056, -76.78944; representative point.
+- Evidence status: source-linked-unverified (pages and/or search excerpts inspected, full independent verification incomplete).
+- Evidence: Museum describes a permanent and temporary exhibition mandate, archives, lectures and performances. Institute of Jamaica lists it as a public exhibition and research facility. — [source 1](https://jamm-ioj.org.jm/museum-info/), [source 2](https://instituteofjamaica.org.jm/plan-your-visit/); accessed 2026-11-28.
+- Worldwide peers: Fado Museum (Portugal): comparable national genre heritage; Grammy Museum (USA): broader industry scope; Musical Instrument Museum (USA): far more extensive global collections; Bob Marley Museum (Jamaica): stronger individual original-site association.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 9.2 / 9.4 / 8.8 / 9. Music interpretation supplies impact; national reggae and other Jamaican genre archive supports rarity; worldwide musical influence supports significance; exhibitions and events provide experience; archive and genre breadth add depth. Culture 9.5 reflects national music scope.
+- Categories: culture: 9.5, history: 9.3.
+- Overall: **90.10**. High-score challenge: distinctive documented heritage and visitor experience support 90+; international peers exceed this site in scale or breadth. No perfect 10.
+- Limitations: Institute complex point https://maps.me/catalog/education/amenity-college/institute-of-jamaica-9223372037230029296/; museum lists Tower Street entrance, not exact door. Specific exhibition availability unverified.
+
+### sight-jm-bunkers-hill-cultural-experience — Bunkers Hill Cultural Experience and River Tour — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/bunkers-hill-cultural-experience.yaml)
+- Action: new
+- Precise subject: Community-led cave, river and culinary excursion, excluding Windsor Great Cave and general Cockpit Country panorama.
+- Location: 18.37753, -77.71448; representative point.
+- Evidence status: source-linked-unverified (pages and/or search excerpts inspected, full independent verification incomplete).
+- Evidence: Jamaica Tourist Board identifies the community tour; Rough Guides describes Dromilly Cave, river pools and traditional foods. — [source 1](https://www.visitjamaica.com/more-to-jamaica/culture/), [source 2](https://www.roughguides.com/jamaica/montego-bay-cockpit-country/); accessed 2026-11-28.
+- Worldwide peers: Cunha Cunha Pass (Jamaica): more extensive historic forest trail; Las Terrazas (Cuba): larger community landscape; Semuc Champey (Guatemala): more spectacular pools; Charles Town (Jamaica): stronger specifically Maroon museum scope.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 9 / 8.9 / 9.1 / 8.7. Cave and river landscape support impact; combined local culture and nature are distinctive; historical and ecological context supports significance; guided multi-activity visit provides experience; varied activities add depth.
+- Categories: culture: 9.2, nature: 9, adventure: 8.9, food: 8.9.
+- Overall: **88.75**. No perfect 10.
+- Limitations: Mapped visitor building https://mapcarta.com/W756333611; current tours and river safety unverified.
+
+### sight-jm-hope-zoo — Hope Zoo and Jamaican Wildlife Conservation Interpretation — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/hope-zoo.yaml)
+- Action: new
+- Precise subject: Public zoo and conservation interpretation; excludes restricted iguana head-start facility and wild release sites.
+- Location: 18.024895, -76.746284; representative point.
+- Evidence status: source-linked-unverified (pages and/or search excerpts inspected, full independent verification incomplete).
+- Evidence: Audubon Nature Institute documents the zoo's Jamaican iguana head-start programme; November 2026 JIS reporting describes the recovery programme's milestone. Municipal directory identifies the zoo as an attraction. — [source 1](https://audubonnatureinstitute.org/jamaican-iguanas), [source 2](https://jis.gov.jm/1000th-iguana-under-recovery-programme-to-be-released-in-hellshire-hills-saturday); accessed 2026-11-28.
+- Worldwide peers: Durrell Wildlife Park (Jersey): stronger visitor-focused conservation breadth; San Diego Zoo (USA): far larger exhibits; Rocklands (Jamaica): more immediate endemic bird encounters; Zapata crocodile centre (Cuba): focused native reptile conservation.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.2 / 8.8 / 9.2 / 8.1 / 8.5. Zoo encounters give modest impact; native species recovery adds distinction; globally significant endemic conservation supports significance; ordinary zoo visit limits experience; educational context adds depth.
+- Categories: wildlife: 9.1, nature: 8.8, family: 8.8.
+- Overall: **85.65**. No perfect 10.
+- Limitations: Public zoo coordinates https://maps.me/maps/country-jamaica/city-kingston-53371112/; no evidence of ordinary access to breeding facility or guaranteed iguana viewing.
+
+### sight-jm-wassi-art-pottery — Wassi Art Jamaican Pottery Studio and Craft Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/wassi-art-pottery.yaml)
+- Action: new
+- Precise subject: Workshop and handmade pottery production, not a shopping rating.
+- Location: 18.4076, -77.10312; representative point.
+- Evidence status: source-linked-unverified (pages and/or search excerpts inspected, full independent verification incomplete).
+- Evidence: Jamaica Tourist Board lists Wassi Art among pottery studios; older visitor account describes working artists and colourful handmade pottery. — [source 1](https://www.visitjamaica.com/discover-jamaica/music-culture/art/), [source 2](https://jamaicatravelandculture.com/destinations/st_ann/ocho_rios/wassi_art.htm); accessed 2026-11-28.
+- Worldwide peers: Mata Ortiz (Mexico): broader pottery village tradition; Jingdezhen (China): globally greater ceramic heritage; Arita (Japan): larger historic ceramic landscape; Casa del Alfarero (Cuba): similar workshop experience.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8 / 8.6 / 8.3 / 8.6 / 8. Handmade designs provide impact; local artistic motifs support uniqueness; regional craft significance; watching production offers engagement; compact studio limits depth.
+- Categories: culture: 8.9, photography: 8.5.
+- Overall: **83.00**. No perfect 10.
+- Limitations: Ocho Rios town proxy https://www.geodatos.net/en/coordinates/jamaica/ocho-rios, exact studio point and current operation not verified; resolves numerical assessment only.
+
+### sight-jm-institute-jamaica-museums — Institute of Jamaica National Museum and Natural History Collections — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/institute-jamaica-museums.yaml)
+- Action: new
+- Precise subject: East Street national history and natural history public museum collections, excluding separately rated music museum, gallery and Liberty Hall.
+- Location: 17.967056, -76.78944; representative point.
+- Evidence status: source-linked-unverified (pages and/or search excerpts inspected, full independent verification incomplete).
+- Evidence: Institute FAQ lists the East Street museums; natural history museum documents establishment in 1879 and regional scientific role. — [source 1](https://instituteofjamaica.org.jm/frequently-asked-questions/), [source 2](https://nhmj-ioj.org.jm/about-us/); accessed 2026-11-28.
+- Worldwide peers: National Museum of Anthropology (Mexico): greater archaeological collections; American Museum of Natural History (USA): vastly larger natural collections; National Museum of Costa Rica: comparable national scope; Emilio Bacardí Museum (Cuba): regional historical collections.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.4 / 8.7 / 9.1 / 8.5 / 8.9. Collections give cultural and scientific impact; island-specific heritage adds distinction; long scientific history supports significance; public exhibitions offer engagement; two distinct collections provide depth.
+- Categories: history: 9.2, nature: 9, culture: 9.1.
+- Overall: **86.80**. No perfect 10.
+- Limitations: Shared Institute complex location https://maps.me/catalog/education/amenity-college/institute-of-jamaica-9223372037230029296/; current exhibit selection not independently verified.
+

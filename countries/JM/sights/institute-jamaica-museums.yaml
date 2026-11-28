@@ -1,0 +1,16 @@
+id: sight-jm-institute-jamaica-museums
+name: "Institute of Jamaica National Museum and Natural History Collections"
+location:
+  country_code: JM
+  latitude: 17.967056
+  longitude: -76.78944
+scores:
+  impact: 8.4
+  uniqueness: 8.7
+  significance: 9.1
+  experience: 8.5
+  depth: 8.9
+  categories:
+    history: 9.2
+    nature: 9.0
+    culture: 9.1

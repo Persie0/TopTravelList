@@ -1,0 +1,17 @@
+id: sight-jm-bunkers-hill-cultural-experience
+name: "Bunkers Hill Cultural Experience and River Tour"
+location:
+  country_code: JM
+  latitude: 18.37753
+  longitude: -77.71448
+scores:
+  impact: 8.7
+  uniqueness: 9.0
+  significance: 8.9
+  experience: 9.1
+  depth: 8.7
+  categories:
+    culture: 9.2
+    nature: 9.0
+    adventure: 8.9
+    food: 8.9

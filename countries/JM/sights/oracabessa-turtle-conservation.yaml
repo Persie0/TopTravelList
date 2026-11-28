@@ -1,0 +1,16 @@
+id: sight-jm-oracabessa-turtle-conservation
+name: "Oracabessa Sea Turtle Conservation and Seasonal Guided Observation"
+location:
+  country_code: JM
+  latitude: 18.40319
+  longitude: -76.94641
+scores:
+  impact: 9.1
+  uniqueness: 9.2
+  significance: 9.4
+  experience: 9.0
+  depth: 8.8
+  categories:
+    wildlife: 9.5
+    nature: 9.3
+    culture: 8.8
