@@ -1,0 +1,16 @@
+id: sight-vg-prickly-pear-island
+name: "Prickly Pear National Park and North Sound Coastal Landscapes"
+location:
+  country_code: VG
+  latitude: 18.51
+  longitude: -64.36
+scores:
+  impact: 8.7
+  uniqueness: 8.4
+  significance: 8.5
+  experience: 8.7
+  depth: 8.3
+  categories:
+    nature: 9.2
+    beaches: 9.2
+    wildlife: 9.0

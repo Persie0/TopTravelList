@@ -1,0 +1,16 @@
+id: sight-vg-kodiak-queen
+name: "Kodiak Queen Shipwreck and Artificial Reef Diving"
+location:
+  country_code: VG
+  latitude: 18.46
+  longitude: -64.44
+scores:
+  impact: 8.8
+  uniqueness: 9.0
+  significance: 8.6
+  experience: 8.9
+  depth: 8.5
+  categories:
+    adventure: 9.4
+    history: 9.1
+    wildlife: 9.1

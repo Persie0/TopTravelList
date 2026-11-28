@@ -1,0 +1,16 @@
+id: sight-vg-mount-healthy-sugar-mill
+name: "Mount Healthy National Park and Historic Sugar Mill"
+location:
+  country_code: VG
+  latitude: 18.435
+  longitude: -64.644
+scores:
+  impact: 8.0
+  uniqueness: 8.5
+  significance: 8.8
+  experience: 8.0
+  depth: 7.7
+  categories:
+    history: 9.1
+    architecture: 8.8
+    photography: 8.8

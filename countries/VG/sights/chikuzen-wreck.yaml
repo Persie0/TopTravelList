@@ -1,0 +1,16 @@
+id: sight-vg-chikuzen-wreck
+name: "Chikuzen Offshore Shipwreck and Marine Wildlife Diving"
+location:
+  country_code: VG
+  latitude: 18.53
+  longitude: -64.47
+scores:
+  impact: 9.1
+  uniqueness: 8.9
+  significance: 8.5
+  experience: 9.1
+  depth: 8.7
+  categories:
+    adventure: 9.5
+    wildlife: 9.5
+    nature: 9.2
