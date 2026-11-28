@@ -1,16 +1,16 @@
 id: sight-vc-st-vincent-botanical-gardens
-name: "St Vincent Botanical Gardens"
+name: "St Vincent Botanical Gardens 1765 Historic Plant Collections and Endemic Parrot Conservation"
 location:
   country_code: VC
   latitude: 13.167
   longitude: -61.229
 scores:
-  impact: 8.1
-  uniqueness: 8.7
-  significance: 9.0
+  impact: 8.5
+  uniqueness: 9.0
+  significance: 9.5
   experience: 8.7
-  depth: 8.1
+  depth: 8.9
   categories:
-    nature: 9.1
-    history: 9.2
-    wildlife: 8.5
+    history: 9.6
+    nature: 9.5
+    wildlife: 9.3

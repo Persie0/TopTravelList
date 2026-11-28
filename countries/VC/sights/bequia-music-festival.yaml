@@ -1,0 +1,15 @@
+id: sight-vc-bequia-music-festival
+name: "Bequia Music Festival"
+location:
+  country_code: VC
+  latitude: 13.01
+  longitude: -61.237
+scores:
+  impact: 8.2
+  uniqueness: 8.5
+  significance: 8.4
+  experience: 9.0
+  depth: 8.5
+  categories:
+    culture: 9.2
+    nightlife: 9.4

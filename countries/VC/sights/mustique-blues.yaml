@@ -1,0 +1,15 @@
+id: sight-vc-mustique-blues
+name: "Mustique Blues Festival"
+location:
+  country_code: VC
+  latitude: 12.878
+  longitude: -61.186
+scores:
+  impact: 8.4
+  uniqueness: 8.6
+  significance: 8.5
+  experience: 9.0
+  depth: 8.5
+  categories:
+    culture: 9.2
+    nightlife: 9.4
