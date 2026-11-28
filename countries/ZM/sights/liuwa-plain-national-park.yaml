@@ -1,15 +1,17 @@
 id: sight-zm-liuwa-plain-national-park
-name: "Liuwa Plain National Park"
+name: "Liuwa Plain National Park Seasonal Wildebeest Migration and Remote Wilderness Safaris"
 location:
   country_code: ZM
   latitude: -14.40883
   longitude: 22.86173
 scores:
-  impact: 9.1
-  uniqueness: 9.3
-  significance: 9.2
-  experience: 8.9
-  depth: 8.7
+  impact: 9.5
+  uniqueness: 9.5
+  significance: 9.4
+  experience: 9.2
+  depth: 9.2
   categories:
-    nature: 9.3
-    wildlife: 9.4
+    wildlife: 9.8
+    nature: 9.6
+    photography: 9.6
+    adventure: 9.3

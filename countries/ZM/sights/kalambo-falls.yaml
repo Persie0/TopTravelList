@@ -1,16 +1,16 @@
 id: sight-zm-kalambo-falls
-name: "Kalambo Falls National Monument"
+name: "Kalambo Falls National Monument Waterfall and Early Hominin Archaeological Heritage"
 location:
   country_code: ZM
   latitude: -8.583333
   longitude: 31.233333
 scores:
-  impact: 9.2
-  uniqueness: 9.1
-  significance: 9.4
-  experience: 8.4
-  depth: 8.0
+  impact: 9.3
+  uniqueness: 9.5
+  significance: 9.9
+  experience: 8.5
+  depth: 8.5
   categories:
-    nature: 9.3
-    history: 9.4
-    photography: 9.2
+    history: 9.8
+    nature: 9.5
+    photography: 9.5

@@ -1,0 +1,16 @@
+id: sight-zm-victoria-falls-aerial-flights
+name: "Victoria Falls Microlight and Scenic Helicopter Flights (Zambia Departures)"
+location:
+  country_code: ZM
+  latitude: -17.86
+  longitude: 25.83
+scores:
+  impact: 9.8
+  uniqueness: 9.6
+  significance: 9.0
+  experience: 9.5
+  depth: 8.5
+  categories:
+    photography: 9.9
+    nature: 9.8
+    adventure: 9.5
