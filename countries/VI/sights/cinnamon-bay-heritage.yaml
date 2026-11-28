@@ -1,0 +1,16 @@
+id: sight-vi-cinnamon-bay-heritage
+name: "Cinnamon Bay Heritage Centre, Archaeology and Nature Trails"
+location:
+  country_code: VI
+  latitude: 18.354
+  longitude: -64.758
+scores:
+  impact: 8.8
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 8.7
+  depth: 8.8
+  categories:
+    history: 9.3
+    nature: 9.1
+    beaches: 9.2

@@ -1,0 +1,16 @@
+id: sight-vi-st-croix-agrifest
+name: "St. Croix AgriFest Agricultural and Food Fair"
+location:
+  country_code: VI
+  latitude: 17.722
+  longitude: -64.817
+scores:
+  impact: 8.7
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 9.1
+  depth: 8.9
+  categories:
+    food: 9.4
+    culture: 9.4
+    family: 9.0

@@ -1,0 +1,16 @@
+id: sight-vi-coral-world-ocean-park
+name: "Coral World Ocean Park Underwater Observatory and Marine Education"
+location:
+  country_code: VI
+  latitude: 18.349
+  longitude: -64.865
+scores:
+  impact: 8.4
+  uniqueness: 8.5
+  significance: 8.1
+  experience: 8.1
+  depth: 8.4
+  categories:
+    wildlife: 8.8
+    family: 9.0
+    nature: 8.7
