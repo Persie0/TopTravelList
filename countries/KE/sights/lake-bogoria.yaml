@@ -1,15 +1,16 @@
 id: sight-ke-lake-bogoria
-name: "Lake Bogoria National Reserve"
+name: "Lake Bogoria National Reserve Geothermal Springs and Flamingo Habitat"
 location:
   country_code: KE
   latitude: 0.2587
   longitude: 36.1137
 scores:
-  impact: 9.0
-  uniqueness: 9.2
-  significance: 9.3
+  impact: 9.1
+  uniqueness: 9.4
+  significance: 9.4
   experience: 8.6
-  depth: 8.3
+  depth: 8.8
   categories:
-    nature: 9.4
-    wildlife: 9.3
+    nature: 9.7
+    wildlife: 9.6
+    photography: 9.7

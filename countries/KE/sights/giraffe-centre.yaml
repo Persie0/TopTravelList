@@ -1,0 +1,16 @@
+id: sight-ke-giraffe-centre
+name: "Nairobi Giraffe Centre Conservation Education"
+location:
+  country_code: KE
+  latitude: -1.376
+  longitude: 36.744
+scores:
+  impact: 8.5
+  uniqueness: 8.7
+  significance: 8.9
+  experience: 8.8
+  depth: 8.0
+  categories:
+    wildlife: 9.3
+    family: 9.4
+    nature: 8.8

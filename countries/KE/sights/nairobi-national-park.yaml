@@ -1,15 +1,16 @@
 id: sight-ke-nairobi-national-park
-name: "Nairobi National Park"
+name: "Nairobi National Park Skyline Wildlife Safaris and Rhino Conservation"
 location:
   country_code: KE
   latitude: -1.373
   longitude: 36.858
 scores:
-  impact: 8.8
-  uniqueness: 9.3
-  significance: 8.8
-  experience: 8.8
-  depth: 8.5
+  impact: 9.1
+  uniqueness: 9.4
+  significance: 9.3
+  experience: 9.0
+  depth: 8.8
   categories:
-    nature: 9.0
-    wildlife: 9.2
+    wildlife: 9.6
+    nature: 9.3
+    photography: 9.7

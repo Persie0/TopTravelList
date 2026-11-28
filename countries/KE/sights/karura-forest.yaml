@@ -1,0 +1,17 @@
+id: sight-ke-karura-forest
+name: "Karura Forest Conservation Heritage and Urban Hiking Trails"
+location:
+  country_code: KE
+  latitude: -1.24
+  longitude: 36.83
+scores:
+  impact: 8.0
+  uniqueness: 8.4
+  significance: 8.9
+  experience: 8.8
+  depth: 8.6
+  categories:
+    nature: 9.0
+    history: 8.9
+    adventure: 8.8
+    relaxation: 9.0
