@@ -1566,3 +1566,213 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - High-score challenge: Narrower distinction or visitor depth relative to global peers. No perfect score proposed.
 - Earlier decision: none.
 - Remaining verification: coordinates, quantitative peer comparisons, full Python validation; current admission not verified.
+
+## sight-cu-el-cobre-basilica — El Cobre Basilica and National Pilgrimage Sanctuary — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/el-cobre-basilica.yaml)
+- Action: new (pass 458)
+- Precise subject: National pilgrimage sanctuary and its living religious heritage, a specific component of the tentative Santiago landscape; no automatic score from parent.
+- Location check: 20.05, -75.945; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://whc.unesco.org/en/tentativelists/6747/; https://www.slaveryandremembrance.org/partners/partner/index.cfm?id=P0051
+- Worldwide peers (qualitative, numerical comparison outstanding): Guadalupe Basilica (MX), Chalma (MX), Fátima (PT), Lourdes (FR).
+- Individual scores: impact 9.0, uniqueness 9.2, significance 9.5, experience 9.0, depth 8.9.
+- Categories: culture 9.5, history 9.4, architecture 9.2.
+- Overall: 91.40/100.
+- High-score challenge: Distinctive heritage and visitor merit support elite assessment, constrained by greater international peers. No perfect score proposed.
+- Remaining verification: coordinates, numerical peer comparisons, Python validation and current access.
+
+## sight-cu-santa-ifigenia-cemetery — Santa Ifigenia Cemetery and José Martí Mausoleum — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/santa-ifigenia-cemetery.yaml)
+- Action: new (pass 458)
+- Precise subject: National monument with distinctive funerary architecture and graves of major Cuban historical figures. Assess historical interpretation, not political endorsement.
+- Location check: 20.036, -75.845; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://whc.unesco.org/en/tentativelists/6747/
+- Worldwide peers (qualitative, numerical comparison outstanding): Colón Cemetery (CU), Père Lachaise (FR), Recoleta Cemetery (AR), Panteón de Belén (MX).
+- Individual scores: impact 8.9, uniqueness 9.1, significance 9.5, experience 8.8, depth 9.1.
+- Categories: history 9.5, architecture 9.2, culture 9.2.
+- Overall: 90.75/100.
+- High-score challenge: Distinctive heritage and visitor merit support elite assessment, constrained by greater international peers. No perfect score proposed.
+- Remaining verification: coordinates, numerical peer comparisons, Python validation and current access.
+
+## sight-cu-gran-teatro-havana — Gran Teatro de La Habana Alicia Alonso and Ballet Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/gran-teatro-havana.yaml)
+- Action: new (pass 458)
+- Precise subject: Ornate Neo-Baroque theatre, historic stage and Cuban ballet heritage; actual tours and performances subject to availability.
+- Location check: 23.137, -82.359; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.lonelyplanet.com/points-of-interest/gran-teatro-de-la-habana-alicia-alonso/1333937; https://scielo.senescyt.gob.ec/scielo.php?lng=es&nrm=iso&pid=S1390-92742016000200096&script=sci_arttext&tlng=es
+- Worldwide peers (qualitative, numerical comparison outstanding): Palacio de Bellas Artes (MX), Teatro Colón (AR), Palais Garnier (FR), Teatro Juárez (MX).
+- Individual scores: impact 9.2, uniqueness 9.1, significance 9.3, experience 9.0, depth 8.9.
+- Categories: architecture 9.5, culture 9.5, photography 9.2.
+- Overall: 91.35/100.
+- High-score challenge: Distinctive heritage and visitor merit support elite assessment, constrained by greater international peers. No perfect score proposed.
+- Remaining verification: coordinates, numerical peer comparisons, Python validation and current access.
+
+## sight-cu-presidio-modelo — Presidio Modelo Prison Heritage and Museum — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/presidio-modelo.yaml)
+- Action: new (pass 458)
+- Precise subject: Former prison complex with circular panopticon architecture and historically significant imprisonment; museum access and condition unconfirmed.
+- Location check: 21.886, -82.766; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.loc.gov/item/2022686902/; https://oncubanews.com/en/cuba/the-ruins-of-rural-cuba-little-known-historical-relics/
+- Worldwide peers (qualitative, numerical comparison outstanding): Eastern State Penitentiary (US), Kilmainham Gaol (IE), Alcatraz (US), Robben Island (ZA).
+- Individual scores: impact 9.0, uniqueness 9.4, significance 9.2, experience 8.5, depth 8.8.
+- Categories: history 9.4, architecture 9.3, photography 9.1.
+- Overall: 90.45/100.
+- High-score challenge: Distinctive heritage and visitor merit support elite assessment, constrained by greater international peers. No perfect score proposed.
+- Remaining verification: coordinates, numerical peer comparisons, Python validation and current access.
+
+## sight-cu-che-guevara-memorial — Che Guevara Memorial and Museum (Santa Clara) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/che-guevara-memorial.yaml)
+- Action: new (pass 458)
+- Precise subject: Memorial, museum and mausoleum documenting internationally consequential revolutionary history. Interpret official narratives critically; rating is not endorsement.
+- Location check: 22.407, -79.982; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.tripcuba.org/ernesto-che-guevara-monument-santa-clara; https://www.aagto.com/cuba-guide/santa-clara.html
+- Worldwide peers (qualitative, numerical comparison outstanding): Monument to the Revolution (MX), Ho Chi Minh Mausoleum (VN), José Martí Mausoleum (CU), National Museum of History (MX).
+- Individual scores: impact 8.8, uniqueness 9.0, significance 9.5, experience 8.8, depth 8.7.
+- Categories: history 9.5, culture 9.1, architecture 8.9.
+- Overall: 89.80/100.
+- High-score challenge: Narrower scope, distinction or visit depth relative to elite worldwide examples. No perfect score proposed.
+- Remaining verification: coordinates, numerical peer comparisons, Python validation and current access.
+
+## sight-cu-havana-cathedral — Havana Cathedral and Cathedral Square — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/havana-cathedral.yaml)
+- Action: new (pass 458)
+- Precise subject: Distinct Cuban Baroque cathedral and immediate plaza, not entire Old Havana.
+- Location check: 23.141, -82.351; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.unesco.org/en/articles/enchanted-seashell-portrait-old-havana-0; https://whc.unesco.org/en/list/204/
+- Worldwide peers (qualitative, numerical comparison outstanding): Zacatecas Cathedral (MX), Santo Domingo Oaxaca (MX), Cartagena Cathedral (CO), Morelia Cathedral (MX).
+- Individual scores: impact 9.0, uniqueness 8.9, significance 9.1, experience 8.8, depth 8.5.
+- Categories: architecture 9.4, history 9.2, photography 9.3.
+- Overall: 89.15/100.
+- High-score challenge: Narrower scope, distinction or visit depth relative to elite worldwide examples. No perfect score proposed.
+- Remaining verification: coordinates, numerical peer comparisons, Python validation and current access.
+
+## sight-cu-museum-revolution-havana — Museum of the Revolution and Former Presidential Palace — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/museum-revolution-havana.yaml)
+- Action: new (pass 458)
+- Precise subject: Former presidential palace and official revolutionary museum interpretation; current closure or refurbishment status not verified. Assess normal-condition merit without endorsing official narratives.
+- Location check: 23.141, -82.357; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.lonelyplanet.com/points-of-interest/museo-de-la-revolucion/369753
+- Worldwide peers (qualitative, numerical comparison outstanding): National Palace (MX), War Remnants Museum (VN), Museum of the Revolution (other historical institutions), Moncada Museum (CU).
+- Individual scores: impact 8.8, uniqueness 8.9, significance 9.4, experience 8.5, depth 8.9.
+- Categories: history 9.5, architecture 9.1, culture 9.1.
+- Overall: 89.10/100.
+- High-score challenge: Narrower scope, distinction or visit depth relative to elite worldwide examples. No perfect score proposed.
+- Remaining verification: coordinates, numerical peer comparisons, Python validation and current access.
+
+## sight-cu-capitanes-generales-palace — Palace of the Captains General and Havana City Museum — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/capitanes-generales-palace.yaml)
+- Action: new (pass 458)
+- Precise subject: Specific colonial palace and city museum, separate from surrounding historic district.
+- Location check: 23.14, -82.349; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.heritage.world/sites/old-havana-and-its-fortification-system/
+- Worldwide peers (qualitative, numerical comparison outstanding): Palacio de Iturbide (MX), National Palace (MX), Museo de la Ciudad (MX), Cabildo Buenos Aires (AR).
+- Individual scores: impact 8.8, uniqueness 8.8, significance 9.2, experience 8.9, depth 9.0.
+- Categories: architecture 9.3, history 9.3, culture 9.1.
+- Overall: 89.15/100.
+- High-score challenge: Narrower scope, distinction or visit depth relative to elite worldwide examples. No perfect score proposed.
+- Remaining verification: coordinates, numerical peer comparisons, Python validation and current access.
+
+## sight-cu-moncada-museum — Former Moncada Barracks and History Museum — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/moncada-museum.yaml)
+- Action: new (pass 458)
+- Precise subject: Museum interpreting a pivotal episode of Cuban revolutionary history; distinct from wider Santiago historical settings.
+- Location check: 20.026, -75.816; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes
+- Worldwide peers (qualitative, numerical comparison outstanding): Presidio Modelo (CU), Che Memorial (CU), Museum of Revolution (CU), National Museum of Interventions (MX).
+- Individual scores: impact 8.3, uniqueness 8.7, significance 9.3, experience 8.4, depth 8.6.
+- Categories: history 9.4, culture 8.9.
+- Overall: 86.45/100.
+- High-score challenge: Narrower scope, distinction or visit depth relative to elite worldwide examples. No perfect score proposed.
+- Remaining verification: coordinates, numerical peer comparisons, Python validation and current access.
+
+## sight-cu-tren-blindado-museum — Tren Blindado Historical Memorial (Santa Clara) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/tren-blindado-museum.yaml)
+- Action: new (pass 458)
+- Precise subject: Railway-car museum commemorating the Battle of Santa Clara; distinct from the Che memorial.
+- Location check: 22.409, -79.957; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general overview only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative, numerical comparison outstanding): Che Memorial (CU), Moncada (CU), National Railway Museum (MX), historic railway museums worldwide.
+- Individual scores: impact 8.0, uniqueness 8.5, significance 9.1, experience 8.4, depth 8.0.
+- Categories: history 9.2, culture 8.6.
+- Overall: 84.05/100.
+- High-score challenge: Narrower scope, distinction or visit depth relative to elite worldwide examples. No perfect score proposed.
+- Remaining verification: coordinates, numerical peer comparisons, Python validation and current access.
+
+## sight-cu-teatro-sauto — Teatro Sauto (Matanzas) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/teatro-sauto.yaml)
+- Action: new (pass 458)
+- Precise subject: Historic theatre and cultural venue in Matanzas, independent of rumba experience.
+- Location check: 23.046, -81.575; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.cuba.travel/destinos/matanzas/escenario-cultural; https://www.cuba.travel/destinos/varaderomatanzas/sobrevaradero/escenariocultural/teatro
+- Worldwide peers (qualitative, numerical comparison outstanding): Teatro Tomás Terry (CU), Gran Teatro (CU), Teatro Degollado (MX), Teatro Juárez (MX).
+- Individual scores: impact 8.8, uniqueness 8.8, significance 9.0, experience 8.8, depth 8.5.
+- Categories: architecture 9.3, culture 9.2, history 9.0.
+- Overall: 88.10/100.
+- High-score challenge: Narrower scope, distinction or visit depth relative to elite worldwide examples. No perfect score proposed.
+- Remaining verification: coordinates, numerical peer comparisons, Python validation and current access.
+
+## sight-cu-teatro-tomas-terry — Teatro Tomás Terry (Cienfuegos) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/teatro-tomas-terry.yaml)
+- Action: new (pass 458)
+- Precise subject: Historic theatre within Cienfuegos UNESCO property, evaluated as individual visit.
+- Location check: 22.145, -80.453; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://whc.unesco.org/en/list/1202/; https://www.cuba.travel/en/destinations/cienfuegos/culture
+- Worldwide peers (qualitative, numerical comparison outstanding): Teatro Sauto (CU), Gran Teatro (CU), Teatro Macedonio Alcalá (MX), Teatro Juárez (MX).
+- Individual scores: impact 8.7, uniqueness 8.7, significance 8.8, experience 8.8, depth 8.5.
+- Categories: architecture 9.2, culture 9.1, history 9.0.
+- Overall: 87.15/100.
+- High-score challenge: Narrower scope, distinction or visit depth relative to elite worldwide examples. No perfect score proposed.
+- Remaining verification: coordinates, numerical peer comparisons, Python validation and current access.
+
+## sight-cu-palacio-de-valle — Palacio de Valle and Punta Gorda Architecture — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/palacio-de-valle.yaml)
+- Action: new (pass 458)
+- Precise subject: Eclectic palace and immediate coastal architectural setting; distinct from historic centre.
+- Location check: 22.122, -80.453; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.cuba.travel/en/destinations/cienfuegos/culture; https://www.cuba.travel/en/destinations/cienfuegos/city
+- Worldwide peers (qualitative, numerical comparison outstanding): Casa de los Azulejos (MX), Palacio de Iturbide (MX), Palacio Barolo (AR), Palacio de Bellas Artes (MX).
+- Individual scores: impact 8.9, uniqueness 8.8, significance 8.5, experience 8.7, depth 8.3.
+- Categories: architecture 9.3, photography 9.3, history 8.8.
+- Overall: 87.05/100.
+- High-score challenge: Narrower scope, distinction or visit depth relative to elite worldwide examples. No perfect score proposed.
+- Remaining verification: coordinates, numerical peer comparisons, Python validation and current access.
+
+## sight-cu-castillo-real-fuerza — Castillo de la Real Fuerza and Maritime Museum — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/castillo-real-fuerza.yaml)
+- Action: new (pass 458)
+- Precise subject: Early colonial fortress and maritime heritage; separate from Morro–Cabaña and parent heritage property.
+- Location check: 23.141, -82.349; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://whc.unesco.org/en/list/204/
+- Worldwide peers (qualitative, numerical comparison outstanding): Morro–Cabaña (CU), San Pedro de la Roca (CU), San Juan de Ulúa (MX), Hohensalzburg (AT).
+- Individual scores: impact 8.6, uniqueness 8.7, significance 9.1, experience 8.6, depth 8.7.
+- Categories: history 9.3, architecture 9.1, photography 9.0.
+- Overall: 87.35/100.
+- High-score challenge: Narrower scope, distinction or visit depth relative to elite worldwide examples. No perfect score proposed.
+- Remaining verification: coordinates, numerical peer comparisons, Python validation and current access.

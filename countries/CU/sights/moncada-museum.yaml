@@ -1,0 +1,15 @@
+id: sight-cu-moncada-museum
+name: "Former Moncada Barracks and History Museum"
+location:
+  country_code: CU
+  latitude: 20.026
+  longitude: -75.816
+scores:
+  impact: 8.3
+  uniqueness: 8.7
+  significance: 9.3
+  experience: 8.4
+  depth: 8.6
+  categories:
+    history: 9.4
+    culture: 8.9

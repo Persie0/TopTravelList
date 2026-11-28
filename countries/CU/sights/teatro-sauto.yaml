@@ -1,0 +1,16 @@
+id: sight-cu-teatro-sauto
+name: "Teatro Sauto (Matanzas)"
+location:
+  country_code: CU
+  latitude: 23.046
+  longitude: -81.575
+scores:
+  impact: 8.8
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 8.8
+  depth: 8.5
+  categories:
+    architecture: 9.3
+    culture: 9.2
+    history: 9.0

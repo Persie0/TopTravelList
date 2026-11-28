@@ -1,0 +1,16 @@
+id: sight-cu-museum-revolution-havana
+name: "Museum of the Revolution and Former Presidential Palace"
+location:
+  country_code: CU
+  latitude: 23.141
+  longitude: -82.357
+scores:
+  impact: 8.8
+  uniqueness: 8.9
+  significance: 9.4
+  experience: 8.5
+  depth: 8.9
+  categories:
+    history: 9.5
+    architecture: 9.1
+    culture: 9.1

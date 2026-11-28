@@ -1,0 +1,16 @@
+id: sight-cu-el-cobre-basilica
+name: "El Cobre Basilica and National Pilgrimage Sanctuary"
+location:
+  country_code: CU
+  latitude: 20.05
+  longitude: -75.945
+scores:
+  impact: 9.0
+  uniqueness: 9.2
+  significance: 9.5
+  experience: 9.0
+  depth: 8.9
+  categories:
+    culture: 9.5
+    history: 9.4
+    architecture: 9.2

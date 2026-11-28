@@ -1,0 +1,16 @@
+id: sight-cu-castillo-real-fuerza
+name: "Castillo de la Real Fuerza and Maritime Museum"
+location:
+  country_code: CU
+  latitude: 23.141
+  longitude: -82.349
+scores:
+  impact: 8.6
+  uniqueness: 8.7
+  significance: 9.1
+  experience: 8.6
+  depth: 8.7
+  categories:
+    history: 9.3
+    architecture: 9.1
+    photography: 9.0
