@@ -1,17 +1,17 @@
 id: sight-cl-pumalin-douglas-tompkins-national-park
-name: "Pumalín Douglas Tompkins National Park"
+name: "Pumalín Douglas Tompkins National Park Ancient Alerce Forests Fjords and Volcanic Trails"
 location:
   country_code: CL
-  latitude: -42.8000
-  longitude: -72.4500
+  latitude: -42.8
+  longitude: -72.45
 scores:
-  impact: 9.1
-  uniqueness: 8.9
-  significance: 9.2
-  experience: 8.6
-  depth: 8.9
+  impact: 9.3
+  uniqueness: 9.3
+  significance: 9.3
+  experience: 9.0
+  depth: 9.4
   categories:
-    nature: 9.6
+    nature: 9.7
+    photography: 9.5
+    adventure: 9.4
     wildlife: 9.1
-    adventure: 9.1
-    photography: 9.4

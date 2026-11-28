@@ -1,0 +1,17 @@
+id: sight-cl-robinson-crusoe-diving
+name: "Robinson Crusoe Island Guided Scuba Diving and Endemic Marine Wildlife"
+location:
+  country_code: CL
+  latitude: -33.635
+  longitude: -78.827
+scores:
+  impact: 9.1
+  uniqueness: 9.5
+  significance: 9.2
+  experience: 9.0
+  depth: 8.8
+  categories:
+    nature: 9.5
+    wildlife: 9.6
+    adventure: 9.5
+    photography: 9.3

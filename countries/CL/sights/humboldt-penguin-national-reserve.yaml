@@ -1,15 +1,16 @@
 id: sight-cl-humboldt-penguin-national-reserve
-name: "Humboldt Penguin National Reserve"
+name: "Humboldt Penguin National Reserve Authorized Marine Wildlife and Seasonal Cetacean Excursions"
 location:
   country_code: CL
-  latitude: -29.2400
-  longitude: -71.5300
+  latitude: -29.24
+  longitude: -71.53
 scores:
-  impact: 8.5
-  uniqueness: 8.7
-  significance: 8.6
-  experience: 8.5
-  depth: 7.5
+  impact: 9.2
+  uniqueness: 9.3
+  significance: 9.4
+  experience: 9.0
+  depth: 8.7
   categories:
-    wildlife: 9.4
-    nature: 9.1
+    wildlife: 9.8
+    nature: 9.5
+    photography: 9.4

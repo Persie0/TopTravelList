@@ -1,16 +1,17 @@
 id: sight-cl-humberstone-and-santa-laura-saltpeter-works
-name: "Humberstone and Santa Laura Saltpeter Works"
+name: "Humberstone and Santa Laura Saltpeter Works Industrial Heritage Towns and Museums"
 location:
   country_code: CL
-  latitude: -20.2070
-  longitude: -69.7950
+  latitude: -20.207
+  longitude: -69.795
 scores:
-  impact: 8.4
-  uniqueness: 9.1
-  significance: 9.3
-  experience: 8.3
-  depth: 8.5
+  impact: 9.0
+  uniqueness: 9.3
+  significance: 9.5
+  experience: 9.0
+  depth: 9.1
   categories:
-    history: 9.5
-    architecture: 9.0
-    photography: 9.0
+    history: 9.7
+    culture: 9.5
+    architecture: 9.3
+    photography: 9.3

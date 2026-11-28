@@ -1,16 +1,16 @@
 id: sight-cl-conguillio-national-park
-name: "Conguillío National Park"
+name: "Conguillío National Park Ancient Araucaria Forests Llaima Volcano and Lava Landscapes"
 location:
   country_code: CL
-  latitude: -38.6700
-  longitude: -71.6500
+  latitude: -38.67
+  longitude: -71.65
 scores:
-  impact: 9.1
-  uniqueness: 9.1
-  significance: 8.9
-  experience: 8.8
-  depth: 8.7
+  impact: 9.4
+  uniqueness: 9.3
+  significance: 9.1
+  experience: 9.2
+  depth: 9.2
   categories:
-    nature: 9.5
-    photography: 9.5
-    adventure: 9.0
+    nature: 9.7
+    photography: 9.7
+    adventure: 9.4
