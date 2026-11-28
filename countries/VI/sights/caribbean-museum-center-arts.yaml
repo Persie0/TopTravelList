@@ -1,0 +1,16 @@
+id: sight-vi-caribbean-museum-center-arts
+name: "Caribbean Museum Center for the Arts (Frederiksted)"
+location:
+  country_code: VI
+  latitude: 17.712
+  longitude: -64.884
+scores:
+  impact: 8.2
+  uniqueness: 8.5
+  significance: 8.8
+  experience: 8.5
+  depth: 8.6
+  categories:
+    culture: 9.3
+    architecture: 8.9
+    history: 8.8

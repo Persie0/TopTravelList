@@ -1,0 +1,16 @@
+id: sight-vi-butler-bay-wrecks
+name: "Butler Bay Shipwreck Diving Circuit"
+location:
+  country_code: VI
+  latitude: 17.754
+  longitude: -64.895
+scores:
+  impact: 8.8
+  uniqueness: 8.8
+  significance: 8.5
+  experience: 9.1
+  depth: 8.7
+  categories:
+    adventure: 9.4
+    wildlife: 9.1
+    photography: 9.2

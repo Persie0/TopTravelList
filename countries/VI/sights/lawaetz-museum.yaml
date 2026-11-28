@@ -1,0 +1,16 @@
+id: sight-vi-lawaetz-museum
+name: "Little La Grange Farm and Lawaetz Museum"
+location:
+  country_code: VI
+  latitude: 17.735
+  longitude: -64.865
+scores:
+  impact: 8.0
+  uniqueness: 8.5
+  significance: 8.9
+  experience: 8.5
+  depth: 8.5
+  categories:
+    history: 9.2
+    culture: 9.0
+    nature: 8.7
