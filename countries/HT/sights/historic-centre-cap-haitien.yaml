@@ -1,0 +1,16 @@
+id: sight-ht-historic-centre-cap-haitien
+name: "Historic Centre of Cap-Haïtien"
+location:
+  country_code: HT
+  latitude: 19.759
+  longitude: -72.201
+scores:
+  impact: 8.7
+  uniqueness: 8.7
+  significance: 9.1
+  experience: 8.6
+  depth: 8.8
+  categories:
+    architecture: 9.2
+    history: 9.3
+    culture: 9.0
