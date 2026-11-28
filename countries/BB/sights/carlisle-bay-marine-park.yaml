@@ -1,16 +1,17 @@
 id: sight-bb-carlisle-bay-marine-park
-name: "Carlisle Bay Marine Park"
+name: "Carlisle Bay Marine Park Shallow Shipwreck Diving and Snorkeling"
 location:
   country_code: BB
   latitude: 13.085
   longitude: -59.615
 scores:
-  impact: 8.6
-  uniqueness: 8.6
-  significance: 7.7
-  experience: 9.0
-  depth: 8.3
+  impact: 9.2
+  uniqueness: 9.2
+  significance: 8.7
+  experience: 9.5
+  depth: 9.0
   categories:
-    adventure: 9.3
-    wildlife: 9.0
-    nature: 8.8
+    adventure: 9.6
+    nature: 9.2
+    photography: 9.5
+    wildlife: 9.2

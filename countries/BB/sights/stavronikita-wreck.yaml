@@ -1,0 +1,16 @@
+id: sight-bb-stavronikita-wreck
+name: "SS Stavronikita Deep Shipwreck Scuba Diving"
+location:
+  country_code: BB
+  latitude: 13.15
+  longitude: -59.642
+scores:
+  impact: 8.9
+  uniqueness: 8.8
+  significance: 8.6
+  experience: 9.1
+  depth: 8.7
+  categories:
+    adventure: 9.5
+    photography: 9.4
+    nature: 9.0

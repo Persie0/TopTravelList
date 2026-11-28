@@ -1,16 +1,17 @@
 id: sight-bb-st-nicholas-abbey
-name: "St Nicholas Abbey"
+name: "St Nicholas Abbey Jacobean Plantation Mansion Sugar Mill and Rum Heritage Museum"
 location:
   country_code: BB
   latitude: 13.267
   longitude: -59.583
 scores:
-  impact: 8.1
-  uniqueness: 8.8
-  significance: 8.7
-  experience: 8.8
-  depth: 8.3
+  impact: 8.8
+  uniqueness: 9.2
+  significance: 9.5
+  experience: 9.0
+  depth: 9.1
   categories:
-    architecture: 9.1
-    history: 9.2
-    culture: 8.9
+    architecture: 9.6
+    history: 9.6
+    culture: 9.4
+    food: 9.3

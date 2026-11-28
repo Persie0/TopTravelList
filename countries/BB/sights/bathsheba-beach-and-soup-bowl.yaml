@@ -1,16 +1,17 @@
 id: sight-bb-bathsheba-beach-and-soup-bowl
-name: "Bathsheba Beach and Soup Bowl"
+name: "Bathsheba Beach Soup Bowl Atlantic Surfing and Barbados Surf Pro"
 location:
   country_code: BB
   latitude: 13.212
   longitude: -59.526
 scores:
-  impact: 9.1
-  uniqueness: 8.8
-  significance: 6.5
-  experience: 8.4
-  depth: 7.6
+  impact: 9.2
+  uniqueness: 9.1
+  significance: 8.9
+  experience: 9.1
+  depth: 8.8
   categories:
-    photography: 9.4
-    adventure: 9.4
-    beaches: 8.6
+    adventure: 9.6
+    photography: 9.5
+    beaches: 9.1
+    culture: 9.0
