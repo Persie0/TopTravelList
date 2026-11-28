@@ -1,0 +1,16 @@
+id: sight-vi-cane-bay-wall
+name: "Cane Bay Wall Shore Diving (Saint Croix)"
+location:
+  country_code: VI
+  latitude: 17.775
+  longitude: -64.814
+scores:
+  impact: 9.3
+  uniqueness: 9.2
+  significance: 8.8
+  experience: 9.4
+  depth: 9.0
+  categories:
+    adventure: 9.6
+    nature: 9.4
+    wildlife: 9.4
