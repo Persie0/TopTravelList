@@ -1,0 +1,16 @@
+id: sight-ky-mission-house
+name: "Bodden Town Mission House and Traditional Caymanian Heritage"
+location:
+  country_code: KY
+  latitude: 19.282
+  longitude: -81.25
+scores:
+  impact: 7.9
+  uniqueness: 8.4
+  significance: 8.9
+  experience: 8.3
+  depth: 8.4
+  categories:
+    history: 9.2
+    culture: 9.0
+    architecture: 8.7

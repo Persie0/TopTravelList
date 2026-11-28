@@ -1,0 +1,16 @@
+id: sight-ky-kittiwake-wreck
+name: "USS Kittiwake Shipwreck Diving"
+location:
+  country_code: KY
+  latitude: 19.3619
+  longitude: -81.4012
+scores:
+  impact: 9.1
+  uniqueness: 8.9
+  significance: 8.6
+  experience: 9.3
+  depth: 8.8
+  categories:
+    adventure: 9.5
+    wildlife: 9.0
+    photography: 9.3

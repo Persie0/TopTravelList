@@ -1,0 +1,16 @@
+id: sight-ky-keith-tibbetts-wreck
+name: "MV Captain Keith Tibbetts Shipwreck Diving"
+location:
+  country_code: KY
+  latitude: 19.722
+  longitude: -79.881
+scores:
+  impact: 8.9
+  uniqueness: 9.0
+  significance: 8.7
+  experience: 9.1
+  depth: 8.7
+  categories:
+    adventure: 9.4
+    photography: 9.2
+    history: 8.8
