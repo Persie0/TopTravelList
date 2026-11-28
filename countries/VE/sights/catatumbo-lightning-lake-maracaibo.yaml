@@ -1,15 +1,15 @@
 id: sight-ve-catatumbo-lightning-lake-maracaibo
-name: "Catatumbo Lightning (Lake Maracaibo)"
+name: "Catatumbo Lightning Lake Maracaibo Seasonal Lightning Observation"
 location:
   country_code: VE
-  latitude: 9.1200
-  longitude: -71.6300
+  latitude: 9.12
+  longitude: -71.63
 scores:
-  impact: 9.3
-  uniqueness: 9.7
-  significance: 8.4
-  experience: 8.5
-  depth: 7.7
+  impact: 9.6
+  uniqueness: 9.8
+  significance: 9.4
+  experience: 9.0
+  depth: 8.4
   categories:
-    nature: 9.5
+    nature: 9.8
     photography: 9.7

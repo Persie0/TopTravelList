@@ -1,16 +1,16 @@
 id: sight-ve-cueva-del-guacharo-national-park
-name: "Cueva del Guácharo National Park"
+name: "Cueva del Guácharo National Park Guided Oilbird Cave and Natural History"
 location:
   country_code: VE
-  latitude: 10.1800
-  longitude: -63.5500
+  latitude: 10.18
+  longitude: -63.55
 scores:
-  impact: 8.6
-  uniqueness: 8.8
-  significance: 8.5
-  experience: 8.3
-  depth: 7.8
+  impact: 9.0
+  uniqueness: 9.4
+  significance: 9.2
+  experience: 8.9
+  depth: 8.6
   categories:
-    nature: 9.2
-    wildlife: 9.3
-    adventure: 8.7
+    nature: 9.5
+    wildlife: 9.6
+    adventure: 9.0

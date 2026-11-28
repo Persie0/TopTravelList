@@ -1,16 +1,16 @@
 id: sight-ve-ciudad-universitaria-de-caracas
-name: "Ciudad Universitaria de Caracas"
+name: "Ciudad Universitaria de Caracas Modernist Campus and Integrated Arts (UNESCO property)"
 location:
   country_code: VE
-  latitude: 10.490730
-  longitude: -66.890680
+  latitude: 10.49073
+  longitude: -66.89068
 scores:
-  impact: 8.5
-  uniqueness: 9.1
-  significance: 9.4
-  experience: 8.0
-  depth: 8.3
+  impact: 8.9
+  uniqueness: 9.4
+  significance: 9.7
+  experience: 8.7
+  depth: 9.1
   categories:
-    architecture: 9.6
-    culture: 9.0
-    history: 9.1
+    architecture: 9.7
+    culture: 9.5
+    history: 9.3

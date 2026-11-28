@@ -1,15 +1,17 @@
 id: sight-ve-mukumbari-cable-car
-name: "Mukumbarí Cable Car"
+name: "Mukumbarí Mérida Cable Car and Pico Espejo High Andes Panorama"
 location:
   country_code: VE
-  latitude: 8.5930
-  longitude: -71.1390
+  latitude: 8.593
+  longitude: -71.139
 scores:
-  impact: 8.8
-  uniqueness: 9.0
-  significance: 7.6
-  experience: 8.4
-  depth: 8.0
+  impact: 9.4
+  uniqueness: 9.3
+  significance: 8.8
+  experience: 9.2
+  depth: 8.7
   categories:
-    photography: 9.4
-    architecture: 8.7
+    photography: 9.6
+    adventure: 9.3
+    architecture: 9.0
+    nature: 9.4
