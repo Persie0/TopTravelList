@@ -1,16 +1,17 @@
 id: sight-mg-ambohimanga
-name: "Royal Hill of Ambohimanga"
+name: "Royal Hill of Ambohimanga Sacred Royal City and Merina Heritage"
 location:
   country_code: MG
   latitude: -18.75917
   longitude: 47.56278
 scores:
-  impact: 8.6
-  uniqueness: 9.1
-  significance: 9.4
-  experience: 8.6
-  depth: 8.4
+  impact: 8.9
+  uniqueness: 9.4
+  significance: 9.7
+  experience: 8.8
+  depth: 9.0
   categories:
-    history: 9.4
-    culture: 9.4
-    architecture: 9.0
+    culture: 9.7
+    history: 9.7
+    architecture: 9.3
+    photography: 9.0
