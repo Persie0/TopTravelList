@@ -1,16 +1,17 @@
 id: sight-ke-lamu-old-town
-name: "Lamu Old Town"
+name: "Lamu Old Town UNESCO Swahili Architecture and Living Maritime Heritage"
 location:
   country_code: KE
   latitude: -2.2717
   longitude: 40.902
 scores:
-  impact: 9.0
-  uniqueness: 9.4
-  significance: 9.5
+  impact: 9.2
+  uniqueness: 9.5
+  significance: 9.7
   experience: 9.0
-  depth: 8.8
+  depth: 9.3
   categories:
-    architecture: 9.4
-    history: 9.5
-    culture: 9.4
+    history: 9.7
+    architecture: 9.6
+    culture: 9.7
+    photography: 9.5
