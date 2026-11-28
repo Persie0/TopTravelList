@@ -1,0 +1,16 @@
+id: sight-sc-kenwyn-house
+name: "Victoria Kenwyn House Creole Architecture and Art Gallery"
+location:
+  country_code: SC
+  latitude: -4.625
+  longitude: 55.452
+scores:
+  impact: 7.7
+  uniqueness: 8.2
+  significance: 8.5
+  experience: 8.1
+  depth: 7.6
+  categories:
+    architecture: 9.0
+    culture: 8.8
+    history: 8.6

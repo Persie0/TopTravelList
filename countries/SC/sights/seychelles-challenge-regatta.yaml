@@ -1,0 +1,16 @@
+id: sight-sc-seychelles-challenge-regatta
+name: "Seychelles Challenge Multi-day Sailing Regatta"
+location:
+  country_code: SC
+  latitude: -4.639
+  longitude: 55.478
+scores:
+  impact: 8.8
+  uniqueness: 9.0
+  significance: 8.2
+  experience: 9.4
+  depth: 9.0
+  categories:
+    adventure: 9.5
+    nature: 9.3
+    photography: 9.1
