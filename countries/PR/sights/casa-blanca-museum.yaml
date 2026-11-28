@@ -1,0 +1,16 @@
+id: sight-pr-casa-blanca-museum
+name: "Casa Blanca Museum and Historic Gardens"
+location:
+  country_code: PR
+  latitude: 18.467
+  longitude: -66.119
+scores:
+  impact: 8.2
+  uniqueness: 8.6
+  significance: 9.1
+  experience: 8.4
+  depth: 8.5
+  categories:
+    history: 9.4
+    architecture: 9.1
+    culture: 8.9

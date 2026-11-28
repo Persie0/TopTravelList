@@ -1,0 +1,16 @@
+id: sight-pr-hiram-bithorn-baseball
+name: "Hiram Bithorn Stadium and Puerto Rican Winter League Baseball"
+location:
+  country_code: PR
+  latitude: 18.416
+  longitude: -66.073
+scores:
+  impact: 8.6
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 9.1
+  depth: 8.7
+  categories:
+    culture: 9.4
+    history: 9.1
+    nightlife: 8.8

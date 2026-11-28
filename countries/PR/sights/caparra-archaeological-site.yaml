@@ -1,0 +1,16 @@
+id: sight-pr-caparra-archaeological-site
+name: "Caparra Archaeological Site and Early Colonial Settlement Heritage"
+location:
+  country_code: PR
+  latitude: 18.405
+  longitude: -66.117
+scores:
+  impact: 7.9
+  uniqueness: 8.9
+  significance: 9.4
+  experience: 7.8
+  depth: 8.4
+  categories:
+    history: 9.6
+    culture: 9.0
+    architecture: 8.6

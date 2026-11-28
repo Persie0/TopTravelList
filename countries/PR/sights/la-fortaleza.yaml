@@ -1,0 +1,16 @@
+id: sight-pr-la-fortaleza
+name: "La Fortaleza Governor's Palace and Historic Gardens"
+location:
+  country_code: PR
+  latitude: 18.4649
+  longitude: -66.1179
+scores:
+  impact: 8.9
+  uniqueness: 9.1
+  significance: 9.6
+  experience: 8.7
+  depth: 9.0
+  categories:
+    architecture: 9.5
+    history: 9.7
+    culture: 9.2

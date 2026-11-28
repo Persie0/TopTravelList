@@ -1,0 +1,16 @@
+id: sight-pr-paseo-de-la-princesa
+name: "Paseo de la Princesa and San Juan Waterfront Promenade"
+location:
+  country_code: PR
+  latitude: 18.463
+  longitude: -66.115
+scores:
+  impact: 8.5
+  uniqueness: 8.0
+  significance: 8.5
+  experience: 8.7
+  depth: 8.0
+  categories:
+    architecture: 8.9
+    photography: 9.2
+    relaxation: 9.0
