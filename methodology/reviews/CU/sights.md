@@ -2847,3 +2847,132 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: 87.85/100.
 - High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
 - Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.
+
+## Pass 465 — additional Cuban sites (2026-11-28)
+
+### sight-cu-martin-infierno-cave — Martín Infierno Cave and Giant Stalagmite — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/martin-infierno-cave.yaml)
+- Action: new
+- Precise subject: The individual cave, not the Escambray landscape.
+- Location: 21.895111, -80.152087; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (editorial score; source excerpts inspected, not complete field verification).
+- Evidence: Cuban geosite declaration reports a roughly 67 m stalagmite and unusual gypsum flowers; specialist cave directory identifies permit-only access and undeveloped terrain. — [source 1](https://www.cibercuba.com/s/gacetaoficial/resolucion-29-de-2026-de-ministerio-de-energia-y-minas), [source 2](https://showcaves.com/english/cu/caves/MartinInfierno.html); accessed 2026-11-28.
+- Worldwide peers: Son Doong (Vietnam): much larger multi-day cave landscape; Carlsbad Caverns (USA): broader developed chamber experience; Eisriesenwelt (Austria): different ice formations and regular tours; Bellamar (Cuba): accessible but less singular.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.4 / 9.6 / 9.2 / 8.4 / 8.9. Giant formation gives exceptional visual impact; extreme speleothem size is rare worldwide; geologic value is substantial; specialist expedition rather than established public tour; large chamber and formations allow focused geological exploration.
+- Categories: nature: 9.6, adventure: 9.3, photography: 9.2.
+- Overall: **92.10**. High-score review: unusual physical or cultural substance warrants the score, but the stronger world benchmarks retain advantages. No perfect 10.
+- Limitations: Intrinsic specialist experience estimate, not a public access claim; exact normal lawful visitor experience is uncertain. The 9.6 uniqueness/nature reflects exceptional speleothem scale without asserting a world record.
+
+### sight-cu-stone-zoo-yateras — Zoológico de Piedra Outdoor Sculpture Park (Yateras) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/stone-zoo-yateras.yaml)
+- Action: new
+- Precise subject: Outdoor rock-carved animal ensemble, not a live-animal zoo.
+- Location: 20.274632, -75.069017; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (editorial score; source excerpts inspected, not complete field verification).
+- Evidence: Cuba's tourism authority describes the multigenerational sculpting project and visitor tour; independent tourism guide reports over 400 figures. — [source 1](https://www.cuba.travel/en/destinations/baracoa-guantanamo/what-to-do/ecotourism), [source 2](https://www.visitarcuba.org/zoologico-de-piedras-guantanamo); accessed 2026-11-28.
+- Worldwide peers: Vigeland Park (Norway): more internationally influential sculpture ensemble; Las Pozas (Mexico): more monumental surreal landscape; Rock Garden of Chandigarh (India): larger recycled-art environment; Fusterlandia (Cuba): stronger urban mosaic immersion.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9.4 / 8.9 / 9 / 8.8. Distributed carved animals produce surprise; in-situ rock carving across a farm is unusual; vernacular art is important without global institutional stature; walking through the ensemble is engaging; hundreds of works sustain exploration.
+- Categories: culture: 9.3, photography: 9.3, family: 9.1.
+- Overall: **90.30**. High-score review: unusual physical or cultural substance warrants the score, but the stronger world benchmarks retain advantages. No perfect 10.
+- Limitations: No claim of global uniqueness; point from https://en.wikipedia.org/wiki/The_Stone_Zoo; regular tour is described but current operations not independently confirmed.
+
+### sight-cu-casa-changui-guantanamo — Casa del Changüí and Traditional Music Experience — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/casa-changui-guantanamo.yaml)
+- Action: new
+- Precise subject: Music venue and living changüí tradition in Guantánamo, excluding the separate tumba francesa society.
+- Location: 20.14538, -75.19988; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (editorial score; source excerpts inspected, not complete field verification).
+- Evidence: Official tourism material identifies changüí as a local root genre of Cuban son and describes interactive performances and visits. — [source 1](https://www.cuba.travel/en/destinations/baracoa-guantanamo/what-to-do/excursions-in-guantanamo), [source 2](https://mapcarta.com/es/N3789761523); accessed 2026-11-28.
+- Worldwide peers: Fado Museum (Portugal): broader curated genre interpretation; Preservation Hall (USA): stronger global jazz recognition; Casa de la Trova (Cuba): similar live music but different genre; Irish traditional music pubs (Ireland): more widespread format.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 9.2 / 9.2 / 9 / 8.7. Live rhythm and dancing provide impact; local genre is highly distinctive; son heritage gives cultural weight; interaction adds engagement; venue-scale exploration is limited.
+- Categories: culture: 9.4, nightlife: 9.1, history: 9.
+- Overall: **89.70**. No perfect 10.
+- Limitations: Performance calendar and visitor programming vary.
+
+### sight-cu-jose-marti-memorial-plaza — José Martí Memorial and Plaza de la Revolución — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/jose-marti-memorial-plaza.yaml)
+- Action: new
+- Precise subject: Memorial tower, museum and adjacent civic square, excluding the city's other revolutionary museums.
+- Location: 23.12264, -82.38654; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (editorial score; source excerpts inspected, not complete field verification).
+- Evidence: Cuban tourism authority lists the memorial and square viewpoint on tours; mapped location corresponds to the memorial monument. — [source 1](https://www.cuba.travel/destinos/lahabana/quehacer/excursiones), [source 2](https://mapcarta.com/W23876175); accessed 2026-11-28.
+- Worldwide peers: Washington Monument (USA): more globally recognized; Monument to the Revolution (Mexico): comparable civic monument; Independence Palace (Vietnam): more extensive interior interpretation; Plaza de Mayo (Argentina): similar civic symbolism.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.8 / 9.3 / 8.7 / 8.5. Tall memorial and vast plaza make a strong impression; civic form is not unique globally; national political history has international relevance; viewpoint and interpretation add value; modest museum and square depth.
+- Categories: history: 9.4, architecture: 9.1, photography: 9.1.
+- Overall: **88.55**. No perfect 10.
+- Limitations: Current tower admission not verified.
+
+### sight-cu-hotel-nacional-havana — Hotel Nacional de Cuba Historic Architecture and Gardens — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/hotel-nacional-havana.yaml)
+- Action: new
+- Precise subject: Historic building and publicly visitable heritage spaces, not lodging quality.
+- Location: 23.14306, -82.38056; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (editorial score; source excerpts inspected, not complete field verification).
+- Evidence: Hotel opened in 1930 and is noted for its eclectic architecture; Cuban official tours identify it as a Havana landmark. — [source 1](https://cubaatlas.com/en/destinations/hotel-nacional-de-cuba), [source 2](https://www.cuba.travel/en/wheretogo/havana/whattodo/excursions); accessed 2026-11-28.
+- Worldwide peers: Raffles Hotel (Singapore): stronger international luxury heritage; Hotel del Coronado (USA): distinct historic resort architecture; Pera Palace (Türkiye): comparable literary/diplomatic heritage; Palacio de Valle (Cuba): more concentrated ornament.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.7 / 9 / 8.8 / 8.4. Seafront landmark and gardens provide impact; architectural and social history are distinctive but not singular; national historic associations are substantial; exterior and heritage spaces reward a visit; hotel-scale access limits depth.
+- Categories: architecture: 9.2, history: 9.2, photography: 9.1.
+- Overall: **87.75**. No perfect 10.
+- Limitations: Location https://en.wikipedia.org/wiki/Hotel_Nacional_de_Cuba; individual interior access unverified.
+
+### sight-cu-emilio-bacardi-museum — Emilio Bacardí Moreau Museum (Santiago de Cuba) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/emilio-bacardi-museum.yaml)
+- Action: new
+- Precise subject: Individual museum collection, not the rum museum.
+- Location: 20.02152, -75.82785; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (editorial score; source excerpts inspected, not complete field verification).
+- Evidence: Official Santiago tourism page describes the museum and its founder; museum history identifies its public museum-library founding in 1899. — [source 1](https://www.cuba.travel/en/wheretogo/santiagodecuba/whattodo/city), [source 2](https://mapcarta.com/W39075239); accessed 2026-11-28.
+- Worldwide peers: National Museum of Korea (South Korea): vastly greater collections; Kunsthistorisches Museum (Austria): world-leading art; National Museum of Cambodia (Cambodia): stronger specialist heritage scope; National Museum of Fine Arts (Cuba): greater national art breadth.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.4 / 8.8 / 9 / 8.6 / 8.9. Historic building and exhibits have strong impact; unusual local collection history; pioneering museum significance; meaningful museum visit; multiple collections offer depth.
+- Categories: history: 9.2, culture: 9.1, architecture: 8.8.
+- Overall: **87.00**. No perfect 10.
+- Limitations: Collection display and opening schedule not verified.
+
+### sight-cu-playa-giron-museum — Playa Girón Museum and Bay of Pigs Historical Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/playa-giron-museum.yaml)
+- Action: new
+- Precise subject: Historical museum, excluding adjacent beaches and reef-diving experience.
+- Location: 22.06783, -81.0334; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (editorial score; source excerpts inspected, not complete field verification).
+- Evidence: Mapped museum is in Playa Girón, a principal location in the 1961 Bay of Pigs invasion. — [source 1](https://mapcarta.com/es/W161284691), [source 2](https://es.wikipedia.org/wiki/Playa_Gir%C3%B3n); accessed 2026-11-28.
+- Worldwide peers: War Remnants Museum (Vietnam): greater interpretive depth; Imperial War Museum (UK): wider collection; Independence Palace (Vietnam): larger historic setting; Moncada Museum (Cuba): similar national political history.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.3 / 8.8 / 9.2 / 8.4 / 8.5. Focused exhibits provide impact; globally recognizable historical setting; significant Cold War context; museum offers meaningful interpretation; smaller scope limits depth.
+- Categories: history: 9.4, culture: 8.8.
+- Overall: **86.40**. No perfect 10.
+- Limitations: Exhibit scope and opening not independently verified.
+
+### sight-cu-cristo-havana — Christ of Havana and Harbour Viewpoint — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/cristo-havana.yaml)
+- Action: new
+- Precise subject: Statue and hilltop panorama, not the adjoining fortification complex.
+- Location: 23.14389, -82.345; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (editorial score; source excerpts inspected, not complete field verification).
+- Evidence: Library of Congress identifies the 1958 Carrara marble statue in Casablanca; Atlas Obscura identifies the harbour-facing location. — [source 1](https://www.loc.gov/item/2022686781/), [source 2](https://www.atlasobscura.com/places/el-cristo-de-la-habana); accessed 2026-11-28.
+- Worldwide peers: Christ the Redeemer (Brazil): much stronger iconic status; Cristo Rei (Portugal): comparable waterfront panorama; Cristo de la Concordia (Bolivia): larger statue; similar urban viewpoints in Havana: less monumental.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 8.3 / 8.4 / 8.7 / 7.9. Marble figure and harbour panorama are memorable; colossal Christ statues have multiple peers; local cultural significance; enjoyable viewpoint; limited stand-alone exploration.
+- Categories: photography: 9.2, architecture: 8.9, culture: 8.7.
+- Overall: **84.60**. No perfect 10.
+- Limitations: Coordinates checked against https://en.wikipedia.org/wiki/Christ_of_Havana.
+
+### sight-cu-la-corona-cigar-factory — La Corona Cigar Factory and Hand-Rolling Heritage Tour — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/la-corona-cigar-factory.yaml)
+- Action: new
+- Precise subject: Working factory on Avenida 20 de Mayo, not the former historic La Corona building or tobacco farms.
+- Location: 23.12085, -82.37831; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (editorial score; source excerpts inspected, not complete field verification).
+- Evidence: Mapped factory is on Avenida 20 de Mayo; Havana factory tour guides describe observation of hand-rolling and production. — [source 1](https://mapcarta.com/N5370751923), [source 2](https://www.infocentrumhavana.com/en/excursions/detail/cigar-factory-tour-21); accessed 2026-11-28.
+- Worldwide peers: Toyota Commemorative Museum (Japan): broader industrial interpretation; Guinness Storehouse (Ireland): much more developed visitor presentation; traditional silk workshops (Vietnam): similar craft observation; Vuelta Abajo (Cuba): upstream agricultural rather than manufacturing experience.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.4 / 8.9 / 8.9 / 8.8 / 8.2. Manual craft is engaging; traditional production is distinctive; Cuban industrial heritage has global recognition; observing skilled work rewards visitors; short tour limits depth.
+- Categories: culture: 9.2, history: 9.
+- Overall: **86.65**. No perfect 10.
+- Limitations: Factory-specific tour availability unverified; no purchase or consumption included.
+

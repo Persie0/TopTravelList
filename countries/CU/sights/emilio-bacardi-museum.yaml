@@ -1,0 +1,16 @@
+id: sight-cu-emilio-bacardi-museum
+name: "Emilio Bacardí Moreau Museum (Santiago de Cuba)"
+location:
+  country_code: CU
+  latitude: 20.02152
+  longitude: -75.82785
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 8.6
+  depth: 8.9
+  categories:
+    history: 9.2
+    culture: 9.1
+    architecture: 8.8

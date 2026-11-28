@@ -1,0 +1,16 @@
+id: sight-cu-hotel-nacional-havana
+name: "Hotel Nacional de Cuba Historic Architecture and Gardens"
+location:
+  country_code: CU
+  latitude: 23.14306
+  longitude: -82.38056
+scores:
+  impact: 8.8
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 8.8
+  depth: 8.4
+  categories:
+    architecture: 9.2
+    history: 9.2
+    photography: 9.1
