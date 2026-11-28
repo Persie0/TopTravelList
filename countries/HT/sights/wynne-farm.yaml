@@ -1,0 +1,16 @@
+id: sight-ht-wynne-farm
+name: "Wynne Farm Ecological Reserve and Sustainable Agriculture"
+location:
+  country_code: HT
+  latitude: 18.44325
+  longitude: -72.29429
+scores:
+  impact: 8.1
+  uniqueness: 8.5
+  significance: 8.9
+  experience: 8.6
+  depth: 8.8
+  categories:
+    nature: 9.2
+    wildlife: 8.8
+    culture: 8.8
