@@ -1,0 +1,16 @@
+id: sight-gs-drygalski-fjord
+name: "Drygalski Fjord Glacier and Mountain Expedition Navigation"
+location:
+  country_code: GS
+  latitude: -54.8
+  longitude: -36.0
+scores:
+  impact: 9.5
+  uniqueness: 9.2
+  significance: 8.8
+  experience: 9.0
+  depth: 8.8
+  categories:
+    nature: 9.7
+    photography: 9.8
+    adventure: 9.3

@@ -1,16 +1,17 @@
 id: sight-gs-fortuna-bay
-name: "Fortuna Bay and Shackleton Walk"
+name: "Fortuna Bay King Penguins and Historic Shackleton Walk"
 location:
   country_code: GS
   latitude: -54.139
   longitude: -36.803
 scores:
-  impact: 9.0
-  uniqueness: 8.9
-  significance: 9.1
-  experience: 8.9
-  depth: 8.8
+  impact: 9.3
+  uniqueness: 9.4
+  significance: 9.6
+  experience: 9.2
+  depth: 9.2
   categories:
-    nature: 9.1
-    history: 9.2
-    adventure: 9.1
+    history: 9.8
+    adventure: 9.5
+    nature: 9.5
+    photography: 9.5
