@@ -1,0 +1,16 @@
+id: sight-do-museo-casas-reales
+name: "Museo de las Casas Reales and Royal Audience Palace"
+location:
+  country_code: DO
+  latitude: 18.47583
+  longitude: -69.88326
+scores:
+  impact: 8.7
+  uniqueness: 8.9
+  significance: 9.3
+  experience: 8.7
+  depth: 9.0
+  categories:
+    history: 9.3
+    architecture: 9.1
+    culture: 9.0

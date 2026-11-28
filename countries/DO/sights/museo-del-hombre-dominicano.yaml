@@ -1,0 +1,15 @@
+id: sight-do-museo-del-hombre-dominicano
+name: "Museo del Hombre Dominicano and Taíno Collections"
+location:
+  country_code: DO
+  latitude: 18.47234
+  longitude: -69.90806
+scores:
+  impact: 8.8
+  uniqueness: 9.2
+  significance: 9.5
+  experience: 8.8
+  depth: 9.3
+  categories:
+    history: 9.5
+    culture: 9.4

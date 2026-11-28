@@ -1,0 +1,16 @@
+id: sight-do-cachote-cloud-forest
+name: "Cachote Community Cloud Forest and Endemic Birdwatching"
+location:
+  country_code: DO
+  latitude: 18.087997
+  longitude: -71.191109
+scores:
+  impact: 8.9
+  uniqueness: 9.3
+  significance: 9.2
+  experience: 8.8
+  depth: 8.9
+  categories:
+    wildlife: 9.5
+    nature: 9.3
+    culture: 8.8

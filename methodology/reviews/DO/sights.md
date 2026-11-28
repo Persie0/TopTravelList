@@ -1998,3 +1998,105 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: **85.70**. No perfect 10.
 - Limitations: Mapped beach https://mapcarta.com/W199252642; current sea and route safety unverified.
 
+## Pass 487 — Dominican anthropology, colonial monuments and regional forests (2026-11-28)
+
+### sight-do-museo-del-hombre-dominicano — Museo del Hombre Dominicano and Taíno Collections — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/museo-del-hombre-dominicano.yaml)
+- Action: new
+- Precise subject: National anthropology museum, distinct from archaeological caves and the Centro León collection.
+- Location: 18.47234, -69.90806; representative point.
+- Evidence status: source-linked provisional; retrieved source excerpts consulted; independent operational verification incomplete.
+- Evidence: National museum directory identifies the largest collection of cultural material from Hispaniola's earliest inhabitants; official tourism describes Taíno, African, colonial and carnival exhibitions. — [source 1](https://museosrd.gob.do/museos/museo-del-hombre-dominicano/), [source 2](https://www.godominicanrepublic.com/things-to-do/museo-del-hombre-dominicano); accessed 2026-11-28.
+- Worldwide peers: National Museum of Anthropology (Mexico); Museo de América (Spain); Centro León (Dominican Republic); National Museum Jamaica.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 9.2 / 9.5 / 8.8 / 9.3. Original material culture provides impact and distinction; national Indigenous collections support significance and depth; multiple interpretive galleries support experience. Larger global collections constrain score.
+- Categories: history: 9.5, culture: 9.4.
+- Overall: **90.90**. No perfect 10.
+- Limitations: Mapped building https://mapcarta.com/W80445127; current gallery opening and individual exhibits unverified.
+
+### sight-do-fortaleza-ozama — Fortaleza Ozama Historic Fortress — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/fortaleza-ozama.yaml)
+- Action: new
+- Precise subject: Standing early European colonial fort and museum; non-additive component of Colonial City.
+- Location: 18.47224, -69.88189; representative point.
+- Evidence status: source-linked provisional; retrieved source excerpts consulted; independent operational verification incomplete.
+- Evidence: Official tourism identifies it as the oldest European military structure in the New World; national museum directory documents the surviving tower and restored historic structures. — [source 1](https://www.godominicanrepublic.com/destinations/santo-domingo), [source 2](https://museosrd.gob.do/museos/museo-fortaleza-de-santo-domingo/); accessed 2026-11-28.
+- Worldwide peers: San Pedro de la Roca (Cuba); San Felipe de Barajas (Colombia); El Morro (Puerto Rico); Fort Charles (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9.2 / 9.6 / 8.6 / 8.5. Original fortified architecture supplies impact; early colonial chronology supports distinctiveness and high significance; focused grounds and interpretation limit experience and depth relative to larger fortress complexes.
+- Categories: history: 9.5, architecture: 9.2, photography: 9.1.
+- Overall: **90.30**. No perfect 10.
+- Limitations: Mapped grounds https://mapcarta.com/W178352482; current admission unverified.
+
+### sight-do-cachote-cloud-forest — Cachote Community Cloud Forest and Endemic Birdwatching — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/cachote-cloud-forest.yaml)
+- Action: new
+- Precise subject: Community trails in eastern Bahoruco, distinct from Rabo de Gato–Zapotén western circuit; parent range and routes non-additive.
+- Location: 18.087997, -71.191109; representative point.
+- Evidence status: source-linked provisional; retrieved source excerpts consulted; independent operational verification incomplete.
+- Evidence: Caribbean Birding Trail describes community-maintained trails and family-run ecotourism; specialist birdfinding source documents the importance of eastern Bahoruco for endemic bird populations. — [source 1](https://caribbeanbirdingtrail.org/sites/dominican-republic/southwest/bahoruco-oriental-cachote/), [source 2](https://birdfinding.info/dominican-republic-cachote/); accessed 2026-11-28.
+- Worldwide peers: Sierra de Bahoruco western circuit (Dominican Republic); Mindo (Ecuador); Monteverde (Costa Rica); Ecclesdown (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9.3 / 9.2 / 8.8 / 8.9. Cloud forest and community participation support impact and experience; distinctive endemic bird community supports uniqueness and significance; localized trails provide depth but limited geographical breadth.
+- Categories: wildlife: 9.5, nature: 9.3, culture: 8.8.
+- Overall: **90.45**. No perfect 10.
+- Limitations: General locality proxy https://evendo.com/locations/dominican-republic/barahona-region/attraction/cachote; no sensitive bird coordinates; current tour arrangements unverified.
+
+### sight-do-museo-casas-reales — Museo de las Casas Reales and Royal Audience Palace — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/museo-casas-reales.yaml)
+- Action: new
+- Precise subject: Colonial administrative palace and history museum; non-additive with Colonial City.
+- Location: 18.47583, -69.88326; representative point.
+- Evidence status: source-linked provisional; retrieved source excerpts consulted; independent operational verification incomplete.
+- Evidence: National museum directory identifies historic Royal Audience building; official tourism describes colonial-era history, slavery and early independence interpretation. — [source 1](https://museosrd.gob.do/museos/museo-de-las-casas-reales/), [source 2](https://www.godominicanrepublic.com/things-to-do/museo-de-las-casas-reales); accessed 2026-11-28.
+- Worldwide peers: Palacio de los Capitanes Generales (Cuba); Museo del Cabildo (Argentina); Alcázar de Colón (Dominican Republic); colonial administrative museums worldwide.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 8.9 / 9.3 / 8.7 / 9. Original civic architecture and collections support impact, significance and depth; comparable colonial museums limit uniqueness.
+- Categories: history: 9.3, architecture: 9.1, culture: 9.
+- Overall: **89.00**. No perfect 10.
+- Limitations: Mapped building https://mapcarta.com/W221169031; current exhibitions unverified.
+
+### sight-do-loma-quita-espuela — Loma Quita Espuela Scientific Reserve and Cloud Forest Trails — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/loma-quita-espuela.yaml)
+- Action: new
+- Precise subject: Northern mountain reserve and arranged lawful walks; distinct from Ébano Verde.
+- Location: 19.3833, -70.1333; representative point.
+- Evidence status: source-linked provisional; retrieved source excerpts consulted; independent operational verification incomplete.
+- Evidence: Key Biodiversity Areas identifies primary forest and important bird habitat; visitor guide describes plant watching and summit trail. — [source 1](https://www.keybiodiversityareas.org/en/site/factsheet/19861), [source 2](https://www.visitdominicanrepublic.org/loma-quita-espuela-scientific-reserve-dominican-republic); accessed 2026-11-28.
+- Worldwide peers: Ébano Verde (Dominican Republic); Holywell (Jamaica); Monteverde (Costa Rica); cloud forest reserves worldwide.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 8.8 / 9.1 / 8.6 / 8.9. Protected native forest and watershed provide significance; hiking and biodiversity provide impact, experience and depth; other Caribbean cloud forests constrain rarity.
+- Categories: nature: 9.2, wildlife: 9.2, adventure: 9.
+- Overall: **88.10**. No perfect 10.
+- Limitations: KBA central coordinates, not entrance; scientific reserve access and guide availability unverified.
+
+### sight-do-saltos-de-jima — Saltos de Jima Waterfalls Natural Monument — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/saltos-de-jima.yaml)
+- Action: new
+- Precise subject: Integrated river waterfalls and permitted forest trails, distinct from other Bonao attractions.
+- Location: 18.99444, -70.45667; representative point.
+- Evidence status: source-linked provisional; retrieved source excerpts consulted; independent operational verification incomplete.
+- Evidence: Government film commission describes more than a dozen cascades and natural pools; available visitor route is narrower than entire protected landscape. — [source 1](https://dgcine.gob.do/locaciones/en/location/jima-waterfalls/), [source 2](https://www.visitarepublicadominicana.org/saltos-de-jima-bonao); accessed 2026-11-28.
+- Worldwide peers: Damajagua (Dominican Republic); YS Falls (Jamaica); El Nicho (Cuba); La Fortuna (Costa Rica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.4 / 8.2 / 8.8 / 8.5. Multiple cascades and forest support impact and depth; regional geology and similar cascades limit uniqueness and significance.
+- Categories: nature: 9.1, adventure: 8.9, photography: 9.
+- Overall: **85.50**. No perfect 10.
+- Limitations: Government DMS coordinates converted; no claim all cascades accessible; current trail and water conditions unverified.
+
+### sight-do-panteon-nacional — Panteón Nacional and National Memorial Architecture — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/panteon-nacional.yaml)
+- Action: new
+- Precise subject: National memorial in former church, individual visitor stop within Colonial City; non-additive.
+- Location: 18.4751, -69.88315; representative point.
+- Evidence status: source-linked provisional; retrieved source excerpts consulted; independent operational verification incomplete.
+- Evidence: Mapped national pantheon and official visitor location page; provisional assessment of memorial architecture and national history. — [source 1](https://panteondelapatriard.gob.do/pages/cerca-de-aqui.html), [source 2](https://mapcarta.com/W323835270); accessed 2026-11-28.
+- Worldwide peers: Panthéon (France); National Heroes Park (Jamaica); Santa Ifigenia (Cuba); national memorials elsewhere.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.5 / 8.6 / 9 / 8.3 / 8.3. Historic building and memorial function support impact and significance; compact interior visit limits experience and depth.
+- Categories: history: 9.2, architecture: 9, culture: 8.8.
+- Overall: **85.75**. No perfect 10.
+- Limitations: Mapped building; opening and interior access unverified.
+
+Scope note: Colonial City and its individual monuments, national rock-art inventory and individual caves, and protected landscapes and their individual visitor circuits are non-additive. This is documentation, not an implementation of automatic itinerary deduplication.
+
