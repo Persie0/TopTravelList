@@ -1,0 +1,16 @@
+id: sight-kn-booby-island
+name: "Booby Island and The Narrows Marine Wildlife and Reef Diving"
+location:
+  country_code: KN
+  latitude: 17.221
+  longitude: -62.605
+scores:
+  impact: 8.6
+  uniqueness: 8.6
+  significance: 8.3
+  experience: 8.8
+  depth: 8.3
+  categories:
+    wildlife: 9.2
+    adventure: 9.1
+    nature: 9.0

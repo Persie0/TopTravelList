@@ -1,0 +1,15 @@
+id: sight-kn-st-kitts-restaurant-week
+name: "St Kitts and Nevis Restaurant Week and Local Culinary Traditions"
+location:
+  country_code: KN
+  latitude: 17.294
+  longitude: -62.725
+scores:
+  impact: 8.4
+  uniqueness: 8.3
+  significance: 8.4
+  experience: 9.0
+  depth: 8.5
+  categories:
+    food: 9.4
+    culture: 8.9
