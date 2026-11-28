@@ -1,0 +1,16 @@
+id: sight-cw-superior-producer-wreck
+name: "Superior Producer Cargo Shipwreck Advanced Scuba Diving"
+location:
+  country_code: CW
+  latitude: 12.105
+  longitude: -68.948
+scores:
+  impact: 8.7
+  uniqueness: 8.7
+  significance: 8.2
+  experience: 9.0
+  depth: 8.5
+  categories:
+    adventure: 9.4
+    nature: 9.0
+    photography: 9.2

@@ -1,15 +1,16 @@
 id: sight-cw-kura-hulanda
-name: "Museum Kurá Hulanda"
+name: "Museum Kura Hulanda Transatlantic Slave Trade and Afro-Caribbean Heritage"
 location:
   country_code: CW
   latitude: 12.107
   longitude: -68.937
 scores:
-  impact: 8.2
-  uniqueness: 8.7
-  significance: 9.1
-  experience: 8.5
-  depth: 8.6
+  impact: 8.8
+  uniqueness: 9.0
+  significance: 9.5
+  experience: 8.9
+  depth: 9.3
   categories:
-    history: 9.3
-    culture: 9.1
+    history: 9.7
+    culture: 9.5
+    architecture: 8.9

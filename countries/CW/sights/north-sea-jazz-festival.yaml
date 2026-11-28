@@ -1,0 +1,16 @@
+id: sight-cw-north-sea-jazz-festival
+name: "Curacao North Sea Jazz International Music Festival"
+location:
+  country_code: CW
+  latitude: 12.122
+  longitude: -68.971
+scores:
+  impact: 9.0
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 9.4
+  depth: 9.0
+  categories:
+    nightlife: 9.6
+    culture: 9.5
+    photography: 9.0
