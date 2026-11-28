@@ -1,0 +1,16 @@
+id: sight-bs-bahamas-museum-junkanoo
+name: "Bahamas Museum of Junkanoo"
+location:
+  country_code: BS
+  latitude: 25.079
+  longitude: -77.341
+scores:
+  impact: 8.7
+  uniqueness: 9.0
+  significance: 9.2
+  experience: 9.0
+  depth: 8.6
+  categories:
+    culture: 9.5
+    history: 9.1
+    photography: 9.0

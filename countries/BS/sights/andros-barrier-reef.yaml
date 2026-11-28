@@ -1,0 +1,16 @@
+id: sight-bs-andros-barrier-reef
+name: "Andros Barrier Reef and Tongue of the Ocean Diving"
+location:
+  country_code: BS
+  latitude: 24.73
+  longitude: -77.74
+scores:
+  impact: 9.4
+  uniqueness: 9.3
+  significance: 9.5
+  experience: 9.3
+  depth: 9.4
+  categories:
+    nature: 9.6
+    wildlife: 9.6
+    adventure: 9.6
