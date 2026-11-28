@@ -1,15 +1,16 @@
 id: sight-na-cape-cross-seal-reserve
-name: "Cape Cross Seal Reserve"
+name: "Cape Cross Seal Reserve Vast Cape Fur Seal Breeding Colony"
 location:
   country_code: NA
   latitude: -21.7639
   longitude: 13.9623
 scores:
-  impact: 8.8
-  uniqueness: 9.0
-  significance: 8.8
-  experience: 8.7
-  depth: 7.9
+  impact: 9.5
+  uniqueness: 9.5
+  significance: 9.2
+  experience: 8.8
+  depth: 8.3
   categories:
-    wildlife: 9.3
-    nature: 9.0
+    wildlife: 9.8
+    nature: 9.5
+    photography: 9.5

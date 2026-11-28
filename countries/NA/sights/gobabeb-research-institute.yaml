@@ -1,0 +1,16 @@
+id: sight-na-gobabeb-research-institute
+name: "Gobabeb Namib Research Institute Desert Ecology Visitor Tours"
+location:
+  country_code: NA
+  latitude: -23.56
+  longitude: 15.04
+scores:
+  impact: 8.6
+  uniqueness: 9.1
+  significance: 9.2
+  experience: 8.6
+  depth: 8.8
+  categories:
+    nature: 9.5
+    wildlife: 9.1
+    photography: 9.0

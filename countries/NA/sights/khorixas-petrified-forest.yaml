@@ -1,0 +1,16 @@
+id: sight-na-khorixas-petrified-forest
+name: "Khorixas Petrified Forest National Monument"
+location:
+  country_code: NA
+  latitude: -20.44
+  longitude: 14.6
+scores:
+  impact: 8.5
+  uniqueness: 9.1
+  significance: 9.0
+  experience: 8.3
+  depth: 8.2
+  categories:
+    nature: 9.4
+    history: 9.2
+    photography: 9.0
