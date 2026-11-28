@@ -1,0 +1,16 @@
+id: sight-do-museo-bellapart
+name: "Museo Bellapart Dominican Art Collection"
+location:
+  country_code: DO
+  latitude: 18.481955
+  longitude: -69.925328
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 9.1
+  experience: 8.5
+  depth: 9.0
+  categories:
+    culture: 9.3
+    history: 9.0
+    photography: 8.6

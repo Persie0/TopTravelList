@@ -1,0 +1,16 @@
+id: sight-do-museo-arte-moderno
+name: "Museo de Arte Moderno (Santo Domingo)"
+location:
+  country_code: DO
+  latitude: 18.47156
+  longitude: -69.90972
+scores:
+  impact: 8.3
+  uniqueness: 8.5
+  significance: 9.0
+  experience: 8.4
+  depth: 9.0
+  categories:
+    culture: 9.2
+    history: 8.8
+    architecture: 8.6

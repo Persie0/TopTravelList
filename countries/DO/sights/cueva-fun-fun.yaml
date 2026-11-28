@@ -1,0 +1,16 @@
+id: sight-do-cueva-fun-fun
+name: "Cueva Fun Fun Guided Cave Expedition"
+location:
+  country_code: DO
+  latitude: 18.788796
+  longitude: -69.41975
+scores:
+  impact: 9.2
+  uniqueness: 9.3
+  significance: 8.7
+  experience: 9.4
+  depth: 9.0
+  categories:
+    adventure: 9.6
+    nature: 9.2
+    photography: 9.1

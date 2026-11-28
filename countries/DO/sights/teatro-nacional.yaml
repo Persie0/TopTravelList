@@ -1,0 +1,16 @@
+id: sight-do-teatro-nacional
+name: "Teatro Nacional Eduardo Brito Performing Arts Experience"
+location:
+  country_code: DO
+  latitude: 18.470833
+  longitude: -69.911389
+scores:
+  impact: 8.4
+  uniqueness: 8.4
+  significance: 8.9
+  experience: 9.0
+  depth: 8.6
+  categories:
+    culture: 9.3
+    architecture: 8.9
+    nightlife: 9.0
