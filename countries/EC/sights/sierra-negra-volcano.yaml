@@ -1,16 +1,16 @@
 id: sight-ec-sierra-negra-volcano
-name: "Sierra Negra Volcano"
+name: "Sierra Negra Volcano Guided Caldera Rim and Lava Landscape Hike"
 location:
   country_code: EC
-  latitude: -0.8300
-  longitude: -91.1600
+  latitude: -0.83
+  longitude: -91.16
 scores:
   impact: 9.1
-  uniqueness: 9.1
-  significance: 8.8
-  experience: 8.8
-  depth: 8.3
+  uniqueness: 9.0
+  significance: 8.9
+  experience: 9.1
+  depth: 8.8
   categories:
-    nature: 9.4
-    photography: 9.4
-    adventure: 9.0
+    nature: 9.6
+    adventure: 9.5
+    photography: 9.5

@@ -1,17 +1,17 @@
 id: sight-ec-chimborazo-fauna-production-reserve
-name: "Chimborazo Fauna Production Reserve"
+name: "Chimborazo Fauna Production Reserve High Andes Vicuña Landscapes and Guided Mountaineering"
 location:
   country_code: EC
-  latitude: -1.4690
-  longitude: -78.8170
+  latitude: -1.469
+  longitude: -78.817
 scores:
-  impact: 9.3
-  uniqueness: 9.3
-  significance: 8.9
-  experience: 8.6
-  depth: 8.4
+  impact: 9.4
+  uniqueness: 9.6
+  significance: 9.3
+  experience: 9.0
+  depth: 9.0
   categories:
-    nature: 9.5
-    photography: 9.5
-    adventure: 9.4
-    wildlife: 8.8
+    nature: 9.6
+    adventure: 9.7
+    photography: 9.6
+    wildlife: 9.2
