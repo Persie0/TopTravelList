@@ -1,0 +1,15 @@
+id: sight-uy-montevideo-museo-figari
+name: "Montevideo Museo Figari Uruguayan Painting and Cultural Heritage"
+location:
+  country_code: UY
+  latitude: -34.9053
+  longitude: -56.204
+scores:
+  impact: 8.2
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 8.5
+  depth: 8.5
+  categories:
+    culture: 9.3
+    history: 9.0

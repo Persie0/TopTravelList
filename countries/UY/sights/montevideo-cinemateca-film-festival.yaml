@@ -1,0 +1,15 @@
+id: sight-uy-montevideo-cinemateca-film-festival
+name: "Montevideo Cinemateca International Film Festival of Uruguay"
+location:
+  country_code: UY
+  latitude: -34.9065
+  longitude: -56.2004
+scores:
+  impact: 8.6
+  uniqueness: 8.9
+  significance: 9.0
+  experience: 9.1
+  depth: 8.9
+  categories:
+    culture: 9.3
+    history: 8.9
