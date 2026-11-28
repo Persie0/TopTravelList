@@ -1,0 +1,16 @@
+id: sight-pr-culebra-national-wildlife-refuge
+name: "Culebra National Wildlife Refuge and Coastal Wildlife Trails"
+location:
+  country_code: PR
+  latitude: 18.32
+  longitude: -65.29
+scores:
+  impact: 8.8
+  uniqueness: 8.7
+  significance: 9.1
+  experience: 8.5
+  depth: 8.8
+  categories:
+    wildlife: 9.5
+    nature: 9.4
+    photography: 9.2

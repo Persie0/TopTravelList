@@ -1,0 +1,16 @@
+id: sight-pr-maunabo-leatherback-turtle-conservation
+name: "Maunabo Leatherback Turtle Conservation and Seasonal Guided Nesting Observation"
+location:
+  country_code: PR
+  latitude: 18.02
+  longitude: -65.88
+scores:
+  impact: 9.1
+  uniqueness: 9.3
+  significance: 9.2
+  experience: 8.6
+  depth: 8.8
+  categories:
+    wildlife: 9.7
+    nature: 9.4
+    adventure: 9.1

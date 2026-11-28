@@ -1,0 +1,16 @@
+id: sight-pr-cabachuelas-nature-reserve
+name: "Las Cabachuelas Nature Reserve Caving and Indigenous Rock Art"
+location:
+  country_code: PR
+  latitude: 18.32
+  longitude: -66.45
+scores:
+  impact: 9.0
+  uniqueness: 9.2
+  significance: 9.3
+  experience: 9.1
+  depth: 9.0
+  categories:
+    nature: 9.5
+    adventure: 9.5
+    history: 9.3

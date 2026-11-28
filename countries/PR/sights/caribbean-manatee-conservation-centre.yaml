@@ -1,0 +1,16 @@
+id: sight-pr-caribbean-manatee-conservation-centre
+name: "Caribbean Manatee Conservation Centre and Rehabilitation Education"
+location:
+  country_code: PR
+  latitude: 18.36
+  longitude: -66.17
+scores:
+  impact: 8.7
+  uniqueness: 9.3
+  significance: 9.4
+  experience: 9.0
+  depth: 8.8
+  categories:
+    wildlife: 9.6
+    nature: 9.3
+    family: 9.1

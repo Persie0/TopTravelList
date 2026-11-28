@@ -1,0 +1,16 @@
+id: sight-pr-cabezas-san-juan-reserve
+name: "Cabezas de San Juan Nature Reserve and Historic Lighthouse"
+location:
+  country_code: PR
+  latitude: 18.381
+  longitude: -65.625
+scores:
+  impact: 8.9
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 8.8
+  depth: 9.1
+  categories:
+    nature: 9.4
+    wildlife: 9.2
+    history: 9.0
