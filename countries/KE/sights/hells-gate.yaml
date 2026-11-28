@@ -1,15 +1,17 @@
 id: sight-ke-hells-gate
-name: "Hell’s Gate National Park"
+name: "Hell’s Gate National Park Volcanic Cliffs Cycling and Rock Climbing"
 location:
   country_code: KE
   latitude: -0.885374
   longitude: 36.299164
 scores:
   impact: 9.0
-  uniqueness: 9.0
-  significance: 8.6
-  experience: 9.0
-  depth: 8.5
+  uniqueness: 9.2
+  significance: 8.9
+  experience: 9.4
+  depth: 9.0
   categories:
-    nature: 9.2
-    adventure: 9.2
+    adventure: 9.6
+    nature: 9.4
+    photography: 9.5
+    wildlife: 9.1
