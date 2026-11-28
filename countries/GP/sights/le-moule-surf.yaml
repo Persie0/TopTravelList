@@ -1,0 +1,16 @@
+id: sight-gp-le-moule-surf
+name: "Le Moule Damencourt and Anse Salabouelle Surfing Coast"
+location:
+  country_code: GP
+  latitude: 16.334
+  longitude: -61.355
+scores:
+  impact: 8.7
+  uniqueness: 8.6
+  significance: 8.2
+  experience: 9.0
+  depth: 8.5
+  categories:
+    adventure: 9.5
+    photography: 9.1
+    culture: 8.8
