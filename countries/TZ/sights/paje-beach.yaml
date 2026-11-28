@@ -1,16 +1,17 @@
 id: sight-tz-paje-beach
-name: "Paje Beach"
+name: "Paje Beach Lagoon and Seasonal Kitesurfing"
 location:
   country_code: TZ
   latitude: -6.2667
   longitude: 39.5341
 scores:
-  impact: 8.5
-  uniqueness: 8.1
-  significance: 7.6
-  experience: 8.8
-  depth: 8.1
+  impact: 8.9
+  uniqueness: 8.8
+  significance: 8.0
+  experience: 9.3
+  depth: 8.7
   categories:
-    beaches: 9.0
-    adventure: 8.9
-    photography: 8.7
+    beaches: 9.4
+    adventure: 9.6
+    photography: 9.1
+    relaxation: 9.0

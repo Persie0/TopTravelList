@@ -1,15 +1,17 @@
 id: sight-tz-kilwa-kisiwani-ruins
-name: "Ruins of Kilwa Kisiwani"
+name: "Kilwa Kisiwani UNESCO Swahili Maritime Ruins Great Mosque and Husuni Kubwa Palace"
 location:
   country_code: TZ
   latitude: -8.957778
   longitude: 39.522778
 scores:
-  impact: 8.8
-  uniqueness: 9.3
-  significance: 9.5
-  experience: 8.6
-  depth: 8.7
+  impact: 9.1
+  uniqueness: 9.5
+  significance: 9.7
+  experience: 8.8
+  depth: 9.1
   categories:
-    history: 9.5
-    architecture: 9.2
+    history: 9.8
+    architecture: 9.6
+    culture: 9.5
+    photography: 9.3
