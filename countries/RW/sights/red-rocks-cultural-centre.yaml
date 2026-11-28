@@ -1,0 +1,15 @@
+id: sight-rw-red-rocks-cultural-centre
+name: "Red Rocks Intercultural Centre and Cultural Festival"
+location:
+  country_code: RW
+  latitude: -1.53
+  longitude: 29.63
+scores:
+  impact: 8.0
+  uniqueness: 8.5
+  significance: 8.4
+  experience: 8.8
+  depth: 8.1
+  categories:
+    culture: 9.2
+    food: 8.4

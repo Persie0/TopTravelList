@@ -1,0 +1,16 @@
+id: sight-rw-pfunda-tea-plantation
+name: "Pfunda Tea Plantation and Factory"
+location:
+  country_code: RW
+  latitude: -1.73
+  longitude: 29.31
+scores:
+  impact: 7.7
+  uniqueness: 7.9
+  significance: 7.5
+  experience: 8.2
+  depth: 7.5
+  categories:
+    culture: 8.4
+    photography: 8.8
+    food: 8.1

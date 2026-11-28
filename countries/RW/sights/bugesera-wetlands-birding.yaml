@@ -1,0 +1,15 @@
+id: sight-rw-bugesera-wetlands-birding
+name: "Bugesera Lakes and Wetlands Birdwatching"
+location:
+  country_code: RW
+  latitude: -2.2
+  longitude: 30.15
+scores:
+  impact: 8.0
+  uniqueness: 8.4
+  significance: 8.5
+  experience: 8.3
+  depth: 8.0
+  categories:
+    wildlife: 9.1
+    nature: 8.8
