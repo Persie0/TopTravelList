@@ -1,0 +1,16 @@
+id: sight-jm-benta-river-falls
+name: "Benta River Falls and Farm Experience"
+location:
+  country_code: JM
+  latitude: 18.3197
+  longitude: -78.0648
+scores:
+  impact: 8.4
+  uniqueness: 8.2
+  significance: 7.7
+  experience: 8.7
+  depth: 8.3
+  categories:
+    nature: 8.9
+    adventure: 8.9
+    photography: 8.8

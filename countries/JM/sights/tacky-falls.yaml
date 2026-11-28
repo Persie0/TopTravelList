@@ -1,0 +1,16 @@
+id: sight-jm-tacky-falls
+name: "Tacky Falls Forest Hike"
+location:
+  country_code: JM
+  latitude: 18.341
+  longitude: -76.85331
+scores:
+  impact: 8.6
+  uniqueness: 8.4
+  significance: 8.0
+  experience: 8.3
+  depth: 7.9
+  categories:
+    nature: 9.0
+    adventure: 8.9
+    photography: 8.9

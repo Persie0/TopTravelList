@@ -1,0 +1,16 @@
+id: sight-jm-jamaica-food-drink-festival
+name: "Jamaica Food and Drink Festival (Kingston)"
+location:
+  country_code: JM
+  latitude: 18.022
+  longitude: -76.748
+scores:
+  impact: 8.8
+  uniqueness: 8.9
+  significance: 8.9
+  experience: 9.3
+  depth: 8.9
+  categories:
+    food: 9.6
+    culture: 9.2
+    nightlife: 8.9
