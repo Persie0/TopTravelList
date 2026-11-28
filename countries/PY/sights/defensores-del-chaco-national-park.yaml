@@ -1,16 +1,16 @@
 id: sight-py-defensores-del-chaco-national-park
-name: "Defensores del Chaco National Park"
+name: "Defensores del Chaco National Park Cerro León and Dry Forest Wilderness"
 location:
   country_code: PY
-  latitude: -20.1500
-  longitude: -59.5000
+  latitude: -20.15
+  longitude: -59.5
 scores:
-  impact: 8.3
-  uniqueness: 8.7
-  significance: 9.0
-  experience: 7.7
-  depth: 8.3
+  impact: 8.9
+  uniqueness: 9.0
+  significance: 9.2
+  experience: 8.2
+  depth: 8.8
   categories:
-    nature: 9.2
-    wildlife: 9.2
-    adventure: 8.4
+    nature: 9.4
+    wildlife: 9.4
+    adventure: 9.0

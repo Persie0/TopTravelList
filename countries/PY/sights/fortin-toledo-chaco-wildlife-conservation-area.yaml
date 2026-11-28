@@ -1,15 +1,16 @@
 id: sight-py-fortin-toledo-chaco-wildlife-conservation-area
-name: "Fortín Toledo (Chaco wildlife conservation area)"
+name: "Fortín Toledo Chaco War Heritage and Taguá Conservation Visits"
 location:
   country_code: PY
-  latitude: -22.3500
-  longitude: -60.4000
+  latitude: -22.35
+  longitude: -60.4
 scores:
-  impact: 7.6
-  uniqueness: 8.2
-  significance: 8.5
-  experience: 7.8
-  depth: 7.2
+  impact: 8.4
+  uniqueness: 8.9
+  significance: 9.0
+  experience: 8.4
+  depth: 8.6
   categories:
-    wildlife: 8.9
-    nature: 8.3
+    wildlife: 9.2
+    history: 9.2
+    nature: 8.8

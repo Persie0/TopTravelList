@@ -1,0 +1,16 @@
+id: sight-py-transchaco-rally
+name: "Transchaco Rally National Motorsport Spectator Experience"
+location:
+  country_code: PY
+  latitude: -22.03333
+  longitude: -60.63333
+scores:
+  impact: 9.0
+  uniqueness: 9.3
+  significance: 9.0
+  experience: 9.0
+  depth: 8.8
+  categories:
+    adventure: 9.2
+    culture: 9.1
+    photography: 9.2

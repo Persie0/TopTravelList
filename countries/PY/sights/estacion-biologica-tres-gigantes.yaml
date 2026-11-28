@@ -1,16 +1,16 @@
 id: sight-py-estacion-biologica-tres-gigantes
-name: "Estación Biológica Tres Gigantes"
+name: "Estación Biológica Tres Gigantes Pantanal River and Wildlife Expeditions"
 location:
   country_code: PY
-  latitude: -20.1000
-  longitude: -58.1500
+  latitude: -20.1
+  longitude: -58.15
 scores:
-  impact: 8.3
-  uniqueness: 8.7
-  significance: 8.5
-  experience: 8.2
-  depth: 7.8
+  impact: 8.9
+  uniqueness: 9.1
+  significance: 9.3
+  experience: 8.8
+  depth: 9.1
   categories:
-    wildlife: 9.2
-    nature: 8.9
-    photography: 8.7
+    wildlife: 9.5
+    nature: 9.4
+    photography: 9.2
