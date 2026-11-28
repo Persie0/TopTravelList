@@ -1,0 +1,16 @@
+id: sight-bs-lighthouse-beach-eleuthera
+name: "Lighthouse Beach and Southern Eleuthera Coastal Cliffs"
+location:
+  country_code: BS
+  latitude: 24.62
+  longitude: -76.12
+scores:
+  impact: 9.0
+  uniqueness: 8.4
+  significance: 7.6
+  experience: 8.7
+  depth: 7.9
+  categories:
+    beaches: 9.5
+    photography: 9.4
+    nature: 9.0

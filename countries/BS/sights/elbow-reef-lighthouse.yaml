@@ -5,12 +5,12 @@ location:
   latitude: 26.533056
   longitude: -76.961389
 scores:
-  impact: 8.0
-  uniqueness: 8.8
-  significance: 8.7
-  experience: 8.0
-  depth: 7.0
+  impact: 8.8
+  uniqueness: 9.8
+  significance: 9.4
+  experience: 8.6
+  depth: 8.0
   categories:
-    history: 9.1
-    architecture: 8.5
-    photography: 9.0
+    history: 9.6
+    architecture: 9.2
+    photography: 9.4

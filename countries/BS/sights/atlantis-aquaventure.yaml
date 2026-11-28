@@ -1,0 +1,16 @@
+id: sight-bs-atlantis-aquaventure
+name: "Atlantis Aquaventure Water Park and Marine Habitat"
+location:
+  country_code: BS
+  latitude: 25.085
+  longitude: -77.32
+scores:
+  impact: 9.2
+  uniqueness: 8.8
+  significance: 8.0
+  experience: 9.5
+  depth: 9.2
+  categories:
+    family: 9.6
+    adventure: 9.3
+    wildlife: 9.0
