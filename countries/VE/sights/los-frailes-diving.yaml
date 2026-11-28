@@ -1,0 +1,16 @@
+id: sight-ve-los-frailes-diving
+name: "Los Frailes Archipelago Guided Reef Diving and Snorkeling"
+location:
+  country_code: VE
+  latitude: 11.19
+  longitude: -63.73
+scores:
+  impact: 8.7
+  uniqueness: 8.5
+  significance: 8.0
+  experience: 9.0
+  depth: 8.5
+  categories:
+    adventure: 9.3
+    nature: 9.2
+    photography: 9.1

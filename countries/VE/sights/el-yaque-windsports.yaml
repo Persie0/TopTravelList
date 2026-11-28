@@ -1,0 +1,16 @@
+id: sight-ve-el-yaque-windsports
+name: "Playa El Yaque Windsurfing and Kiteboarding"
+location:
+  country_code: VE
+  latitude: 10.896
+  longitude: -63.966
+scores:
+  impact: 8.8
+  uniqueness: 8.9
+  significance: 8.4
+  experience: 9.3
+  depth: 8.8
+  categories:
+    adventure: 9.6
+    beaches: 9.0
+    photography: 9.1
