@@ -1,0 +1,15 @@
+id: sight-na-windhoek-earth-science-museum
+name: "National Earth Science Museum Windhoek Meteorites and Fossil Collections"
+location:
+  country_code: NA
+  latitude: -22.59
+  longitude: 17.085
+scores:
+  impact: 8.0
+  uniqueness: 9.1
+  significance: 9.2
+  experience: 8.0
+  depth: 8.4
+  categories:
+    nature: 9.2
+    history: 9.2
