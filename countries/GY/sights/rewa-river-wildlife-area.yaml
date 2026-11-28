@@ -1,16 +1,16 @@
 id: sight-gy-rewa-river-wildlife-area
-name: "Rewa River Wildlife Area"
+name: "Rewa River Wildlife Area Community Arapaima Conservation and Rainforest Expeditions"
 location:
   country_code: GY
-  latitude: 4.0500
+  latitude: 4.05
   longitude: -58.5833
 scores:
-  impact: 8.4
-  uniqueness: 8.6
-  significance: 8.3
-  experience: 8.6
-  depth: 8.2
+  impact: 8.9
+  uniqueness: 9.2
+  significance: 9.3
+  experience: 9.0
+  depth: 9.1
   categories:
-    wildlife: 9.2
-    nature: 8.8
-    adventure: 8.6
+    wildlife: 9.6
+    nature: 9.5
+    adventure: 9.3

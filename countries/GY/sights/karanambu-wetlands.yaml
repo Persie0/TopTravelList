@@ -1,16 +1,16 @@
 id: sight-gy-karanambu-wetlands
-name: "Karanambu Wetlands"
+name: "Karanambu Wetlands Giant River Otter Conservation Heritage and Savanna Safaris"
 location:
   country_code: GY
-  latitude: 3.7500
+  latitude: 3.75
   longitude: -59.3167
 scores:
-  impact: 8.4
-  uniqueness: 8.5
-  significance: 8.5
-  experience: 8.6
-  depth: 8.0
+  impact: 8.9
+  uniqueness: 9.2
+  significance: 9.2
+  experience: 9.0
+  depth: 9.0
   categories:
-    wildlife: 9.2
-    nature: 8.9
-    photography: 8.6
+    wildlife: 9.6
+    nature: 9.5
+    photography: 9.4

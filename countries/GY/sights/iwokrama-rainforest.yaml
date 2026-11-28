@@ -1,16 +1,17 @@
 id: sight-gy-iwokrama-rainforest
-name: "Iwokrama Rainforest"
+name: "Iwokrama Rainforest Guided Wildlife and Conservation Expeditions"
 location:
   country_code: GY
   latitude: 4.4667
   longitude: -58.6833
 scores:
-  impact: 8.9
-  uniqueness: 8.8
-  significance: 9.2
-  experience: 8.7
-  depth: 9.0
+  impact: 9.2
+  uniqueness: 9.2
+  significance: 9.3
+  experience: 9.1
+  depth: 9.4
   categories:
-    nature: 9.3
-    wildlife: 9.4
-    adventure: 8.8
+    nature: 9.6
+    wildlife: 9.7
+    adventure: 9.4
+    photography: 9.4
