@@ -1,0 +1,16 @@
+id: sight-pr-guajataca-forest
+name: "Guajataca State Forest and Cueva del Viento Hiking"
+location:
+  country_code: PR
+  latitude: 18.407
+  longitude: -66.972
+scores:
+  impact: 8.6
+  uniqueness: 8.6
+  significance: 8.8
+  experience: 8.8
+  depth: 8.8
+  categories:
+    nature: 9.3
+    adventure: 9.1
+    wildlife: 9.0

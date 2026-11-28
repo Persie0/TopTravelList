@@ -1,0 +1,16 @@
+id: sight-pr-desecheo-marine-diving
+name: "Desecheo Island Marine Reserve Reef Diving"
+location:
+  country_code: PR
+  latitude: 18.385
+  longitude: -67.485
+scores:
+  impact: 9.0
+  uniqueness: 8.8
+  significance: 8.8
+  experience: 8.9
+  depth: 8.7
+  categories:
+    wildlife: 9.4
+    nature: 9.4
+    adventure: 9.3

@@ -1,0 +1,16 @@
+id: sight-pr-luis-pena-turtle-snorkeling
+name: "Luis Peña Channel Marine Reserve and Tamarindo Sea Turtle Snorkeling"
+location:
+  country_code: PR
+  latitude: 18.31
+  longitude: -65.327
+scores:
+  impact: 9.0
+  uniqueness: 8.8
+  significance: 8.8
+  experience: 9.3
+  depth: 8.6
+  categories:
+    wildlife: 9.5
+    nature: 9.3
+    adventure: 9.2

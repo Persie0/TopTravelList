@@ -1,0 +1,16 @@
+id: sight-pr-arecibo-observatory
+name: "Arecibo Observatory Historic District and C3 Science Centre"
+location:
+  country_code: PR
+  latitude: 18.3442
+  longitude: -66.7528
+scores:
+  impact: 8.8
+  uniqueness: 9.6
+  significance: 9.8
+  experience: 8.1
+  depth: 8.9
+  categories:
+    history: 9.7
+    culture: 9.1
+    photography: 8.9
