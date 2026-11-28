@@ -1,0 +1,16 @@
+id: sight-tt-macqueripe-bay
+name: "Macqueripe Bay Coastal Recreation and Forest Ridge Trail"
+location:
+  country_code: TT
+  latitude: 10.736
+  longitude: -61.634
+scores:
+  impact: 8.2
+  uniqueness: 8.1
+  significance: 7.6
+  experience: 8.7
+  depth: 8.0
+  categories:
+    beaches: 8.9
+    adventure: 9.0
+    nature: 8.9

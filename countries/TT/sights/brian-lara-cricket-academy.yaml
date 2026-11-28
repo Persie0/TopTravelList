@@ -1,0 +1,16 @@
+id: sight-tt-brian-lara-cricket-academy
+name: "Brian Lara Cricket Academy International and Caribbean Premier League Matches"
+location:
+  country_code: TT
+  latitude: 10.274
+  longitude: -61.433
+scores:
+  impact: 8.7
+  uniqueness: 8.4
+  significance: 8.8
+  experience: 9.2
+  depth: 8.5
+  categories:
+    culture: 9.3
+    photography: 9.0
+    history: 8.7
