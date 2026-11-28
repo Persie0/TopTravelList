@@ -1684,3 +1684,103 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: **86.25**. No perfect 10.
 - Limitations: Mapped waterfall https://mapcarta.com/N1858097932; no claim of absolute Caribbean height record; road and water safety unverified.
 
+## Pass 484 — Dominican resistance heritage, cacao and conservation landscapes (2026-11-28)
+
+### sight-do-dominican-resistance-museum — Dominican Resistance Memorial Museum — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/dominican-resistance-museum.yaml)
+- Action: new
+- Precise subject: Dedicated museum and documentary collections about resistance to dictatorship; independent museum experience within Colonial City, non-additive with urban ensemble.
+- Location: 18.47169, -69.88796; representative point.
+- Evidence status: source-linked provisional; primary search excerpts and selected coordinate pages inspected, not exhaustive independent verification.
+- Evidence: Museum describes approximately 350,000 registered items and its historical mission; UNESCO independently lists the 1930–1961 documentary heritage in the international Memory of the World register (2009). — [source 1](https://museodelaresistencia.com/en/el-museo), [source 2](https://www.unesco.org/en/memory-world/documentary-heritage-resistance-and-struggle-human-rights-dominican-republic-1930-1961); accessed 2026-11-28.
+- Worldwide peers: Apartheid Museum (South Africa), National Civil Rights Museum (USA), Museum of Memory and Human Rights (Chile), Liberty Hall (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9.2 / 9.6 / 9 / 9.3. Documentary and personal testimony supports impact; national resistance archive supports distinction; globally relevant human-rights history and internationally registered documents justify significance; public exhibitions support engagement; extensive archive supports interpretive depth, not a claim that all holdings are displayed.
+- Categories: history: 9.5, culture: 9.4.
+- Overall: **91.70**. High-score challenge: documented site-specific heritage and visitor engagement justify 90+; comparisons limit scores by scope and scale. No perfect 10.
+- Limitations: Mapped building https://mapcarta.com/W406641460; actual gallery selection and current opening not verified.
+
+### sight-do-hermanas-mirabal-house-museum — Casa Museo Hermanas Mirabal and Memorial Gardens — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/hermanas-mirabal-house-museum.yaml)
+- Action: new
+- Precise subject: Original family home museum and its memorial grounds, not the entire provincial memorial circuit.
+- Location: 19.37041, -70.36848; representative point.
+- Evidence status: source-linked provisional; primary search excerpts and selected coordinate pages inspected, not exhaustive independent verification.
+- Evidence: Foundation describes the original house museum and its national heritage mission; CIPDH documents the historical site and sisters' role in the struggle for democracy. Municipality confirms the house museum is a distinct stop from other memorials. — [source 1](https://casamuseohermanasmirabal.org/), [source 2](https://www.cipdh.gob.ar/memorias-situadas/en/lugar-de-memoria/casa-museo-hermanas-mirabal/); accessed 2026-11-28.
+- Worldwide peers: Anne Frank House (Netherlands), Rosa Parks Museum (USA), Liberty Hall (Jamaica), Finca Vigía (Cuba).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9.3 / 9.5 / 8.8 / 8.8. Original domestic setting provides impact and rarity; internationally significant resistance and women's rights memory supports significance; preserved house and grounds provide engaging but focused experience and depth.
+- Categories: history: 9.5, culture: 9.4.
+- Overall: **90.95**. High-score challenge: documented site-specific heritage and visitor engagement justify 90+; comparisons limit scores by scope and scale. No perfect 10.
+- Limitations: Mapped grounds https://mapcarta.com/W320553195; current exhibits and admission unverified.
+
+### sight-do-sendero-del-cacao — El Sendero del Cacao Farm and Chocolate Heritage Experience — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/sendero-del-cacao.yaml)
+- Action: new
+- Precise subject: Hacienda La Esmeralda farm-to-chocolate interpretation and participatory tour, distinct from urban chocolate retail experiences.
+- Location: 19.33901, -70.29396; representative point.
+- Evidence status: source-linked provisional; primary search excerpts and selected coordinate pages inspected, not exhaustive independent verification.
+- Evidence: Operator describes classic cacao tour; official tourism identifies the trail as part of Dominican rural cacao tourism. Touring Dominican Republic documents cultivation, harvesting, fermentation, drying and chocolate making. — [source 1](https://www.chocolate.do/sendero-del-cacao), [source 2](https://www.godominicanrepublic.com/blog/post/chocolate-route-exploring-the-taste-of-the-dominican-republic); accessed 2026-11-28.
+- Worldwide peers: Baracoa cacao heritage (Cuba), Doka coffee estate (Costa Rica), Craighton Estate (Jamaica), Colombian coffee cultural landscape.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 9.1 / 9 / 9.4 / 9. Working agricultural landscape gives impact; distinctive national cacao heritage and full production cycle give uniqueness; local economic and food history support significance; hands-on tour and multiple production stages justify experience and depth.
+- Categories: food: 9.4, culture: 9.2, nature: 8.9.
+- Overall: **90.25**. High-score challenge: documented site-specific heritage and visitor engagement justify 90+; comparisons limit scores by scope and scale. No perfect 10.
+- Limitations: Directory point https://dominican-republic.worldplaces.me/review/89101614-el-sendero-del-cacao.html; approximate visitor location. Tour content and availability not independently checked.
+
+### sight-do-mano-juan-turtle-conservation — Mano Juan Sea Turtle Conservation and Visitor Education — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/mano-juan-turtle-conservation.yaml)
+- Action: new
+- Precise subject: Community conservation interpretation in Mano Juan, not beach recreation, nesting-site access, or a second rating for all Saona; parent and component non-additive.
+- Location: 18.12877, -68.73324; representative point.
+- Evidence status: source-linked provisional; primary search excerpts and selected coordinate pages inspected, not exhaustive independent verification.
+- Evidence: Saona Turtle Project documents its conservation work and visitor guidance for small responsible groups; national tourism identifies the island's importance for nesting. — [source 1](https://saonaturtleproject.org/saona/), [source 2](https://www.godominicanrepublic.com/things-to-do/isla-saona); accessed 2026-11-28.
+- Worldwide peers: Oracabessa (Jamaica), Treasure Beach (Jamaica), Tortuguero (Costa Rica), Ras Al Jinz (Oman).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 9.1 / 9.3 / 8.6 / 8.5. Marine conservation and interpretation support impact and uniqueness; threatened turtle protection provides significance; focused visitor education and uncertain sightings limit experience and depth.
+- Categories: wildlife: 9.3, nature: 9.2, culture: 8.7.
+- Overall: **89.15**. No perfect 10.
+- Limitations: Public hamlet point https://mapcarta.com/N3758021227, not a nest or hatchery location; no handling, lights, or guaranteed observation.
+
+### sight-do-santiago-restoration-monument — Monumento a los Héroes de la Restauración and Museum — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/santiago-restoration-monument.yaml)
+- Action: new
+- Precise subject: Monument, public grounds, interior historical exhibits and panorama grouped.
+- Location: 19.45083, -70.695; representative point.
+- Evidence status: source-linked provisional; primary search excerpts and selected coordinate pages inspected, not exhaustive independent verification.
+- Evidence: Government film commission documents 67-metre tower, five levels of historical exhibits and panorama; national museum directory confirms interpretive focus on Restoration War. Presidential announcement on November 27, 2026 describes scheduled handover of renovated monument. — [source 1](https://dgcine.gob.do/locaciones/en/es_do/location/monumento-de-los-heroes-de-la-restauracion/), [source 2](https://museosrd.gob.do/museos/monumentos-a-los-heroes-de-la-restauracion/); accessed 2026-11-28.
+- Worldwide peers: José Martí Memorial (Cuba), Faro a Colón (Dominican Republic), National Heroes Park (Jamaica), Independence monuments worldwide.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.7 / 9.1 / 8.8 / 8.7. Monumental architecture and panoramic setting support impact; national historical narrative supports uniqueness and significance; interpretation and grounds support experience and depth.
+- Categories: history: 9.3, architecture: 9.2, photography: 9.1.
+- Overall: **88.25**. No perfect 10.
+- Limitations: Coordinates converted from government DMS; announcement https://presidencia.gob.do/noticias/ministerio-de-turismo-anuncia-entrega-del-monumento-de-santiago-remozado; handover and actual gallery reopening not verified.
+
+### sight-do-santo-domingo-national-botanical-garden — National Botanical Garden Dr Rafael María Moscoso — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/santo-domingo-national-botanical-garden.yaml)
+- Action: new
+- Precise subject: National botanical garden and associated themed collections, not separate ratings for Japanese garden or orchid pavilion.
+- Location: 18.49484, -69.9527; representative point.
+- Evidence status: source-linked provisional; primary search excerpts and selected coordinate pages inspected, not exhaustive independent verification.
+- Evidence: Government film commission describes approximately two square kilometres, native plants, hundreds of orchid species and garden transport; regional guide corroborates diverse collections. — [source 1](https://dgcine.gob.do/locaciones/en/location/jardin-botanico/), [source 2](https://visitrepublicadominicana.com/ecoturismo/jardin-botanico-nacional?lang=en); accessed 2026-11-28.
+- Worldwide peers: Singapore Botanic Gardens, Kew (UK), Cienfuegos Botanical Garden (Cuba), Hope Gardens (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.6 / 8.6 / 8.8 / 8.8 / 9.1. Landscape variety supports impact; native Caribbean collections give distinctiveness and scientific significance; visitor paths and themed gardens support experience; extensive grounds support depth.
+- Categories: nature: 9.2, photography: 9, relaxation: 9.
+- Overall: **87.20**. No perfect 10.
+- Limitations: Mapped garden https://mapcarta.com/es/W226740238; current collection and opening not independently checked.
+
+### sight-do-laguna-gri-gri — Laguna Gri-Grí Mangrove Lagoon and Coastal Boat Circuit — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/laguna-gri-gri.yaml)
+- Action: new
+- Precise subject: Mangrove lagoon and associated coastal boat route, not separate ratings for nearby caves and beaches.
+- Location: 19.64714, -70.0779; representative point.
+- Evidence status: source-linked provisional; primary search excerpts and selected coordinate pages inspected, not exhaustive independent verification.
+- Evidence: Official tourism identifies the mangrove lagoon and bird sanctuary; municipality describes boat excursions and coastal caves. — [source 1](https://www.godominicanrepublic.com/things-to-do/laguna-gri-gri), [source 2](https://ayuntamientoriosanjuan.gob.do/turismo/); accessed 2026-11-28.
+- Worldwide peers: Los Haitises (Dominican Republic), Black River Safari (Jamaica), Celestún (Mexico), mangrove boat routes elsewhere.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 8.6 / 8.6 / 8.8 / 8.6. Mangrove and coastal scenery support impact; similar Caribbean environments limit uniqueness; protected bird habitat supports significance; boat experience and varied features support experience and depth.
+- Categories: nature: 9.1, wildlife: 9, photography: 9.1.
+- Overall: **86.60**. No perfect 10.
+- Limitations: Mapped lagoon https://mapcarta.com/W495539485; boat route, weather and wildlife sightings unverified.
+
