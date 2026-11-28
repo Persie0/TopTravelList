@@ -1,0 +1,16 @@
+id: sight-bl-lorient-beach
+name: "Lorient Beach and Surfing Reef"
+location:
+  country_code: BL
+  latitude: 17.908
+  longitude: -62.82
+scores:
+  impact: 8.2
+  uniqueness: 7.7
+  significance: 7.0
+  experience: 8.7
+  depth: 7.6
+  categories:
+    beaches: 8.7
+    adventure: 8.9
+    relaxation: 8.5
