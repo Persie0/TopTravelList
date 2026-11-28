@@ -1,16 +1,16 @@
 id: sight-br-chapada-do-araripe-sociobiodiverse-cultural-basin
-name: "Chapada do Araripe Sociobiodiverse Cultural Basin"
+name: "Chapada do Araripe Sociobiodiverse Cultural Basin Geopark Fossil Sites and Paleontology Museum"
 location:
   country_code: BR
-  latitude: -7.4000
-  longitude: -39.5000
+  latitude: -7.4
+  longitude: -39.5
 scores:
-  impact: 8.6
-  uniqueness: 9.0
-  significance: 9.4
-  experience: 8.6
-  depth: 8.6
+  impact: 8.9
+  uniqueness: 9.4
+  significance: 9.5
+  experience: 8.8
+  depth: 9.2
   categories:
     history: 9.5
     culture: 9.4
-    nature: 9.1
+    nature: 9.4
