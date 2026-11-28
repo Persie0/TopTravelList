@@ -1,0 +1,16 @@
+id: sight-jm-rio-nuevo-battle-site
+name: "Rio Nuevo Battle Site and Museum"
+location:
+  country_code: JM
+  latitude: 18.421
+  longitude: -77.01
+scores:
+  impact: 8.0
+  uniqueness: 8.6
+  significance: 9.2
+  experience: 8.0
+  depth: 8.4
+  categories:
+    history: 9.4
+    culture: 8.8
+    photography: 8.5
