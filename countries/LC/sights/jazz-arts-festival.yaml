@@ -1,0 +1,16 @@
+id: sight-lc-jazz-arts-festival
+name: "Saint Lucia Jazz and Arts Festival International Music and Performing Arts"
+location:
+  country_code: LC
+  latitude: 14.092
+  longitude: -60.963
+scores:
+  impact: 9.3
+  uniqueness: 9.0
+  significance: 9.3
+  experience: 9.5
+  depth: 9.3
+  categories:
+    culture: 9.7
+    nightlife: 9.7
+    photography: 9.3

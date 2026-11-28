@@ -1,0 +1,16 @@
+id: sight-lc-whale-dolphin-watching
+name: "Saint Lucia Offshore Whale and Dolphin Watching"
+location:
+  country_code: LC
+  latitude: 13.93
+  longitude: -61.07
+scores:
+  impact: 9.0
+  uniqueness: 8.6
+  significance: 8.4
+  experience: 9.1
+  depth: 8.5
+  categories:
+    wildlife: 9.5
+    nature: 9.4
+    photography: 9.2
