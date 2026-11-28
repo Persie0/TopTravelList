@@ -1,0 +1,16 @@
+id: sight-mf-tintamarre-wreck-reef
+name: "Tintamarre Le Remorqueur Wreck and Aviateurs Reef Diving"
+location:
+  country_code: MF
+  latitude: 18.123
+  longitude: -62.988
+scores:
+  impact: 8.6
+  uniqueness: 8.5
+  significance: 8.2
+  experience: 9.0
+  depth: 8.5
+  categories:
+    adventure: 9.3
+    wildlife: 9.1
+    nature: 8.8

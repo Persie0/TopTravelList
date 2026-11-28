@@ -1,0 +1,16 @@
+id: sight-mf-galion-embouchure
+name: "Le Galion Beach, Baie de l’Embouchure and Étang aux Poissons Mangrove Wetlands"
+location:
+  country_code: MF
+  latitude: 18.0783
+  longitude: -63.0166
+scores:
+  impact: 8.5
+  uniqueness: 8.5
+  significance: 8.7
+  experience: 8.8
+  depth: 8.5
+  categories:
+    nature: 9.3
+    wildlife: 9.1
+    adventure: 8.7

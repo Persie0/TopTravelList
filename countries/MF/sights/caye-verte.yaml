@@ -1,0 +1,16 @@
+id: sight-mf-caye-verte
+name: "Caye Verte (Green Cay) Reef Snorkeling and Marine Wildlife"
+location:
+  country_code: MF
+  latitude: 18.08891
+  longitude: -63.01109
+scores:
+  impact: 8.3
+  uniqueness: 8.2
+  significance: 8.1
+  experience: 8.7
+  depth: 7.9
+  categories:
+    wildlife: 9.0
+    nature: 8.8
+    adventure: 8.7
