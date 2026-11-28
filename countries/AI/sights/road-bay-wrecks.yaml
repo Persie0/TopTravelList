@@ -1,0 +1,16 @@
+id: sight-ai-road-bay-wrecks
+name: "Road Bay Artificial Reef Shipwreck Diving Circuit"
+location:
+  country_code: AI
+  latitude: 18.21
+  longitude: -63.11
+scores:
+  impact: 8.8
+  uniqueness: 8.8
+  significance: 8.4
+  experience: 9.1
+  depth: 8.8
+  categories:
+    adventure: 9.4
+    wildlife: 9.3
+    nature: 9.2

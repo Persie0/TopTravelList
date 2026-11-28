@@ -1,0 +1,16 @@
+id: sight-ai-scrub-island
+name: "Scrub Island Coastal Landscapes and Offshore Reef Excursions"
+location:
+  country_code: AI
+  latitude: 18.287
+  longitude: -62.974
+scores:
+  impact: 8.9
+  uniqueness: 8.7
+  significance: 8.4
+  experience: 8.7
+  depth: 8.5
+  categories:
+    nature: 9.3
+    beaches: 9.2
+    adventure: 9.2
