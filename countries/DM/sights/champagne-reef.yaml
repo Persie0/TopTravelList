@@ -1,17 +1,17 @@
 id: sight-dm-champagne-reef
-name: "Champagne Reef"
+name: "Champagne Reef Volcanic Underwater Fumaroles and Marine Wildlife"
 location:
   country_code: DM
   latitude: 15.246
   longitude: -61.375
 scores:
-  impact: 8.7
+  impact: 9.1
   uniqueness: 9.3
-  significance: 7.6
-  experience: 8.9
-  depth: 7.3
+  significance: 8.3
+  experience: 9.2
+  depth: 8.3
   categories:
-    adventure: 9.4
-    nature: 9.1
-    wildlife: 8.7
-    photography: 9.0
+    adventure: 9.5
+    nature: 9.5
+    photography: 9.2
+    wildlife: 9.2

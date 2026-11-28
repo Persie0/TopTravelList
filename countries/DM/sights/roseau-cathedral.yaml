@@ -1,0 +1,16 @@
+id: sight-dm-roseau-cathedral
+name: "Roseau Cathedral of Our Lady of Fair Haven Religious Architecture"
+location:
+  country_code: DM
+  latitude: 15.297
+  longitude: -61.382
+scores:
+  impact: 7.9
+  uniqueness: 8.0
+  significance: 8.7
+  experience: 8.0
+  depth: 7.8
+  categories:
+    architecture: 9.0
+    history: 9.1
+    culture: 8.8

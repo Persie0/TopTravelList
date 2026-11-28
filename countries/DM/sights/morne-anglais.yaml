@@ -1,0 +1,16 @@
+id: sight-dm-morne-anglais
+name: "Morne Anglais Summit and Elfin Woodland Hike"
+location:
+  country_code: DM
+  latitude: 15.293
+  longitude: -61.342
+scores:
+  impact: 8.6
+  uniqueness: 8.4
+  significance: 8.0
+  experience: 8.6
+  depth: 8.3
+  categories:
+    nature: 9.2
+    adventure: 9.2
+    photography: 9.2

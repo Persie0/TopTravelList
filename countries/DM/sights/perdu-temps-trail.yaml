@@ -1,0 +1,16 @@
+id: sight-dm-perdu-temps-trail
+name: "Perdu Temps Remote Rainforest Trek and Waterfall"
+location:
+  country_code: DM
+  latitude: 15.323
+  longitude: -61.278
+scores:
+  impact: 8.8
+  uniqueness: 8.7
+  significance: 8.1
+  experience: 8.8
+  depth: 8.6
+  categories:
+    adventure: 9.4
+    nature: 9.3
+    photography: 9.3

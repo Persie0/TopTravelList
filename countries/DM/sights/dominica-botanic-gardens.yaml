@@ -1,0 +1,16 @@
+id: sight-dm-dominica-botanic-gardens
+name: "Dominica Botanic Gardens Tropical Trees and Hurricane David Heritage"
+location:
+  country_code: DM
+  latitude: 15.299
+  longitude: -61.38
+scores:
+  impact: 7.9
+  uniqueness: 8.2
+  significance: 8.3
+  experience: 8.4
+  depth: 8.1
+  categories:
+    nature: 9.0
+    history: 8.6
+    family: 8.7
