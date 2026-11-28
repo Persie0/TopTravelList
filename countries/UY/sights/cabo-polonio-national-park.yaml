@@ -1,17 +1,17 @@
 id: sight-uy-cabo-polonio-national-park
-name: "Cabo Polonio National Park"
+name: "Cabo Polonio National Park Coastal Dunes Sea Lions and Village"
 location:
   country_code: UY
-  latitude: -34.3990
-  longitude: -53.7900
+  latitude: -34.399
+  longitude: -53.79
 scores:
-  impact: 8.9
-  uniqueness: 8.9
-  significance: 8.6
-  experience: 8.8
-  depth: 8.4
+  impact: 9.1
+  uniqueness: 9.0
+  significance: 8.8
+  experience: 9.0
+  depth: 8.8
   categories:
-    nature: 9.2
-    wildlife: 9.0
-    photography: 9.1
-    adventure: 8.3
+    nature: 9.4
+    wildlife: 9.3
+    photography: 9.4
+    adventure: 8.8

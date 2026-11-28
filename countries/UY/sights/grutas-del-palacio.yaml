@@ -1,15 +1,15 @@
 id: sight-uy-grutas-del-palacio
-name: "Grutas del Palacio"
+name: "Grutas del Palacio UNESCO Global Geopark Sandstone Column Geosite"
 location:
   country_code: UY
-  latitude: -33.2750
-  longitude: -57.1370
+  latitude: -33.275
+  longitude: -57.137
 scores:
-  impact: 8.0
-  uniqueness: 8.7
-  significance: 8.3
-  experience: 7.9
-  depth: 7.0
+  impact: 8.7
+  uniqueness: 9.2
+  significance: 9.0
+  experience: 8.5
+  depth: 8.2
   categories:
-    nature: 8.7
-    photography: 8.6
+    nature: 9.2
+    photography: 9.2

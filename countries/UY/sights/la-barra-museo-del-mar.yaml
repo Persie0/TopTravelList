@@ -1,0 +1,16 @@
+id: sight-uy-la-barra-museo-del-mar
+name: "La Barra Museo del Mar Marine Natural History Museum"
+location:
+  country_code: UY
+  latitude: -34.89896
+  longitude: -54.87036
+scores:
+  impact: 8.4
+  uniqueness: 8.7
+  significance: 8.7
+  experience: 8.7
+  depth: 8.8
+  categories:
+    nature: 9.2
+    history: 8.9
+    family: 9.0
