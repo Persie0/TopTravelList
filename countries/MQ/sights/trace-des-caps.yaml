@@ -1,0 +1,16 @@
+id: sight-mq-trace-des-caps
+name: "Trace des Caps Long-Distance Atlantic Coastal Trail"
+location:
+  country_code: MQ
+  latitude: 14.452
+  longitude: -60.84
+scores:
+  impact: 8.8
+  uniqueness: 8.6
+  significance: 8.3
+  experience: 9.0
+  depth: 9.0
+  categories:
+    adventure: 9.4
+    nature: 9.3
+    photography: 9.4

@@ -1,16 +1,17 @@
 id: sight-mq-mount-pelee
-name: "Mount Pelée (permitted summit trails)"
+name: "Mount Pelée Active Volcano Summit Trails (permitted routes)"
 location:
   country_code: MQ
   latitude: 14.809
   longitude: -61.166
 scores:
-  impact: 9.2
-  uniqueness: 8.9
-  significance: 9.3
-  experience: 8.8
-  depth: 8.5
+  impact: 9.4
+  uniqueness: 9.2
+  significance: 9.6
+  experience: 9.0
+  depth: 9.0
   categories:
-    nature: 9.3
-    adventure: 9.2
-    photography: 9.2
+    nature: 9.6
+    adventure: 9.5
+    photography: 9.5
+    history: 9.2
