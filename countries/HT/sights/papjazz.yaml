@@ -1,0 +1,16 @@
+id: sight-ht-papjazz
+name: "Port-au-Prince International Jazz Festival (PAPJAZZ)"
+location:
+  country_code: HT
+  latitude: 18.54
+  longitude: -72.33
+scores:
+  impact: 8.8
+  uniqueness: 8.7
+  significance: 8.9
+  experience: 9.2
+  depth: 8.9
+  categories:
+    culture: 9.4
+    nightlife: 9.3
+    history: 8.5

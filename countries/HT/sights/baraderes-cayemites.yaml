@@ -1,0 +1,16 @@
+id: sight-ht-baraderes-cayemites
+name: "Baradères-Cayemites Marine Protected Area and Islands"
+location:
+  country_code: HT
+  latitude: 18.61
+  longitude: -73.76
+scores:
+  impact: 8.6
+  uniqueness: 8.9
+  significance: 9.0
+  experience: 8.0
+  depth: 8.8
+  categories:
+    nature: 9.3
+    wildlife: 9.3
+    beaches: 8.8
