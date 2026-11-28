@@ -1,0 +1,15 @@
+id: sight-bb-national-armoury
+name: "Barbados National Armoury Museum Historic Cannon Collection (check access)"
+location:
+  country_code: BB
+  latitude: 13.078
+  longitude: -59.608
+scores:
+  impact: 8.1
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 8.3
+  depth: 8.5
+  categories:
+    history: 9.4
+    architecture: 8.8

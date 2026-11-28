@@ -1,15 +1,16 @@
 id: sight-bb-garrison-savannah
-name: "Garrison Savannah"
+name: "Garrison Savannah Historic Horse Racing and Barbados Gold Cup"
 location:
   country_code: BB
   latitude: 13.079
   longitude: -59.608
 scores:
-  impact: 7.1
-  uniqueness: 7.9
-  significance: 8.5
-  experience: 7.8
-  depth: 7.2
+  impact: 8.5
+  uniqueness: 8.6
+  significance: 9.0
+  experience: 9.1
+  depth: 8.6
   categories:
-    history: 9.0
-    culture: 8.5
+    culture: 9.3
+    history: 9.2
+    photography: 9.0

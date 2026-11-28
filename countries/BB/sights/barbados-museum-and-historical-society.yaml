@@ -1,15 +1,16 @@
 id: sight-bb-barbados-museum-and-historical-society
-name: "Barbados Museum and Historical Society"
+name: "Barbados Museum and Historical Society Military Prison and National Heritage Collections"
 location:
   country_code: BB
   latitude: 13.079
   longitude: -59.605
 scores:
-  impact: 7.2
-  uniqueness: 8.2
-  significance: 8.7
-  experience: 8.2
-  depth: 8.0
+  impact: 8.3
+  uniqueness: 8.6
+  significance: 9.3
+  experience: 8.7
+  depth: 9.0
   categories:
-    history: 9.2
-    culture: 9.0
+    history: 9.6
+    culture: 9.5
+    architecture: 8.9

@@ -1,15 +1,16 @@
 id: sight-bb-newton-enslaved-burial-ground
-name: "Newton Enslaved Burial Ground"
+name: "Newton Enslaved Burial Ground and Ancestral Memorial (inauguration scheduled November 2026)"
 location:
   country_code: BB
   latitude: 13.071
   longitude: -59.536
 scores:
-  impact: 8.4
-  uniqueness: 8.8
-  significance: 9.2
-  experience: 7.5
-  depth: 8.5
+  impact: 9.0
+  uniqueness: 9.4
+  significance: 9.8
+  experience: 8.5
+  depth: 9.2
   categories:
-    history: 9.4
-    culture: 9.3
+    history: 9.8
+    culture: 9.7
+    architecture: 9.2
