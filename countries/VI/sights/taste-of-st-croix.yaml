@@ -1,0 +1,16 @@
+id: sight-vi-taste-of-st-croix
+name: "Taste of St. Croix Culinary Festival"
+location:
+  country_code: VI
+  latitude: 17.747
+  longitude: -64.596
+scores:
+  impact: 8.6
+  uniqueness: 8.7
+  significance: 8.7
+  experience: 9.0
+  depth: 8.8
+  categories:
+    food: 9.5
+    culture: 9.1
+    nightlife: 8.8
