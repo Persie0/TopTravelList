@@ -1,0 +1,16 @@
+id: sight-ms-silver-hills
+name: "Silver Hills Dry Forest and Northern Coastal Hiking Trails"
+location:
+  country_code: MS
+  latitude: 16.802
+  longitude: -62.188
+scores:
+  impact: 8.5
+  uniqueness: 8.3
+  significance: 8.2
+  experience: 8.5
+  depth: 8.2
+  categories:
+    nature: 9.1
+    adventure: 8.9
+    wildlife: 8.8

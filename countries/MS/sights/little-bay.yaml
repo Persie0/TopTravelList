@@ -1,0 +1,16 @@
+id: sight-ms-little-bay
+name: "Little Bay Beach and Marine Village Kayaking and Coastal Recreation"
+location:
+  country_code: MS
+  latitude: 16.802
+  longitude: -62.207
+scores:
+  impact: 8.0
+  uniqueness: 7.6
+  significance: 7.0
+  experience: 8.7
+  depth: 8.0
+  categories:
+    adventure: 8.8
+    beaches: 8.6
+    food: 8.4
