@@ -1,0 +1,16 @@
+id: sight-gd-gouyave-fish-friday
+name: "Gouyave Fish Friday Fishing Community and Street Food Festival"
+location:
+  country_code: GD
+  latitude: 12.164
+  longitude: -61.729
+scores:
+  impact: 8.0
+  uniqueness: 8.6
+  significance: 8.5
+  experience: 9.1
+  depth: 8.3
+  categories:
+    food: 9.5
+    culture: 9.3
+    nightlife: 9.0
