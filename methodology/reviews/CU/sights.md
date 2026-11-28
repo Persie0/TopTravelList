@@ -2976,3 +2976,117 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: **86.65**. No perfect 10.
 - Limitations: Factory-specific tour availability unverified; no purchase or consumption included.
 
+## Pass 466 — Cuban archaeology, festivals and landscapes (2026-11-28)
+
+### sight-cu-havana-international-ballet-festival — Havana International Ballet Festival Alicia Alonso — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/havana-international-ballet-festival.yaml)
+- Action: new
+- Precise subject: Recurring multi-venue festival, not the already rated Gran Teatro building or its routine ballet programme.
+- Location: 23.125509, -82.388139; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (source excerpts checked; visitor access and scope not independently verified in full).
+- Evidence: OnCuba documents performers from more than 15 countries and multiple theatre venues in 2024; Prensa Latina corroborates international participation and the Swan Lake programme. The National Ballet confirmed the 2026 cancellation in a statement reported by EFE. — [source 1](https://oncubanews.com/cartelera/danza-cartelera/arranca-el-festival-internacional-de-ballet-de-la-habana-alicia-alonso/), [source 2](https://www.plenglish.com/news/2024/11/05/storm-rafael-forces-suspension-of-ballet-performances-in-cuba/); accessed 2026-11-28.
+- Worldwide peers: Edinburgh International Festival (UK): broader arts programming; Jacob's Pillow (USA): stronger dedicated dance campus; Montpellier Danse (France): internationally varied contemporary repertoire; Havana's Jazz Plaza: distinct musical rather than dance experience.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9 / 9.1 / 9.3 / 9.2 / 9. Performances of elite choreography provide impact; the Cuban ballet school's identity distinguishes the event; enduring international exchange supplies significance; multi-venue performances offer high engagement and breadth.
+- Categories: culture: 9.5, nightlife: 9.
+- Overall: **91.15**. No perfect 10.
+- Limitations: The 2026 edition was canceled, https://en.cibercuba.com/noticias/2026-10-19-u1-e208512-s27061-nid343289-crisis-cancels-havana-international-ballet-festival ; representative Teatro Nacional coordinates from https://dh-ibsenstage.hf.uio.no/pages/venue/18427 ; no reopening prediction. Culture 9.5 reflects Cuban ballet plus international programming, not an assumption of global supremacy.
+
+### sight-cu-los-buchillones — Los Buchillones Pre-Columbian Archaeological Site — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/los-buchillones.yaml)
+- Action: new
+- Precise subject: Coastal archaeological deposit near Punta Alegre, not a hypothetical museum or guaranteed exhibition.
+- Location: 22.3866, -78.8029; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (source excerpts checked; visitor access and scope not independently verified in full).
+- Evidence: Antiquity reports recovery of approximately 195 unusually well-preserved wooden artifacts by local fishermen from disturbed marine sediments; subsequent research identifies the archaeological area between Punta Alegre and Máximo Gómez. — [source 1](https://www.cambridge.org/core/journals/antiquity/article/abs/excavations-at-los-buchillones-cuba/F0D5885DE3641BF5B0E65E79DB696528), [source 2](https://www.academia.edu/806994/Pre_Hispanic_Settlements_Along_the_North_Coast_of_Cuba_A_Pilot_Survey_Report_from_Los_Buchillones_January_February_2004); accessed 2026-11-28.
+- Worldwide peers: Joya de Cerén (El Salvador): stronger visible architecture; Ozette archaeological site (USA): analogous exceptional organic preservation; El Chorro de Maíta (Cuba): clearer museum experience; Skara Brae (UK): more legible standing remains.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.5 / 9.3 / 9.4 / 7.9 / 8.6. Importance and rarity of surviving organic material support significance and uniqueness; field remains are less visually legible and have uncertain interpretation; educational depth is substantial but conservative.
+- Categories: history: 9.4, culture: 9.2.
+- Overall: **88.00**. No perfect 10.
+- Limitations: Representative coordinates use the survey's latitude and correct the obvious east/west longitude typo to west for Cuba. Public viewing and specific displays remain unverified; no fabricated museum access.
+
+### sight-cu-romerias-de-mayo — Romerías de Mayo Arts and Cultural Festival (Holguín) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/romerias-de-mayo.yaml)
+- Action: new
+- Precise subject: Annual arts festival and procession traditions, separate from the permanent Loma de la Cruz viewpoint.
+- Location: 20.88696, -76.25924; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (source excerpts checked; visitor access and scope not independently verified in full).
+- Evidence: Cuba Travel describes the festival as a Holguín tradition combining local customs with domestic and international artists. — [source 1](https://www.cuba.travel/destinos/holguin/tradiciones-y-costumbres), [source 2](https://www.cuba.travel/en/destinations/holguin/events-in-holguin); accessed 2026-11-28.
+- Worldwide peers: Edinburgh Fringe (UK): far greater programme scale; Festival Cervantino (Mexico): wider international recognition; Fiesta del Fuego (Cuba): comparable Caribbean cultural exchange; local regional arts festivals elsewhere: typically less distinctive historical roots.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.9 / 8.9 / 9.1 / 8.9. Public arts events add impact; local ceremonial roots distinguish the programme; cultural exchange gives significance; multiple formats provide engagement and depth.
+- Categories: culture: 9.3, nightlife: 9, photography: 9.
+- Overall: **89.00**. No perfect 10.
+- Limitations: Representative central square from https://mapcarta.com/W32720777 ; future schedule and programme not confirmed.
+
+### sight-cu-gibara-film-festival — Gibara International Film Festival and Independent Cinema — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/gibara-film-festival.yaml)
+- Action: new
+- Precise subject: Independent cinema festival, not the town as a whole or Havana's film festival.
+- Location: 21.10982, -76.13031; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (source excerpts checked; visitor access and scope not independently verified in full).
+- Evidence: Cuba Travel describes its independent/low-budget film focus, rooted in Gibara's coastal town setting. — [source 1](https://www.cuba.travel/destinos/holguin/cine), [source 2](https://www.cuba.travel/destinos/holguin/tradiciones-y-costumbres); accessed 2026-11-28.
+- Worldwide peers: Sundance (USA): much greater global industry significance; Locarno (Switzerland): wider international reach; Havana Film Festival (Cuba): broader Latin American cinema; small regional independent film festivals: less distinctive coastal setting.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.5 / 8.9 / 8.8 / 8.9 / 8.8. Town-wide screenings and gatherings provide impact; low-budget focus adds distinctiveness; significance is solid but below leading global festivals; screenings and exchanges support experience and depth.
+- Categories: culture: 9.2, nightlife: 8.7.
+- Overall: **87.50**. No perfect 10.
+- Limitations: Town-centre representative coordinates from https://www.geodatos.net/en/coordinates/cuba/gibara ; schedule unverified.
+
+### sight-cu-baconao-biosphere-reserve — Baconao Biosphere Reserve and Coastal Mountains — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/baconao-biosphere-reserve.yaml)
+- Action: new
+- Precise subject: Broad coastal mountain and marine landscape; excludes scoring the coffee plantations as if they were the entire reserve.
+- Location: 19.991, -75.5578; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (source excerpts checked; visitor access and scope not independently verified in full).
+- Evidence: UNESCO describes terrestrial and marine ecosystems, the Sierra de la Gran Piedra and unusually diverse cave fauna. — [source 1](https://www.unesco.org/en/mab/baconao?hub=66369), [source 2](https://www.cibercuba.com/s/gacetaoficial/acuerdo-9864-de-2024-de-consejo-de-ministros); accessed 2026-11-28.
+- Worldwide peers: Alejandro de Humboldt (Cuba): stronger endemic biodiversity; Khao Sok (Thailand): more dramatic and developed forest excursions; Corcovado (Costa Rica): greater rainforest wildlife encounter quality; Sierra del Rosario (Cuba): comparable biosphere-landscape breadth.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.7 / 9.1 / 8.6 / 9. Mountain-coast contrast is scenic; combination of habitats is distinctive but not unique worldwide; conservation significance is strong; dispersed activities offer engagement and deep exploration.
+- Categories: nature: 9.2, wildlife: 9.1, adventure: 8.9, photography: 9.1.
+- Overall: **88.25**. No perfect 10.
+- Limitations: Representative reserve map point https://mapcarta.com/es/W436806338 ; specific trails and current operations not verified.
+
+### sight-cu-bariay-national-monument — Bariay National Monument Park and Indigenous Contact Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/bariay-national-monument.yaml)
+- Action: new
+- Precise subject: Coastal memorial park associated with Columbus's 1492 arrival and Indigenous contact, not a claim of archaeologically certain exact landing point.
+- Location: 21.0834, -76.018; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (source excerpts checked; visitor access and scope not independently verified in full).
+- Evidence: The park is located on the Bariay coast and commemorates the historic encounter; CubaAtlas identifies the mapped monument and surrounding coastline. — [source 1](https://es.wikipedia.org/wiki/Parque_Monumento_Nacional_Bariay), [source 2](https://cubaatlas.com/en/destinations/bariay-national-monument-park); accessed 2026-11-28.
+- Worldwide peers: L'Anse aux Meadows (Canada): more substantial archaeological evidence; San Salvador Island landing monuments (Bahamas): comparable commemorative role; La Isabela (Dominican Republic): archaeological settlement scope; La Demajagua (Cuba): stronger material national independence heritage.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.4 / 8.7 / 9.3 / 8.5 / 8.2. Memorial and landscape are meaningful; contact-history theme distinguishes the site; global historical context raises significance; focused walking and interpretation provide moderate depth.
+- Categories: history: 9.3, culture: 9, photography: 8.9.
+- Overall: **86.50**. No perfect 10.
+- Limitations: Exact landing-point claims are disputed; representative park coordinates from CubaAtlas. Present access not confirmed.
+
+### sight-cu-jibacoa-reef — Jibacoa Shore Reef Diving and Snorkeling — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/jibacoa-reef.yaml)
+- Action: new
+- Precise subject: Shore-access reef and associated underwater experience, not a resort rating or the entire Cuban reef system.
+- Location: 23.14723, -81.85584; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (source excerpts checked; visitor access and scope not independently verified in full).
+- Evidence: Official tourism information describes coral barriers, underwater caves and abundant marine life, with most snorkeling/diving sites accessible from the shore. — [source 1](https://www.cuba.travel/en/wheretogo/mayabeque/whattodo/nautical), [source 2](https://www.jibacoacuba.net/diving.html); accessed 2026-11-28.
+- Worldwide peers: Bonaire shore diving (Caribbean Netherlands): broader dive network; Great Barrier Reef (Australia): vastly greater biodiversity and scale; Bay of Pigs (Cuba): comparable shore access; Playa Coral (Cuba): similar accessible reef.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.6 / 8.3 / 8.1 / 9 / 8.7. Easy reef access and underwater scenery support impact; coral habitat has many global substitutes; ecological significance is good; shore entry adds engagement and multiple dive options supply depth.
+- Categories: nature: 8.9, wildlife: 8.8, adventure: 9, beaches: 8.9.
+- Overall: **84.95**. No perfect 10.
+- Limitations: Representative beach coordinates https://mapcarta.com/W202014612 ; specific reef conditions and marine encounters are not guaranteed.
+
+### sight-cu-loma-de-la-cruz — Loma de la Cruz Hilltop Viewpoint (Holguín) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/loma-de-la-cruz.yaml)
+- Action: new
+- Precise subject: Permanent hilltop viewpoint and cross, not the Romerías festival.
+- Location: 20.9, -76.26561; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (source excerpts checked; visitor access and scope not independently verified in full).
+- Evidence: Mapped 261-metre hill and longstanding cross tradition overlook Holguín. — [source 1](https://mapcarta.com/es/N3210015348), [source 2](https://es.wikipedia.org/wiki/Loma_de_la_Cruz); accessed 2026-11-28.
+- Worldwide peers: Mount Royal (Canada): larger urban park experience; Arthur's Seat (UK): more dramatic terrain; Cerro San Cristóbal (Chile): broader hilltop attractions; Christ of Havana (Cuba): more monumental sculpture.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.3 / 8.1 / 8.2 / 8.6 / 7.9. City panorama and ascent provide impact; urban viewpoints are globally common; cross tradition supplies local significance; enjoyable walk and views but limited exploration.
+- Categories: photography: 9, culture: 8.7, nature: 8.4.
+- Overall: **82.35**. No perfect 10.
+- Limitations: Current access and facilities unverified.
+

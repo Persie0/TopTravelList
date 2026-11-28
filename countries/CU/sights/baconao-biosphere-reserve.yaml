@@ -1,0 +1,17 @@
+id: sight-cu-baconao-biosphere-reserve
+name: "Baconao Biosphere Reserve and Coastal Mountains"
+location:
+  country_code: CU
+  latitude: 19.991
+  longitude: -75.5578
+scores:
+  impact: 8.8
+  uniqueness: 8.7
+  significance: 9.1
+  experience: 8.6
+  depth: 9.0
+  categories:
+    nature: 9.2
+    wildlife: 9.1
+    adventure: 8.9
+    photography: 9.1
