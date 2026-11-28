@@ -1,16 +1,17 @@
 id: sight-fk-gypsy-cove
-name: "Gypsy Cove"
+name: "Gypsy Cove and Yorke Bay Penguin Colonies and Coastal Walking"
 location:
   country_code: FK
   latitude: -51.674
   longitude: -57.786
 scores:
-  impact: 8.6
-  uniqueness: 8.4
-  significance: 8.3
-  experience: 8.7
-  depth: 7.7
+  impact: 8.9
+  uniqueness: 8.7
+  significance: 8.6
+  experience: 9.0
+  depth: 8.4
   categories:
-    wildlife: 8.9
-    nature: 8.8
-    photography: 8.9
+    wildlife: 9.4
+    nature: 9.2
+    photography: 9.3
+    beaches: 9.0

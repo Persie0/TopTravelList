@@ -1,0 +1,16 @@
+id: sight-fk-cape-dolphin
+name: "Cape Dolphin National Nature Reserve Wildlife and Coastal Scenery"
+location:
+  country_code: FK
+  latitude: -51.25
+  longitude: -58.85
+scores:
+  impact: 8.8
+  uniqueness: 8.8
+  significance: 8.7
+  experience: 8.4
+  depth: 8.5
+  categories:
+    wildlife: 9.3
+    nature: 9.4
+    photography: 9.3

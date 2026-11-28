@@ -1,0 +1,16 @@
+id: sight-fk-kidney-cove-penguin-tours
+name: "Kidney Cove Murrell Farm Guided Penguin and Coastal Wildlife Tours"
+location:
+  country_code: FK
+  latitude: -51.6333
+  longitude: -57.7667
+scores:
+  impact: 9.0
+  uniqueness: 9.1
+  significance: 8.6
+  experience: 9.1
+  depth: 8.7
+  categories:
+    wildlife: 9.6
+    nature: 9.3
+    photography: 9.5

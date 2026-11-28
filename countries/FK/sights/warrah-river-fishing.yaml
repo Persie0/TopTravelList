@@ -1,0 +1,16 @@
+id: sight-fk-warrah-river-fishing
+name: "Warrah River West Falkland Recreational Trout Fishing"
+location:
+  country_code: FK
+  latitude: -51.42
+  longitude: -60.12
+scores:
+  impact: 8.3
+  uniqueness: 8.5
+  significance: 8.0
+  experience: 9.0
+  depth: 8.8
+  categories:
+    adventure: 9.2
+    nature: 9.0
+    relaxation: 8.8

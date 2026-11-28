@@ -1,0 +1,15 @@
+id: sight-fk-port-howard-museum
+name: "Port Howard Museum and West Falkland Settlement Heritage"
+location:
+  country_code: FK
+  latitude: -51.61
+  longitude: -59.52
+scores:
+  impact: 7.8
+  uniqueness: 8.4
+  significance: 8.6
+  experience: 8.1
+  depth: 8.0
+  categories:
+    history: 9.0
+    culture: 8.8
