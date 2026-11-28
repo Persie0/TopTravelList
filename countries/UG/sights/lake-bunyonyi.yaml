@@ -1,16 +1,17 @@
 id: sight-ug-lake-bunyonyi
-name: "Lake Bunyonyi"
+name: "Lake Bunyonyi Highland Island Canoe Trips and Terraced Hillside Walks"
 location:
   country_code: UG
   latitude: -1.283333
   longitude: 29.918056
 scores:
-  impact: 8.9
-  uniqueness: 8.9
-  significance: 8.0
-  experience: 8.8
-  depth: 8.5
+  impact: 9.0
+  uniqueness: 9.0
+  significance: 8.3
+  experience: 8.9
+  depth: 8.7
   categories:
-    nature: 9.1
-    photography: 9.2
-    relaxation: 9.1
+    nature: 9.4
+    photography: 9.6
+    relaxation: 9.4
+    adventure: 9.0
