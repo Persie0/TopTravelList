@@ -1,0 +1,15 @@
+id: sight-mq-fort-de-france-cultural-festival
+name: "Festival Culturel de Fort-de-France Performing Arts and Creole Culture"
+location:
+  country_code: MQ
+  latitude: 14.606
+  longitude: -61.07
+scores:
+  impact: 8.6
+  uniqueness: 8.7
+  significance: 8.9
+  experience: 9.0
+  depth: 8.9
+  categories:
+    culture: 9.5
+    nightlife: 9.2

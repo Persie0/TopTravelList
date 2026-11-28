@@ -1,15 +1,16 @@
 id: sight-mq-savane-des-esclaves
-name: "La Savane des Esclaves"
+name: "La Savane des Esclaves Open-Air Museum Indigenous Slavery and Emancipation Heritage"
 location:
   country_code: MQ
   latitude: 14.523
   longitude: -61.035
 scores:
-  impact: 8.1
-  uniqueness: 8.7
-  significance: 8.8
-  experience: 8.6
-  depth: 8.5
+  impact: 9.0
+  uniqueness: 9.2
+  significance: 9.5
+  experience: 9.1
+  depth: 9.3
   categories:
-    history: 9.0
-    culture: 9.0
+    history: 9.7
+    culture: 9.6
+    architecture: 9.0
