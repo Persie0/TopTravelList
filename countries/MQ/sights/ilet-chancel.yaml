@@ -1,0 +1,17 @@
+id: sight-mq-ilet-chancel
+name: "Îlet Chancel Endemic Lesser Antillean Iguana Observation and Historic Lime Kilns (permitted areas)"
+location:
+  country_code: MQ
+  latitude: 14.695
+  longitude: -60.883
+scores:
+  impact: 9.0
+  uniqueness: 9.4
+  significance: 9.4
+  experience: 8.8
+  depth: 8.8
+  categories:
+    wildlife: 9.7
+    nature: 9.5
+    history: 9.2
+    culture: 9.0

@@ -1,15 +1,16 @@
 id: sight-mq-memorial-1902
-name: "1902 Catastrophe Memorial (Frank A. Perret Museum)"
+name: "Mémorial de la Catastrophe de 1902 Frank A. Perret Museum and Volcanic Disaster Heritage"
 location:
   country_code: MQ
   latitude: 14.744
   longitude: -61.176
 scores:
-  impact: 7.9
-  uniqueness: 8.7
-  significance: 9.0
-  experience: 8.5
-  depth: 8.0
+  impact: 8.7
+  uniqueness: 9.2
+  significance: 9.7
+  experience: 8.9
+  depth: 9.1
   categories:
-    history: 9.2
-    culture: 8.6
+    history: 9.7
+    culture: 9.4
+    nature: 9.0

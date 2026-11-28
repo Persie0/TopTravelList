@@ -1,0 +1,17 @@
+id: sight-mq-centre-sciences-terre
+name: "Centre de Découverte des Sciences de la Terre Volcanology Museum and Earthquake-Resistant Architecture"
+location:
+  country_code: MQ
+  latitude: 14.753
+  longitude: -61.175
+scores:
+  impact: 8.5
+  uniqueness: 8.8
+  significance: 9.2
+  experience: 8.7
+  depth: 9.0
+  categories:
+    nature: 9.3
+    history: 9.3
+    architecture: 9.1
+    family: 9.0
