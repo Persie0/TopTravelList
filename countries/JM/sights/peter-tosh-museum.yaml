@@ -1,0 +1,15 @@
+id: sight-jm-peter-tosh-museum
+name: "Peter Tosh Museum (Kingston)"
+location:
+  country_code: JM
+  latitude: 18.0115
+  longitude: -76.78935
+scores:
+  impact: 8.4
+  uniqueness: 8.9
+  significance: 9.1
+  experience: 8.6
+  depth: 8.2
+  categories:
+    culture: 9.3
+    history: 9.0

@@ -1,0 +1,17 @@
+id: sight-jm-negril-marine-park-diving
+name: "Negril Marine Park Reef and Cavern Diving"
+location:
+  country_code: JM
+  latitude: 18.29578
+  longitude: -78.36247
+scores:
+  impact: 8.9
+  uniqueness: 8.6
+  significance: 8.4
+  experience: 9.0
+  depth: 9.0
+  categories:
+    nature: 9.1
+    adventure: 9.2
+    wildlife: 9.0
+    photography: 9.0

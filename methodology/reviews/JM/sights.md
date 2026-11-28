@@ -1017,3 +1017,89 @@ Initial inventory, not exhaustive. Numeric ratings are provisional editorial dec
 - Overall: **88.50**. No perfect 10.
 - Limitations: Representative Orniverse coordinates; sightings, feeding conditions and operations may change.
 
+## Pass 472 — Maroon heritage, coffee, caves and marine parks (2026-11-28)
+
+### sight-jm-moore-town-maroon-heritage — Moore Town Maroon Living Heritage and Nanny Falls — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/moore-town-maroon-heritage.yaml)
+- Action: new
+- Precise subject: Community-hosted museum and Nanny Falls visit, not the Accompong festival or entire mountain park.
+- Location: 18.07686, -76.42766; representative point.
+- Evidence status: source-linked-unverified (pages and/or excerpts inspected; full independent verification incomplete).
+- Evidence: National park management describes the museum-to-waterfall tour, the community's history and Nanny's burial site. UNESCO identifies Moore Town's living heritage as inscribed intangible heritage (overview and search excerpt; inscription page blocked by CAPTCHA). — [source 1](https://www.blueandjohncrowmountains.org/do/community-tours), [source 2](https://www.unesco.org/en/articles/blue-and-john-crow-mountains-jamaica); accessed 2026-11-28.
+- Worldwide peers: Accompong (Jamaica): recurring festival rather than everyday community tour; San Basilio de Palenque (Colombia): comparable Afro-descendant resistance heritage; Garifuna communities (Belize): comparable living traditions; Serra da Capivara (Brazil): much broader material archaeological landscape.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9 / 9.5 / 9.5 / 9 / 9.1. Museum and landscape provide impact; distinctive Maroon traditions and resistance history support rarity and significance; documented community tour supports experience; museum, heritage and hike offer depth. Culture 9.6 reflects the living tradition, not UNESCO status alone.
+- Categories: culture: 9.6, history: 9.4, nature: 9.
+- Overall: **92.35**. No perfect 10.
+- Limitations: Representative settlement coordinates https://mapcarta.com/N3205840916; community consent and current arrangements required; private or sacred practices excluded.
+
+### sight-jm-windsor-great-cave — Windsor Great Cave and Bat Ecology — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/windsor-great-cave.yaml)
+- Action: new
+- Precise subject: Individual cave's geological and ecological qualities, distinct from Cockpit Country overall; no promise of roost access.
+- Location: 18.35136, -77.64747; representative point.
+- Evidence status: source-linked-unverified (pages and/or excerpts inspected; full independent verification incomplete).
+- Evidence: Windsor Research Centre describes a roughly 3 km active limestone cave and large bat colony, and explicitly warns that visitation threatens cave ecology. UNESCO tentative-list material corroborates the diversity and size of Cockpit Country bat colonies. — [source 1](https://cockpitcountry.com/windsorcave.html), [source 2](https://whc.unesco.org/en/tentativelists/6822/); accessed 2026-11-28.
+- Worldwide peers: Deer Cave (Malaysia): larger iconic cavern and bat spectacle; Carlsbad Caverns (USA): more developed lawful visitor experience; Bracken Cave (USA): greater mass bat emergence; Green Grotto Caves (Jamaica): more established public interpretation.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 9.3 / 9.4 / 7.9 / 9. Impact derives from active karst and ecological concentration; unusual colony and cave fauna support uniqueness and significance; historic specialist cave experience is limited and not equivalent to public wildlife viewing; substantial passages and ecology give depth.
+- Categories: nature: 9.4, wildlife: 9.4, adventure: 8.7.
+- Overall: **89.30**. No perfect 10.
+- Limitations: Representative mapped cave from Jamaican GPS Cave Register (https://www.jamaicancaves.org/gps.htm). Consult warden and conservation restrictions; no access or bat viewing implied; flooding and disease hazards documented by research centre.
+
+### sight-jm-craighton-coffee-estate — Craighton Estate Blue Mountain Coffee Farm and Great House — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/craighton-coffee-estate.yaml)
+- Action: new
+- Precise subject: Working coffee estate, historic house and visitor tour; excludes broad Blue Mountain trekking.
+- Location: 18.05295, -76.72208; representative point.
+- Evidence status: source-linked-unverified (pages and/or excerpts inspected; full independent verification incomplete).
+- Evidence: National Heritage Trust documents the historic house and restoration of coffee production; tourism descriptions identify the farm walk and tasting. — [source 1](https://www.jnht.gov.jm/site_craighton_house.php), [source 2](https://www.jamaicaexperiences.com/directories/details/craighton-estate-blue-mountain-coffee); accessed 2026-11-28.
+- Worldwide peers: Colombian Coffee Cultural Landscape (Colombia): broader landscape; Doka Estate (Costa Rica): comparable production tour; La Isabelica (Cuba): stronger archaeological focus; ordinary plantation tours: less distinctive regional coffee identity.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.6 / 8.8 / 8.8 / 9 / 8.6. Mountain farm and house supply impact; specific Blue Mountain coffee provenance adds uniqueness and significance; hands-on interpretation and tasting reward visitors; short estate tour limits depth.
+- Categories: food: 9.3, culture: 9.1, history: 8.9, photography: 9.
+- Overall: **87.50**. No perfect 10.
+- Limitations: Farm point https://jm.geoview.info/ucc_blue_mountain_coffee_craighton_estate%2C5234124292n; hours unverified.
+
+### sight-jm-peter-tosh-museum — Peter Tosh Museum (Kingston) — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/peter-tosh-museum.yaml)
+- Action: new
+- Precise subject: Individual musician's biography and collection, not general reggae history or Marley residence.
+- Location: 18.0115, -76.78935; representative point.
+- Evidence status: source-linked-unverified (pages and/or excerpts inspected; full independent verification incomplete).
+- Evidence: Museum's own visitor description focuses on Tosh's music and social activism; official artist site documents reopening at Pulse Centre. — [source 1](https://petertoshmuseum.com/visit-the-museum/), [source 2](https://petertosh.com/post/the-peter-tosh-museum-reopens); accessed 2026-11-28.
+- Worldwide peers: Motown Museum (USA): stronger original production-site context; Beatles Story (UK): larger curated visitor experience; Fado Museum (Portugal): broader genre scope; Bob Marley Museum (Jamaica): larger original residential heritage.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.4 / 8.9 / 9.1 / 8.6 / 8.2. Biographical objects provide impact; individual reggae legacy distinguishes it; international musical and activist influence supports significance; focused exhibits reward visitors; modest museum scale limits depth.
+- Categories: culture: 9.3, history: 9.
+- Overall: **86.75**. No perfect 10.
+- Limitations: Mapped point https://mapcarta.com/N5975602185; current opening and exhibits unverified.
+
+### sight-jm-negril-marine-park-diving — Negril Marine Park Reef and Cavern Diving — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/negril-marine-park-diving.yaml)
+- Action: new
+- Precise subject: Multi-site underwater experience, not Seven Mile Beach or individual cavern duplicate.
+- Location: 18.29578, -78.36247; representative point.
+- Evidence status: source-linked-unverified (pages and/or excerpts inspected; full independent verification incomplete).
+- Evidence: PADI lists multiple reef and wall dive sites including Throne Room and Arches; Caribbean Protected Areas Gateway identifies the park. — [source 1](https://www.padi.com/diving-in/jamaica/negril/), [source 2](https://caribbeanprotectedareasgateway.org/mpad/mpa/10); accessed 2026-11-28.
+- Worldwide peers: Bonaire (Caribbean Netherlands): greater dive network; Jardines de la Reina (Cuba): stronger conservation and marine encounters; Cozumel (Mexico): more extensive drift-diving network; Jibacoa (Cuba): comparable but more shore-oriented reef.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 8.6 / 8.4 / 9 / 9. Reef formations provide impact; cavern and wall variety contributes uniqueness; protected marine habitat supports significance; multiple established dive experiences reward qualified visitors; network offers depth.
+- Categories: nature: 9.1, adventure: 9.2, wildlife: 9, photography: 9.
+- Overall: **87.50**. No perfect 10.
+- Limitations: Representative Throne Room site point from search excerpt of park zoning plan; not park boundary. Current reef condition and qualifications unverified; no assumption of safe cavern entry.
+
+### sight-jm-montego-bay-marine-park — Montego Bay Marine Park Reef and Snorkeling Circuit — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/montego-bay-marine-park.yaml)
+- Action: new
+- Precise subject: Multi-reef underwater excursion, not Doctor's Cave Beach itself.
+- Location: 18.49333, -77.93333; representative point.
+- Evidence status: source-linked-unverified (pages and/or excerpts inspected; full independent verification incomplete).
+- Evidence: Official tourism describes snorkeling and diving at several reefs; government GIS identifies Jamaica's first marine park and its fishery conservation areas. — [source 1](https://www.visitjamaica.com/resort-areas/montego-bay/), [source 2](https://services6.arcgis.com/3R3y1KXaPJ9BFnsU/ArcGIS/rest/services/Jamaica_Protected_Areas/FeatureServer/8); accessed 2026-11-28.
+- Worldwide peers: Bonaire (Caribbean Netherlands): more extensive shore dives; Hol Chan (Belize): more distinctive marine encounters; Cozumel (Mexico): larger reef system; Negril (Jamaica): more diverse cavern and wall diving.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.5 / 8.3 / 8.7 / 8.9 / 8.6. Coral scenery provides impact; similar Caribbean reefs constrain uniqueness; conservation history raises significance; accessible tours support experience; multiple reef stops provide depth.
+- Categories: nature: 8.9, wildlife: 8.9, adventure: 8.9, photography: 8.8.
+- Overall: **85.60**. No perfect 10.
+- Limitations: Representative northern park waters, not exact excursion meeting point; coral condition and current operations unverified.
+
