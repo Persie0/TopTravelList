@@ -1,0 +1,16 @@
+id: sight-vg-wreck-alley
+name: "Cooper Island Wreck Alley Artificial Reef Diving Circuit"
+location:
+  country_code: VG
+  latitude: 18.38
+  longitude: -64.52
+scores:
+  impact: 9.0
+  uniqueness: 8.9
+  significance: 8.4
+  experience: 9.2
+  depth: 8.8
+  categories:
+    adventure: 9.5
+    nature: 9.2
+    wildlife: 9.3
