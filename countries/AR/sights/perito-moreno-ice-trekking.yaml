@@ -1,0 +1,16 @@
+id: sight-ar-perito-moreno-ice-trekking
+name: "Perito Moreno Glacier Guided Ice Trekking Expeditions"
+location:
+  country_code: AR
+  latitude: -50.475
+  longitude: -73.055
+scores:
+  impact: 9.5
+  uniqueness: 9.5
+  significance: 9.1
+  experience: 9.5
+  depth: 9.1
+  categories:
+    nature: 9.7
+    adventure: 9.8
+    photography: 9.6

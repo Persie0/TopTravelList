@@ -1,0 +1,16 @@
+id: sight-ar-el-calafate-glaciarium
+name: "El Calafate Glaciarium Patagonian Ice and Glaciology Museum"
+location:
+  country_code: AR
+  latitude: -50.337
+  longitude: -72.34
+scores:
+  impact: 8.5
+  uniqueness: 8.9
+  significance: 8.9
+  experience: 8.7
+  depth: 8.6
+  categories:
+    nature: 9.1
+    culture: 9.0
+    family: 8.9

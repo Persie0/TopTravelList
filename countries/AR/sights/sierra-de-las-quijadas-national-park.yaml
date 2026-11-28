@@ -1,15 +1,16 @@
 id: sight-ar-sierra-de-las-quijadas-national-park
-name: "Sierra de las Quijadas National Park"
+name: "Sierra de las Quijadas National Park Potrero de la Aguada Geological Amphitheatre and Trails"
 location:
   country_code: AR
-  latitude: -32.5500
-  longitude: -67.1000
+  latitude: -32.55
+  longitude: -67.1
 scores:
-  impact: 8.7
-  uniqueness: 8.6
-  significance: 8.2
-  experience: 8.2
-  depth: 8.0
+  impact: 9.1
+  uniqueness: 9.1
+  significance: 8.8
+  experience: 8.7
+  depth: 8.7
   categories:
-    nature: 9.1
-    photography: 9.3
+    nature: 9.4
+    photography: 9.5
+    adventure: 9.0

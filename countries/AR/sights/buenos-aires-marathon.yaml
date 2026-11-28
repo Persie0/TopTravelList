@@ -1,0 +1,15 @@
+id: sight-ar-buenos-aires-marathon
+name: "Buenos Aires International Marathon Participatory Road Race and City Spectator Experience"
+location:
+  country_code: AR
+  latitude: -34.569
+  longitude: -58.418
+scores:
+  impact: 8.8
+  uniqueness: 8.7
+  significance: 8.9
+  experience: 9.3
+  depth: 8.9
+  categories:
+    culture: 9.1
+    adventure: 9.0
