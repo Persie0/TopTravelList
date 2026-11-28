@@ -1,0 +1,16 @@
+id: sight-br-museu-catavento
+name: "São Paulo Museu Catavento Interactive Science Museum and Palácio das Indústrias"
+location:
+  country_code: BR
+  latitude: -23.544
+  longitude: -46.627
+scores:
+  impact: 8.7
+  uniqueness: 8.6
+  significance: 8.8
+  experience: 9.3
+  depth: 9.2
+  categories:
+    family: 9.6
+    culture: 9.2
+    architecture: 8.9

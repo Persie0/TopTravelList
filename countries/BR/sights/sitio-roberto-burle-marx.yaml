@@ -1,16 +1,16 @@
 id: sight-br-sitio-roberto-burle-marx
-name: "Sítio Roberto Burle Marx"
+name: "Sítio Roberto Burle Marx Modern Tropical Garden and Artist Residence"
 location:
   country_code: BR
-  latitude: -23.0230
-  longitude: -43.5470
+  latitude: -23.023
+  longitude: -43.547
 scores:
-  impact: 8.4
-  uniqueness: 9.0
-  significance: 9.3
-  experience: 8.5
-  depth: 8.0
+  impact: 8.9
+  uniqueness: 9.5
+  significance: 9.5
+  experience: 8.8
+  depth: 8.9
   categories:
-    architecture: 9.4
-    nature: 9.3
-    culture: 9.0
+    architecture: 9.6
+    nature: 9.5
+    culture: 9.3
