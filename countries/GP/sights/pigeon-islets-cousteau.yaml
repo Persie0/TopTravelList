@@ -1,16 +1,17 @@
 id: sight-gp-pigeon-islets-cousteau
-name: "Pigeon Islets (Cousteau Reserve)"
+name: "Pigeon Islets Cousteau Reserve Coral Diving and Nearby Franjack and Gustavia Shipwrecks"
 location:
   country_code: GP
   latitude: 16.171
   longitude: -61.79
 scores:
-  impact: 9.0
-  uniqueness: 8.8
-  significance: 8.8
-  experience: 9.1
-  depth: 8.6
+  impact: 9.2
+  uniqueness: 9.0
+  significance: 8.9
+  experience: 9.4
+  depth: 9.1
   categories:
-    nature: 9.2
-    wildlife: 9.1
-    adventure: 9.1
+    nature: 9.4
+    adventure: 9.6
+    wildlife: 9.5
+    photography: 9.3

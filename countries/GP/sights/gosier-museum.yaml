@@ -1,0 +1,15 @@
+id: sight-gp-gosier-museum
+name: "Le Gosier Museum of Costumes and Creole Traditions"
+location:
+  country_code: GP
+  latitude: 16.206
+  longitude: -61.48
+scores:
+  impact: 8.0
+  uniqueness: 8.5
+  significance: 8.7
+  experience: 8.4
+  depth: 8.5
+  categories:
+    culture: 9.4
+    history: 9.1

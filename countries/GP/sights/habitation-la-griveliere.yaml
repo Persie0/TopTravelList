@@ -1,0 +1,16 @@
+id: sight-gp-habitation-la-griveliere
+name: "Habitation La Grivelière Historic Coffee Estate and Grande Rivière Valley"
+location:
+  country_code: GP
+  latitude: 16.071
+  longitude: -61.718
+scores:
+  impact: 8.5
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 8.5
+  depth: 8.8
+  categories:
+    history: 9.4
+    culture: 9.3
+    nature: 9.0
