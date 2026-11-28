@@ -1,0 +1,16 @@
+# Caribbean Netherlands discovery review — pass 602 (Bonaire)
+
+All new scores are provisional sub-90 editorial overview assessments. Tourism Corporation Bonaire's eco-adventure and sightseeing pages establish guided cave activities, indigenous rock art, museums and other public attractions. [Dutch Caribbean Biodiversity Database](https://www.dcbd.nl/document/bonaire-caves-and-karst-nature-reserve) documents the conservation context; cave visits only with qualified guides and authorized access, no independent entry or disturbance of bats or rock art. The Onima location is a broad representative locality, not a precise archaeological feature. Cadushy visitor experience separate from Rincon village heritage; no alcohol consumption required. [STINAPA kite and windsurfing rules](https://stinapabonaire.org/rules-and-regulations/kite-and-windsurfing/) establish Atlantis designated kite access, distinct from Lac Bay windsurfing. No guarantee of conditions or independent equipment use. Kralendijk heritage walk includes Fort Oranje, not a duplicate standalone fort; Terramar distinct museum visit. Street Colors public murals grouped, overlaps with urban walk non-additive. Washington Slagbaai retained at existing score: Mount Brandaris and park road viewpoints are components, not extra records. Donkey Sanctuary screened but deferred pending independent animal-welfare and visitor-scope review. No additional 90+ scores assigned. Approximate location proxies are not verified entrances or navigation points. Bonaire bounded priority queue completed; BQ remains open for Sint Eustatius and Saba. Score bounds and ranking counts checked; Python generator/full validation and independent international numerical calibration outstanding.
+
+| Entry | Score /100 | Reference |
+| --- | ---: | --- |
+| Bonaire Caves and Karst Nature Reserve Guided Limestone Cave Exploration | 88.00 | [Source](https://bonaireisland.com/experiences/ecoadventures/) |
+| Bonaire Onima Indigenous Rock Paintings and Archaeological Heritage | 84.45 | [Source](https://bonaireisland.com/experiences/sightseeing/sites/onima-indian-inscriptions/) |
+| Bonaire Terramar Museum Caribbean Archaeology and Cultural History | 85.00 | [Source](https://bonaireisland.com/experiences/sightseeing/sites/terramar-museum/) |
+| Bonaire Tanki Maraka Heritage Park Historic Military Camp Open Air Museum | 82.10 | [Source](https://bonaireisland.com/experiences/sightseeing/sites/tanki-maraka-heritage-park/) |
+| Bonaire Cadushy Distillery Cactus Based Culinary Heritage Tour | 84.25 | [Source](https://cadushy.com/) |
+| Bonaire Atlantis Beach Trade Wind Kiteboarding | 85.10 | [Source](https://bonaireisland.com/experiences/beaches/sites/atlantis-beach/) |
+| Bonaire Landsailing Blokart Wind Powered Adventure | 83.80 | [Source](https://landsailingadventures.com/) |
+| Bonaire Kralendijk Historic Waterfront Fort Oranje and Architectural Walk | 82.70 | [Source](https://bonaire.com/en/sightseeing/kralendijk-waterfront/) |
+| Bonaire Seru Largu Hill and Island Panoramic Viewpoint | 78.55 | [Source](https://bonaireisland.com/experiences/sightseeing/sites/seru-largu/) |
+| Bonaire Street Colors Community Mural and Street Art Walk | 81.75 | [Source](https://bonaireisland.com/experiences/sightseeing/sites/street-art/) |

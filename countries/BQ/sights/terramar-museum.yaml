@@ -1,0 +1,15 @@
+id: sight-bq-terramar-museum
+name: "Bonaire Terramar Museum Caribbean Archaeology and Cultural History"
+location:
+  country_code: BQ
+  latitude: 12.15
+  longitude: -68.276
+scores:
+  impact: 8.1
+  uniqueness: 8.5
+  significance: 9.0
+  experience: 8.5
+  depth: 8.7
+  categories:
+    history: 9.4
+    culture: 9.2
