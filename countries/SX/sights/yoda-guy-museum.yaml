@@ -1,0 +1,16 @@
+id: sight-sx-yoda-guy-museum
+name: "Yoda Guy Movie Exhibit and Film Effects Museum"
+location:
+  country_code: SX
+  latitude: 18.025
+  longitude: -63.045
+scores:
+  impact: 8.1
+  uniqueness: 8.8
+  significance: 8.5
+  experience: 8.3
+  depth: 8.3
+  categories:
+    culture: 9.1
+    history: 8.9
+    family: 8.6

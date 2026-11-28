@@ -1,0 +1,16 @@
+id: sight-sx-billy-folly
+name: "Billy Folly Hill Coastal Hiking Trail"
+location:
+  country_code: SX
+  latitude: 18.029
+  longitude: -63.088
+scores:
+  impact: 7.9
+  uniqueness: 7.7
+  significance: 7.2
+  experience: 8.3
+  depth: 7.6
+  categories:
+    nature: 8.5
+    adventure: 8.5
+    photography: 8.8

@@ -1,0 +1,16 @@
+id: sight-sx-americas-cup-regatta
+name: "America's Cup 12 Metre Regatta Yacht Racing Experience"
+location:
+  country_code: SX
+  latitude: 18.019
+  longitude: -63.043
+scores:
+  impact: 9.2
+  uniqueness: 9.5
+  significance: 8.9
+  experience: 9.4
+  depth: 8.8
+  categories:
+    adventure: 9.7
+    history: 9.0
+    photography: 8.9
