@@ -1,0 +1,16 @@
+id: sight-ar-corrientes-carnival
+name: "Corrientes Carnival Comparsa Parades and Amphitheatre Performances"
+location:
+  country_code: AR
+  latitude: -27.48
+  longitude: -58.78
+scores:
+  impact: 9.3
+  uniqueness: 9.3
+  significance: 9.3
+  experience: 9.4
+  depth: 9.1
+  categories:
+    culture: 9.6
+    photography: 9.5
+    nightlife: 9.3

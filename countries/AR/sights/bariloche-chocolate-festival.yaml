@@ -1,0 +1,16 @@
+id: sight-ar-bariloche-chocolate-festival
+name: "Bariloche National Chocolate Festival Public Gastronomy and Family Events"
+location:
+  country_code: AR
+  latitude: -41.1335
+  longitude: -71.3103
+scores:
+  impact: 8.6
+  uniqueness: 8.7
+  significance: 8.5
+  experience: 9.0
+  depth: 8.4
+  categories:
+    food: 9.5
+    family: 9.3
+    culture: 8.9

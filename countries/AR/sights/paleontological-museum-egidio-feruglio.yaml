@@ -1,16 +1,17 @@
 id: sight-ar-paleontological-museum-egidio-feruglio
-name: "Paleontological Museum Egidio Feruglio"
+name: "Trelew Egidio Feruglio Paleontological Museum and Patagotitan Fossil Exhibitions"
 location:
   country_code: AR
-  latitude: -43.2520
-  longitude: -65.3090
+  latitude: -43.252
+  longitude: -65.309
 scores:
-  impact: 8.4
-  uniqueness: 8.9
-  significance: 9.1
-  experience: 8.6
-  depth: 8.0
+  impact: 9.1
+  uniqueness: 9.5
+  significance: 9.5
+  experience: 9.2
+  depth: 9.3
   categories:
-    nature: 9.3
-    history: 9.0
-    culture: 8.5
+    nature: 9.5
+    history: 9.4
+    culture: 9.2
+    family: 9.4

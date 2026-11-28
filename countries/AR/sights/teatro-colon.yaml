@@ -1,16 +1,16 @@
 id: sight-ar-teatro-colon
-name: "Teatro Colón"
+name: "Buenos Aires Teatro Colón Opera House Guided Heritage Visits and Performances"
 location:
   country_code: AR
-  latitude: -34.6010
-  longitude: -58.3830
+  latitude: -34.601
+  longitude: -58.383
 scores:
-  impact: 8.9
-  uniqueness: 8.9
-  significance: 9.4
-  experience: 8.8
-  depth: 7.9
+  impact: 9.3
+  uniqueness: 9.4
+  significance: 9.6
+  experience: 9.2
+  depth: 9.0
   categories:
-    architecture: 9.6
-    culture: 9.6
-    history: 9.2
+    architecture: 9.7
+    culture: 9.8
+    history: 9.4
