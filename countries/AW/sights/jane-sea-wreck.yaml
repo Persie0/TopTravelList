@@ -1,0 +1,16 @@
+id: sight-aw-jane-sea-wreck
+name: "Jane Sea Freighter Wreck and Reef Diving"
+location:
+  country_code: AW
+  latitude: 12.467
+  longitude: -69.989
+scores:
+  impact: 8.5
+  uniqueness: 8.4
+  significance: 7.9
+  experience: 8.9
+  depth: 8.3
+  categories:
+    adventure: 9.3
+    nature: 9.0
+    photography: 9.1
