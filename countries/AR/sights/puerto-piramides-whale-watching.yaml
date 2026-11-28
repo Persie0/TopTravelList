@@ -1,0 +1,16 @@
+id: sight-ar-puerto-piramides-whale-watching
+name: "Puerto Pirámides Southern Right Whale Boat-Watching Excursions"
+location:
+  country_code: AR
+  latitude: -42.573
+  longitude: -64.28
+scores:
+  impact: 9.4
+  uniqueness: 9.3
+  significance: 9.2
+  experience: 9.4
+  depth: 8.6
+  categories:
+    wildlife: 9.8
+    nature: 9.6
+    photography: 9.5

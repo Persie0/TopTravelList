@@ -1,16 +1,16 @@
 id: sight-ar-beagle-channel-argentine-excursions
-name: "Beagle Channel (Argentine excursions)"
+name: "Beagle Channel Argentine Navigation Les Éclaireurs Lighthouse and Bridges Islands"
 location:
   country_code: AR
-  latitude: -54.8700
-  longitude: -68.2000
+  latitude: -54.87
+  longitude: -68.2
 scores:
-  impact: 9.0
-  uniqueness: 8.9
-  significance: 8.2
-  experience: 8.8
-  depth: 8.3
+  impact: 9.2
+  uniqueness: 9.0
+  significance: 8.6
+  experience: 9.1
+  depth: 8.8
   categories:
     nature: 9.4
-    wildlife: 9.3
-    photography: 9.4
+    wildlife: 9.4
+    photography: 9.5

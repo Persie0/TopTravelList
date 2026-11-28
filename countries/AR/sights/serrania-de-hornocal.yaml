@@ -1,15 +1,15 @@
 id: sight-ar-serrania-de-hornocal
-name: "Serranía de Hornocal"
+name: "Serranía de Hornocal Fourteen-Colour Mountain Viewpoint"
 location:
   country_code: AR
-  latitude: -23.2150
-  longitude: -65.1900
+  latitude: -23.215
+  longitude: -65.19
 scores:
-  impact: 9.4
-  uniqueness: 9.2
-  significance: 7.8
-  experience: 8.3
-  depth: 6.9
+  impact: 9.7
+  uniqueness: 9.5
+  significance: 8.2
+  experience: 8.7
+  depth: 7.2
   categories:
-    nature: 9.4
-    photography: 9.7
+    nature: 9.6
+    photography: 9.8

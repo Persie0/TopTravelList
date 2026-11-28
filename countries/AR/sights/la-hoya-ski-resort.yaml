@@ -1,0 +1,16 @@
+id: sight-ar-la-hoya-ski-resort
+name: "Esquel La Hoya Ski Resort and Patagonian Mountain Experiences"
+location:
+  country_code: AR
+  latitude: -42.83
+  longitude: -71.26
+scores:
+  impact: 8.6
+  uniqueness: 8.4
+  significance: 8.1
+  experience: 8.9
+  depth: 8.7
+  categories:
+    adventure: 9.3
+    nature: 9.0
+    photography: 9.0

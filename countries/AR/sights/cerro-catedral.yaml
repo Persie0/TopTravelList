@@ -1,16 +1,16 @@
 id: sight-ar-cerro-catedral
-name: "Cerro Catedral"
+name: "Bariloche Cerro Catedral Ski Resort and Mountain Trails"
 location:
   country_code: AR
-  latitude: -41.1700
-  longitude: -71.4500
+  latitude: -41.17
+  longitude: -71.45
 scores:
-  impact: 8.9
-  uniqueness: 8.4
-  significance: 7.0
-  experience: 8.9
-  depth: 8.3
+  impact: 9.0
+  uniqueness: 8.9
+  significance: 8.8
+  experience: 9.4
+  depth: 9.2
   categories:
-    adventure: 9.4
-    photography: 9.2
-    nature: 8.9
+    adventure: 9.6
+    photography: 9.3
+    nature: 9.2
