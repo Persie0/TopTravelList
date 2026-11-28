@@ -1,15 +1,17 @@
 id: sight-ke-gedi
-name: "Historic Town and Archaeological Site of Gedi"
+name: "Gedi UNESCO Historic Swahili Town Archaeological Ruins and Museum"
 location:
   country_code: KE
   latitude: -3.310264
   longitude: 40.017264
 scores:
-  impact: 8.7
-  uniqueness: 9.1
-  significance: 9.3
-  experience: 8.6
-  depth: 8.5
+  impact: 8.8
+  uniqueness: 9.2
+  significance: 9.5
+  experience: 8.7
+  depth: 9.0
   categories:
-    history: 9.4
-    architecture: 9.1
+    history: 9.7
+    architecture: 9.3
+    culture: 9.4
+    photography: 9.1
