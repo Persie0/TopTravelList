@@ -1,0 +1,16 @@
+id: sight-pr-gozalandia-waterfalls
+name: "Gozalandia Waterfalls and Natural Swimming Pools"
+location:
+  country_code: PR
+  latitude: 18.357
+  longitude: -66.996
+scores:
+  impact: 8.8
+  uniqueness: 8.4
+  significance: 7.8
+  experience: 9.1
+  depth: 8.0
+  categories:
+    nature: 9.2
+    adventure: 9.2
+    photography: 9.3

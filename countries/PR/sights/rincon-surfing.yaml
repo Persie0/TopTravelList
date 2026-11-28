@@ -1,0 +1,17 @@
+id: sight-pr-rincon-surfing
+name: "Rincón Surfing Circuit and Tres Palmas Marine Reserve"
+location:
+  country_code: PR
+  latitude: 18.361
+  longitude: -67.267
+scores:
+  impact: 9.2
+  uniqueness: 9.0
+  significance: 9.1
+  experience: 9.4
+  depth: 9.1
+  categories:
+    adventure: 9.6
+    culture: 9.2
+    beaches: 9.4
+    wildlife: 9.1

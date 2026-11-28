@@ -1,0 +1,16 @@
+id: sight-pr-carite-charco-azul
+name: "Carite State Forest and Charco Azul Natural Pool"
+location:
+  country_code: PR
+  latitude: 18.09
+  longitude: -66.04
+scores:
+  impact: 8.4
+  uniqueness: 8.3
+  significance: 8.6
+  experience: 8.6
+  depth: 8.3
+  categories:
+    nature: 9.2
+    adventure: 8.9
+    wildlife: 8.8

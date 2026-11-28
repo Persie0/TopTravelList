@@ -1,0 +1,16 @@
+id: sight-pr-las-delicias-waterfall
+name: "Las Delicias Waterfall and Cloud Forest Scenery"
+location:
+  country_code: PR
+  latitude: 18.172
+  longitude: -66.514
+scores:
+  impact: 8.6
+  uniqueness: 8.1
+  significance: 7.6
+  experience: 8.5
+  depth: 7.5
+  categories:
+    nature: 9.1
+    photography: 9.2
+    adventure: 8.6
