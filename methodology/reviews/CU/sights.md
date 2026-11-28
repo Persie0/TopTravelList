@@ -2196,3 +2196,213 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: 85.85/100.
 - High-score challenge: More limited international distinction or visitor depth. No perfect scores proposed.
 - Remaining verification: exact coordinates, quantitative peers, Python validation, current opening and event schedules.
+
+## sight-cu-santa-lucia-bull-sharks — Santa Lucía Bull Shark Aggregation and Reef Diving — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/santa-lucia-bull-sharks.yaml)
+- Action: new (pass 461)
+- Precise subject: Predictable bull shark aggregations at the coastal bay entrance documented by IUCN ISRA; associated reefs and wreck diving. Only responsible non-feeding encounters considered; sightings not guaranteed.
+- Location check: 21.59, -77.04; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://sharkrayareas.org/portfolio-item/santa-lucia-coast-isra/; https://www.cuba.travel/en/destinations/camaguey/what-to-do/nautical-activities
+- Worldwide peers (qualitative; numerical comparison outstanding): Playa del Carmen bull sharks (MX); Gordo Banks (MX); Jardines de la Reina (CU); Beqa Lagoon (FJ).
+- Individual scores: impact 9.2, uniqueness 9.4, significance 9.3, experience 9.0, depth 9.0.
+- Categories: wildlife 9.6, adventure 9.4, nature 9.2.
+- Overall: 92.20/100.
+- High-score challenge: Distinct specialist experience supported by documented evidence; no perfect score.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current access and operating conditions.
+
+## sight-cu-vinales-mogote-climbing — Viñales Mogote Limestone Rock Climbing — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/vinales-mogote-climbing.yaml)
+- Action: new (pass 461)
+- Precise subject: Specific climbing activity distinct from UNESCO valley sightseeing; internationally documented steep limestone climbing; lawful access and qualified local guidance required.
+- Location check: 22.63, -83.72; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://www.nationalgeographic.com/adventure/article/rock-climb-vinales-cuba; https://www.mountainproject.com/area/106775390/cuba; https://www.thecrag.com/en/climbing/cuba/area/12546421
+- Worldwide peers (qualitative; numerical comparison outstanding): El Potrero Chico (MX); Railay (TH); Kalymnos (GR); La Huasteca (MX).
+- Individual scores: impact 9.1, uniqueness 9.2, significance 8.8, experience 9.3, depth 9.2.
+- Categories: adventure 9.5, nature 9.3, photography 9.2.
+- Overall: 91.05/100.
+- High-score challenge: Distinct specialist experience supported by documented evidence; no perfect score.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current access and operating conditions.
+
+## sight-cu-cayo-largo-western-beaches — Cayo Largo Playa Sirena and Playa Paraíso — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/cayo-largo-western-beaches.yaml)
+- Action: new (pass 461)
+- Precise subject: Connected western beach experience; excludes turtle conservation center. Exceptional sand and water, but comparable Caribbean and global beaches.
+- Location check: 21.614, -81.606; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://www.cuba.travel/en/destinations/isla-de-la-juventud/beaches-in-cayo-largo; https://www.lonelyplanet.com/articles/best-beaches-cuba
+- Worldwide peers (qualitative; numerical comparison outstanding): Playa Pilar (CU); Grace Bay (TC); Whitehaven (AU); Balandra (MX).
+- Individual scores: impact 9.2, uniqueness 8.5, significance 7.6, experience 9.2, depth 8.2.
+- Categories: beaches 9.6, relaxation 9.4, photography 9.4.
+- Overall: 86.05/100.
+- High-score challenge: More limited global distinction or visitor depth relative to peers.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current access and operating conditions.
+
+## sight-cu-la-farola-scenic-road — La Farola Mountain Highway and Viaduct — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/la-farola-scenic-road.yaml)
+- Action: new (pass 461)
+- Precise subject: Scenic mountain highway toward Baracoa, representative route point; not a travel safety or road condition assessment.
+- Location check: 20.19, -74.55; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://www.cuba.travel/en/destinations/baracoa-guantanamo/what-to-do/ecotourism; https://www.visitarcuba.org/viaducto-la-farola-baracoa
+- Worldwide peers (qualitative; numerical comparison outstanding): La Rumorosa (MX); Batopilas (MX); Trollstigen (NO); Transfăgărășan (RO).
+- Individual scores: impact 8.9, uniqueness 8.8, significance 8.8, experience 8.8, depth 8.6.
+- Categories: nature 9.1, photography 9.2, architecture 8.9.
+- Overall: 88.10/100.
+- High-score challenge: More limited global distinction or visitor depth relative to peers.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current access and operating conditions.
+
+## sight-cu-hershey-electric-railway — Hershey Electric Railway and Sugar Industry Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/hershey-electric-railway.yaml)
+- Action: new (pass 461)
+- Precise subject: Historic pioneering Cuban electric railway and industrial heritage; intrinsic normal-condition score, not promise of service. 2026 travel update reports service suspended except Hershey–Jaruco.
+- Location check: 23.14, -81.93; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://spectrum.ieee.org/hershey-electric-railway-cuba; https://www.seat61.com/Cuba.htm
+- Worldwide peers (qualitative; numerical comparison outstanding): Chepe (MX); National Railway Museum Puebla (MX); Darjeeling railway (IN); historic tramways worldwide.
+- Individual scores: impact 8.4, uniqueness 9.1, significance 9.1, experience 8.5, depth 8.4.
+- Categories: history 9.3, architecture 8.8, culture 8.8.
+- Overall: 87.30/100.
+- High-score challenge: More limited global distinction or visitor depth relative to peers.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current access and operating conditions.
+
+## sight-cu-bacunayagua-bridge — Bacunayagua Bridge and Yumurí Valley Viewpoint — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/bacunayagua-bridge.yaml)
+- Action: new (pass 461)
+- Precise subject: Scenic bridge and valley overlook; preliminary overview; distinct from valley boat tours.
+- Location check: 23.132, -81.667; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general knowledge only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative; numerical comparison outstanding): Baluarte Bridge (MX); Querétaro Aqueduct (MX); Millau Viaduct (FR); La Farola (CU).
+- Individual scores: impact 8.9, uniqueness 8.5, significance 8.4, experience 8.6, depth 8.2.
+- Categories: photography 9.2, architecture 9.0, nature 8.9.
+- Overall: 85.85/100.
+- High-score challenge: More limited global distinction or visitor depth relative to peers.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current access and operating conditions.
+
+## sight-cu-rio-canimar — Río Canímar River Canyon and Boat Excursions — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/rio-canimar.yaml)
+- Action: new (pass 461)
+- Precise subject: Provisional river and wooded limestone valley boat experience near Matanzas.
+- Location check: 23.032, -81.486; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general knowledge only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative; numerical comparison outstanding): Tamul (MX); Sumidero (MX); Río Secreto (MX); Yumuri canyon (CU).
+- Individual scores: impact 8.5, uniqueness 8.4, significance 8.0, experience 8.8, depth 8.4.
+- Categories: nature 9.0, photography 8.9, adventure 8.8.
+- Overall: 84.10/100.
+- High-score challenge: More limited global distinction or visitor depth relative to peers.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current access and operating conditions.
+
+## sight-cu-baracoa-yumuri-canyon — Baracoa Yumurí River Canyon — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/baracoa-yumuri-canyon.yaml)
+- Action: new (pass 461)
+- Precise subject: Provisional eastern Cuban river canyon and boat excursion, distinct from Matanzas Yumurí valley.
+- Location check: 20.311, -74.321; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general knowledge only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative; numerical comparison outstanding): Canímar (CU); Sumidero (MX); Pegüis (MX); El Yunque (CU).
+- Individual scores: impact 8.8, uniqueness 8.7, significance 8.2, experience 8.7, depth 8.5.
+- Categories: nature 9.1, photography 9.1, adventure 8.9.
+- Overall: 86.10/100.
+- High-score challenge: More limited global distinction or visitor depth relative to peers.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current access and operating conditions.
+
+## sight-cu-rio-toa-rafting — Río Toa Forest River Excursions — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/rio-toa-rafting.yaml)
+- Action: new (pass 461)
+- Precise subject: Provisional specific river experience in Toa basin, distinct from Alejandro de Humboldt park; river conditions and operator availability unknown.
+- Location check: 20.38, -74.55; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; retrieved excerpts consulted.
+- Sources consulted: https://www.cuba.travel/en/destinations/baracoa-guantanamo/what-to-do/ecotourism
+- Worldwide peers (qualitative; numerical comparison outstanding): Pacuare (CR); Jalcomulco (MX); Río Canímar (CU); Yumurí Canyon (CU).
+- Individual scores: impact 8.5, uniqueness 8.7, significance 8.6, experience 8.8, depth 8.6.
+- Categories: nature 9.1, adventure 9.0, wildlife 8.8.
+- Overall: 86.25/100.
+- High-score challenge: More limited global distinction or visitor depth relative to peers.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current access and operating conditions.
+
+## sight-cu-playa-ancon — Playa Ancón and Caribbean Coastal Beach — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/playa-ancon.yaml)
+- Action: new (pass 461)
+- Precise subject: Provisional beach assessment separate from Trinidad and Valley de los Ingenios.
+- Location check: 21.735, -79.994; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general knowledge only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative; numerical comparison outstanding): Varadero (CU); Playa Pilar (CU); Cayo Largo (CU); Nha Trang (VN).
+- Individual scores: impact 8.5, uniqueness 7.9, significance 7.2, experience 8.8, depth 7.9.
+- Categories: beaches 9.0, relaxation 9.1, photography 8.9.
+- Overall: 80.75/100.
+- High-score challenge: More limited global distinction or visitor depth relative to peers.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current access and operating conditions.
+
+## sight-cu-playa-esmeralda — Playa Esmeralda and Guardalavaca Coastal Beach Circuit — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/playa-esmeralda.yaml)
+- Action: new (pass 461)
+- Precise subject: Provisional assessment of nearby beach landscapes grouped as one coastal circuit.
+- Location check: 21.11, -75.86; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general knowledge only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative; numerical comparison outstanding): Varadero (CU); Playa Ancón (CU); Cayo Largo (CU); Grace Bay (TC).
+- Individual scores: impact 8.7, uniqueness 8.0, significance 7.3, experience 8.9, depth 8.0.
+- Categories: beaches 9.2, relaxation 9.2, photography 9.0.
+- Overall: 82.05/100.
+- High-score challenge: More limited global distinction or visitor depth relative to peers.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current access and operating conditions.
+
+## sight-cu-cayo-sabinal — Cayo Sabinal Beaches and Coastal Landscape — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/cayo-sabinal.yaml)
+- Action: new (pass 461)
+- Precise subject: Provisional undeveloped coastal landscape assessment; not the nearby Santa Lucía dive encounter.
+- Location check: 21.67, -77.25; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general knowledge only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative; numerical comparison outstanding): Cayo Jutías (CU); Cayo Levisa (CU); Cayo Coco (CU); Isla Contoy (MX).
+- Individual scores: impact 8.7, uniqueness 8.3, significance 7.7, experience 8.4, depth 8.1.
+- Categories: beaches 9.1, nature 9.0, relaxation 9.0.
+- Overall: 82.95/100.
+- High-score challenge: More limited global distinction or visitor depth relative to peers.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current access and operating conditions.
+
+## sight-cu-marea-del-portillo — Marea del Portillo Coastal Mountain Landscape — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/marea-del-portillo.yaml)
+- Action: new (pass 461)
+- Precise subject: Provisional coastal mountain and beach landscape in Granma, separate from Desembarco del Granma marine terraces.
+- Location check: 19.91, -77.22; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general knowledge only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative; numerical comparison outstanding): Yelapa (MX); San Carlos (MX); Playa Ancón (CU); Desembarco del Granma (CU).
+- Individual scores: impact 8.6, uniqueness 8.4, significance 7.8, experience 8.4, depth 8.1.
+- Categories: nature 9.0, photography 9.1, beaches 8.6.
+- Overall: 83.10/100.
+- High-score challenge: More limited global distinction or visitor depth relative to peers.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current access and operating conditions.
+
+## sight-cu-guajimico-coastal-cove — Guajimico Coastal Coves and Forest Trails — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/guajimico-coastal-cove.yaml)
+- Action: new (pass 461)
+- Precise subject: Provisional coves and forest trail experience along southern coast; distinct from Topes de Collantes.
+- Location check: 21.94, -80.24; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general knowledge only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative; numerical comparison outstanding): Yelapa (MX); Huatulco (MX); Playa Ancón (CU); Bay of Pigs (CU).
+- Individual scores: impact 8.5, uniqueness 8.3, significance 7.8, experience 8.6, depth 8.2.
+- Categories: nature 9.0, adventure 8.9, photography 8.9.
+- Overall: 82.95/100.
+- High-score challenge: More limited global distinction or visitor depth relative to peers.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current access and operating conditions.

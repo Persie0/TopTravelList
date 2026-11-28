@@ -1,0 +1,16 @@
+id: sight-cu-playa-esmeralda
+name: "Playa Esmeralda and Guardalavaca Coastal Beach Circuit"
+location:
+  country_code: CU
+  latitude: 21.11
+  longitude: -75.86
+scores:
+  impact: 8.7
+  uniqueness: 8.0
+  significance: 7.3
+  experience: 8.9
+  depth: 8.0
+  categories:
+    beaches: 9.2
+    relaxation: 9.2
+    photography: 9.0

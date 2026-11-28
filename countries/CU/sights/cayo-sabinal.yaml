@@ -1,0 +1,16 @@
+id: sight-cu-cayo-sabinal
+name: "Cayo Sabinal Beaches and Coastal Landscape"
+location:
+  country_code: CU
+  latitude: 21.67
+  longitude: -77.25
+scores:
+  impact: 8.7
+  uniqueness: 8.3
+  significance: 7.7
+  experience: 8.4
+  depth: 8.1
+  categories:
+    beaches: 9.1
+    nature: 9.0
+    relaxation: 9.0

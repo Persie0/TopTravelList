@@ -1,0 +1,16 @@
+id: sight-cu-guajimico-coastal-cove
+name: "Guajimico Coastal Coves and Forest Trails"
+location:
+  country_code: CU
+  latitude: 21.94
+  longitude: -80.24
+scores:
+  impact: 8.5
+  uniqueness: 8.3
+  significance: 7.8
+  experience: 8.6
+  depth: 8.2
+  categories:
+    nature: 9.0
+    adventure: 8.9
+    photography: 8.9
