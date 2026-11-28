@@ -3204,3 +3204,103 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: **82.85**. No perfect 10.
 - Limitations: Specific hiking route and current permission not verified.
 
+## Pass 468 — Cuban pilgrimage, waterfalls, wildlife and industrial heritage (2026-11-28)
+
+### sight-cu-san-lazaro-pilgrimage — San Lázaro National Sanctuary and El Rincón Pilgrimage — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/san-lazaro-pilgrimage.yaml)
+- Action: new
+- Precise subject: Annual December pilgrimage and sanctuary, not private religious ceremonies or the village as a whole.
+- Location: 22.95124, -82.42221; representative point.
+- Evidence status: fact-checked (historical event and religious tradition checked in two sources; current access unverified).
+- Evidence: Academic field study documents the annual pilgrimage, the Catholic and Afro-Cuban religious synthesis, and its importance to national identity. CiberCuba's 2024 report records the sanctuary's arrangements for thousands of visitors. — [source 1](https://portal.amelica.org/ameli/journal/413/4134563001/), [source 2](https://en.cibercuba.com/noticias/2024-12-16-u1-e208933-s27061-nid293906-santuario-nacional-detalla-medidas-celebracion-san); accessed 2026-11-28.
+- Worldwide peers: Our Lady of Guadalupe (Mexico): greater international pilgrimage scale; Lourdes (France): more extensive institutional complex; Bonfim pilgrimage (Brazil): comparable religious syncretism; El Cobre (Cuba): more monumental architecture.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.1 / 9.4 / 9.3 / 8.8 / 8.8. Mass gathering offers emotional impact; distinctive living religious synthesis supports uniqueness; national identity and diaspora heritage provide significance; respectful observation of public traditions is rewarding; pilgrimage and sanctuary provide depth, but architecture alone is modest.
+- Categories: culture: 9.5, history: 9.2.
+- Overall: **91.40**. No perfect 10.
+- Limitations: Coordinates https://mapcarta.com/W133801013. Seasonal event; 2026 schedule and public access not confirmed. Culture 9.5 reflects rare living syncretic tradition, not visitor numbers or a judgment of faith.
+
+### sight-cu-el-nicho-waterfalls — El Nicho Waterfalls and Natural Pools — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/el-nicho-waterfalls.yaml)
+- Action: new
+- Precise subject: Named waterfall circuit and pools, distinct from broad Topes de Collantes forest trails and Lake Hanabanilla.
+- Location: 22.03091, -80.13095; representative point.
+- Evidence status: source-linked-unverified (provisional editorial rating; source excerpts inspected).
+- Evidence: Cuba Travel documents ecological trails and bathing in pools beneath waterfalls on the established excursion. — [source 1](https://www.cuba.travel/en/destinations/cienfuegos/tours), [source 2](https://mapcarta.com/es/N1675791220); accessed 2026-11-28.
+- Worldwide peers: Kuang Si Falls (Laos): similar tiered turquoise pools; Plitvice (Croatia): larger lake and cascade system; Agua Azul (Mexico): more extensive cascades; Soroa (Cuba): more limited waterfall experience.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 8.5 / 8.1 / 9.1 / 8.5. Scenic cascades and pools drive impact; numerous global analogues limit rarity; local ecological interest supports significance; swimming and walking are highly rewarding in normal conditions; several cascades offer moderate depth.
+- Categories: nature: 9.1, photography: 9.3, adventure: 9, relaxation: 8.9.
+- Overall: **86.30**. No perfect 10.
+- Limitations: No guarantee of bathing permission or current trail conditions.
+
+### sight-cu-guanaroca-lagoon — Guanaroca Lagoon Flamingo and Birdwatching Excursion — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/guanaroca-lagoon.yaml)
+- Action: new
+- Precise subject: Named lagoon and guided boat/birding experience, not the entire Cienfuegos bay or Zapata wetland.
+- Location: 22.0625, -80.391944; representative point.
+- Evidence status: source-linked-unverified (provisional editorial rating; source excerpts inspected).
+- Evidence: Cuba Travel documents the protected lagoon, flamingos, endemic birds and guided boating. — [source 1](https://www.cuba.travel/en/destinations/cienfuegos/cienfuegos-natural-attractions), [source 2](https://www.cuba.travel/en/destinations/cienfuegos/tours); accessed 2026-11-28.
+- Worldwide peers: Celestún (Mexico): more substantial flamingo aggregations; Lake Nakuru (Kenya): broader wildlife context; Camargue (France): extensive wetland birding; Río Máximo (Cuba): greater breeding colony significance.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 8.5 / 8.7 / 8.8 / 8.5. Flamingo viewing and mangrove scenery provide impact; lagoon birding has global peers; protected habitat adds ecological significance; guided boating offers direct engagement; focused excursion limits depth.
+- Categories: wildlife: 9.2, nature: 9.1, photography: 9.2.
+- Overall: **86.45**. No perfect 10.
+- Limitations: Representative lagoon point https://geographic.org/geographic_names/name.php?c=cuba&fid=1481&uni=-2290969; sightings and boat operations are not guaranteed.
+
+### sight-cu-marcelo-salado-sugar-museum — Marcelo Salado Sugar Industry and Steam Railway Museum — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/marcelo-salado-sugar-museum.yaml)
+- Action: new
+- Precise subject: Former mill and locomotive collection near Caibarién, not the Hershey electric railway.
+- Location: 22.50711, -79.49199; representative point.
+- Evidence status: source-linked-unverified (provisional editorial rating; source excerpts inspected).
+- Evidence: TripCuba identifies the former mill as a sugar-industry museum; mapped steam museum lies within the complex. Lonely Planet search excerpt describes a locomotive collection and historically offered steam trips. — [source 1](https://www.tripcuba.org/marcelo-salado-sugar-industry-museum), [source 2](https://mapcarta.com/es/N2209540937); accessed 2026-11-28.
+- Worldwide peers: National Railway Museum York (UK): much greater rolling-stock scope; Völklingen Ironworks (Germany): larger industrial ensemble; Sugar Museum (Mauritius): more developed sugar interpretation; Hershey railway (Cuba): different electric railway heritage.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.6 / 9 / 8.9 / 8.7 / 8.9. Industrial machinery and locomotives offer impact; combined milling and steam rail is distinctive; sugar heritage adds historical significance; museum interpretation and historical railway experience reward visitors; collection breadth supports depth.
+- Categories: history: 9.2, culture: 9, photography: 8.9.
+- Overall: **88.05**. No perfect 10.
+- Limitations: Steam operation not assumed; Lonely Planet full page was inaccessible, so only the search excerpt was available.
+
+### sight-cu-san-francisco-asis-convent — San Francisco de Asís Church and Convent Sacred Art Museum — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/san-francisco-asis-convent.yaml)
+- Action: new
+- Precise subject: Individual basilica and convent museum, not all of Old Havana.
+- Location: 23.13709, -82.34848; representative point.
+- Evidence status: source-linked-unverified (provisional editorial rating; source excerpts inspected).
+- Evidence: Mapped Franciscan complex includes church and performance hall; the adjacent cloister houses sacred art according to the reference description. — [source 1](https://mapcarta.com/W38575195), [source 2](https://en.wikipedia.org/wiki/Basilica_of_San_Francisco_de_As%C3%ADs%2C_Havana); accessed 2026-11-28.
+- Worldwide peers: San Francisco Monastery Lima (Peru): broader cloisters and catacombs; Basilica of Saint Francis Assisi (Italy): far greater artistic significance; Santo Domingo Oaxaca (Mexico): more extensive ornament; Havana Cathedral (Cuba): distinct cathedral ensemble.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 8.6 / 8.9 / 8.7 / 8.6. Colonial stone architecture gives impact; convent form has many global equivalents; historic religious role supplies significance; museum and architecture support engagement; cloisters add depth.
+- Categories: architecture: 9.2, history: 9.1, culture: 9.
+- Overall: **87.05**. No perfect 10.
+- Limitations: Concert schedule and museum admission unverified.
+
+### sight-cu-cayo-saetia-wildlife — Cayo Saetía Island Wildlife Safari and Coastal Landscape — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/cayo-saetia-wildlife.yaml)
+- Action: new
+- Precise subject: Managed island wildlife viewing and coastal scenery, excluding hunting and lodging quality.
+- Location: 20.774, -75.55916; representative point.
+- Evidence status: source-linked-unverified (provisional editorial rating; source excerpts inspected).
+- Evidence: Cuba Travel describes a 42-square-kilometre park with zebras, antelope, buffalo and other animals; independent tourism reporting describes photographic safari. — [source 1](https://www.cuba.travel/en/blog/post/27548/a-tour-to-cayo-saet%C3%ADa), [source 2](https://www.visitarcuba.org/cayo-saetia-holguin); accessed 2026-11-28.
+- Worldwide peers: Serengeti (Tanzania): vastly stronger native wildlife significance; San Diego Safari Park (USA): comparable managed fauna but larger interpretive infrastructure; Cabárceno (Spain): comparable introduced-animal experience; Cayo Sabinal (Cuba): natural coastal landscape without exotic safari focus.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 8.8 / 7.6 / 8.8 / 8.6. Unusual wildlife and coast make a memorable combination; Caribbean setting provides distinction; introduced species limit conservation significance; photographic viewing and shoreline activities support experience and depth.
+- Categories: wildlife: 8.8, nature: 8.7, beaches: 9, photography: 9.1.
+- Overall: **85.10**. No perfect 10.
+- Limitations: Representative island visitor base https://mapcarta.com/32115996; many animals are non-native, not evidence of endemic biodiversity. Operations and animal welfare conditions not verified.
+
+### sight-cu-biran-historic-complex — Birán Historical Complex and Castro Family Birthplace Museum — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/biran-historic-complex.yaml)
+- Action: new
+- Precise subject: Birthplace and historic estate complex, not the surrounding municipality or a political endorsement.
+- Location: 20.54303, -75.90609; representative point.
+- Evidence status: source-linked-unverified (provisional editorial rating; source excerpts inspected).
+- Evidence: GeoNames-derived map identifies the historical birthplace and associated plantation; encyclopedia describes the historic complex and family estate. — [source 1](https://mapcarta.com/34066850), [source 2](https://es.wikipedia.org/wiki/Conjunto_Hist%C3%B3rico_de_Bir%C3%A1n); accessed 2026-11-28.
+- Worldwide peers: Mount Vernon (USA): more extensive preserved estate; Nelson Mandela House (South Africa): comparable political biography with different scale; Ho Chi Minh birthplace complex (Vietnam): comparable national historical significance; Moncada Museum (Cuba): more direct revolutionary event interpretation.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.3 / 8.7 / 9.2 / 8.4 / 8.6. Rural estate is historically evocative rather than monumental; personal biography adds distinction; international political history supports significance; house and estate interpretation provide moderate experience and depth.
+- Categories: history: 9.3, culture: 8.8.
+- Overall: **86.25**. No perfect 10.
+- Limitations: Exact current exhibit inventory and hours unverified.
+
