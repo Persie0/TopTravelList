@@ -1,16 +1,17 @@
 id: sight-co-las-lajas-sanctuary
-name: "Las Lajas Sanctuary"
+name: "Las Lajas Sanctuary Neo Gothic Canyon Church and Pilgrimage Heritage"
 location:
   country_code: CO
-  latitude: 0.8050
-  longitude: -77.5860
+  latitude: 0.805
+  longitude: -77.586
 scores:
-  impact: 9.2
+  impact: 9.3
   uniqueness: 9.4
-  significance: 8.7
-  experience: 8.8
-  depth: 7.5
+  significance: 9.0
+  experience: 8.9
+  depth: 8.6
   categories:
-    architecture: 9.6
-    photography: 9.7
-    culture: 8.9
+    architecture: 9.7
+    photography: 9.6
+    culture: 9.3
+    history: 9.0

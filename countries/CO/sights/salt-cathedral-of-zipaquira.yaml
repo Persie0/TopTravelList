@@ -1,16 +1,17 @@
 id: sight-co-salt-cathedral-of-zipaquira
-name: "Salt Cathedral of Zipaquirá"
+name: "Salt Cathedral of Zipaquirá Underground Architecture and Mining Heritage"
 location:
   country_code: CO
-  latitude: 5.0180
-  longitude: -74.0100
+  latitude: 5.018
+  longitude: -74.01
 scores:
-  impact: 8.9
-  uniqueness: 9.4
-  significance: 8.5
-  experience: 8.6
-  depth: 7.8
+  impact: 9.2
+  uniqueness: 9.5
+  significance: 9.0
+  experience: 9.1
+  depth: 8.9
   categories:
-    architecture: 9.5
-    photography: 9.3
-    culture: 8.7
+    architecture: 9.7
+    history: 9.1
+    culture: 9.3
+    photography: 9.5
