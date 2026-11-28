@@ -1,0 +1,17 @@
+id: sight-aq-atka-bay-emperor-penguins
+name: "Atka Bay Emperor Penguin Colony Fly-in Expedition"
+location:
+  country_code: AQ
+  latitude: -70.6167
+  longitude: -8.1333
+scores:
+  impact: 9.8
+  uniqueness: 9.8
+  significance: 9.5
+  experience: 9.1
+  depth: 9.0
+  categories:
+    wildlife: 9.9
+    nature: 9.8
+    photography: 9.9
+    adventure: 9.5

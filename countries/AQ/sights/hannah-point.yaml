@@ -1,0 +1,16 @@
+id: sight-aq-hannah-point
+name: "Hannah Point Livingston Island Penguin and Elephant Seal Wildlife Viewing"
+location:
+  country_code: AQ
+  latitude: -62.65
+  longitude: -60.6167
+scores:
+  impact: 9.1
+  uniqueness: 8.9
+  significance: 8.7
+  experience: 8.5
+  depth: 8.5
+  categories:
+    wildlife: 9.6
+    nature: 9.3
+    photography: 9.4

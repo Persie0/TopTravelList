@@ -1,0 +1,16 @@
+id: sight-aq-wilhelmina-bay-whale-watching
+name: "Wilhelmina Bay Humpback Whale and Zodiac Wildlife Viewing"
+location:
+  country_code: AQ
+  latitude: -64.65
+  longitude: -62.2
+scores:
+  impact: 9.6
+  uniqueness: 9.3
+  significance: 9.0
+  experience: 9.3
+  depth: 8.9
+  categories:
+    wildlife: 9.8
+    nature: 9.6
+    photography: 9.7

@@ -1,0 +1,16 @@
+id: sight-aq-king-george-island-antarctica-marathon
+name: "King George Island Antarctica Marathon and Half Marathon"
+location:
+  country_code: AQ
+  latitude: -62.19
+  longitude: -58.96
+scores:
+  impact: 8.7
+  uniqueness: 9.0
+  significance: 8.5
+  experience: 9.0
+  depth: 8.7
+  categories:
+    adventure: 9.5
+    nature: 9.0
+    photography: 8.8
