@@ -1,15 +1,15 @@
 id: sight-cl-piedras-rojas-aguas-calientes-salt-flat
-name: "Piedras Rojas (Aguas Calientes Salt Flat)"
+name: "Piedras Rojas Salar de Talar Red Rock and High Andean Salt Lake Landscape"
 location:
   country_code: CL
-  latitude: -23.9660
-  longitude: -67.6500
+  latitude: -23.966
+  longitude: -67.65
 scores:
-  impact: 9.2
-  uniqueness: 9.0
-  significance: 7.8
-  experience: 8.5
-  depth: 7.4
+  impact: 9.4
+  uniqueness: 9.2
+  significance: 8.4
+  experience: 8.9
+  depth: 8.3
   categories:
-    nature: 9.3
-    photography: 9.6
+    photography: 9.8
+    nature: 9.4

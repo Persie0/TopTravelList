@@ -1,0 +1,16 @@
+id: sight-cl-valle-de-los-condores
+name: "Valle de los Cóndores Basalt Cliffs and Rock Climbing"
+location:
+  country_code: CL
+  latitude: -35.98
+  longitude: -70.62
+scores:
+  impact: 9.0
+  uniqueness: 9.0
+  significance: 8.2
+  experience: 9.2
+  depth: 9.0
+  categories:
+    adventure: 9.6
+    nature: 9.2
+    photography: 9.3

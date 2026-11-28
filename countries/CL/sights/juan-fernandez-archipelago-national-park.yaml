@@ -1,16 +1,17 @@
 id: sight-cl-juan-fernandez-archipelago-national-park
-name: "Juan Fernández Archipelago National Park"
+name: "Juan Fernández Archipelago National Park Endemic Forest Trekking and Island Ecology"
 location:
   country_code: CL
-  latitude: -33.6400
-  longitude: -78.8500
+  latitude: -33.64
+  longitude: -78.85
 scores:
-  impact: 9.0
-  uniqueness: 9.4
-  significance: 9.3
-  experience: 7.9
-  depth: 8.5
+  impact: 9.2
+  uniqueness: 9.6
+  significance: 9.4
+  experience: 8.5
+  depth: 9.1
   categories:
-    nature: 9.6
-    wildlife: 9.5
-    photography: 9.2
+    nature: 9.8
+    wildlife: 9.6
+    photography: 9.3
+    adventure: 9.2
