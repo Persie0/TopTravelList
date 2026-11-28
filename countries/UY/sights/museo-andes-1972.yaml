@@ -1,15 +1,15 @@
 id: sight-uy-museo-andes-1972
-name: "Museo Andes 1972"
+name: "Montevideo Andes 1972 Memorial Museum Original Objects and Survivor History"
 location:
   country_code: UY
-  latitude: -34.9060
+  latitude: -34.906
   longitude: -56.2038
 scores:
-  impact: 7.6
-  uniqueness: 8.6
-  significance: 8.2
-  experience: 8.3
-  depth: 7.1
+  impact: 8.7
+  uniqueness: 9.2
+  significance: 9.3
+  experience: 8.6
+  depth: 8.6
   categories:
-    history: 8.6
-    culture: 8.2
+    history: 9.5
+    culture: 9.1
