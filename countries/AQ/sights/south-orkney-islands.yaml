@@ -1,0 +1,17 @@
+id: sight-aq-south-orkney-islands
+name: "South Orkney Islands Signy Wildlife and Laurie Island Scientific Heritage Expedition"
+location:
+  country_code: AQ
+  latitude: -60.72
+  longitude: -44.72
+scores:
+  impact: 9.0
+  uniqueness: 9.1
+  significance: 9.0
+  experience: 8.3
+  depth: 8.5
+  categories:
+    wildlife: 9.5
+    nature: 9.4
+    history: 9.3
+    photography: 9.3
