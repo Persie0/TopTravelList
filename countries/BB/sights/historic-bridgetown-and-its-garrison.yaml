@@ -1,16 +1,16 @@
 id: sight-bb-historic-bridgetown-and-its-garrison
-name: "Historic Bridgetown and its Garrison"
+name: "Historic Bridgetown and its Garrison UNESCO Colonial Streets and Military Heritage"
 location:
   country_code: BB
   latitude: 13.096667
   longitude: -59.613889
 scores:
-  impact: 8.6
-  uniqueness: 9.0
-  significance: 9.4
-  experience: 8.5
-  depth: 8.9
+  impact: 9.0
+  uniqueness: 9.1
+  significance: 9.6
+  experience: 8.8
+  depth: 9.2
   categories:
-    history: 9.4
-    architecture: 9.3
-    culture: 9.2
+    history: 9.7
+    architecture: 9.5
+    culture: 9.4
