@@ -1,0 +1,16 @@
+id: sight-bs-conception-island-national-park
+name: "Conception Island National Park and Marine Wildlife"
+location:
+  country_code: BS
+  latitude: 23.83535
+  longitude: -75.113858
+scores:
+  impact: 9.2
+  uniqueness: 9.1
+  significance: 9.3
+  experience: 8.7
+  depth: 9.0
+  categories:
+    nature: 9.5
+    wildlife: 9.5
+    photography: 9.3

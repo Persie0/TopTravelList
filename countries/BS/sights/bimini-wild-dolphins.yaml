@@ -1,0 +1,16 @@
+id: sight-bs-bimini-wild-dolphins
+name: "Bimini Wild Atlantic Spotted Dolphin Encounters"
+location:
+  country_code: BS
+  latitude: 25.79
+  longitude: -79.29
+scores:
+  impact: 9.4
+  uniqueness: 9.5
+  significance: 9.2
+  experience: 9.3
+  depth: 8.9
+  categories:
+    wildlife: 9.7
+    nature: 9.5
+    adventure: 9.4

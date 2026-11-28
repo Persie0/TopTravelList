@@ -1,0 +1,16 @@
+id: sight-bs-san-salvador-wall-diving
+name: "San Salvador Coral Reef and Wall Diving Circuit"
+location:
+  country_code: BS
+  latitude: 24.05
+  longitude: -74.54
+scores:
+  impact: 9.2
+  uniqueness: 9.0
+  significance: 9.0
+  experience: 9.3
+  depth: 9.2
+  categories:
+    adventure: 9.5
+    nature: 9.4
+    wildlife: 9.3
