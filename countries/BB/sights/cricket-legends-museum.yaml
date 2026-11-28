@@ -1,0 +1,16 @@
+id: sight-bb-cricket-legends-museum
+name: "Cricket Legends of Barbados Museum and West Indies Cricket Heritage"
+location:
+  country_code: BB
+  latitude: 13.106
+  longitude: -59.622
+scores:
+  impact: 8.0
+  uniqueness: 8.5
+  significance: 9.0
+  experience: 8.3
+  depth: 8.5
+  categories:
+    history: 9.3
+    culture: 9.2
+    family: 8.6
