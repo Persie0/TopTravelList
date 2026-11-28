@@ -1,0 +1,16 @@
+id: sight-ug-entebbe-botanical-gardens
+name: "Entebbe Botanical Gardens Lake Victoria Forest and Bird Walks"
+location:
+  country_code: UG
+  latitude: 0.063
+  longitude: 32.484
+scores:
+  impact: 8.0
+  uniqueness: 8.3
+  significance: 8.4
+  experience: 8.5
+  depth: 8.2
+  categories:
+    nature: 9.1
+    wildlife: 8.9
+    relaxation: 9.0

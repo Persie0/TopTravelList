@@ -1,0 +1,16 @@
+id: sight-ug-matheniko-bokora-reserves
+name: "Matheniko and Bokora Wildlife Reserves Karamoja Dryland Habitats"
+location:
+  country_code: UG
+  latitude: 2.65
+  longitude: 34.33
+scores:
+  impact: 8.2
+  uniqueness: 8.7
+  significance: 8.7
+  experience: 7.7
+  depth: 8.3
+  categories:
+    wildlife: 9.0
+    nature: 9.2
+    photography: 8.9

@@ -1,0 +1,16 @@
+id: sight-ug-bugungu-karuma-reserves
+name: "Bugungu and Karuma Wildlife Reserves Murchison Conservation Landscape"
+location:
+  country_code: UG
+  latitude: 1.78
+  longitude: 31.91
+scores:
+  impact: 8.2
+  uniqueness: 8.4
+  significance: 8.7
+  experience: 7.8
+  depth: 8.2
+  categories:
+    wildlife: 9.1
+    nature: 9.2
+    photography: 8.9
