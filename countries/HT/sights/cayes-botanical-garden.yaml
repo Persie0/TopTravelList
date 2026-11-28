@@ -1,0 +1,16 @@
+id: sight-ht-cayes-botanical-garden
+name: "Cayes Botanical Garden and Native Plant Conservation"
+location:
+  country_code: HT
+  latitude: 18.23467
+  longitude: -73.7552
+scores:
+  impact: 8.1
+  uniqueness: 8.5
+  significance: 8.9
+  experience: 8.5
+  depth: 8.7
+  categories:
+    nature: 9.2
+    wildlife: 8.6
+    relaxation: 8.8
