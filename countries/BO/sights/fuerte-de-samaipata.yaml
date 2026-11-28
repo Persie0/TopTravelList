@@ -1,16 +1,16 @@
 id: sight-bo-fuerte-de-samaipata
-name: "Fuerte de Samaipata"
+name: "Fuerte de Samaipata Carved Ceremonial Rock and Archaeological Settlement (UNESCO property)"
 location:
   country_code: BO
   latitude: -18.1772
   longitude: -63.8197
 scores:
-  impact: 8.9
+  impact: 9.0
   uniqueness: 9.5
-  significance: 9.3
+  significance: 9.7
   experience: 8.7
-  depth: 8.3
+  depth: 8.9
   categories:
-    history: 9.4
-    architecture: 9.2
-    photography: 9.1
+    history: 9.7
+    culture: 9.5
+    architecture: 9.3

@@ -1,15 +1,17 @@
 id: sight-bo-kaa-iya-del-gran-chaco-national-park
-name: "Kaa-Iya del Gran Chaco National Park"
+name: "Kaa-Iya del Gran Chaco National Park Guided Dry Forest Jaguar and Wildlife Expeditions"
 location:
   country_code: BO
-  latitude: -19.3500
-  longitude: -60.5000
+  latitude: -19.35
+  longitude: -60.5
 scores:
-  impact: 8.7
-  uniqueness: 9.1
-  significance: 9.4
-  experience: 8.5
-  depth: 8.8
+  impact: 8.9
+  uniqueness: 9.4
+  significance: 9.3
+  experience: 8.9
+  depth: 9.1
   categories:
-    nature: 9.4
-    wildlife: 9.5
+    wildlife: 9.7
+    nature: 9.5
+    adventure: 9.3
+    photography: 9.4

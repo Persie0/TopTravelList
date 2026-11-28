@@ -1,15 +1,16 @@
 id: sight-bo-casa-de-la-libertad
-name: "Casa de la Libertad"
+name: "Sucre Casa de la Libertad Independence History Museum"
 location:
   country_code: BO
   latitude: -19.0474
   longitude: -65.2598
 scores:
-  impact: 8.0
-  uniqueness: 8.4
-  significance: 9.1
-  experience: 8.3
-  depth: 7.6
+  impact: 8.6
+  uniqueness: 9.1
+  significance: 9.8
+  experience: 8.8
+  depth: 9.0
   categories:
-    history: 9.4
-    culture: 8.8
+    history: 9.8
+    culture: 9.5
+    architecture: 9.1
