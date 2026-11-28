@@ -1,0 +1,16 @@
+id: sight-vg-the-indians
+name: "The Indians and Pelican Island Reef Diving and Snorkeling"
+location:
+  country_code: VG
+  latitude: 18.334
+  longitude: -64.634
+scores:
+  impact: 9.0
+  uniqueness: 8.7
+  significance: 8.4
+  experience: 9.1
+  depth: 8.6
+  categories:
+    adventure: 9.4
+    wildlife: 9.3
+    nature: 9.3

@@ -1,0 +1,16 @@
+id: sight-vg-anegada-iguana-headstart
+name: "Anegada Rock Iguana Headstart Facility and Guided Conservation Visit"
+location:
+  country_code: VG
+  latitude: 18.727
+  longitude: -64.323
+scores:
+  impact: 8.4
+  uniqueness: 9.5
+  significance: 9.5
+  experience: 8.1
+  depth: 8.5
+  categories:
+    wildlife: 9.6
+    nature: 9.3
+    culture: 8.8
