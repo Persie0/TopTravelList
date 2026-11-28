@@ -1,15 +1,17 @@
 id: sight-mg-ankarafantsika
-name: "Ankarafantsika National Park"
+name: "Ankarafantsika National Park Coquerel's Sifaka Endemic Birds and Ankarokaroka Canyon"
 location:
   country_code: MG
   latitude: -16.221056
   longitude: 46.941828
 scores:
-  impact: 8.8
-  uniqueness: 9.1
+  impact: 9.1
+  uniqueness: 9.3
   significance: 9.3
-  experience: 8.7
-  depth: 8.7
+  experience: 9.0
+  depth: 9.0
   categories:
-    nature: 9.3
-    wildlife: 9.2
+    nature: 9.5
+    wildlife: 9.7
+    photography: 9.5
+    adventure: 9.0
