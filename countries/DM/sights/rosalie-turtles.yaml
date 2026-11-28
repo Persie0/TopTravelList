@@ -1,0 +1,16 @@
+id: sight-dm-rosalie-turtles
+name: "Rosalie Bay Seasonal Sea Turtle Conservation and Supervised Nesting Observation"
+location:
+  country_code: DM
+  latitude: 15.371
+  longitude: -61.26
+scores:
+  impact: 9.1
+  uniqueness: 9.2
+  significance: 9.3
+  experience: 9.0
+  depth: 8.8
+  categories:
+    wildlife: 9.8
+    nature: 9.5
+    photography: 9.2

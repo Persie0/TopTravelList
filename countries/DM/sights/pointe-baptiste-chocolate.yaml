@@ -1,0 +1,15 @@
+id: sight-dm-pointe-baptiste-chocolate
+name: "Pointe Baptiste Estate Bean-to-Bar Chocolate Factory"
+location:
+  country_code: DM
+  latitude: 15.593
+  longitude: -61.341
+scores:
+  impact: 7.9
+  uniqueness: 8.4
+  significance: 8.2
+  experience: 8.7
+  depth: 8.1
+  categories:
+    food: 9.4
+    culture: 9.0

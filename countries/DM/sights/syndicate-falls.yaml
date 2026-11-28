@@ -1,0 +1,16 @@
+id: sight-dm-syndicate-falls
+name: "Syndicate Falls and Picard River Rainforest Walk"
+location:
+  country_code: DM
+  latitude: 15.521
+  longitude: -61.428
+scores:
+  impact: 8.4
+  uniqueness: 8.0
+  significance: 7.4
+  experience: 8.5
+  depth: 7.8
+  categories:
+    nature: 9.0
+    photography: 9.0
+    adventure: 8.7
