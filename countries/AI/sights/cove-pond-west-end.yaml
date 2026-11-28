@@ -1,0 +1,15 @@
+id: sight-ai-cove-pond-west-end
+name: "Cove Pond and West End Coastal Wetland Birdwatching"
+location:
+  country_code: AI
+  latitude: 18.171
+  longitude: -63.136
+scores:
+  impact: 8.0
+  uniqueness: 8.4
+  significance: 8.4
+  experience: 8.0
+  depth: 8.0
+  categories:
+    wildlife: 9.1
+    nature: 9.0

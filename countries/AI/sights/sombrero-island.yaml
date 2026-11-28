@@ -1,0 +1,16 @@
+id: sight-ai-sombrero-island
+name: "Sombrero Island Nature Reserve and Offshore Seabird Observation (authorized visits)"
+location:
+  country_code: AI
+  latitude: 18.588
+  longitude: -63.426
+scores:
+  impact: 8.9
+  uniqueness: 9.3
+  significance: 9.5
+  experience: 7.7
+  depth: 8.5
+  categories:
+    wildlife: 9.7
+    nature: 9.5
+    history: 8.9

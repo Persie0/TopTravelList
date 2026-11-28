@@ -1,0 +1,16 @@
+id: sight-ai-national-trust-turtle-patrol
+name: "Anguilla National Trust Seasonal Sea Turtle Conservation Patrol"
+location:
+  country_code: AI
+  latitude: 18.217
+  longitude: -63.057
+scores:
+  impact: 8.9
+  uniqueness: 9.1
+  significance: 9.2
+  experience: 8.6
+  depth: 8.8
+  categories:
+    wildlife: 9.6
+    nature: 9.4
+    adventure: 9.0

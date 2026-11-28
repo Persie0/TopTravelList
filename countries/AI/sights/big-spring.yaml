@@ -1,15 +1,15 @@
 id: sight-ai-big-spring
-name: "Big Spring Heritage Site"
+name: "Big Spring Heritage Site and Indigenous Petroglyphs"
 location:
   country_code: AI
   latitude: 18.254
   longitude: -63.009
 scores:
-  impact: 7.9
-  uniqueness: 8.8
-  significance: 8.9
-  experience: 8.1
-  depth: 7.4
+  impact: 8.4
+  uniqueness: 9.1
+  significance: 9.4
+  experience: 8.4
+  depth: 8.4
   categories:
-    history: 9.1
-    culture: 8.8
+    history: 9.5
+    culture: 9.3
