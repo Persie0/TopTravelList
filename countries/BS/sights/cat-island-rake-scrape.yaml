@@ -1,0 +1,16 @@
+id: sight-bs-cat-island-rake-scrape
+name: "Cat Island Rake and Scrape Festival"
+location:
+  country_code: BS
+  latitude: 24.62
+  longitude: -75.67
+scores:
+  impact: 9.0
+  uniqueness: 9.4
+  significance: 9.3
+  experience: 9.1
+  depth: 8.9
+  categories:
+    culture: 9.6
+    history: 9.2
+    nightlife: 9.2
