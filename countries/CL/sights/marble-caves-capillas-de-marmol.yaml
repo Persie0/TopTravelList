@@ -1,15 +1,16 @@
 id: sight-cl-marble-caves-capillas-de-marmol
-name: "Marble Caves (Capillas de Mármol)"
+name: "Marble Caves Capillas de Mármol Guided Boat and Kayak Excursions"
 location:
   country_code: CL
-  latitude: -46.6540
-  longitude: -72.6290
+  latitude: -46.654
+  longitude: -72.629
 scores:
-  impact: 9.5
-  uniqueness: 9.6
-  significance: 8.2
-  experience: 8.9
-  depth: 7.3
+  impact: 9.7
+  uniqueness: 9.8
+  significance: 8.8
+  experience: 9.1
+  depth: 8.0
   categories:
-    nature: 9.6
-    photography: 9.8
+    nature: 9.8
+    photography: 9.9
+    adventure: 9.2

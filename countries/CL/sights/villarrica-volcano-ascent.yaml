@@ -1,0 +1,16 @@
+id: sight-cl-villarrica-volcano-ascent
+name: "Villarrica Volcano Guided Crater Summit Ascent"
+location:
+  country_code: CL
+  latitude: -39.42
+  longitude: -71.939
+scores:
+  impact: 9.4
+  uniqueness: 9.3
+  significance: 8.8
+  experience: 9.4
+  depth: 8.8
+  categories:
+    adventure: 9.7
+    nature: 9.5
+    photography: 9.4
