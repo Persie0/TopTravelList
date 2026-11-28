@@ -1,0 +1,16 @@
+id: sight-pe-chachani-expedition
+name: "Chachani Volcano Guided High Altitude Summit Expedition"
+location:
+  country_code: PE
+  latitude: -16.191
+  longitude: -71.53
+scores:
+  impact: 8.9
+  uniqueness: 8.7
+  significance: 8.4
+  experience: 8.6
+  depth: 8.6
+  categories:
+    adventure: 9.4
+    nature: 9.1
+    photography: 9.2

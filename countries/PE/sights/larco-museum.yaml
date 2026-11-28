@@ -1,15 +1,15 @@
 id: sight-pe-larco-museum
-name: "Larco Museum"
+name: "Larco Museum Pre-Columbian Art and Visible Archaeological Storage"
 location:
   country_code: PE
-  latitude: -12.0720
-  longitude: -77.0700
+  latitude: -12.072
+  longitude: -77.07
 scores:
-  impact: 8.6
-  uniqueness: 8.9
-  significance: 9.2
-  experience: 8.9
-  depth: 8.4
+  impact: 9.0
+  uniqueness: 9.3
+  significance: 9.5
+  experience: 9.1
+  depth: 9.3
   categories:
-    history: 9.6
-    culture: 9.4
+    history: 9.8
+    culture: 9.5

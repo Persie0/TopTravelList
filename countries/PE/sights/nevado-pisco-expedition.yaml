@@ -1,0 +1,16 @@
+id: sight-pe-nevado-pisco-expedition
+name: "Nevado Pisco Mountain Guided Cordillera Blanca Glacier Expedition"
+location:
+  country_code: PE
+  latitude: -9.091
+  longitude: -77.606
+scores:
+  impact: 9.1
+  uniqueness: 8.8
+  significance: 8.5
+  experience: 8.7
+  depth: 8.9
+  categories:
+    adventure: 9.5
+    nature: 9.4
+    photography: 9.4
