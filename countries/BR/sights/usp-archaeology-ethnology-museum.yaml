@@ -1,0 +1,15 @@
+id: sight-br-usp-archaeology-ethnology-museum
+name: "São Paulo USP Archaeology and Ethnology Museum Indigenous and Archaeological Collections"
+location:
+  country_code: BR
+  latitude: -23.557
+  longitude: -46.738
+scores:
+  impact: 8.3
+  uniqueness: 8.9
+  significance: 9.3
+  experience: 8.4
+  depth: 8.8
+  categories:
+    history: 9.5
+    culture: 9.4
