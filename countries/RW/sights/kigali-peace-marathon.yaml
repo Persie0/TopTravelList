@@ -1,0 +1,15 @@
+id: sight-rw-kigali-peace-marathon
+name: "Kigali International Peace Marathon"
+location:
+  country_code: RW
+  latitude: -1.95
+  longitude: 30.09
+scores:
+  impact: 8.4
+  uniqueness: 8.6
+  significance: 9.0
+  experience: 8.8
+  depth: 8.5
+  categories:
+    adventure: 9.2
+    culture: 9.2

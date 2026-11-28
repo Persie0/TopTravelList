@@ -1,0 +1,16 @@
+id: sight-rw-tour-du-rwanda
+name: "Tour du Rwanda International Road Cycling Stage Race"
+location:
+  country_code: RW
+  latitude: -1.95
+  longitude: 30.06
+scores:
+  impact: 9.0
+  uniqueness: 9.0
+  significance: 9.2
+  experience: 9.1
+  depth: 8.9
+  categories:
+    adventure: 9.4
+    culture: 9.3
+    photography: 9.2
