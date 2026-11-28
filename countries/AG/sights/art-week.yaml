@@ -1,0 +1,15 @@
+id: sight-ag-art-week
+name: "Antigua and Barbuda Art Week Exhibitions and Art Trail"
+location:
+  country_code: AG
+  latitude: 17.121
+  longitude: -61.845
+scores:
+  impact: 8.0
+  uniqueness: 8.2
+  significance: 8.4
+  experience: 8.6
+  depth: 8.4
+  categories:
+    culture: 9.2
+    photography: 8.5

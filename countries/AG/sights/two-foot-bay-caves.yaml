@@ -1,5 +1,5 @@
 id: sight-ag-two-foot-bay-caves
-name: "Two Foot Bay Caves"
+name: "Two Foot Bay Caves and Indian Cave Indigenous Petroglyphs"
 location:
   country_code: AG
   latitude: 17.678
@@ -7,10 +7,11 @@ location:
 scores:
   impact: 8.3
   uniqueness: 8.8
-  significance: 8.7
-  experience: 7.9
-  depth: 7.3
+  significance: 8.9
+  experience: 8.0
+  depth: 7.8
   categories:
-    history: 9.1
+    history: 9.3
     nature: 8.9
-    culture: 8.8
+    culture: 9.0
+    adventure: 8.7

@@ -1,0 +1,15 @@
+id: sight-ag-st-johns-public-market
+name: "St John's Public Market and Antiguan Local Produce"
+location:
+  country_code: AG
+  latitude: 17.118
+  longitude: -61.844
+scores:
+  impact: 7.8
+  uniqueness: 7.9
+  significance: 8.0
+  experience: 8.5
+  depth: 8.1
+  categories:
+    food: 9.2
+    culture: 9.0
