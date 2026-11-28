@@ -5,12 +5,12 @@ location:
   latitude: 18.328
   longitude: -65.318
 scores:
-  impact: 9.0
-  uniqueness: 8.3
-  significance: 6.6
-  experience: 9.1
-  depth: 7.2
+  impact: 9.4
+  uniqueness: 8.7
+  significance: 8.0
+  experience: 9.3
+  depth: 8.0
   categories:
-    beaches: 9.4
-    relaxation: 9.2
-    photography: 9.0
+    beaches: 9.7
+    photography: 9.5
+    relaxation: 9.4

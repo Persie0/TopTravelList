@@ -1,0 +1,16 @@
+id: sight-pr-el-capitolio
+name: "El Capitolio de Puerto Rico and Constitutional Heritage"
+location:
+  country_code: PR
+  latitude: 18.466
+  longitude: -66.106
+scores:
+  impact: 8.7
+  uniqueness: 8.6
+  significance: 9.3
+  experience: 8.7
+  depth: 8.7
+  categories:
+    architecture: 9.4
+    history: 9.4
+    culture: 9.0

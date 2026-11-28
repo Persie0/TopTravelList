@@ -1,0 +1,16 @@
+id: sight-pr-humacao-nature-reserve
+name: "Humacao Nature Reserve Lagoon Trails and Wildlife Observation"
+location:
+  country_code: PR
+  latitude: 18.16
+  longitude: -65.77
+scores:
+  impact: 8.6
+  uniqueness: 8.6
+  significance: 8.9
+  experience: 8.8
+  depth: 8.7
+  categories:
+    nature: 9.3
+    wildlife: 9.4
+    adventure: 9.0

@@ -1,0 +1,16 @@
+id: sight-pr-caguas-botanical-cultural-garden
+name: "Caguas Botanical and Cultural Garden William Miranda Marín"
+location:
+  country_code: PR
+  latitude: 18.234
+  longitude: -66.05
+scores:
+  impact: 8.5
+  uniqueness: 8.5
+  significance: 8.8
+  experience: 8.8
+  depth: 8.8
+  categories:
+    nature: 9.2
+    culture: 9.1
+    history: 9.0

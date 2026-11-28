@@ -1,0 +1,16 @@
+id: sight-pr-pterocarpus-forest
+name: "Palmas del Mar Pterocarpus Forest Boardwalk and Freshwater Swamp"
+location:
+  country_code: PR
+  latitude: 18.094
+  longitude: -65.802
+scores:
+  impact: 8.5
+  uniqueness: 8.9
+  significance: 9.0
+  experience: 8.6
+  depth: 8.2
+  categories:
+    nature: 9.4
+    wildlife: 9.2
+    photography: 9.1

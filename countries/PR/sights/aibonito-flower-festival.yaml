@@ -1,0 +1,16 @@
+id: sight-pr-aibonito-flower-festival
+name: "Aibonito Festival de las Flores and Horticultural Exhibitions"
+location:
+  country_code: PR
+  latitude: 18.139
+  longitude: -66.266
+scores:
+  impact: 8.7
+  uniqueness: 8.7
+  significance: 8.7
+  experience: 9.0
+  depth: 8.7
+  categories:
+    nature: 9.3
+    culture: 9.1
+    photography: 9.3

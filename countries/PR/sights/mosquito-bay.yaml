@@ -6,10 +6,11 @@ location:
   longitude: -65.449
 scores:
   impact: 9.6
-  uniqueness: 9.5
-  significance: 8.8
-  experience: 9.2
-  depth: 7.8
+  uniqueness: 9.9
+  significance: 9.4
+  experience: 9.5
+  depth: 8.8
   categories:
-    nature: 9.5
-    adventure: 9.2
+    nature: 9.9
+    adventure: 9.5
+    wildlife: 9.4
