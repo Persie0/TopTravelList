@@ -1,0 +1,16 @@
+id: sight-cu-havana-railway-museum
+name: "Cuban Railway Museum and Cristina Station"
+location:
+  country_code: CU
+  latitude: 23.1229
+  longitude: -82.36493
+scores:
+  impact: 8.4
+  uniqueness: 8.7
+  significance: 8.8
+  experience: 8.5
+  depth: 8.6
+  categories:
+    history: 9.1
+    culture: 8.9
+    photography: 8.7

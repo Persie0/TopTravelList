@@ -3304,3 +3304,117 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: **86.25**. No perfect 10.
 - Limitations: Exact current exhibit inventory and hours unverified.
 
+## Pass 469 — Cuban geology, architecture and transport heritage (2026-11-28)
+
+### sight-cu-yara-majayara-archaeological-trails — Yara–Majayara Archaeological Trails and Rock Art — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/yara-majayara-archaeological-trails.yaml)
+- Action: new
+- Precise subject: Archaeological trails and cave art of the Majayara terraces, excluding Baracoa's urban museums and surrounding forest reserves.
+- Location: 20.33666, -74.4643; representative point.
+- Evidence status: source-linked-unverified (source excerpts inspected; provisional editorial assessment).
+- Evidence: Cuba Travel describes a guided excursion through terraces, caves, Indigenous pictographs, engravings and historical water channels; Lonely Planet independently describes the archaeological trail and freshwater cave pool. — [source 1](https://www.cuba.travel/en/destinations/baracoa-guantanamo/what-to-do/excursions-in-guantanamo), [source 2](https://www.lonelyplanet.com/points-of-interest/yara-majayara/1335432); accessed 2026-11-28.
+- Worldwide peers: Cueva de las Manos (Argentina): stronger globally recognized rock art; Serra da Capivara (Brazil): far broader archaeological landscape; Cueva de las Maravillas (Dominican Republic): comparable cave art and more developed tours; El Chorro de Maíta (Cuba): more concentrated museum interpretation.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 9.2 / 9.2 / 8.7 / 8.8. Cave and terrace scenery offers impact; the combined rock-art and water-channel context is distinctive; Indigenous archaeology supports significance; guided exploration is engaging; multiple features support depth without transferring the entire region's value.
+- Categories: history: 9.2, nature: 9, adventure: 9, culture: 9.1.
+- Overall: **89.65**. No perfect 10.
+- Limitations: Representative locality point, not trail entrance: https://mapcarta.com/19442416. Current route and access not verified.
+
+### sight-cu-los-monitongos-hatibonico — Los Monitongos Rock Formations and Hatibonico Ecological Trail — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/los-monitongos-hatibonico.yaml)
+- Action: new
+- Precise subject: Distinct rock hills and associated ecological trail in Hatibonico, not all southern Cuban drylands.
+- Location: 19.94203, -75.31244; representative point.
+- Evidence status: source-linked-unverified (source excerpts inspected; provisional editorial assessment).
+- Evidence: Cuba's 2022 geosite declaration identifies the unusual geomorphology near Hatibonico; official tourism describes the Tinajones ecological route and dryland/oasis contrast. — [source 1](https://www.cibercuba.com/s/gacetaoficial/resolucion-119-de-2022-de-ministerio-de-energia-y-minas), [source 2](https://www.cuba.travel/en/destinations/baracoa-guantanamo/what-to-do/ecotourism); accessed 2026-11-28.
+- Worldwide peers: Bisti Badlands (USA): more extensive sculpted formations; Cappadocia (Türkiye): much greater landscape and cultural scope; Ischigualasto (Argentina): larger geological landscape; Viñales (Cuba): more iconic karst scenery.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 9.1 / 8.7 / 8.6 / 8.5. Striking unusual relief supplies impact; dryland rock forms are relatively distinctive in an island setting; scientific merit is strong regionally; ecological walk offers direct experience; site scope is smaller than flagship landscapes.
+- Categories: nature: 9.2, photography: 9.2, adventure: 8.8.
+- Overall: **87.95**. No perfect 10.
+- Limitations: Viewpoint coordinates https://mapcarta.com/N6537704586; current excursions and access unverified.
+
+### sight-cu-najasa-fossil-forest — Najasa Fossil Forest and Petrified Wood Deposits — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/najasa-fossil-forest.yaml)
+- Action: new
+- Precise subject: Petrified tree deposits in Najasa, not the entire Sierra del Chorrillo reserve.
+- Location: 20.99706, -77.71223; representative point.
+- Evidence status: source-linked-unverified (source excerpts inspected; provisional editorial assessment).
+- Evidence: Cuba Travel describes petrified tree remains and national monument status; CubaNet's 2024 report identifies four deposits, with mixed preservation. — [source 1](https://www.cuba.travel/en/destinations/camaguey/what-to-do/natural-attractions), [source 2](https://s3.eu-central-1.amazonaws.com/qurium/cubanet.org/entretenimiento-un-tesoro-olvidado-el-bosque-fosil-de-najasa.html); accessed 2026-11-28.
+- Worldwide peers: Petrified Forest National Park (USA): larger visible concentrations and developed interpretation; Lesvos Petrified Forest (Greece): broader preserved fossil landscape; Jaramillo Petrified Forest (Argentina): more dramatic trunks; ordinary fossil displays: less meaningful in-situ context.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.2 / 9 / 9.1 / 7.8 / 8.4. Visible fossil trunks are compelling but dispersed; Caribbean fossil-forest concentration is unusual; paleobotanical significance is strong; limited verified visitor infrastructure constrains experience; separate deposits offer scientific depth.
+- Categories: nature: 9.1, history: 8.7, photography: 8.6.
+- Overall: **85.40**. No perfect 10.
+- Limitations: Coordinate is a proxy at La Belén reserve visitor base https://mapcarta.com/W645593813, not any precise fossil exposure. Deposit condition and access vary; no excavation or collecting implied.
+
+### sight-cu-palmar-de-junco — Palmar de Junco Historic Baseball Stadium — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/palmar-de-junco.yaml)
+- Action: new
+- Precise subject: Historic stadium and baseball heritage, not the city's modern stadium or a guaranteed game.
+- Location: 23.03416, -81.58029; representative point.
+- Evidence status: source-linked-unverified (source excerpts inspected; provisional editorial assessment).
+- Evidence: Official Matanzas tourism calls it a national monument and historic baseball venue; TripCuba describes continuing academy use and some tournaments. — [source 1](https://www.cuba.travel/en/destinations/matanzas/cultural-scenario), [source 2](https://www.tripcuba.org/palmar-de-junco-stadium); accessed 2026-11-28.
+- Worldwide peers: Fenway Park (USA): stronger established spectator experience; Koshien Stadium (Japan): greater active sporting tradition; Lord's (UK): comparable historic sport heritage with deeper interpretation; ordinary local stadiums: less foundational heritage.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.2 / 8.9 / 9.2 / 8.1 / 8.1. Historic field gives emotional rather than monumental impact; early baseball role makes it distinctive; national sporting heritage supports significance; visitor activities are less certain than major active stadiums; modest site limits depth.
+- Categories: history: 9.3, culture: 9.1.
+- Overall: **85.50**. No perfect 10.
+- Limitations: Coordinates https://mapcarta.com/es/W240902431; no assumption of a completed hall of fame or current games.
+
+### sight-cu-havana-bacardi-building — Edificio Bacardí Art Deco Landmark (Havana) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/havana-bacardi-building.yaml)
+- Action: new
+- Precise subject: Individual 1930 Art Deco building, not the broader Old Havana heritage area or rum-production experience.
+- Location: 23.1389, -82.3571; representative point.
+- Evidence status: source-linked-unverified (source excerpts inspected; provisional editorial assessment).
+- Evidence: TripCuba lists the building as a Havana landmark; its reference entry identifies the architectural style, construction date and coordinates. — [source 1](https://www.tripcuba.org/havana), [source 2](https://en.wikipedia.org/wiki/Bacardi_Building_(Havana)); accessed 2026-11-28.
+- Worldwide peers: Chrysler Building (USA): global Art Deco icon; Palais de Chaillot (France): larger architectural ensemble; Marine Building (Canada): comparable ornamented Art Deco commercial tower; Havana's Capitolio: greater monumental public interior.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.7 / 8.8 / 8.2 / 7.9. Ornate Art Deco facade has strong visual impact; Cuban expression is distinctive within a widespread style; architectural history is notable; exterior viewing is meaningful; unverified interior access limits experience and depth.
+- Categories: architecture: 9.3, photography: 9.1, history: 8.9.
+- Overall: **85.95**. No perfect 10.
+- Limitations: Coordinates from building reference; no claim of rooftop access or public interior tours.
+
+### sight-cu-havana-railway-museum — Cuban Railway Museum and Cristina Station — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/havana-railway-museum.yaml)
+- Action: new
+- Precise subject: Historic Cristina Station and railway museum, distinct from Hershey railway and Marcelo Salado steam collection.
+- Location: 23.1229, -82.36493; representative point.
+- Evidence status: source-linked-unverified (source excerpts inspected; provisional editorial assessment).
+- Evidence: TripCuba describes the 1859 station and railway models and operations-room exhibits; official tourism lists the museum at Cristina and Arroyo. — [source 1](https://www.tripcuba.org/train-museum), [source 2](https://www.cuba.travel/en/wheretogo/havana/whattodo/culture); accessed 2026-11-28.
+- Worldwide peers: National Railway Museum York (UK): greater collection breadth; Cité du Train (France): larger interpretive scope; Kyoto Railway Museum (Japan): more developed interactive exhibits; Marcelo Salado (Cuba): different sugar-railway emphasis.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.4 / 8.7 / 8.8 / 8.5 / 8.6. Historic rolling stock and station context offer impact; Cuban railway history adds distinction; transportation heritage is significant; museum exhibits provide engagement; focused collections support depth.
+- Categories: history: 9.1, culture: 8.9, photography: 8.7.
+- Overall: **85.90**. No perfect 10.
+- Limitations: Mapped museum https://mapcarta.com/W194910494; current exhibition and opening status not checked.
+
+### sight-cu-mural-de-la-prehistoria — Mural de la Prehistoria (Viñales) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/mural-de-la-prehistoria.yaml)
+- Action: new
+- Precise subject: Modern painted cliff mural, excluding the surrounding Viñales Valley and nearby rock climbing.
+- Location: 22.61952, -83.74285; representative point.
+- Evidence status: source-linked-unverified (source excerpts inspected; provisional editorial assessment).
+- Evidence: Cuba's 2024 geosite declaration describes the modern mural's conception in 1959 and its depiction of geological evolution; Cuba Travel lists it as a visitor attraction. — [source 1](https://www.cibercuba.com/s/gacetaoficial/resolucion-14-de-2024-de-ministerio-de-energia-y-minas), [source 2](https://www.cuba.travel/destinos/pinar-del-rio/atractivos-naturales); accessed 2026-11-28.
+- Worldwide peers: Las Pozas (Mexico): more immersive landscape art; Mount Rushmore (USA): larger monumental carved landscape and historic recognition; East Side Gallery (Germany): greater political mural context; Fusterlandia (Cuba): richer walkable art district.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.6 / 8.9 / 8 / 8.2 / 7.7. Giant painted cliff creates visual impact; unusual mural scale and setting aid uniqueness; modern art significance is moderate; focused viewing is enjoyable; single artwork limits depth.
+- Categories: culture: 8.8, photography: 9, nature: 8.6.
+- Overall: **84.05**. No perfect 10.
+- Limitations: Artwork coordinates https://mapcarta.com/es/N1026369856; this is modern art, not ancient rock art.
+
+### sight-cu-cangilones-rio-maximo — Cangilones del Río Máximo River Pools — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/cangilones-rio-maximo.yaml)
+- Action: new
+- Precise subject: Inland limestone river pools near Minas, distinct from Río Máximo–Cagüey coastal flamingo wetlands.
+- Location: 21.56432, -77.6873; representative point.
+- Evidence status: source-linked-unverified (source excerpts inspected; provisional editorial assessment).
+- Evidence: Cuba Travel describes approximately 300 metres of polished limestone slabs and natural pools; IPS Cuba documents historical recreational use. — [source 1](https://www.cuba.travel/en/destinations/camaguey/what-to-do/natural-attractions), [source 2](https://www.ipscuba.net/archivo-espacios/setenta-x-70/visor/cangilones-del-rio-maximo/); accessed 2026-11-28.
+- Worldwide peers: Semuc Champey (Guatemala): more striking natural pool system; Kuang Si (Laos): more monumental cascades; Las Grietas (Ecuador): more dramatic rock walls; El Nicho (Cuba): more varied waterfalls.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.4 / 8.5 / 8.1 / 8.7 / 8.1. Polished rock and river pools offer visual impact; limestone channels are distinctive but not rare globally; regional geological significance is moderate; historic bathing and walking provide engagement; short stretch limits depth.
+- Categories: nature: 8.9, photography: 8.8, relaxation: 8.8.
+- Overall: **83.80**. No perfect 10.
+- Limitations: Coordinates https://mapcarta.com/19477108; current water quality, flows and bathing permission not verified.
+

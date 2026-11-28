@@ -1,0 +1,16 @@
+id: sight-cu-mural-de-la-prehistoria
+name: "Mural de la Prehistoria (Viñales)"
+location:
+  country_code: CU
+  latitude: 22.61952
+  longitude: -83.74285
+scores:
+  impact: 8.6
+  uniqueness: 8.9
+  significance: 8.0
+  experience: 8.2
+  depth: 7.7
+  categories:
+    culture: 8.8
+    photography: 9.0
+    nature: 8.6

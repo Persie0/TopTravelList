@@ -1,0 +1,16 @@
+id: sight-cu-havana-bacardi-building
+name: "Edificio Bacardí Art Deco Landmark (Havana)"
+location:
+  country_code: CU
+  latitude: 23.1389
+  longitude: -82.3571
+scores:
+  impact: 8.8
+  uniqueness: 8.7
+  significance: 8.8
+  experience: 8.2
+  depth: 7.9
+  categories:
+    architecture: 9.3
+    photography: 9.1
+    history: 8.9
