@@ -1,0 +1,16 @@
+id: sight-ai-anguillita-reef
+name: "Anguillita Islet Offshore Reef Diving"
+location:
+  country_code: AI
+  latitude: 18.161
+  longitude: -63.174
+scores:
+  impact: 8.7
+  uniqueness: 8.5
+  significance: 8.1
+  experience: 8.9
+  depth: 8.4
+  categories:
+    adventure: 9.2
+    wildlife: 9.2
+    nature: 9.1

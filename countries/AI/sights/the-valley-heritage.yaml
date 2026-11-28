@@ -1,0 +1,16 @@
+id: sight-ai-the-valley-heritage
+name: "The Valley Historic Architecture and National Trust Heritage Walk"
+location:
+  country_code: AI
+  latitude: 18.217
+  longitude: -63.057
+scores:
+  impact: 8.0
+  uniqueness: 8.4
+  significance: 8.9
+  experience: 8.3
+  depth: 8.5
+  categories:
+    history: 9.3
+    architecture: 9.0
+    culture: 9.0

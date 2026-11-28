@@ -1,16 +1,18 @@
 id: sight-ai-shoal-bay-east
-name: "Shoal Bay East Beach"
+name: "Shoal Bay East Beach and Shore Reef Snorkeling"
 location:
   country_code: AI
   latitude: 18.256
   longitude: -63.034
 scores:
-  impact: 9.0
-  uniqueness: 8.3
-  significance: 7.2
-  experience: 8.9
-  depth: 7.6
+  impact: 9.2
+  uniqueness: 8.6
+  significance: 7.9
+  experience: 9.1
+  depth: 8.3
   categories:
-    beaches: 9.3
-    photography: 9.1
-    relaxation: 9.0
+    beaches: 9.6
+    photography: 9.4
+    nature: 9.2
+    adventure: 8.9
+    relaxation: 9.2
