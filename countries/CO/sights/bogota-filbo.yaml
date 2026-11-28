@@ -1,0 +1,16 @@
+id: sight-co-bogota-filbo
+name: "Bogotá International Book Fair FILBo Literary and Cultural Programme"
+location:
+  country_code: CO
+  latitude: 4.629
+  longitude: -74.09
+scores:
+  impact: 8.7
+  uniqueness: 9.0
+  significance: 9.5
+  experience: 9.1
+  depth: 9.2
+  categories:
+    culture: 9.7
+    history: 9.0
+    family: 9.0

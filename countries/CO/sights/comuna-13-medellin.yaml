@@ -1,15 +1,16 @@
 id: sight-co-comuna-13-medellin
-name: "Comuna 13 (Medellín)"
+name: "Medellín Comuna 13 Community Guided Street Art Music and Historical Interpretation"
 location:
   country_code: CO
-  latitude: 6.2510
-  longitude: -75.6220
+  latitude: 6.251
+  longitude: -75.622
 scores:
-  impact: 8.1
-  uniqueness: 8.9
-  significance: 8.3
-  experience: 8.5
-  depth: 7.5
+  impact: 8.8
+  uniqueness: 9.0
+  significance: 9.0
+  experience: 9.1
+  depth: 8.9
   categories:
-    culture: 9.3
-    photography: 8.7
+    culture: 9.5
+    history: 9.4
+    photography: 9.4

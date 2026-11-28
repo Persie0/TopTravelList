@@ -1,0 +1,16 @@
+id: sight-co-socorro-historic-centre
+name: "Socorro Historic Centre Comunero Independence Heritage and Colonial Architecture"
+location:
+  country_code: CO
+  latitude: 6.467
+  longitude: -73.261
+scores:
+  impact: 8.2
+  uniqueness: 8.4
+  significance: 9.1
+  experience: 8.3
+  depth: 8.5
+  categories:
+    history: 9.5
+    architecture: 9.1
+    culture: 9.0

@@ -1,16 +1,16 @@
 id: sight-co-chicamocha-canyon
-name: "Chicamocha Canyon"
+name: "Chicamocha Canyon Scenic Cable Car and Guided Paragliding"
 location:
   country_code: CO
-  latitude: 6.8000
-  longitude: -73.0500
+  latitude: 6.8
+  longitude: -73.05
 scores:
   impact: 9.1
   uniqueness: 8.8
-  significance: 7.8
-  experience: 8.6
-  depth: 8.4
+  significance: 8.3
+  experience: 9.2
+  depth: 8.9
   categories:
-    nature: 9.3
+    nature: 9.5
+    adventure: 9.6
     photography: 9.5
-    adventure: 9.0

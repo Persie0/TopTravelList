@@ -1,16 +1,16 @@
 id: sight-co-piedra-del-penol
-name: "Piedra del Peñol"
+name: "Piedra del Peñol Granitic Monolith Stairway and Reservoir Panorama"
 location:
   country_code: CO
-  latitude: 6.2200
-  longitude: -75.1790
+  latitude: 6.22
+  longitude: -75.179
 scores:
   impact: 9.1
-  uniqueness: 8.9
-  significance: 7.1
-  experience: 8.8
-  depth: 7.2
+  uniqueness: 8.7
+  significance: 8.0
+  experience: 8.9
+  depth: 8.1
   categories:
     photography: 9.6
-    nature: 8.8
-    adventure: 8.3
+    nature: 9.1
+    adventure: 8.8
