@@ -1,16 +1,16 @@
 id: sight-km-moroni-medina
-name: "Moroni Medina"
+name: "Moroni Historic Sultanate Medina UNESCO Heritage and Swahili Architecture"
 location:
   country_code: KM
   latitude: -11.703603
   longitude: 43.252725
 scores:
-  impact: 8.0
-  uniqueness: 8.9
-  significance: 9.4
-  experience: 8.3
-  depth: 7.9
+  impact: 8.8
+  uniqueness: 9.1
+  significance: 9.6
+  experience: 8.7
+  depth: 9.0
   categories:
-    history: 9.4
-    culture: 9.4
-    architecture: 8.9
+    culture: 9.6
+    history: 9.7
+    architecture: 9.4

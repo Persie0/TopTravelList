@@ -1,0 +1,16 @@
+id: sight-km-moheli-whale-watching
+name: "Mohéli Seasonal Guided Humpback Whale Watching"
+location:
+  country_code: KM
+  latitude: -12.39
+  longitude: 43.73
+scores:
+  impact: 9.3
+  uniqueness: 9.1
+  significance: 9.1
+  experience: 9.0
+  depth: 8.6
+  categories:
+    wildlife: 9.7
+    nature: 9.5
+    photography: 9.4

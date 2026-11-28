@@ -1,16 +1,16 @@
 id: sight-km-mount-karthala
-name: "Mount Karthala"
+name: "Mount Karthala Active Volcano Guided Summit and Caldera Rim Trek"
 location:
   country_code: KM
-  latitude: -11.7580
-  longitude: 43.3610
+  latitude: -11.758
+  longitude: 43.361
 scores:
-  impact: 9.4
-  uniqueness: 9.3
-  significance: 8.6
-  experience: 8.7
-  depth: 8.1
+  impact: 9.5
+  uniqueness: 9.4
+  significance: 9.0
+  experience: 9.0
+  depth: 9.0
   categories:
-    nature: 9.5
-    adventure: 9.4
-    photography: 9.4
+    nature: 9.7
+    adventure: 9.7
+    photography: 9.5

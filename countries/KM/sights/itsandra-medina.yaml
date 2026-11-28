@@ -1,16 +1,16 @@
 id: sight-km-itsandra-medina
-name: "Itsandra Medina"
+name: "Itsandra Historic Sultanate Medina UNESCO Heritage"
 location:
   country_code: KM
   latitude: -11.675294
-  longitude: 43.264650
+  longitude: 43.26465
 scores:
-  impact: 7.7
-  uniqueness: 8.7
-  significance: 9.2
-  experience: 7.9
-  depth: 7.0
+  impact: 8.2
+  uniqueness: 8.9
+  significance: 9.4
+  experience: 8.2
+  depth: 8.2
   categories:
-    history: 9.4
-    culture: 9.2
-    architecture: 8.6
+    culture: 9.4
+    history: 9.6
+    architecture: 9.2

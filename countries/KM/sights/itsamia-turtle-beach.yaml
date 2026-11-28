@@ -1,16 +1,16 @@
 id: sight-km-itsamia-turtle-beach
-name: "Itsamia Turtle Beach"
+name: "Itsamia Community-led Green Turtle Nesting Conservation Guided Visits"
 location:
   country_code: KM
-  latitude: -12.3690
-  longitude: 43.8790
+  latitude: -12.369
+  longitude: 43.879
 scores:
-  impact: 8.6
-  uniqueness: 8.9
-  significance: 8.5
-  experience: 8.7
-  depth: 7.2
+  impact: 9.2
+  uniqueness: 9.4
+  significance: 9.5
+  experience: 9.0
+  depth: 8.6
   categories:
-    wildlife: 9.4
-    nature: 9.0
-    beaches: 8.7
+    wildlife: 9.8
+    nature: 9.6
+    photography: 9.2

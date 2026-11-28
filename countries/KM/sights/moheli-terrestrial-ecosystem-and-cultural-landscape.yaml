@@ -1,15 +1,18 @@
 id: sight-km-moheli-terrestrial-ecosystem-and-cultural-landscape
-name: "Mohéli Terrestrial Ecosystem and Cultural Landscape"
+name: "Mohéli Terrestrial Rainforest Livingstone's Flying Fox Guided Wildlife Hikes and Cultural Landscape"
 location:
   country_code: KM
-  latitude: -12.3150
-  longitude: 43.7350
+  latitude: -12.315
+  longitude: 43.735
 scores:
-  impact: 8.6
-  uniqueness: 8.6
-  significance: 8.7
-  experience: 8.5
-  depth: 8.4
+  impact: 9.1
+  uniqueness: 9.5
+  significance: 9.5
+  experience: 8.8
+  depth: 9.0
   categories:
-    nature: 9.1
-    culture: 8.3
+    wildlife: 9.8
+    nature: 9.6
+    adventure: 9.1
+    culture: 8.8
+    photography: 9.3

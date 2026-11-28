@@ -1,16 +1,16 @@
 id: sight-km-domoni-medina
-name: "Domoni Medina"
+name: "Domoni Historic Sultanate Medina UNESCO Heritage and Royal Architecture"
 location:
   country_code: KM
   latitude: -12.260914
   longitude: 44.531758
 scores:
-  impact: 8.0
-  uniqueness: 8.9
-  significance: 9.4
-  experience: 8.0
-  depth: 7.6
+  impact: 8.8
+  uniqueness: 9.3
+  significance: 9.6
+  experience: 8.4
+  depth: 8.8
   categories:
-    history: 9.4
-    culture: 9.4
-    architecture: 8.9
+    culture: 9.6
+    history: 9.7
+    architecture: 9.5
