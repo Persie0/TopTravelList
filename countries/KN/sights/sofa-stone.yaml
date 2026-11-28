@@ -1,0 +1,16 @@
+id: sight-kn-sofa-stone
+name: "Sofa Stone and Monkey Hill Hiking Trail"
+location:
+  country_code: KN
+  latitude: 17.326
+  longitude: -62.74
+scores:
+  impact: 8.0
+  uniqueness: 8.3
+  significance: 7.4
+  experience: 8.4
+  depth: 7.7
+  categories:
+    nature: 8.6
+    adventure: 8.8
+    photography: 8.7
