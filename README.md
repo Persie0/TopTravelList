@@ -101,7 +101,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Antigua and Barbuda](countries/AG/) (`AG`) | [10](countries/AG/cities.md) | [61](countries/AG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Antigua%20and%20Barbuda) |
 | [Argentina](countries/AR/) (`AR`) | [40](countries/AR/cities.md) | [202](countries/AR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Argentina) |
 | [Armenia](countries/AM/) (`AM`) | [20](countries/AM/cities.md) | [55](countries/AM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Armenia) |
-| [Aruba](countries/AW/) (`AW`) | [2](countries/AW/cities.md) | [33](countries/AW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Aruba) |
+| [Aruba](countries/AW/) (`AW`) | [2](countries/AW/cities.md) | [40](countries/AW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Aruba) |
 | [Australia](countries/AU/) (`AU`) | [12](countries/AU/cities.md) | [222](countries/AU/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Australia) |
 | [Austria](countries/AT/) (`AT`) | [45](countries/AT/cities.md) | [134](countries/AT/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Austria) |
 | [Azerbaijan](countries/AZ/) (`AZ`) | [16](countries/AZ/cities.md) | [40](countries/AZ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Azerbaijan) |

@@ -1,0 +1,16 @@
+id: sight-aw-palm-beach
+name: "Palm Beach Coastal Recreation and Nightlife District"
+location:
+  country_code: AW
+  latitude: 12.574
+  longitude: -70.045
+scores:
+  impact: 8.5
+  uniqueness: 7.8
+  significance: 7.2
+  experience: 9.1
+  depth: 8.5
+  categories:
+    beaches: 9.2
+    nightlife: 9.3
+    relaxation: 9.1
