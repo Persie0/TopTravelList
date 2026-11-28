@@ -1,0 +1,17 @@
+id: sight-mz-limpopo-national-park
+name: "Limpopo National Park Shingwedzi Wilderness Trails and Wildlife Safaris"
+location:
+  country_code: MZ
+  latitude: -23.75
+  longitude: 32
+scores:
+  impact: 8.8
+  uniqueness: 8.7
+  significance: 9.2
+  experience: 8.6
+  depth: 9.0
+  categories:
+    wildlife: 9.4
+    nature: 9.3
+    adventure: 9.2
+    photography: 9.1

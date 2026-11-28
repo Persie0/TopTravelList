@@ -1,16 +1,18 @@
 id: sight-mz-inhaca-island
-name: "Inhaca Island"
+name: "Inhaca Island Ponta Torres Coral Snorkelling and Marine Biology Heritage"
 location:
   country_code: MZ
   latitude: -26.01707
   longitude: 32.94482
 scores:
-  impact: 8.6
-  uniqueness: 8.6
-  significance: 8.5
-  experience: 8.5
-  depth: 8.2
+  impact: 8.8
+  uniqueness: 8.9
+  significance: 9.1
+  experience: 8.8
+  depth: 8.8
   categories:
-    nature: 8.9
-    beaches: 8.8
-    wildlife: 8.7
+    nature: 9.5
+    wildlife: 9.4
+    beaches: 9.2
+    photography: 9.2
+    adventure: 9.1

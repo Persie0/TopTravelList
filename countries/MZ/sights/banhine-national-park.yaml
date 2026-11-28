@@ -1,0 +1,16 @@
+id: sight-mz-banhine-national-park
+name: "Banhine National Park Seasonal Wetlands and Savannah Birding"
+location:
+  country_code: MZ
+  latitude: -23.03
+  longitude: 33.25
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 8.2
+  depth: 8.6
+  categories:
+    wildlife: 9.3
+    nature: 9.2
+    photography: 9.0
