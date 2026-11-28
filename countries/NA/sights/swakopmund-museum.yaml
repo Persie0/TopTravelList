@@ -1,0 +1,16 @@
+id: sight-na-swakopmund-museum
+name: "Swakopmund Museum and Coastal Cultural Heritage"
+location:
+  country_code: NA
+  latitude: -22.677
+  longitude: 14.524
+scores:
+  impact: 8.0
+  uniqueness: 8.5
+  significance: 8.7
+  experience: 8.3
+  depth: 8.6
+  categories:
+    history: 9.2
+    culture: 9.0
+    nature: 8.8

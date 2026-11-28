@@ -1,15 +1,17 @@
 id: sight-na-twyfelfontein
-name: "Twyfelfontein /Ui-//aes"
+name: "Twyfelfontein /Ui-//aes UNESCO Rock Engravings and Guided Archaeological Trails"
 location:
   country_code: NA
   latitude: -20.594769
   longitude: 14.375097
 scores:
-  impact: 9.0
-  uniqueness: 9.4
-  significance: 9.5
-  experience: 8.8
-  depth: 8.5
+  impact: 9.2
+  uniqueness: 9.5
+  significance: 9.8
+  experience: 8.9
+  depth: 9.0
   categories:
-    history: 9.6
-    culture: 9.4
+    history: 9.8
+    culture: 9.7
+    photography: 9.3
+    nature: 9.0
