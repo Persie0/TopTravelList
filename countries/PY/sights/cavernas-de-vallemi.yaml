@@ -1,15 +1,16 @@
 id: sight-py-cavernas-de-vallemi
-name: "Cavernas de Vallemí"
+name: "Vallemí Limestone Caverns Guided Speleology and Geological Heritage"
 location:
   country_code: PY
   latitude: -22.1667
-  longitude: -57.9500
+  longitude: -57.95
 scores:
-  impact: 8.1
-  uniqueness: 8.2
-  significance: 7.7
-  experience: 8.3
-  depth: 7.7
+  impact: 8.6
+  uniqueness: 8.8
+  significance: 8.5
+  experience: 8.6
+  depth: 8.4
   categories:
-    nature: 8.6
-    adventure: 8.3
+    nature: 9.1
+    adventure: 9.1
+    photography: 8.9

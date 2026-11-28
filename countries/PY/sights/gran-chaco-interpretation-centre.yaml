@@ -1,0 +1,16 @@
+id: sight-py-gran-chaco-interpretation-centre
+name: "Filadelfia Gran Chaco Americano Interpretation Centre"
+location:
+  country_code: PY
+  latitude: -22.36
+  longitude: -60.03
+scores:
+  impact: 8.2
+  uniqueness: 8.7
+  significance: 8.8
+  experience: 8.5
+  depth: 8.7
+  categories:
+    culture: 9.1
+    nature: 9.0
+    history: 9.0

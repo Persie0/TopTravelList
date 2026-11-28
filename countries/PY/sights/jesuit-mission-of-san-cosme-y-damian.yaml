@@ -1,16 +1,16 @@
 id: sight-py-jesuit-mission-of-san-cosme-y-damian
-name: "Jesuit Mission of San Cosme y Damián"
+name: "San Cosme y Damián Jesuit Mission and Buenaventura Suárez Astronomy Centre"
 location:
   country_code: PY
   latitude: -27.3204
   longitude: -56.3328
 scores:
-  impact: 8.3
-  uniqueness: 8.6
-  significance: 8.9
-  experience: 8.3
-  depth: 7.6
+  impact: 8.8
+  uniqueness: 9.4
+  significance: 9.3
+  experience: 8.9
+  depth: 8.9
   categories:
-    history: 9.1
-    architecture: 8.8
-    culture: 8.7
+    history: 9.5
+    architecture: 9.2
+    culture: 9.3
