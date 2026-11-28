@@ -1,0 +1,16 @@
+id: sight-do-playa-grande-rio-san-juan
+name: "Playa Grande and Playa Preciosa Coastal Beaches"
+location:
+  country_code: DO
+  latitude: 19.67822
+  longitude: -70.01191
+scores:
+  impact: 8.8
+  uniqueness: 8.2
+  significance: 7.5
+  experience: 8.7
+  depth: 7.9
+  categories:
+    beaches: 9.2
+    photography: 9.0
+    nature: 8.7

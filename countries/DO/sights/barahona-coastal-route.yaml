@@ -1,0 +1,16 @@
+id: sight-do-barahona-coastal-route
+name: "Barahona San Rafael and Los Patos Coastal Scenic Route"
+location:
+  country_code: DO
+  latitude: 18.02722
+  longitude: -71.13722
+scores:
+  impact: 8.9
+  uniqueness: 8.8
+  significance: 8.2
+  experience: 9.0
+  depth: 8.8
+  categories:
+    nature: 9.2
+    photography: 9.3
+    beaches: 8.7

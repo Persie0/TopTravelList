@@ -1,0 +1,16 @@
+id: sight-do-playa-bonita-las-terrenas
+name: "Playa Bonita Coastal Beach (Las Terrenas)"
+location:
+  country_code: DO
+  latitude: 19.312139
+  longitude: -69.580028
+scores:
+  impact: 8.6
+  uniqueness: 8.1
+  significance: 7.5
+  experience: 8.7
+  depth: 7.9
+  categories:
+    beaches: 9.1
+    photography: 8.9
+    relaxation: 9.0

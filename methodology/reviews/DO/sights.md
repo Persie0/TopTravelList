@@ -2100,3 +2100,131 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 
 Scope note: Colonial City and its individual monuments, national rock-art inventory and individual caves, and protected landscapes and their individual visitor circuits are non-additive. This is documentation, not an implementation of automatic itinerary deduplication.
 
+## Pass 488 — Southern geological landscapes, coastal wetlands and beaches (2026-11-28)
+
+### sight-do-hoyo-de-pelempito — Hoyo de Pelempito Canyon Viewpoint and Aceitillar Scenic Road — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/hoyo-de-pelempito.yaml)
+- Action: new
+- Precise subject: Specific scenic road, lookout and short trails in southern Bahoruco, non-additive with the park-wide birding entry.
+- Location: 18.09128, -71.50935; representative point.
+- Evidence status: source-linked provisional; retrieved indexed excerpts and selected coordinate pages consulted; independent operational verification incomplete.
+- Evidence: Official tourism describes a 32-km ascent to a 1,300 m observatory overlooking a depression reported as 700 m deep; other guide descriptions differ on depth, so avoid treating that number as a measured universal value. — [source 1](https://www.godominicanrepublic.com/things-to-do/hoyo-de-pelempito), [source 2](https://mapcarta.com/N5326175225); accessed 2026-11-28.
+- Worldwide peers: Sumidero Canyon (Mexico), Waimea Canyon (USA), Barranca del Cobre (Mexico), Valle Nuevo (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.4 / 9.2 / 8.9 / 8.8 / 8.5. Impact and distinction from dramatic relief and the unusually varied coastal-to-mountain approach; regional geology supports significance. Lookout and trails give engagement; limited scope constrains depth. Photography 9.5 for exceptional regional relief, not Grand Canyon equivalence.
+- Categories: nature: 9.4, photography: 9.5, adventure: 9.1.
+- Overall: **90.70**. No perfect 10.
+- Limitations: Mapped visitor centre; road, weather and current opening unverified.
+
+### sight-do-cabral-lagoon — Laguna Cabral or Rincón Wildlife Refuge and Birdwatching — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/cabral-lagoon.yaml)
+- Action: new
+- Precise subject: Freshwater wetland and authorized community-led shore walks or boat observation, distinct from Lake Enriquillo.
+- Location: 18.26667, -71.25; representative point.
+- Evidence status: source-linked provisional; retrieved indexed excerpts and selected coordinate pages consulted; independent operational verification incomplete.
+- Evidence: Caribbean Birding Trail describes the country's largest freshwater wetland, 6 km Guanaconel trail and community boat guides; Ramsar records a 4,600 ha internationally important wetland. — [source 1](https://caribbeanbirdingtrail.org/sites/dominican-republic/southwest/cabral-lagoon/), [source 2](https://www.ramsar.org/news/dominican-republic-names-wildlife-refuge); accessed 2026-11-28.
+- Worldwide peers: Zapata (Cuba), Celestún (Mexico), Black River (Jamaica), Lake Enriquillo (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 9 / 9.5 / 8.8 / 9.1. Rare freshwater wetland and bird diversity support significance and uniqueness; variable water conditions and focused observations constrain impact and experience. International designation alone does not warrant 90+.
+- Categories: wildlife: 9.4, nature: 9.3, photography: 8.9.
+- Overall: **89.90**. No perfect 10.
+- Limitations: Rounded Ramsar representative point; historical water fluctuations and permit/guide availability mean no guarantee of sightings or boat access.
+
+### sight-do-barahona-coastal-route — Barahona San Rafael and Los Patos Coastal Scenic Route — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/barahona-coastal-route.yaml)
+- Action: new
+- Precise subject: Integrated coastal road landscape with river pools and pebble beaches at San Rafael and Los Patos, not individual duplicate stops.
+- Location: 18.02722, -71.13722; representative point.
+- Evidence status: source-linked provisional; retrieved indexed excerpts and selected coordinate pages consulted; independent operational verification incomplete.
+- Evidence: Government film commission describes the river cascades meeting the sea at San Rafael and freshwater pools at Los Patos; official tourism highlights the scenic coastal road. — [source 1](https://dgcine.gob.do/locaciones/en/location/playa-san-rafael/), [source 2](https://dgcine.gob.do/locaciones/en/location/los-patos/); accessed 2026-11-28.
+- Worldwide peers: Big Sur (USA), Amalfi Coast (Italy), La Farola (Cuba), Negril (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 8.8 / 8.2 / 9 / 8.8. Mountain-sea juxtaposition and freshwater pools support impact, regional distinction and experience; modest regional historical significance limits overall.
+- Categories: nature: 9.2, photography: 9.3, beaches: 8.7.
+- Overall: **87.40**. No perfect 10.
+- Limitations: San Rafael point converted from official DMS; route conditions, water safety and access unverified.
+
+### sight-do-larimar-mining-heritage — Los Chupaderos Larimar Mining and Geological Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/larimar-mining-heritage.yaml)
+- Action: new
+- Precise subject: Mining landscape and authorized surface interpretation of blue pectolite production, excluding mine shaft entry and gemstone shopping.
+- Location: 18.11907, -71.14395; representative point.
+- Evidence status: source-linked provisional; retrieved indexed excerpts and selected coordinate pages consulted; independent operational verification incomplete.
+- Evidence: Government EITI identifies Los Chupaderos as the principal larimar mining region; regional guide documents guided interpretation of extraction. — [source 1](https://eitird.mem.gob.do/principales-regiones-mineras-actuales-y-potenciales-futuras/), [source 2](https://www.visitdominicanrepublic.org/larimar-mine-barahona); accessed 2026-11-28.
+- Worldwide peers: Maras (Peru), Wieliczka (Poland), emerald mining heritage (Colombia), Larimar Museum (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.3 / 9.5 / 9.2 / 7.8 / 8.5. Rare gemstone origin supports uniqueness and geological significance; industrial landscape is less visually compelling than major mining monuments; ordinary safe visitor access and interpretation constrain experience.
+- Categories: nature: 9.3, culture: 9, history: 8.8.
+- Overall: **87.25**. No perfect 10.
+- Limitations: Mapped quarry https://mapcarta.com/W321723930; this is not an entrance. Active mining hazards and permission requirements preclude assuming underground access.
+
+### sight-do-cayo-arena — Cayo Arena and Punta Rucia Reef Snorkeling — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/cayo-arena.yaml)
+- Action: new
+- Precise subject: Sand cay and associated shallow reef excursion from Punta Rucia, distinct from Monte Cristi's Siete Hermanos cays.
+- Location: 19.87017, -71.30561; representative point.
+- Evidence status: source-linked provisional; retrieved indexed excerpts and selected coordinate pages consulted; independent operational verification incomplete.
+- Evidence: Official tourism documents boat excursions, shallow tropical fish viewing and beginner diving; mapped cay corroborates position. — [source 1](https://es.godominicanrepublic.com/que-hacer/cayo-arena-buceo), [source 2](https://mapcarta.com/N3268714445); accessed 2026-11-28.
+- Worldwide peers: Lime Cay (Jamaica), Hol Chan (Belize), Cayo Levisa (Cuba), Catalina (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9 / 8.8 / 8.4 / 9 / 8.4. Shallow turquoise reef scenery supports impact; many comparable cays constrain uniqueness and significance; compact boat excursion provides engagement but limited depth.
+- Categories: beaches: 9.3, nature: 9.1, adventure: 9.1, photography: 9.3.
+- Overall: **87.70**. No perfect 10.
+- Limitations: Mapped cay point; weather, marine conditions and reef health unverified.
+
+### sight-do-lagunas-redonda-limon — Lagunas Redonda and Limón Wildlife Refuge — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/lagunas-redonda-limon.yaml)
+- Action: new
+- Precise subject: Paired coastal lagoon ecosystems and authorized observation, separate from Montaña Redonda viewpoint but non-additive if visited as a single circuit.
+- Location: 19.01422, -68.89375; representative point.
+- Evidence status: source-linked provisional; retrieved indexed excerpts and selected coordinate pages consulted; independent operational verification incomplete.
+- Evidence: Environment ministry identifies protected lagoons and internationally important wetlands; regional guide distinguishes saline and freshwater systems. — [source 1](https://ambiente.gob.do/reserva-cientifica-laguna-redonda-y-limon/), [source 2](https://www.visitdominicanrepublic.org/reserva-cientifica-lagunas-redonda-y-limon); accessed 2026-11-28.
+- Worldwide peers: Cabral (Dominican Republic), Laguna de Oviedo (Dominican Republic), Celestún (Mexico), Portland Bight (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.5 / 8.8 / 9.1 / 8.3 / 8.8. Contrasting coastal waters and protected wildlife habitat support significance and depth; available ordinary visitor routes are not established in detail, limiting experience.
+- Categories: nature: 9.2, wildlife: 9.2, photography: 8.9.
+- Overall: **86.95**. No perfect 10.
+- Limitations: Representative mapped refuge locality https://mapcarta.com/es/N3699331752, not entrance. Permissions and boat availability unverified.
+
+### sight-do-playa-grande-rio-san-juan — Playa Grande and Playa Preciosa Coastal Beaches — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/playa-grande-rio-san-juan.yaml)
+- Action: new
+- Precise subject: Adjacent north-coast beaches grouped as a coastal visit, separate from Gri-Grí lagoon.
+- Location: 19.67822, -70.01191; representative point.
+- Evidence status: source-linked provisional; retrieved indexed excerpts and selected coordinate pages consulted; independent operational verification incomplete.
+- Evidence: Government film commission documents Playa Grande's extensive beach; mapped beach places adjacent Playa Preciosa. — [source 1](https://dgcine.gob.do/locaciones/en/location/playa-grande/), [source 2](https://mapcarta.com/19356298); accessed 2026-11-28.
+- Worldwide peers: Playa Rincón (Dominican Republic), Seven Mile Beach (Jamaica), Varadero (Cuba), other Atlantic beaches.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.2 / 7.5 / 8.7 / 7.9. Attractive sandy coastline supports impact and relaxation; globally similar beaches and compact scope limit distinctiveness and depth.
+- Categories: beaches: 9.2, photography: 9, nature: 8.7.
+- Overall: **82.85**. No perfect 10.
+- Limitations: Mapped beach; sea conditions and current public access unverified.
+
+### sight-do-playa-bavaro — Playa Bávaro and Punta Cana Coastal Beach Experience — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/playa-bavaro.yaml)
+- Action: new
+- Precise subject: Bávaro beach experience only, not resort or hotel quality and not all Punta Cana.
+- Location: 18.71666, -68.45006; representative point.
+- Evidence status: source-linked provisional; retrieved indexed excerpts and selected coordinate pages consulted; independent operational verification incomplete.
+- Evidence: Mapped beach and destination directory establish locality; intrinsic assessment based on general beach character, provisional. — [source 1](https://mapcarta.com/25433824), [source 2](https://playa.do/); accessed 2026-11-28.
+- Worldwide peers: Varadero (Cuba), Seven Mile Beach (Jamaica), Playa del Carmen (Mexico), Playa Rincón (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8 / 7.6 / 8.9 / 8.1. White-sand tropical coastline supports impact and recreation; resort-focused common beach setting limits uniqueness and historical significance.
+- Categories: beaches: 9.2, relaxation: 9.1, photography: 8.8.
+- Overall: **83.05**. No perfect 10.
+- Limitations: Mapped representative beach point; public access, sargassum and sea conditions unverified.
+
+### sight-do-playa-bonita-las-terrenas — Playa Bonita Coastal Beach (Las Terrenas) — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/playa-bonita-las-terrenas.yaml)
+- Action: new
+- Precise subject: Specific Las Terrenas beach, not whole town or other Samaná beaches.
+- Location: 19.312139, -69.580028; representative point.
+- Evidence status: source-linked provisional; retrieved indexed excerpts and selected coordinate pages consulted; independent operational verification incomplete.
+- Evidence: Government film commission identifies fine sand, clear water and palms; destination directory reports coordinates from DGCINE. — [source 1](https://dgcine.gob.do/locaciones/locacion/playa-bonita/), [source 2](https://playa.do/playas-master-hub/?playa=5654); accessed 2026-11-28.
+- Worldwide peers: Playa Grande (Dominican Republic), Frenchman's Cove (Jamaica), Varadero (Cuba), Playa Rincón (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.6 / 8.1 / 7.5 / 8.7 / 7.9. Scenic tropical beach and recreation support impact and experience; limited rarity, historical importance and depth.
+- Categories: beaches: 9.1, photography: 8.9, relaxation: 9.
+- Overall: **82.00**. No perfect 10.
+- Limitations: Directory coordinates; conditions and public access unverified.
+
