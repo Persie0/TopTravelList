@@ -1,0 +1,16 @@
+id: sight-do-samana-whale-museum
+name: "Samaná Whale Museum"
+location:
+  country_code: DO
+  latitude: 19.19983
+  longitude: -69.33855
+scores:
+  impact: 7.9
+  uniqueness: 8.5
+  significance: 8.6
+  experience: 8.2
+  depth: 7.9
+  categories:
+    wildlife: 8.8
+    nature: 8.7
+    culture: 8.4

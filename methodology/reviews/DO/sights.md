@@ -1898,3 +1898,103 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: **86.65**. No perfect 10.
 - Limitations: PADI site point; current reef health, marine conditions and operator availability unverified.
 
+## Pass 486 — Dominican flagship recalibration and regional experiences (2026-11-28)
+
+### sight-do-pico-duarte — Pico Duarte — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/pico-duarte.yaml)
+- Action: rating correction from 87.15
+- Precise subject: Existing summit trek, no separate addition of the two encompassing parks.
+- Location: 19.023, -70.998; representative point.
+- Evidence status: source-linked provisional; indexed source excerpts consulted; current operations not independently verified.
+- Evidence: Official tourism documents Caribbean's highest summit at 3,087 m and two- or three-day guided excursions across two national parks. — [source 1](https://www.godominicanrepublic.com/things-to-do/pico-duarte), [source 2](https://es.godominicanrepublic.com/que-hacer/parque-nacional-armando-bermudez); accessed 2026-11-28.
+- Worldwide peers: Chirripó (Costa Rica), Mount Kinabalu (Malaysia), Mount Toubkal (Morocco), Blue Mountain Peak (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.2 / 9.2 / 9.1 / 9.1 / 9.1. Regional highest summit, mountain ecosystems and sustained hiking experience justify improved rarity, significance and depth. Adventure 9.5 reflects multi-day trekking, not technical altitude or global summit prestige.
+- Categories: adventure: 9.5, nature: 9.3, photography: 9.2.
+- Overall: **91.55**. High-score challenge: site-specific distinctive documented experience and ecological or regional significance support 90+; comparable worldwide peers constrain scale and breadth. No perfect 10.
+- Limitations: Existing coordinates retained; trail conditions, guide and camping availability unverified.
+
+### sight-do-samana-bay-whale-watching — Samaná Bay Humpback Whale Watching — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/samana-bay-whale-watching.yaml)
+- Action: rating correction from 87.10
+- Precise subject: Existing seasonal boat-based watching in Samaná Bay, distinct from offshore Silver and Navidad Banks expeditions.
+- Location: 19.16, -69.32; representative point.
+- Evidence status: source-linked provisional; indexed source excerpts consulted; current operations not independently verified.
+- Evidence: Official tourism confirms seasonal breeding and calving aggregation in protected waters, with boat excursions generally January 15 to March 30; separately describes offshore in-water experiences. — [source 1](https://www.godominicanrepublic.com/things-to-do/marine-mammal-sanctuary), [source 2](https://www.godominicanrepublic.com/blog/post/the-encounter-a-whale-watching-story); accessed 2026-11-28.
+- Worldwide peers: Peninsula Valdés (Argentina), Hervey Bay (Australia), Maui (USA), Silver Bank (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.5 / 9.2 / 9.2 / 9.2 / 8.2. Large wild mammals and documented reproductive aggregation support exceptional impact and significance. Boat viewing is established but finite in depth. Wildlife 9.6 reflects concentration and behavior, not a guaranteed sighting or proximity.
+- Categories: wildlife: 9.6, nature: 9.3, photography: 9.3.
+- Overall: **91.90**. High-score challenge: site-specific distinctive documented experience and ecological or regional significance support 90+; comparable worldwide peers constrain scale and breadth. No perfect 10.
+- Limitations: Existing representative bay point retained. Current permits, weather and sightings unverified; no swimming with whales or interference implied.
+
+### sight-do-los-haitises-national-park — Los Haitises National Park — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/los-haitises-national-park.yaml)
+- Action: rating correction from 89.55
+- Precise subject: Existing integrated coastal karst, mangroves, bird colonies and cave interpretation; national rock-art umbrella non-additive.
+- Location: 19.048, -69.57; representative point.
+- Evidence status: source-linked provisional; indexed source excerpts consulted; current operations not independently verified.
+- Evidence: Official tourism describes 1,600 km², mangrove-lined karst cays, bird colonies and rock art; describes established boat, hiking and kayaking excursions. — [source 1](https://www.godominicanrepublic.com/things-to-do/national-park-los-haitises), [source 2](https://www.godominicanrepublic.com/blog/post/10-cant-miss-experiences-in-the-dominican-republic); accessed 2026-11-28.
+- Worldwide peers: Ha Long Bay (Vietnam), Phang Nga Bay (Thailand), Zapata (Cuba), Monte Cristi (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.3 / 9.3 / 9.2 / 9.1 / 9.2. Distinctive coastal karst plus mangroves and Indigenous heritage raise impact, uniqueness and depth; boat and land experiences support engagement. Nature and photography 9.5 reflect landscape diversity, not equivalence with larger Asian karst systems.
+- Categories: nature: 9.5, photography: 9.5, wildlife: 9.3, history: 9.
+- Overall: **92.40**. High-score challenge: site-specific distinctive documented experience and ecological or regional significance support 90+; comparable worldwide peers constrain scale and breadth. No perfect 10.
+- Limitations: Existing park point retained; no assumption of universal cave access or guaranteed wildlife.
+
+### sight-do-jaragua-national-park — Jaragua National Park — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/jaragua-national-park.yaml)
+- Action: rating correction from 87.70
+- Precise subject: Existing integrated dry forest and coastal protected area; Bahía de las Águilas and Laguna de Oviedo are separately ranked component experiences and non-additive.
+- Location: 17.9, -71.51; representative point.
+- Evidence status: source-linked provisional; indexed source excerpts consulted; current operations not independently verified.
+- Evidence: UNESCO tentative-list documentation identifies extensive well-preserved Antillean dry forest, endemism, lagoon and offshore island ecosystems; Grupo Jaragua describes actual guided coastal forest walks and boat excursions. — [source 1](https://whc.unesco.org/en/tentativelists/6290/), [source 2](https://www.grupojaragua.org.do/en/visit/lagunadeoviedo_en/); accessed 2026-11-28.
+- Worldwide peers: Guanahacabibes (Cuba), Sierra de Bahoruco (Dominican Republic), Cabo Pulmo (Mexico), Portland Bight (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9 / 9.2 / 9.5 / 8.5 / 9.3. Ecological breadth, high endemism and protected dry forest support significance and uniqueness; ordinary permitted visitor experience is more limited than full park geography. High categories reflect documented ecology, not access to remote breeding sites.
+- Categories: nature: 9.5, wildlife: 9.5, photography: 9.3.
+- Overall: **91.05**. High-score challenge: site-specific distinctive documented experience and ecological or regional significance support 90+; comparable worldwide peers constrain scale and breadth. No perfect 10.
+- Limitations: Existing park point retained; no precise sensitive habitat coordinates, restricted island access, or guaranteed wildlife. UNESCO biosphere reserve and tentative World Heritage listing are not World Heritage inscription.
+
+### sight-do-altos-de-chavon — Altos de Chavón Artists' Village and Archaeological Museum — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/altos-de-chavon.yaml)
+- Action: new
+- Precise subject: Modern Mediterranean-style artists' village, amphitheatre, river panorama and Indigenous museum, grouped as one attraction.
+- Location: 18.4213, -68.8917; representative point.
+- Evidence status: source-linked provisional; indexed source excerpts consulted; current operations not independently verified.
+- Evidence: Official tourism and government film commission describe the village and substantial Indigenous archaeological collection; mapped village coordinates. — [source 1](https://www.godominicanrepublic.com/things-to-do/altos-de-chavon), [source 2](https://dgcine.gob.do/locaciones/en/location/altos-de-chavon/); accessed 2026-11-28.
+- Worldwide peers: Pueblo Español (Spain), Las Terrazas (Cuba), Devon House (Jamaica), Centro León (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 8.5 / 8.3 / 8.8 / 8.8. Scenic built environment, art and archaeology give impact and breadth; modern recreation is not authentic colonial fabric, limiting significance and uniqueness.
+- Categories: architecture: 9, culture: 9, history: 8.7, photography: 9.2.
+- Overall: **86.55**. No perfect 10.
+- Limitations: Mapped locality https://mapcarta.com/34670644; current museum and event access not verified.
+
+### sight-do-samana-whale-museum — Samaná Whale Museum — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/samana-whale-museum.yaml)
+- Action: new
+- Precise subject: Small year-round interpretive museum, separate from seasonal whale excursions.
+- Location: 19.19983, -69.33855; representative point.
+- Evidence status: source-linked provisional; indexed source excerpts consulted; current operations not independently verified.
+- Evidence: Official tourism documents a full humpback skeleton; CEBSE describes local educational role and visitor stop. — [source 1](https://www.godominicanrepublic.com/things-to-do/museo-de-las-ballenas), [source 2](https://samana.org.do/museo-de-las-ballenas/); accessed 2026-11-28.
+- Worldwide peers: Whales of Iceland (Iceland), Museo de la Ballena (Mexico), regional marine museums, Samaná Bay whale watching (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 7.9 / 8.5 / 8.6 / 8.2 / 7.9. Focused educational experience provides distinction and significance, with small exhibition limiting impact and depth.
+- Categories: wildlife: 8.8, nature: 8.7, culture: 8.4.
+- Overall: **82.35**. No perfect 10.
+- Limitations: Mapped museum https://mapcarta.com/N6032172158; current admission unverified.
+
+### sight-do-playa-fronton — Playa Frontón Limestone Cliffs and Beach — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/playa-fronton.yaml)
+- Action: new
+- Precise subject: Cliff-backed beach and coastal scenery, distinct from Playa Rincón.
+- Location: 19.29487, -69.15125; representative point.
+- Evidence status: source-linked provisional; indexed source excerpts consulted; current operations not independently verified.
+- Evidence: Official tourism confirms rock climbing and snorkeling appeal; mapped beach and travel guide describe limestone cliffs. — [source 1](https://es.godominicanrepublic.com/que-hacer/playa-fronton), [source 2](https://visitrepublicadominicana.com/ecoturismo/playa-fronton?lang=en); accessed 2026-11-28.
+- Worldwide peers: Playa Rincón (Dominican Republic), Bahía de las Águilas (Dominican Republic), Railay (Thailand), Negril cliffs (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9 / 8.7 / 7.8 / 8.7 / 8.3. Dramatic limestone backdrop drives impact; focused coastal visit and similar global beaches limit significance and depth.
+- Categories: beaches: 9.3, photography: 9.3, adventure: 9.1, nature: 9.
+- Overall: **85.70**. No perfect 10.
+- Limitations: Mapped beach https://mapcarta.com/W199252642; current sea and route safety unverified.
+
