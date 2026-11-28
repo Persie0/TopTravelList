@@ -1498,3 +1498,89 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: **85.00**. No perfect 10.
 - Limitations: Mapped sinkhole; access, water conditions and current admission unverified.
 
+## Pass 482 — Dominican Congos, cloud forest, coastal parks and industrial heritage (2026-11-28)
+
+### sight-do-villa-mella-congos — Villa Mella Congos Brotherhood and Holy Spirit Festival — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/villa-mella-congos.yaml)
+- Action: new
+- Precise subject: Public Pentecost procession and performances, excluding funerary and private rites.
+- Location: 18.53174, -69.907; representative point.
+- Evidence status: source-linked provisional (official sources and map pages/excerpts checked; independent validation incomplete).
+- Evidence: UNESCO documents music, dancing, singing and the Pentecost procession; provincial government confirms recurring Holy Spirit and October Rosary celebrations; May 2026 Diario Libre confirms anniversary programming with tradition bearers. — [source 1](https://ich.unesco.org/en/RL/cultural-space-of-the-brotherhood-of-the-holy-spirit-of-the-congos-of-villa-mella-00006), [source 2](https://gobernaciondesantodomingo.gob.do/turismo/); accessed 2026-11-28.
+- Worldwide peers: Moore Town (Jamaica), Tumba Francesa (Cuba), Garifuna traditions (Belize), Guloyas (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9.5 / 9.5 / 8.8 / 8.8. Impact: live community music and procession; uniqueness: distinct Afro-Dominican ritual tradition; significance: longstanding cultural continuity; experience: public festivities rather than private rites; depth: several forms of expression. Culture 9.6 recognizes living tradition rather than UNESCO status alone.
+- Categories: culture: 9.6, history: 9.3.
+- Overall: **91.45**. High-score challenge: documented distinctive heritage or ecology and established visitor interpretation justify 90+; comparison peers exceed the subject on scale or breadth. No perfect 10.
+- Limitations: Town centroid https://mapcarta.com/19329522; actual procession location and public permissions unverified; tradition under safeguarding pressure; no future schedule guaranteed. Recent reporting https://www.diariolibre.com/revista/musica/2026/05/28/centro-cultural-banreservas-valora-legado-de-los-congos-de-villa-mella/3548213.
+
+### sight-do-monte-cristi-el-morro-cays — Monte Cristi National Park, El Morro and Cayos Siete Hermanos — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/monte-cristi-el-morro-cays.yaml)
+- Action: new
+- Precise subject: Integrated coastal park, limestone headland, mangroves and lawful island excursions; no separate ratings for individual cays.
+- Location: 19.88871, -71.65469; representative point.
+- Evidence status: source-linked provisional (official sources and map pages/excerpts checked; independent validation incomplete).
+- Evidence: Official tourism describes 242 m limestone outcrop, mangrove wildlife and seven offshore sandy cays with seabird nesting and snorkeling. — [source 1](https://www.godominicanrepublic.com/things-to-do/el-morro-national-park), [source 2](https://www.godominicanrepublic.com/things-to-do/cayos-siete-hermanos); accessed 2026-11-28.
+- Worldwide peers: Los Haitises (Dominican Republic), Cabo Pulmo (Mexico), Guanahacabibes (Cuba), Celestún (Mexico).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.3 / 9.1 / 9.1 / 9 / 9.2. Impact: imposing coastal scenery; uniqueness: arid terrain adjacent to mangroves and cays; significance: protected coastal habitat; experience: land and lawful marine excursions; depth: varied habitats and viewpoints.
+- Categories: nature: 9.4, wildlife: 9.3, photography: 9.4, adventure: 9.2.
+- Overall: **91.55**. High-score challenge: documented distinctive heritage or ecology and established visitor interpretation justify 90+; comparison peers exceed the subject on scale or breadth. No perfect 10.
+- Limitations: Mapped park https://mapcarta.com/34922576; no access to nesting sites implied; current reef health, route and restrictions unverified.
+
+### sight-do-cueva-de-las-maravillas — Cueva de las Maravillas Underground Rock Art Museum — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/cueva-de-las-maravillas.yaml)
+- Action: new
+- Precise subject: Specific developed cave museum and guided visitor route, distinct from the nationwide tentative-list rock-art umbrella. Parent and component non-additive.
+- Location: 18.4521, -69.16029; representative point.
+- Evidence status: source-linked provisional (official sources and map pages/excerpts checked; independent validation incomplete).
+- Evidence: Site operator describes more than 500 pictographs and geological formations approximately 25 m underground; official tourism confirms public rock-art and speleothem visit. UNESCO nationwide tentative listing is not a separate inscription of this cave. — [source 1](https://cuevadelasmaravillas.com.do/), [source 2](https://www.godominicanrepublic.com/things-to-do/cueva-de-las-maravillas); accessed 2026-11-28.
+- Worldwide peers: Cueva de las Manos (Argentina), Serra da Capivara (Brazil), Mountain River Cave (Jamaica), Ambrosio Cave (Cuba).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9 / 9.3 / 9.4 / 9 / 8.8. Impact: cave formations and painted surfaces; uniqueness: concentrated Antillean rock art; significance: Indigenous archaeological heritage; experience: developed interpretive route; depth: single cave museum rather than regional archaeological landscape. History 9.5 reflects documented extensive pictographs.
+- Categories: history: 9.5, culture: 9.3, nature: 9.1, photography: 9.
+- Overall: **91.35**. High-score challenge: documented distinctive heritage or ecology and established visitor interpretation justify 90+; comparison peers exceed the subject on scale or breadth. No perfect 10.
+- Limitations: Mapped cave https://mapcarta.com/es/N2104808558; UNESCO umbrella https://whc.unesco.org/en/tentativelists/6294; current exhibits and access unverified.
+
+### sight-do-ebano-verde-scientific-reserve — Ébano Verde Scientific Reserve and Cloud Forest Trails — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/ebano-verde-scientific-reserve.yaml)
+- Action: new
+- Precise subject: Arranged cloud-forest walks and visitor museum, including El Arroyazo as a nearby associated feature, not a separate duplicate.
+- Location: 19.0652, -70.5513; representative point.
+- Evidence status: source-linked provisional (official sources and map pages/excerpts checked; independent validation incomplete).
+- Evidence: Official tourism describes endemic Magnolia pallescens, over 600 flora/fauna species, over 100 bird species, 80+ orchid species and arranged hiking with visitor museum. — [source 1](https://www.godominicanrepublic.com/things-to-do/bano-verde-scientific-reserve), [source 2](https://visitrepublicadominicana.com/ecoturismo/reserva-cientifica-ebano-verde?lang=es); accessed 2026-11-28.
+- Worldwide peers: Monteverde (Costa Rica), Mindo (Ecuador), Holywell (Jamaica), Sierra de Bahoruco (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9.2 / 9.3 / 8.8 / 9.1. Impact: humid forest and streams; uniqueness: localized endemic tree and Caribbean cloud forest; significance: protected biodiversity; experience: arranged walks and interpretation; depth: diverse vegetation and museum.
+- Categories: nature: 9.4, wildlife: 9.3, adventure: 9, photography: 9.
+- Overall: **90.60**. High-score challenge: documented distinctive heritage or ecology and established visitor interpretation justify 90+; comparison peers exceed the subject on scale or breadth. No perfect 10.
+- Limitations: Mapped reserve centroid https://mapcarta.com/W728269095; not entrance or sensitive species point; visitor arrangements required.
+
+### sight-do-estero-hondo-manatee-sanctuary — Estero Hondo Marine Mammal Sanctuary and Manatee Observation — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/estero-hondo-manatee-sanctuary.yaml)
+- Action: new
+- Precise subject: Land-based lookout and permitted observation of wild manatees, not swimming with or touching animals.
+- Location: 19.8555, -71.1548; representative point.
+- Evidence status: source-linked provisional (official sources and map pages/excerpts checked; independent validation incomplete).
+- Evidence: Official tourism identifies the lookout tower for manatee observation; environmental ministry library lists sanctuary management material. — [source 1](https://www.godominicanrepublic.com/things-to-do/estero-hondo-marine-mammal-sanctuary), [source 2](https://bvearmb.do/handle/123456789/138); accessed 2026-11-28.
+- Worldwide peers: Crystal River (USA), Swallow Caye (Belize), Portland Bight (Jamaica), Samaná whale watching (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9.2 / 9.3 / 8.8 / 8.6. Impact: wild marine mammal encounters; uniqueness: dedicated manatee habitat and viewing; significance: conservation; experience: accessible lookout but uncertain sightings; depth: compact specialized experience.
+- Categories: wildlife: 9.4, nature: 9.2, photography: 8.8.
+- Overall: **90.10**. High-score challenge: documented distinctive heritage or ecology and established visitor interpretation justify 90+; comparison peers exceed the subject on scale or breadth. No perfect 10.
+- Limitations: Representative protected area point https://mapcarta.com/W740592840, not precise animal location; sightings not guaranteed, no interference or private water access.
+
+### sight-do-la-aurora-cigar-factory — La Aurora Historic Cigar Factory and Industrial Heritage Tour — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/la-aurora-cigar-factory.yaml)
+- Action: new
+- Precise subject: Working factory history, production interpretation and vintage gallery; no product recommendation or consumption rating.
+- Location: 19.4796619, -70.6322861; representative point.
+- Evidence status: source-linked provisional (official sources and map pages/excerpts checked; independent validation incomplete).
+- Evidence: Official tourism documents approximately one-hour factory tour and gallery; company confirms 1903 foundation and museum/showroom. — [source 1](https://www.godominicanrepublic.com/things-to-do/la-aurora), [source 2](https://laauroracigarworld.com/?lang=en); accessed 2026-11-28.
+- Worldwide peers: La Corona (Cuba), Völklingen Ironworks (Germany), Hampden Estate (Jamaica), industrial heritage museums worldwide.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.5 / 8.9 / 8.9 / 8.9 / 8.6. Impact: skilled production; uniqueness: historic Dominican industry; significance: export and craft heritage; experience: organized guided tour; depth: museum and production stages.
+- Categories: culture: 9.1, history: 9.
+- Overall: **87.50**. No perfect 10.
+- Limitations: Representative factory street point https://virtualglobetrotting.com/map/la-aurora-cigar-factory-street-view/; current access and admission restrictions not verified.
+
