@@ -1,0 +1,16 @@
+id: sight-gp-tour-cycliste
+name: "Tour Cycliste International de la Guadeloupe Road Cycling Race"
+location:
+  country_code: GP
+  latitude: 16.241
+  longitude: -61.534
+scores:
+  impact: 8.8
+  uniqueness: 8.6
+  significance: 8.8
+  experience: 9.0
+  depth: 8.7
+  categories:
+    culture: 9.2
+    photography: 9.0
+    adventure: 8.9
