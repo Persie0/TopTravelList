@@ -1,0 +1,17 @@
+id: sight-mg-tsiribihina-river
+name: "Tsiribihina River Multi-day Canoe and Waterfall Journey (Security Advisory)"
+location:
+  country_code: MG
+  latitude: -19.72
+  longitude: 45.15
+scores:
+  impact: 9.2
+  uniqueness: 9.1
+  significance: 8.8
+  experience: 9.3
+  depth: 9.2
+  categories:
+    adventure: 9.6
+    nature: 9.5
+    photography: 9.4
+    culture: 9.0

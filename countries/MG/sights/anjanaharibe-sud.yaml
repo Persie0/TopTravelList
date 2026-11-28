@@ -1,15 +1,17 @@
 id: sight-mg-anjanaharibe-sud
-name: "Anjanaharibe-Sud Special Reserve"
+name: "Anjanaharibe-Sud Special Reserve Silky Sifaka Black Indri and Camp Indri Trails"
 location:
   country_code: MG
   latitude: -14.695833
   longitude: 49.4525
 scores:
-  impact: 8.8
-  uniqueness: 9.3
-  significance: 9.4
-  experience: 8.6
-  depth: 8.6
+  impact: 9.2
+  uniqueness: 9.5
+  significance: 9.5
+  experience: 8.8
+  depth: 9.1
   categories:
-    nature: 9.5
-    wildlife: 9.4
+    wildlife: 9.8
+    nature: 9.6
+    photography: 9.4
+    adventure: 9.4
