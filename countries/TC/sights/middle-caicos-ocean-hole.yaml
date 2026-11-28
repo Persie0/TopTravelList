@@ -1,0 +1,16 @@
+id: sight-tc-middle-caicos-ocean-hole
+name: "Middle Caicos Ocean Hole and Karst Landscape"
+location:
+  country_code: TC
+  latitude: 21.72
+  longitude: -71.73
+scores:
+  impact: 9.0
+  uniqueness: 9.6
+  significance: 9.2
+  experience: 6.8
+  depth: 7.9
+  categories:
+    nature: 9.5
+    photography: 9.3
+    adventure: 8.7

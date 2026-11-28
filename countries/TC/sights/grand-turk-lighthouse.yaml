@@ -1,0 +1,16 @@
+id: sight-tc-grand-turk-lighthouse
+name: "Grand Turk Lighthouse and North Reef Maritime Heritage"
+location:
+  country_code: TC
+  latitude: 21.513
+  longitude: -71.132
+scores:
+  impact: 8.0
+  uniqueness: 8.2
+  significance: 8.7
+  experience: 8.2
+  depth: 7.9
+  categories:
+    history: 9.1
+    architecture: 8.8
+    photography: 9.0

@@ -1,0 +1,16 @@
+id: sight-tc-west-caicos-wall-diving
+name: "West Caicos Marine National Park Wall Diving"
+location:
+  country_code: TC
+  latitude: 21.65
+  longitude: -72.48
+scores:
+  impact: 9.3
+  uniqueness: 9.2
+  significance: 9.0
+  experience: 9.3
+  depth: 9.2
+  categories:
+    adventure: 9.5
+    nature: 9.5
+    wildlife: 9.4

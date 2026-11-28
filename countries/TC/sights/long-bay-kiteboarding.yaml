@@ -1,0 +1,16 @@
+id: sight-tc-long-bay-kiteboarding
+name: "Long Bay Beach Shallow-Water Kiteboarding"
+location:
+  country_code: TC
+  latitude: 21.771
+  longitude: -72.158
+scores:
+  impact: 8.7
+  uniqueness: 8.6
+  significance: 8.1
+  experience: 9.3
+  depth: 8.6
+  categories:
+    adventure: 9.5
+    beaches: 9.2
+    photography: 9.0
