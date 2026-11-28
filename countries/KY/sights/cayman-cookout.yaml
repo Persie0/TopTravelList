@@ -1,0 +1,16 @@
+id: sight-ky-cayman-cookout
+name: "Cayman Cookout International Culinary Festival"
+location:
+  country_code: KY
+  latitude: 19.334
+  longitude: -81.381
+scores:
+  impact: 8.9
+  uniqueness: 8.8
+  significance: 8.8
+  experience: 9.3
+  depth: 9.0
+  categories:
+    food: 9.6
+    culture: 9.0
+    relaxation: 9.0

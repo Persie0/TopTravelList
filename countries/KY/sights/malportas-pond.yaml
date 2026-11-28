@@ -1,0 +1,16 @@
+id: sight-ky-malportas-pond
+name: "Malportas Pond Birdwatching and Wetland Habitat"
+location:
+  country_code: KY
+  latitude: 19.347
+  longitude: -81.205
+scores:
+  impact: 7.9
+  uniqueness: 8.5
+  significance: 8.8
+  experience: 7.9
+  depth: 7.8
+  categories:
+    wildlife: 9.2
+    nature: 9.0
+    photography: 8.6

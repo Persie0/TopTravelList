@@ -1,0 +1,16 @@
+id: sight-ky-barkers-peninsula
+name: "Barkers Peninsula Coastal Wetlands and Beach"
+location:
+  country_code: KY
+  latitude: 19.39
+  longitude: -81.366
+scores:
+  impact: 8.3
+  uniqueness: 8.3
+  significance: 8.5
+  experience: 8.2
+  depth: 8.1
+  categories:
+    nature: 9.0
+    wildlife: 8.9
+    beaches: 8.7

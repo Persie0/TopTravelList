@@ -1,0 +1,16 @@
+id: sight-ky-taste-of-cayman
+name: "Taste of Cayman Food and Wine Festival"
+location:
+  country_code: KY
+  latitude: 19.322
+  longitude: -81.378
+scores:
+  impact: 8.3
+  uniqueness: 8.2
+  significance: 8.2
+  experience: 9.0
+  depth: 8.4
+  categories:
+    food: 9.4
+    culture: 9.0
+    nightlife: 8.9

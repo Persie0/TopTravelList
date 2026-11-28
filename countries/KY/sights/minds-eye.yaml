@@ -1,0 +1,16 @@
+id: sight-ky-minds-eye
+name: "Mind's Eye Cultural Centre and Miss Lassie's House"
+location:
+  country_code: KY
+  latitude: 19.274
+  longitude: -81.37
+scores:
+  impact: 8.3
+  uniqueness: 9.1
+  significance: 9.1
+  experience: 8.5
+  depth: 8.4
+  categories:
+    culture: 9.4
+    history: 9.2
+    architecture: 9.0
