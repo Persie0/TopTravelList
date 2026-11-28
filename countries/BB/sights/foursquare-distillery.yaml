@@ -1,0 +1,16 @@
+id: sight-bb-foursquare-distillery
+name: "Foursquare Rum Distillery Historic Sugar Estate and Artisanal Production"
+location:
+  country_code: BB
+  latitude: 13.111
+  longitude: -59.492
+scores:
+  impact: 8.3
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 8.6
+  depth: 8.8
+  categories:
+    food: 9.5
+    history: 9.3
+    culture: 9.2

@@ -1,0 +1,15 @@
+id: sight-bb-road-tennis
+name: "Barbados Road Tennis Open Indigenous Sport and Community Matches"
+location:
+  country_code: BB
+  latitude: 13.107
+  longitude: -59.607
+scores:
+  impact: 8.0
+  uniqueness: 9.1
+  significance: 9.0
+  experience: 8.5
+  depth: 8.3
+  categories:
+    culture: 9.5
+    history: 9.0

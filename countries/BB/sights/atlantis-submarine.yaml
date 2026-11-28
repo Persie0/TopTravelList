@@ -1,0 +1,16 @@
+id: sight-bb-atlantis-submarine
+name: "Atlantis Passenger Submarine Guided Reef Exploration (check operating status)"
+location:
+  country_code: BB
+  latitude: 13.107
+  longitude: -59.626
+scores:
+  impact: 9.0
+  uniqueness: 9.2
+  significance: 8.0
+  experience: 9.1
+  depth: 8.5
+  categories:
+    adventure: 9.4
+    family: 9.5
+    nature: 9.0

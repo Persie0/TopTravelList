@@ -108,7 +108,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Bahamas](countries/BS/) (`BS`) | [12](countries/BS/cities.md) | [86](countries/BS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bahamas) |
 | [Bahrain](countries/BH/) (`BH`) | [15](countries/BH/cities.md) | [46](countries/BH/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bahrain) |
 | [Bangladesh](countries/BD/) (`BD`) | [15](countries/BD/cities.md) | [42](countries/BD/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bangladesh) |
-| [Barbados](countries/BB/) (`BB`) | [10](countries/BB/cities.md) | [53](countries/BB/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Barbados) |
+| [Barbados](countries/BB/) (`BB`) | [10](countries/BB/cities.md) | [61](countries/BB/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Barbados) |
 | [Belarus](countries/BY/) (`BY`) | [14](countries/BY/cities.md) | [35](countries/BY/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Belarus) |
 | [Belgium](countries/BE/) (`BE`) | [18](countries/BE/cities.md) | [64](countries/BE/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Belgium) |
 | [Belize](countries/BZ/) (`BZ`) | [18](countries/BZ/cities.md) | [144](countries/BZ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Belize) |
