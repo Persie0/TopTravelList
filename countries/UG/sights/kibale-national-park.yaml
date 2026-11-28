@@ -1,15 +1,17 @@
 id: sight-ug-kibale-national-park
-name: "Kibale National Park"
+name: "Kibale National Park Chimpanzee Tracking and Extended Habituation Experience"
 location:
   country_code: UG
   latitude: 0.486176
   longitude: 30.389665
 scores:
-  impact: 9.0
-  uniqueness: 9.4
-  significance: 9.3
-  experience: 9.3
-  depth: 8.8
+  impact: 9.5
+  uniqueness: 9.6
+  significance: 9.5
+  experience: 9.4
+  depth: 9.4
   categories:
-    nature: 9.3
-    wildlife: 9.6
+    wildlife: 9.9
+    nature: 9.6
+    adventure: 9.3
+    photography: 9.5

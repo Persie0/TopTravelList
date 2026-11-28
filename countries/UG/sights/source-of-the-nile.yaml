@@ -1,0 +1,16 @@
+id: sight-ug-source-of-the-nile
+name: "Jinja Source of the Victoria Nile and Lake Victoria Boat Excursions"
+location:
+  country_code: UG
+  latitude: 0.42
+  longitude: 33.19
+scores:
+  impact: 8.4
+  uniqueness: 8.7
+  significance: 9.1
+  experience: 8.4
+  depth: 8.1
+  categories:
+    history: 9.2
+    nature: 9.1
+    photography: 9.0

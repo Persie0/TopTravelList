@@ -1,16 +1,16 @@
 id: sight-ug-mabamba-bay-wetland
-name: "Mabamba Bay Wetland System"
+name: "Mabamba Bay Wetland Shoebill Canoe Birding and Photography"
 location:
   country_code: UG
   latitude: 0.116667
   longitude: 32.35
 scores:
-  impact: 8.6
-  uniqueness: 9
-  significance: 9.1
-  experience: 8.8
-  depth: 8.2
+  impact: 9.0
+  uniqueness: 9.5
+  significance: 9.4
+  experience: 9.0
+  depth: 8.7
   categories:
-    nature: 9
-    wildlife: 9.4
-    photography: 8.7
+    wildlife: 9.8
+    nature: 9.4
+    photography: 9.7

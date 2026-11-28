@@ -1,0 +1,16 @@
+id: sight-ug-jinja-nile-rafting
+name: "Jinja Victoria Nile Grade V White-water Rafting"
+location:
+  country_code: UG
+  latitude: 0.53
+  longitude: 33.1
+scores:
+  impact: 9.4
+  uniqueness: 9.3
+  significance: 8.9
+  experience: 9.7
+  depth: 9.0
+  categories:
+    adventure: 9.9
+    nature: 9.2
+    photography: 9.3
