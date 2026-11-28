@@ -1,16 +1,17 @@
 id: sight-bw-linyanti-wetlands
-name: "Linyanti Wetlands"
+name: "Linyanti Wetlands Kwando and Selinda Private Wilderness Concession Safaris"
 location:
   country_code: BW
-  latitude: -18.2000
-  longitude: 23.9000
+  latitude: -18.2
+  longitude: 23.9
 scores:
-  impact: 9.0
-  uniqueness: 9.0
-  significance: 8.6
-  experience: 8.8
-  depth: 8.4
+  impact: 9.3
+  uniqueness: 9.3
+  significance: 9.1
+  experience: 9.2
+  depth: 9.2
   categories:
-    wildlife: 9.5
-    nature: 9.3
-    photography: 9.2
+    wildlife: 9.8
+    nature: 9.6
+    photography: 9.6
+    adventure: 9.3

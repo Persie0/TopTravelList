@@ -118,7 +118,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Bolivia](countries/BO/) (`BO`) | [33](countries/BO/cities.md) | [150](countries/BO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bolivia) |
 | [Bonaire, Sint Eustatius and Saba](countries/BQ/) (`BQ`) | [5](countries/BQ/cities.md) | [50](countries/BQ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bonaire%2C%20Sint%20Eustatius%20and%20Saba) |
 | [Bosnia and Herzegovina](countries/BA/) (`BA`) | [44](countries/BA/cities.md) | [101](countries/BA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bosnia%20and%20Herzegovina) |
-| [Botswana](countries/BW/) (`BW`) | [22](countries/BW/cities.md) | [40](countries/BW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Botswana) |
+| [Botswana](countries/BW/) (`BW`) | [22](countries/BW/cities.md) | [43](countries/BW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Botswana) |
 | [Bouvet Island](countries/BV/) (`BV`) | [0](countries/BV/cities.md) | [1](countries/BV/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bouvet%20Island) |
 | [Brazil](countries/BR/) (`BR`) | [42](countries/BR/cities.md) | [270](countries/BR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Brazil) |
 | [British Indian Ocean Territory (Chagos Archipelago)](countries/IO/) (`IO`) | [0](countries/IO/cities.md) | [5](countries/IO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=British%20Indian%20Ocean%20Territory%20%28Chagos%20Archipelago%29) |

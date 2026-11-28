@@ -1,0 +1,15 @@
+id: sight-bw-maitisong-festival
+name: "Gaborone Maitisong Performing Arts Festival"
+location:
+  country_code: BW
+  latitude: -24.65
+  longitude: 25.92
+scores:
+  impact: 8.2
+  uniqueness: 8.7
+  significance: 8.9
+  experience: 8.8
+  depth: 8.6
+  categories:
+    culture: 9.4
+    nightlife: 8.8
