@@ -1,0 +1,16 @@
+id: sight-ht-three-bays-protected-area
+name: "Three Bays Marine Park and Mangrove Ecosystems"
+location:
+  country_code: HT
+  latitude: 19.72
+  longitude: -72.02
+scores:
+  impact: 8.7
+  uniqueness: 9.0
+  significance: 9.2
+  experience: 8.3
+  depth: 9.0
+  categories:
+    wildlife: 9.3
+    nature: 9.4
+    photography: 8.8

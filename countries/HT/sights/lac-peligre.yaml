@@ -1,0 +1,16 @@
+id: sight-ht-lac-peligre
+name: "Lac de Péligre Reservoir and Mountain Scenery"
+location:
+  country_code: HT
+  latitude: 18.93
+  longitude: -72.06
+scores:
+  impact: 8.0
+  uniqueness: 7.7
+  significance: 8.0
+  experience: 7.9
+  depth: 7.8
+  categories:
+    photography: 8.7
+    nature: 8.4
+    history: 8.3

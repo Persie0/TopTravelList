@@ -5,12 +5,12 @@ location:
   latitude: 18.36
   longitude: -72.27
 scores:
-  impact: 8.3
-  uniqueness: 8.5
-  significance: 8.7
-  experience: 8.2
-  depth: 8.1
+  impact: 8.8
+  uniqueness: 9.0
+  significance: 9.2
+  experience: 8.6
+  depth: 8.8
   categories:
-    nature: 9.0
-    wildlife: 9.0
-    adventure: 8.7
+    nature: 9.3
+    wildlife: 9.4
+    adventure: 9.0
