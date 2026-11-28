@@ -1,0 +1,16 @@
+id: sight-pe-punta-san-juan
+name: "Punta San Juan Nature Reserve Humboldt Penguin and Marine Wildlife Visits"
+location:
+  country_code: PE
+  latitude: -15.37021
+  longitude: -75.20084
+scores:
+  impact: 8.9
+  uniqueness: 8.8
+  significance: 9.1
+  experience: 8.6
+  depth: 8.6
+  categories:
+    wildlife: 9.5
+    nature: 9.3
+    photography: 9.2

@@ -1,0 +1,16 @@
+id: sight-pe-los-amigos-biological-station
+name: "Los Amigos Biological Station Amazon Forest Birdwatching and Conservation Visits"
+location:
+  country_code: PE
+  latitude: -12.56917
+  longitude: -70.10011
+scores:
+  impact: 9.1
+  uniqueness: 9.1
+  significance: 9.4
+  experience: 8.8
+  depth: 9.2
+  categories:
+    wildlife: 9.6
+    nature: 9.5
+    photography: 9.3
