@@ -1,0 +1,16 @@
+id: sight-tc-gibbs-cay
+name: "Gibbs Cay Stingray Snorkeling and Coastal Wildlife"
+location:
+  country_code: TC
+  latitude: 21.456
+  longitude: -71.105
+scores:
+  impact: 8.7
+  uniqueness: 8.7
+  significance: 8.2
+  experience: 9.0
+  depth: 8.0
+  categories:
+    wildlife: 9.3
+    adventure: 9.1
+    beaches: 9.0

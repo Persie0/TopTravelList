@@ -1,0 +1,16 @@
+id: sight-tc-wades-green-plantation
+name: "Wade's Green Plantation and Enslavement Heritage"
+location:
+  country_code: TC
+  latitude: 21.897
+  longitude: -72.003
+scores:
+  impact: 8.3
+  uniqueness: 8.7
+  significance: 9.2
+  experience: 8.2
+  depth: 8.6
+  categories:
+    history: 9.4
+    culture: 9.0
+    architecture: 8.8

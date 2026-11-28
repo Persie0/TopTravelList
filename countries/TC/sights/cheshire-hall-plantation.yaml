@@ -1,0 +1,16 @@
+id: sight-tc-cheshire-hall-plantation
+name: "Cheshire Hall Plantation Historic Ruins"
+location:
+  country_code: TC
+  latitude: 21.775
+  longitude: -72.246
+scores:
+  impact: 8.1
+  uniqueness: 8.5
+  significance: 9.0
+  experience: 8.1
+  depth: 8.3
+  categories:
+    history: 9.3
+    architecture: 8.8
+    culture: 8.8

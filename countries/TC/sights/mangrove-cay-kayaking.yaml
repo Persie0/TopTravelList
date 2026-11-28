@@ -1,0 +1,16 @@
+id: sight-tc-mangrove-cay-kayaking
+name: "Mangrove Cay Sea Turtle and Mangrove Kayaking"
+location:
+  country_code: TC
+  latitude: 21.8
+  longitude: -72.145
+scores:
+  impact: 9.1
+  uniqueness: 9.0
+  significance: 8.9
+  experience: 9.4
+  depth: 8.7
+  categories:
+    wildlife: 9.5
+    nature: 9.4
+    adventure: 9.2
