@@ -1,0 +1,17 @@
+id: sight-pr-hacienda-buena-vista
+name: "Hacienda Buena Vista Coffee Plantation and Hydraulic Engineering Heritage"
+location:
+  country_code: PR
+  latitude: 18.0842
+  longitude: -66.65545
+scores:
+  impact: 8.8
+  uniqueness: 9.4
+  significance: 9.4
+  experience: 8.8
+  depth: 9.2
+  categories:
+    history: 9.5
+    culture: 9.2
+    nature: 9.1
+    architecture: 9.0

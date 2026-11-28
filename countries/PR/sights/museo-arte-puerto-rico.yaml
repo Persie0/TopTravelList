@@ -1,0 +1,16 @@
+id: sight-pr-museo-arte-puerto-rico
+name: "Museo de Arte de Puerto Rico and Sculpture Garden"
+location:
+  country_code: PR
+  latitude: 18.448
+  longitude: -66.067
+scores:
+  impact: 8.9
+  uniqueness: 8.8
+  significance: 9.2
+  experience: 9.0
+  depth: 9.1
+  categories:
+    culture: 9.6
+    history: 9.2
+    photography: 9.0

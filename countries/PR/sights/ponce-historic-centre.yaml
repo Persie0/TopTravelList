@@ -1,0 +1,16 @@
+id: sight-pr-ponce-historic-centre
+name: "Ponce Historic Centre and Ponce Creole Architecture"
+location:
+  country_code: PR
+  latitude: 18.012
+  longitude: -66.614
+scores:
+  impact: 8.8
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 8.8
+  depth: 9.0
+  categories:
+    architecture: 9.4
+    history: 9.2
+    culture: 9.1

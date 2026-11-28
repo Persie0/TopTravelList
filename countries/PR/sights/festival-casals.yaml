@@ -1,0 +1,16 @@
+id: sight-pr-festival-casals
+name: "Festival Casals International Classical Music Festival"
+location:
+  country_code: PR
+  latitude: 18.442
+  longitude: -66.071
+scores:
+  impact: 8.9
+  uniqueness: 9.1
+  significance: 9.4
+  experience: 9.3
+  depth: 9.2
+  categories:
+    culture: 9.6
+    history: 9.2
+    nightlife: 9.0
