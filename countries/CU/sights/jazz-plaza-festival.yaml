@@ -1,0 +1,15 @@
+id: sight-cu-jazz-plaza-festival
+name: "Jazz Plaza International Festival (Havana)"
+location:
+  country_code: CU
+  latitude: 23.13
+  longitude: -82.39
+scores:
+  impact: 8.7
+  uniqueness: 8.9
+  significance: 9.0
+  experience: 9.3
+  depth: 9.1
+  categories:
+    culture: 9.3
+    nightlife: 9.4

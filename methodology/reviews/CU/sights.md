@@ -1986,3 +1986,213 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: 85.60/100.
 - High-score challenge: Narrower distinction or visit depth compared with international benchmarks. No perfect score proposed.
 - Remaining verification: coordinates, quantitative peers, Python validation, current access and conditions.
+
+## sight-cu-havana-biennial — Havana Biennial of Contemporary Art — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/havana-biennial.yaml)
+- Action: new (pass 460)
+- Precise subject: International contemporary art exhibition founded in 1984, emphasizing Latin America, Africa and Asia; representative Wifredo Lam centre location.
+- Location check: 23.141, -82.352; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; search excerpts consulted; individual research.
+- Sources consulted: https://biennialfoundation.org/biennials/havana-biennale/; https://eprints-prod-01.library.pitt.edu/6302/.
+- Worldwide peers (qualitative; numerical comparison outstanding): Venice Biennale; São Paulo Biennial; Documenta; Cervantino Festival.
+- Individual scores: impact 9.0, uniqueness 9.3, significance 9.5, experience 9.2, depth 9.4.
+- Categories: culture 9.6, photography 9.1.
+- Overall: 92.45/100.
+- High-score challenge: Distinct artistic or cultural significance and rewarding programme support elite assessment, bounded by international comparators. No perfect scores proposed.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current opening and event schedules.
+
+## sight-cu-fusterlandia — Fusterlandia Mosaic Art District (Jaimanitas) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/fusterlandia.yaml)
+- Action: new (pass 460)
+- Precise subject: José Fuster's studio and neighborhood mosaic project, grouped as one community art experience.
+- Location check: 23.078, -82.492; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; search excerpts consulted; individual research.
+- Sources consulted: https://spacesarchives.org/explore/search-the-online-collection/jose-fuster/; https://www.lonelyplanet.com/points-of-interest/fusterlandia/1554872.
+- Worldwide peers (qualitative; numerical comparison outstanding): Las Pozas (MX); Park Güell (ES); Cosmovitral (MX); Callejón de Hamel (CU).
+- Individual scores: impact 9.3, uniqueness 9.4, significance 8.9, experience 9.2, depth 8.8.
+- Categories: culture 9.4, architecture 9.2, photography 9.5.
+- Overall: 91.80/100.
+- High-score challenge: Distinct artistic or cultural significance and rewarding programme support elite assessment, bounded by international comparators. No perfect scores proposed.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current opening and event schedules.
+
+## sight-cu-fabrica-de-arte-cubano — Fábrica de Arte Cubano (FAC) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/fabrica-de-arte-cubano.yaml)
+- Action: new (pass 460)
+- Precise subject: Multidisciplinary art, performance and music center in converted oil factory; admission and programming variable.
+- Location check: 23.127, -82.414; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; search excerpts consulted; individual research.
+- Sources consulted: https://fabricadeartecubano.com/acerca-de-nosotros/.
+- Worldwide peers (qualitative; numerical comparison outstanding): Matadero Madrid (ES); Tate Modern (GB); Fundidora (MX); Barbican (GB).
+- Individual scores: impact 9.0, uniqueness 9.2, significance 8.9, experience 9.5, depth 9.3.
+- Categories: culture 9.4, nightlife 9.5, architecture 8.9.
+- Overall: 91.35/100.
+- High-score challenge: Distinct artistic or cultural significance and rewarding programme support elite assessment, bounded by international comparators. No perfect scores proposed.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current opening and event schedules.
+
+## sight-cu-cucalambeana-festival — Jornada Cucalambeana and Punto Guajiro Festival (Las Tunas) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/cucalambeana-festival.yaml)
+- Action: new (pass 460)
+- Precise subject: Public rural arts festival linked to UNESCO-inscribed Punto tradition, not all private gatherings; representative city point.
+- Location check: 20.96, -76.95; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; search excerpts consulted; individual research.
+- Sources consulted: https://www.cuba.travel/destinos/las-tunas/eventos-culturales; https://ich.unesco.org/es/RL/el-punto-01297?RL=01297.
+- Worldwide peers (qualitative; numerical comparison outstanding): Zacán Pirekua (MX); Guelaguetza (MX); Celtic Connections (GB); Parrandas (CU).
+- Individual scores: impact 8.7, uniqueness 9.3, significance 9.4, experience 9.1, depth 8.9.
+- Categories: culture 9.6, history 9.2.
+- Overall: 90.70/100.
+- High-score challenge: Distinct artistic or cultural significance and rewarding programme support elite assessment, bounded by international comparators. No perfect scores proposed.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current opening and event schedules.
+
+## sight-cu-boleros-de-oro — Boleros de Oro International Music Festival — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/boleros-de-oro.yaml)
+- Action: new (pass 460)
+- Precise subject: Festival dedicated to bolero, a musical tradition inscribed jointly by Cuba and Mexico in 2023; representative Havana venue point, changing venues.
+- Location check: 23.127, -82.383; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; search excerpts consulted; individual research.
+- Sources consulted: https://cancilleria.gov.co/en/sala-de-prensa/noticias/conferencia-magistral-del-escritor-dario-jaramillo-agudelo-inaugura-festival-internacional-del-bolero-en-cuba; https://ich.unesco.org/en/state/cuba-CU?info=elements-on-the-lists; https://www.plenglish.com/news/2025/10/03/cuba-organizes-boleros-de-oro-festival-with-music-and-tributes/.
+- Worldwide peers (qualitative; numerical comparison outstanding): Jazz Plaza (CU); Casa de la Trova (CU); fado festivals (PT); Cervantino (MX).
+- Individual scores: impact 8.8, uniqueness 9.1, significance 9.4, experience 9.1, depth 9.0.
+- Categories: culture 9.5, nightlife 9.1.
+- Overall: 90.60/100.
+- High-score challenge: Distinct artistic or cultural significance and rewarding programme support elite assessment, bounded by international comparators. No perfect scores proposed.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current opening and event schedules.
+
+## sight-cu-havana-film-festival — Havana International Festival of New Latin American Cinema — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/havana-film-festival.yaml)
+- Action: new (pass 460)
+- Precise subject: International film festival established in 1979; representative Havana point, venue program varies.
+- Location check: 23.14, -82.39; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; search excerpts consulted; individual research.
+- Sources consulted: https://fipresci.org/report/in-havana/; https://www.cuba.travel/destinos/la-habana/escenario-cultural.
+- Worldwide peers (qualitative; numerical comparison outstanding): Morelia (MX); Cannes (FR); Berlinale (DE); Guadalajara FICG (MX).
+- Individual scores: impact 8.7, uniqueness 9.0, significance 9.4, experience 9.2, depth 9.2.
+- Categories: culture 9.5, nightlife 8.8.
+- Overall: 90.40/100.
+- High-score challenge: Distinct artistic or cultural significance and rewarding programme support elite assessment, bounded by international comparators. No perfect scores proposed.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current opening and event schedules.
+
+## sight-cu-callejon-de-hamel — Callejón de Hamel Afro-Cuban Street Art and Rumba — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/callejon-de-hamel.yaml)
+- Action: new (pass 460)
+- Precise subject: Specific public art alley and music experience, distinct from Matanzas rumba. No private ritual access assumed.
+- Location check: 23.139, -82.382; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; search excerpts consulted; overview assessment.
+- Sources consulted: https://www.atlasobscura.com/places/callejon-de-hamel; https://oncubanews.com/en/culture/havana-art-city/.
+- Worldwide peers (qualitative; numerical comparison outstanding): Fusterlandia (CU); Matanzas rumba (CU); Valparaíso murals (CL); Garibaldi (MX).
+- Individual scores: impact 8.9, uniqueness 9.1, significance 9.1, experience 9.1, depth 8.6.
+- Categories: culture 9.5, photography 9.3.
+- Overall: 89.90/100.
+- High-score challenge: More limited international distinction or visitor depth. No perfect scores proposed.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current opening and event schedules.
+
+## sight-cu-jazz-plaza-festival — Jazz Plaza International Festival (Havana) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/jazz-plaza-festival.yaml)
+- Action: new (pass 460)
+- Precise subject: International jazz concerts and Afro-Cuban musical exchange; representative Havana point, not specific current schedule.
+- Location check: 23.13, -82.39; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; search excerpts consulted; overview assessment.
+- Sources consulted: https://www.cuba.travel/destinos/la-habana/escenario-cultural; https://jazzcuba.cubagrouplanner.com/.
+- Worldwide peers (qualitative; numerical comparison outstanding): Montreux Jazz (CH); New Orleans Jazz Fest (US); North Sea Jazz (NL); Boleros de Oro (CU).
+- Individual scores: impact 8.7, uniqueness 8.9, significance 9.0, experience 9.3, depth 9.1.
+- Categories: culture 9.3, nightlife 9.4.
+- Overall: 89.40/100.
+- High-score challenge: More limited international distinction or visitor depth. No perfect scores proposed.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current opening and event schedules.
+
+## sight-cu-santiago-rum-museum — Santiago de Cuba Rum Museum and Light-Rum Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/santiago-rum-museum.yaml)
+- Action: new (pass 460)
+- Precise subject: Museum interpreting light-rum history in its city of origin; UNESCO recognition relates to practitioners' knowledge, not the museum or consumption.
+- Location check: 20.019, -75.831; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; search excerpts consulted; overview assessment.
+- Sources consulted: https://ich.unesco.org/en/RL/knowledge-of-the-light-rum-masters-01724; https://www.visitarcuba.org/museo-del-ron-santiago-de-cuba.
+- Worldwide peers (qualitative; numerical comparison outstanding): Havana rum museum (CU); Tequila industrial heritage (MX); Scotch whisky heritage (GB); sugar heritage museums (CU).
+- Individual scores: impact 8.2, uniqueness 8.9, significance 9.2, experience 8.6, depth 8.7.
+- Categories: history 9.2, culture 9.2.
+- Overall: 86.85/100.
+- High-score challenge: More limited international distinction or visitor depth. No perfect scores proposed.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current opening and event schedules.
+
+## sight-cu-vuelta-abajo-tobacco-heritage — Vuelta Abajo Tobacco Agricultural Heritage Route — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/vuelta-abajo-tobacco-heritage.yaml)
+- Action: new (pass 460)
+- Precise subject: Agricultural heritage and historical production interpretation in San Juan y Martínez district; representative point; distinct from Viñales landscape, no product purchase or consumption promoted.
+- Location check: 22.27, -83.84; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; search excerpts consulted; overview assessment.
+- Sources consulted: https://www.cuba.travel/en/destinations/pinar-del-rio/excursions.
+- Worldwide peers (qualitative; numerical comparison outstanding): Viñales (CU); Tequila agricultural landscape (MX); coffee cultural landscape (CO); Sotuta de Peón (MX).
+- Individual scores: impact 8.6, uniqueness 9.0, significance 9.1, experience 8.7, depth 8.8.
+- Categories: culture 9.2, history 9.2, photography 8.9.
+- Overall: 88.35/100.
+- High-score challenge: More limited international distinction or visitor depth. No perfect scores proposed.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current opening and event schedules.
+
+## sight-cu-havana-rum-museum — Havana Rum Museum and Sugar-Processing History — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/havana-rum-museum.yaml)
+- Action: new (pass 460)
+- Precise subject: Specific museum of production history and interpretation; distinct from Santiago birthplace and not a tasting recommendation.
+- Location check: 23.136, -82.347; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; search excerpts consulted; overview assessment.
+- Sources consulted: https://havana-club.com/en/our-story/.
+- Worldwide peers (qualitative; numerical comparison outstanding): Santiago rum museum (CU); Sotuta de Peón (MX); industrial heritage museums (worldwide); sugar mill heritage (CU).
+- Individual scores: impact 8.1, uniqueness 8.5, significance 8.7, experience 8.6, depth 8.6.
+- Categories: history 8.9, culture 8.9.
+- Overall: 84.45/100.
+- High-score challenge: More limited international distinction or visitor depth. No perfect scores proposed.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current opening and event schedules.
+
+## sight-cu-trinidad-pottery — Casa del Alfarero and Santander Pottery Workshops (Trinidad) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/trinidad-pottery.yaml)
+- Action: new (pass 460)
+- Precise subject: Generational pottery craft and consenting workshop demonstrations; not the whole Trinidad UNESCO site.
+- Location check: 21.798, -79.982; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; search excerpts consulted; overview assessment.
+- Sources consulted: https://oncubanews.com/en/culture/family-unveiled-mystery-clay/; https://www.tripcuba.org/casa-del-alfarero-potter-house-trinidad.
+- Worldwide peers (qualitative; numerical comparison outstanding): San Bartolo Coyotepec (MX); Talavera (MX); Tlaquepaque (MX); Paracho (MX).
+- Individual scores: impact 8.4, uniqueness 8.8, significance 8.7, experience 8.9, depth 8.5.
+- Categories: culture 9.1, history 8.9, photography 8.8.
+- Overall: 86.45/100.
+- High-score challenge: More limited international distinction or visitor depth. No perfect scores proposed.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current opening and event schedules.
+
+## sight-cu-havana-napoleonic-museum — Napoleonic Museum (Havana) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/havana-napoleonic-museum.yaml)
+- Action: new (pass 460)
+- Precise subject: Specialist Napoleonic collection in historic mansion; overview only, current admission unknown.
+- Location check: 23.136, -82.383; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; search excerpts consulted; overview assessment.
+- Sources consulted: https://www.cuba.travel/en/wheretogo/havana/whattodo/culture.
+- Worldwide peers (qualitative; numerical comparison outstanding): Malmaison (FR); Musée de l'Armée (FR); Franz Mayer (MX); Museo Arocena (MX).
+- Individual scores: impact 8.4, uniqueness 8.7, significance 8.8, experience 8.5, depth 8.9.
+- Categories: history 9.1, culture 9.0, architecture 8.8.
+- Overall: 86.20/100.
+- High-score challenge: More limited international distinction or visitor depth. No perfect scores proposed.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current opening and event schedules.
+
+## sight-cu-havana-decorative-arts-museum — National Museum of Decorative Arts (Havana) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/havana-decorative-arts-museum.yaml)
+- Action: new (pass 460)
+- Precise subject: Historic mansion and decorative arts collection; provisional overview of visitor merit.
+- Location check: 23.135, -82.398; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; search excerpts consulted; overview assessment.
+- Sources consulted: https://www.cuba.travel/en/wheretogo/havana/whattodo/culture.
+- Worldwide peers (qualitative; numerical comparison outstanding): Franz Mayer (MX); Wallace Collection (GB); Musée Nissim de Camondo (FR); Museo Arocena (MX).
+- Individual scores: impact 8.5, uniqueness 8.5, significance 8.7, experience 8.6, depth 8.8.
+- Categories: architecture 9.0, culture 9.1, history 8.9.
+- Overall: 85.85/100.
+- High-score challenge: More limited international distinction or visitor depth. No perfect scores proposed.
+- Remaining verification: exact coordinates, quantitative peers, Python validation, current opening and event schedules.

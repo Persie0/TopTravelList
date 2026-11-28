@@ -1,0 +1,15 @@
+id: sight-cu-havana-rum-museum
+name: "Havana Rum Museum and Sugar-Processing History"
+location:
+  country_code: CU
+  latitude: 23.136
+  longitude: -82.347
+scores:
+  impact: 8.1
+  uniqueness: 8.5
+  significance: 8.7
+  experience: 8.6
+  depth: 8.6
+  categories:
+    history: 8.9
+    culture: 8.9

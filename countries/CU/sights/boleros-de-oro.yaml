@@ -1,0 +1,15 @@
+id: sight-cu-boleros-de-oro
+name: "Boleros de Oro International Music Festival"
+location:
+  country_code: CU
+  latitude: 23.127
+  longitude: -82.383
+scores:
+  impact: 8.8
+  uniqueness: 9.1
+  significance: 9.4
+  experience: 9.1
+  depth: 9.0
+  categories:
+    culture: 9.5
+    nightlife: 9.1
