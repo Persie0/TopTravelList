@@ -1,0 +1,5 @@
+# AI Trip Builder
+
+Select countries, then cities and sights in descending editorial score for each country. Search, select top five/ten, skip steps, edit selections and optionally enter trip preferences. Local browser storage retains the draft and step. Review and export a plain-text AI prompt or versioned JSON. Exports include selected destination IDs, names, editorial scores, coordinates and preferences; missing values stay null. No external AI requests, travel prices or AI-generated routes are made by the website. The prompt asks the chosen AI to verify current fares, schedules, access and costs, and label unavailable information. Run npm test and npm run build in web/.
+
+City and sight steps have synchronized list and Leaflet map. Arrow Up/Down moves through filtered ranks across pages, Home/End jumps, Space toggles the active place. Map pins select the active list row; selected and active pins use distinct styles. Map focus is separate from selection. Street tiles fall back to atlas outlines.
