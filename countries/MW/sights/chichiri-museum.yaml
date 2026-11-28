@@ -1,0 +1,15 @@
+id: sight-mw-chichiri-museum
+name: "Chichiri Museum of Malawi National Cultural and Natural History Collections"
+location:
+  country_code: MW
+  latitude: -15.8
+  longitude: 35.03
+scores:
+  impact: 7.5
+  uniqueness: 8.2
+  significance: 8.6
+  experience: 8.0
+  depth: 8.1
+  categories:
+    history: 9.0
+    culture: 8.9
