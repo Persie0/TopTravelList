@@ -1,0 +1,16 @@
+id: sight-br-macapa-museu-sacaca
+name: "Macapá Museu Sacaca Open-Air Amazonian Cultural and Scientific Museum"
+location:
+  country_code: BR
+  latitude: 0.027
+  longitude: -51.07
+scores:
+  impact: 8.5
+  uniqueness: 9.0
+  significance: 9.1
+  experience: 8.8
+  depth: 8.9
+  categories:
+    culture: 9.4
+    history: 9.2
+    nature: 9.0

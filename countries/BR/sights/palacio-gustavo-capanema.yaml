@@ -1,15 +1,16 @@
 id: sight-br-palacio-gustavo-capanema
-name: "Palácio Gustavo Capanema"
+name: "Rio de Janeiro Palácio Gustavo Capanema Modernist Architecture and Cultural Centre"
 location:
   country_code: BR
-  latitude: -22.9080
-  longitude: -43.1750
+  latitude: -22.908
+  longitude: -43.175
 scores:
-  impact: 7.8
-  uniqueness: 8.8
-  significance: 9.2
-  experience: 7.7
-  depth: 6.8
+  impact: 8.8
+  uniqueness: 9.3
+  significance: 9.5
+  experience: 8.6
+  depth: 8.8
   categories:
-    architecture: 9.5
-    history: 9.2
+    architecture: 9.7
+    history: 9.4
+    culture: 9.0

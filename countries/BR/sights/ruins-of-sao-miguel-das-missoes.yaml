@@ -1,16 +1,16 @@
 id: sight-br-ruins-of-sao-miguel-das-missoes
-name: "Ruins of São Miguel das Missões"
+name: "São Miguel das Missões Jesuit-Guaraní Ruins Museum and Sound and Light Programme"
 location:
   country_code: BR
-  latitude: -28.5470
-  longitude: -54.5550
+  latitude: -28.547
+  longitude: -54.555
 scores:
-  impact: 8.6
-  uniqueness: 8.9
-  significance: 9.3
-  experience: 8.4
-  depth: 7.8
+  impact: 8.9
+  uniqueness: 9.3
+  significance: 9.5
+  experience: 8.9
+  depth: 8.8
   categories:
-    architecture: 9.3
-    history: 9.5
-    culture: 9.1
+    architecture: 9.5
+    history: 9.6
+    culture: 9.3
