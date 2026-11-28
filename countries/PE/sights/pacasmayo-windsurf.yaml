@@ -1,0 +1,16 @@
+id: sight-pe-pacasmayo-windsurf
+name: "Pacasmayo El Faro Long Wave Windsurfing and Kitesurfing"
+location:
+  country_code: PE
+  latitude: -7.42
+  longitude: -79.58
+scores:
+  impact: 9.2
+  uniqueness: 9.5
+  significance: 8.6
+  experience: 9.1
+  depth: 8.8
+  categories:
+    adventure: 9.6
+    beaches: 9.3
+    photography: 9.1
