@@ -1,0 +1,16 @@
+id: sight-pr-rio-encantado
+name: "Río Encantado Underground River Guided Cave Expedition"
+location:
+  country_code: PR
+  latitude: 18.35
+  longitude: -66.56
+scores:
+  impact: 9.2
+  uniqueness: 9.2
+  significance: 8.9
+  experience: 9.1
+  depth: 9.0
+  categories:
+    nature: 9.5
+    adventure: 9.6
+    photography: 9.1

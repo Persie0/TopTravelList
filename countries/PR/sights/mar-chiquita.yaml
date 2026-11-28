@@ -1,0 +1,16 @@
+id: sight-pr-mar-chiquita
+name: "Mar Chiquita Limestone-Enclosed Coastal Beach"
+location:
+  country_code: PR
+  latitude: 18.473
+  longitude: -66.486
+scores:
+  impact: 8.9
+  uniqueness: 8.7
+  significance: 7.7
+  experience: 8.5
+  depth: 7.8
+  categories:
+    beaches: 9.2
+    nature: 9.1
+    photography: 9.4

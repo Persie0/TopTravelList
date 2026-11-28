@@ -1,0 +1,17 @@
+id: sight-pr-hacienda-la-esperanza
+name: "Hacienda La Esperanza Sugar Mill Heritage and Karst Nature Reserve"
+location:
+  country_code: PR
+  latitude: 18.46
+  longitude: -66.53
+scores:
+  impact: 8.9
+  uniqueness: 9.2
+  significance: 9.5
+  experience: 8.9
+  depth: 9.4
+  categories:
+    history: 9.5
+    nature: 9.5
+    culture: 9.2
+    adventure: 9.0

@@ -1,0 +1,15 @@
+id: sight-pr-casa-del-libro
+name: "La Casa del Libro Rare Book Museum and Printing Heritage"
+location:
+  country_code: PR
+  latitude: 18.465
+  longitude: -66.117
+scores:
+  impact: 8.6
+  uniqueness: 9.4
+  significance: 9.5
+  experience: 8.6
+  depth: 9.2
+  categories:
+    culture: 9.6
+    history: 9.6

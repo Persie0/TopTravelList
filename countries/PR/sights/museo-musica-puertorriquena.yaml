@@ -1,0 +1,15 @@
+id: sight-pr-museo-musica-puertorriquena
+name: "Museo de la Música Puertorriqueña and Traditional Instruments"
+location:
+  country_code: PR
+  latitude: 18.011
+  longitude: -66.611
+scores:
+  impact: 8.2
+  uniqueness: 9.0
+  significance: 9.2
+  experience: 8.4
+  depth: 8.7
+  categories:
+    culture: 9.5
+    history: 9.3
