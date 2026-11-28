@@ -1,0 +1,16 @@
+id: sight-ag-rendezvous-bay
+name: "Rendezvous Bay Secluded Beach and Coastal Hike"
+location:
+  country_code: AG
+  latitude: 17.009
+  longitude: -61.801
+scores:
+  impact: 8.7
+  uniqueness: 8.2
+  significance: 7.1
+  experience: 8.6
+  depth: 7.8
+  categories:
+    beaches: 9.3
+    nature: 8.8
+    adventure: 8.7

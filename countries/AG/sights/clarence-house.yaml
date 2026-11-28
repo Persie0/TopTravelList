@@ -1,0 +1,16 @@
+id: sight-ag-clarence-house
+name: "Clarence House Georgian Historic House Museum"
+location:
+  country_code: AG
+  latitude: 17.009
+  longitude: -61.76
+scores:
+  impact: 8.1
+  uniqueness: 8.4
+  significance: 9.0
+  experience: 8.4
+  depth: 8.3
+  categories:
+    architecture: 9.3
+    history: 9.3
+    culture: 8.8
