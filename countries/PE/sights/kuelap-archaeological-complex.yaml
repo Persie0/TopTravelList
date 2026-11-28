@@ -1,16 +1,16 @@
 id: sight-pe-kuelap-archaeological-complex
-name: "Kuélap Archaeological Complex"
+name: "Kuélap Archaeological Complex Chachapoyas Monumental Stone Citadel"
 location:
   country_code: PE
-  latitude: -6.4180
-  longitude: -77.9230
+  latitude: -6.418
+  longitude: -77.923
 scores:
-  impact: 9.0
-  uniqueness: 9.3
-  significance: 9.4
-  experience: 8.2
-  depth: 8.3
+  impact: 9.3
+  uniqueness: 9.4
+  significance: 9.5
+  experience: 8.6
+  depth: 8.9
   categories:
     history: 9.6
     architecture: 9.5
-    photography: 9.2
+    photography: 9.4

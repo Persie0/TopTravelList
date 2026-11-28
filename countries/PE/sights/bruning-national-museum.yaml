@@ -1,0 +1,15 @@
+id: sight-pe-bruning-national-museum
+name: "Lambayeque Brüning National Archaeological Museum and Pre-Columbian Collections"
+location:
+  country_code: PE
+  latitude: -6.706
+  longitude: -79.906
+scores:
+  impact: 8.7
+  uniqueness: 8.9
+  significance: 9.4
+  experience: 8.8
+  depth: 9.0
+  categories:
+    history: 9.5
+    culture: 9.3

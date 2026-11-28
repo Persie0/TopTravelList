@@ -1,16 +1,16 @@
 id: sight-pe-chavin-archaeological-site
-name: "Chavín Archaeological Site"
+name: "Chavín de Huántar Archaeological Site Ceremonial Architecture and Underground Galleries"
 location:
   country_code: PE
-  latitude: -9.5920
-  longitude: -77.1780
+  latitude: -9.592
+  longitude: -77.178
 scores:
-  impact: 8.5
-  uniqueness: 9.2
-  significance: 9.6
-  experience: 8.3
-  depth: 8.5
+  impact: 9.0
+  uniqueness: 9.5
+  significance: 9.7
+  experience: 8.7
+  depth: 8.9
   categories:
-    history: 9.7
-    architecture: 9.3
-    culture: 9.1
+    history: 9.8
+    architecture: 9.5
+    culture: 9.3
