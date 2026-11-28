@@ -1,0 +1,16 @@
+id: sight-cw-curacao-museum
+name: "Curacao Museum Historic Architecture Art and Cultural Collections"
+location:
+  country_code: CW
+  latitude: 12.113
+  longitude: -68.951
+scores:
+  impact: 8.0
+  uniqueness: 8.3
+  significance: 8.8
+  experience: 8.2
+  depth: 8.5
+  categories:
+    culture: 9.2
+    history: 9.3
+    architecture: 8.8
