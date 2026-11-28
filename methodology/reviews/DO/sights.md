@@ -1784,3 +1784,117 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: **86.60**. No perfect 10.
 - Limitations: Mapped lagoon https://mapcarta.com/W495539485; boat route, weather and wildlife sightings unverified.
 
+## Pass 485 — Dominican rock art, regional festivals and coastal experiences (2026-11-28)
+
+### sight-do-pomier-caves — Cuevas del Pomier Anthropological Reserve and Rock Art — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/pomier-caves.yaml)
+- Action: new
+- Precise subject: Specific cave complex, non-additive with national rock-art umbrella; historic guided visitor experience only.
+- Location: 18.46814, -70.13513; representative point.
+- Evidence status: source-linked provisional; search excerpts and selected full pages inspected.
+- Evidence: Presidency announcement of Law 98-26 on Nov 23 2026 reports about 55 caves, 6000 pictographs and 500 petroglyphs. Environment ministry announced temporary closure in November 2025; May 2026 recovery work documented. UNESCO tentative list includes Cave No. 2. — [source 1](https://presidencia.gob.do/noticias/presidente-luis-abinader-promulga-ley-num-98-26-que-declara-las-cuevas-del-pomier-como), [source 2](https://ambiente.gob.do/cierre-temporal-cuevas-del-pomier-restauracion-proteccion/); accessed 2026-11-28.
+- Worldwide peers: Cueva de las Manos (Argentina); Serra da Capivara (Brazil); Sierra de San Francisco (Mexico); Cueva de las Maravillas (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.2 / 9.6 / 9.7 / 8.4 / 9.4. Extensive original pictographs support impact, rarity, significance and depth; historically limited guided access constrains experience independently of temporary closure. High category scores reflect exceptional archaeological corpus, not a UNESCO inscription.
+- Categories: history: 9.7, culture: 9.5, nature: 9.1.
+- Overall: **93.00**. No perfect 10.
+- Limitations: Mapped attraction point https://do.geoview.info/cuevas_del_pomier%2C360604364n; reopening not established; no access implied. UNESCO tentative scope https://whc.unesco.org/en/tentativelists/6294.
+
+### sight-do-rio-san-juan-carnavarengue — Río San Juan Carnavarengue Marine Carnival — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/rio-san-juan-carnavarengue.yaml)
+- Action: new
+- Precise subject: Marine-themed public carnival around Río San Juan, independent event from ordinary Gri-Grí lagoon excursions.
+- Location: 19.64714, -70.0779; representative point.
+- Evidence status: source-linked provisional; search excerpts and selected full pages inspected.
+- Evidence: Municipality documents marine costume tradition and 2026 support; Diario Libre March 31 2026 confirms the 28th edition and carnival-merengue fusion. — [source 1](https://ayuntamientoriosanjuan.gob.do/carnavarengue-el-orgullo-de-rio-san-juan-el-unico-carnaval-maritimo-del-mundo/), [source 2](https://www.diariolibre.com/revista/cultura/2026/03/31/carnaval-de-rio-san-juan-una-manifestacion-de-profundo-amor-al-mar/3480890); accessed 2026-11-28.
+- Worldwide peers: La Vega Carnival (Dominican Republic); Santiago Carnival (Cuba); Barranquilla (Colombia); Accompong (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9 / 9.4 / 8.9 / 9.2 / 8.5. Marine-inspired costume craft and public spectacle give impact and unusual local identity; longstanding regional tradition supports significance; public performance supports experience; modest event footprint limits depth.
+- Categories: culture: 9.4, photography: 9.3, nightlife: 9.
+- Overall: **90.60**. No perfect 10.
+- Limitations: Representative Gri-Grí locality inherited from lagoon entry; exact parade route not confirmed. No claim of sole marine carnival worldwide.
+
+### sight-do-dominican-republic-jazz-festival — Dominican Republic Jazz Festival (Cabarete) — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/dominican-republic-jazz-festival.yaml)
+- Action: new
+- Precise subject: Annual public jazz performances and educational programme; not a second rating for Cabarete beach recreation.
+- Location: 19.75609, -70.418; representative point.
+- Evidence status: source-linked provisional; search excerpts and selected full pages inspected.
+- Evidence: Organizer describes twenty-year history, international audiences and FEDUJAZZ educational workshops; 2026 event listing confirms planned October date, not independently confirmed occurrence. — [source 1](https://drjazzfestival.com/festival/about/), [source 2](https://www.elpunto.do/agenda/dr-jazz-festival-cabarete-puerto-plata); accessed 2026-11-28.
+- Worldwide peers: Havana Jazz Plaza (Cuba); Montreux Jazz (Switzerland); Newport Jazz (USA); Reggae Sumfest (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9 / 9 / 9.3 / 9. Live beach setting gives impact and distinction; long-running regional jazz festival supports significance; concerts and educational programming support experience and depth.
+- Categories: culture: 9.3, nightlife: 9.4.
+- Overall: **90.15**. No perfect 10.
+- Limitations: Cabarete locality proxy inherited from windsports entry; exact stage and recent occurrence unverified.
+
+### sight-do-bonao-carnival — Bonao Carnival and Macaraos Mask Tradition — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/bonao-carnival.yaml)
+- Action: new
+- Precise subject: Regional carnival in Bonao, distinct from La Vega and Río San Juan.
+- Location: 18.936, -70.409; representative point.
+- Evidence status: source-linked provisional; search excerpts and selected full pages inspected.
+- Evidence: Municipality describes annual carnival season and tourism board identifies its creative local traditions. — [source 1](https://ayuntamientobonao.gob.do/cultura/), [source 2](https://www.godominicanrepublic.com/destinations/bonao); accessed 2026-11-28.
+- Worldwide peers: La Vega (Dominican Republic); Las Parrandas (Cuba); Santiago Carnival (Cuba); Barranquilla (Colombia).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.9 / 8.6 / 9.1 / 8.5. Costumes and performances supply impact and regional distinction; public celebrations offer engagement; smaller scope limits depth.
+- Categories: culture: 9.2, photography: 9.2.
+- Overall: **88.00**. No perfect 10.
+- Limitations: Approximate city centre; exact parade route and dates unverified.
+
+### sight-do-laguna-dudu — Laguna Dudú Cenote and Freshwater Pools — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/laguna-dudu.yaml)
+- Action: new
+- Precise subject: Specific Cabrera cenote excursion, not a duplicate of Hoyo Azul.
+- Location: 19.56444, -69.90806; representative point.
+- Evidence status: source-linked provisional; search excerpts and selected full pages inspected.
+- Evidence: Government film commission describes turquoise crater-like cenote of roughly 700 square metres and provides coordinates. — [source 1](https://dgcine.gob.do/locaciones/en/location/laguna-dudu/), [source 2](https://mapcarta.com/es/W746322768); accessed 2026-11-28.
+- Worldwide peers: Hoyo Azul (Dominican Republic); Ik Kil (Mexico); Cueva de Saturno (Cuba); Blue Lagoon (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.6 / 8 / 8.7 / 8. Colour and limestone setting support impact; other cenotes constrain uniqueness; regional geological interest; focused swimming/viewing experience limits depth.
+- Categories: nature: 9.1, photography: 9.2, adventure: 8.8.
+- Overall: **84.95**. No perfect 10.
+- Limitations: Official DMS coordinates rounded to five decimals; no jumping or cave diving recommendation; conditions unverified.
+
+### sight-do-montana-redonda — Montaña Redonda Panoramic Viewpoint — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/montana-redonda.yaml)
+- Action: new
+- Precise subject: Summit panorama over eastern coastal landscapes; excludes unrelated theme park claims.
+- Location: 18.98206, -68.91675; representative point.
+- Evidence status: source-linked provisional; search excerpts and selected full pages inspected.
+- Evidence: Mapped 300-metre mountain summit; panoramic experience assessed provisionally from overview. — [source 1](https://mapcarta.com/19333506), [source 2](https://mapcarta.com/19338220); accessed 2026-11-28.
+- Worldwide peers: Isabel de Torres (Dominican Republic); Mount Victoria (New Zealand); Negril cliffs (Jamaica); comparable coastal viewpoints.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.1 / 7.6 / 8.6 / 7.7. Panorama gives impact; similar viewpoints constrain distinctiveness and significance; compact summit visit limits depth.
+- Categories: photography: 9.2, nature: 8.8, relaxation: 8.7.
+- Overall: **82.45**. No perfect 10.
+- Limitations: Mapped summit, not entrance; current road access and facilities unverified.
+
+### sight-do-bani-salt-pans — Las Salinas de Baní Salt Pans and Shorebird Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/bani-salt-pans.yaml)
+- Action: new
+- Precise subject: Salt evaporation landscape and lawful birdwatching, distinct from nearby dune field; no entry to industrial or military grounds.
+- Location: 18.21, -70.55; representative point.
+- Evidence status: source-linked provisional; search excerpts and selected full pages inspected.
+- Evidence: Caribbean Birding Trail identifies salt production and abundant shorebirds; travel guide describes salt heaps. — [source 1](https://caribbeanbirdingtrail.org/sites/dominican-republic/around-santo-domingo/las-salinas-de-bani/), [source 2](https://www.visitdominicanrepublic.org/salinas-of-bani); accessed 2026-11-28.
+- Worldwide peers: Maras (Peru); Salinas de Janubio (Spain); Celestún (Mexico); Monte Cristi salt pans (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.4 / 8.7 / 8.7 / 8.3 / 8.5. Geometric pools and bird habitat support impact; traditional production and wetland overlap give distinction; regional cultural and ecological interest; focused viewing experience limits depth.
+- Categories: culture: 8.9, nature: 9, wildlife: 9.1, photography: 9.1.
+- Overall: **85.30**. No perfect 10.
+- Limitations: Approximate peninsula point; precise salt pan access and operation unverified.
+
+### sight-do-sosua-bay-diving — Sosúa Bay Reef Diving and Snorkeling Circuit — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/sosua-bay-diving.yaml)
+- Action: new
+- Precise subject: North-coast reef and underwater formations circuit, distinct from Catalina and Cabarete windsports.
+- Location: 19.76133, -70.51944; representative point.
+- Evidence status: source-linked provisional; search excerpts and selected full pages inspected.
+- Evidence: Official tourism describes protected bay and certified diving excursions; PADI documents dive variety and coordinates. — [source 1](https://www.godominicanrepublic.com/destinations/sosua), [source 2](https://travel.padi.com/dive-site/dominican-republic/sosua-bay/); accessed 2026-11-28.
+- Worldwide peers: Bonaire (Caribbean Netherlands); Cozumel (Mexico); Negril (Jamaica); Catalina (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.5 / 8.4 / 9 / 8.7. Reef scenery supports impact; regional reef diversity gives distinction; marine habitat supports significance; established excursions support experience and depth.
+- Categories: nature: 9, wildlife: 9, adventure: 9.2.
+- Overall: **86.65**. No perfect 10.
+- Limitations: PADI site point; current reef health, marine conditions and operator availability unverified.
+
