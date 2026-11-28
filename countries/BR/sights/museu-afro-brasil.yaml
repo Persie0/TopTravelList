@@ -1,16 +1,16 @@
 id: sight-br-museu-afro-brasil
-name: "Museu Afro Brasil Emanoel Araujo São Paulo"
+name: "Museu Afro Brasil Emanoel Araujo São Paulo African and Afro-Brazilian Art and History Collections"
 location:
   country_code: BR
   latitude: -23.584
   longitude: -46.66
 scores:
-  impact: 8.7
-  uniqueness: 8.9
-  significance: 9.2
-  experience: 8.8
-  depth: 9.0
+  impact: 9.0
+  uniqueness: 9.2
+  significance: 9.5
+  experience: 9.0
+  depth: 9.4
   categories:
-    culture: 9.4
-    history: 9.4
+    culture: 9.7
+    history: 9.6
     architecture: 9.1

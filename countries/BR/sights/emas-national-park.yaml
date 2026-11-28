@@ -1,15 +1,16 @@
 id: sight-br-emas-national-park
-name: "Emas National Park"
+name: "Emas National Park Cerrado Wildlife and Seasonal Bioluminescent Termite Mounds"
 location:
   country_code: BR
-  latitude: -18.2500
-  longitude: -52.9500
+  latitude: -18.25
+  longitude: -52.95
 scores:
-  impact: 8.4
-  uniqueness: 8.6
-  significance: 9.0
-  experience: 7.9
-  depth: 8.2
+  impact: 9.0
+  uniqueness: 9.5
+  significance: 9.3
+  experience: 8.7
+  depth: 8.7
   categories:
-    wildlife: 9.4
-    nature: 9.3
+    wildlife: 9.6
+    nature: 9.5
+    photography: 9.5
