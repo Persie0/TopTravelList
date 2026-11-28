@@ -1297,3 +1297,90 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Indexed source excerpts reviewed 2026-11-28: https://whc.unesco.org/en/tentativelists/6293/
 - Qualitative comparison leads for the primary category (not individually recalibrated): Serengeti (Tanzania), Okavango (Botswana), Aldabra (Seychelles), Banc d’Arguin (Mauritania).
 - Core overall 91.90/100 retained; all other fields unchanged. Unselected categories are not asserted applicable. No current access or encounter guarantee.
+
+## Pass 480 — Dominican endemic wildlife and cultural festivals (2026-11-28)
+
+### sight-do-sierra-bahoruco-endemic-birding — Sierra de Bahoruco National Park and Endemic Birdwatching Circuit — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/sierra-bahoruco-endemic-birding.yaml)
+- Action: new
+- Precise subject: Mountain park and specialist Rabo de Gato–Zapotén birding circuit, grouped to avoid duplicates.
+- Location: 18.3362, -71.5733; representative point.
+- Evidence status: source-linked-unverified (search excerpts and/or pages inspected; independent validation incomplete).
+- Evidence: Caribbean Birding Trail documents most Hispaniolan endemic birds in the range; specialist tour itinerary documents both northern-slope sites. — [source 1](https://caribbeanbirdingtrail.org/sites/dominican-republic/southwest/rabo-de-gato-and-puerto-escondido/), [source 2](https://tropicalbirding.com/product/dominican-republic/); accessed 2026-11-28.
+- Worldwide peers: Zapata (Cuba), Ecclesdown (Jamaica), Monteverde (Costa Rica), Mindo (Ecuador).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.3 / 9.6 / 9.5 / 9.1 / 9.4. Highly concentrated island endemism supports uniqueness and significance; varied elevation zones and documented specialist tours support depth. Wildlife 9.7 reflects unusual concentration, not guaranteed encounters.
+- Categories: wildlife: 9.7, nature: 9.5, photography: 9.2.
+- Overall: **93.95**. High-score challenge: unusual documented site-specific experience and heritage or ecological importance justify rating; worldwide peers exceed this subject in some dimensions. No perfect 10.
+- Limitations: Puerto Escondido representative town point https://mapcarta.com/es/34680390; no exact sensitive species location. Roads, access and sightings unverified.
+
+### sight-do-la-vega-carnival — La Vega Carnival and Diablos Cojuelos Tradition — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/la-vega-carnival.yaml)
+- Action: new
+- Precise subject: Annual street carnival and distinctive mask tradition, separate from other cities' carnival events.
+- Location: 19.222, -70.529; representative point.
+- Evidence status: source-linked-unverified (search excerpts and/or pages inspected; independent validation incomplete).
+- Evidence: Municipality documents 1977 national folkloric heritage recognition and elaborate movable masks; government announcement lists five February 2026 carnival dates. — [source 1](https://ayuntamientolavega.gob.do/cultura/), [source 2](https://centralnoticias.gob.do/carnaval-vegano-2026-llenara-de-color-y-alegria-las-calles-de-la-vega-con-sus-tradicionales-diablos-cojuelos/); accessed 2026-11-28.
+- Worldwide peers: Santiago de Cuba Carnival, Las Parrandas (Cuba), Barranquilla (Colombia), Accompong (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.4 / 9.4 / 9.3 / 9.3 / 9.1. Costume craftsmanship and multi-day public processions support high impact, uniqueness and experience; long national tradition supports significance. Culture 9.6 and photography 9.5 reflect distinctive masks and public spectacle.
+- Categories: culture: 9.6, photography: 9.5, nightlife: 9.2.
+- Overall: **93.35**. High-score challenge: unusual documented site-specific experience and heritage or ecological importance justify rating; worldwide peers exceed this subject in some dimensions. No perfect 10.
+- Limitations: Approximate central La Vega point; no exact parade route or future dates confirmed.
+
+### sight-do-lake-enriquillo-isla-cabritos — Lake Enriquillo and Isla Cabritos National Park — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/lake-enriquillo-isla-cabritos.yaml)
+- Action: new
+- Precise subject: Hypersaline below-sea-level lake, island dry forest and lawful wildlife observation, one integrated park.
+- Location: 18.49, -71.62; representative point.
+- Evidence status: source-linked-unverified (search excerpts and/or pages inspected; independent validation incomplete).
+- Evidence: Environment ministry identifies the protected area and Isla Cabritos; government film commission describes Caribbean's largest lake, boat trips, crocodiles and flamingos. — [source 1](https://ambiente.gob.do/parque-nacional-lago-enriquillo/), [source 2](https://dgcine.gob.do/locaciones/en/location/lago-enriquillo/); accessed 2026-11-28.
+- Worldwide peers: Lake Natron (Tanzania), Laguna de Oviedo (Dominican Republic), Zapata (Cuba), Celestún (Mexico).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.2 / 9.5 / 9.4 / 8.9 / 9.1. Unusual low-elevation lake scenery and native reptiles support impact and rarity; integrated protected habitat supports significance; guided excursions and varied habitats support experience and depth. Wildlife and nature 9.5 reflect documented ecosystem, not guaranteed viewing.
+- Categories: nature: 9.5, wildlife: 9.5, photography: 9.2.
+- Overall: **92.60**. High-score challenge: unusual documented site-specific experience and heritage or ecological importance justify rating; worldwide peers exceed this subject in some dimensions. No perfect 10.
+- Limitations: Representative lake centroid, not embarkation point; current lake level and permits unverified.
+
+### sight-do-santo-domingo-merengue-festival — Santo Domingo Merengue Festival and National Dance Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/santo-domingo-merengue-festival.yaml)
+- Action: new
+- Precise subject: Recurring capital-city merengue celebrations, not a claim of an uninterrupted single named festival or fixed annual venue.
+- Location: 18.465, -69.905; representative point.
+- Evidence status: source-linked-unverified (search excerpts and/or pages inspected; independent validation incomplete).
+- Evidence: UNESCO's 2016 inscription documents recurring merengue festivals in the capital; November 2026 reporting documents announced National Merengue Day concert, shortened to one day and relocated. — [source 1](https://ich.unesco.org/en/RL/music-and-dance-of-the-merengue-in-the-dominican-republic-01162), [source 2](https://www.elcaribe.com.do/gente/a-y-e/merengueros-el-festival-sera-finalmente-un-dia/); accessed 2026-11-28.
+- Worldwide peers: Reggae Sumfest (Jamaica), Pepe Sánchez Trova (Cuba), Fado heritage (Portugal), Festival Cervantino (Mexico).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9 / 9.3 / 9.5 / 9.1 / 8.8. Original national genre and participatory dance support uniqueness and significance; live performances offer impact and engagement; programme varies. Culture 9.6 reflects living genre heritage, not UNESCO designation of this festival.
+- Categories: culture: 9.6, nightlife: 9.3.
+- Overall: **91.70**. High-score challenge: unusual documented site-specific experience and heritage or ecological importance justify rating; worldwide peers exceed this subject in some dimensions. No perfect 10.
+- Limitations: Representative historic waterfront locality, not 2026 venue; future event schedule and actual 2026 occurrence not established.
+
+### sight-do-bani-dunes — Dunes of Baní and Las Calderas Peninsula — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/bani-dunes.yaml)
+- Action: new
+- Precise subject: Coastal dune field, distinct from beaches and salt flats.
+- Location: 18.20778, -70.54583; representative point.
+- Evidence status: source-linked-unverified (search excerpts and/or pages inspected; independent validation incomplete).
+- Evidence: Government film commission gives 15 km extent, highest dune approximately 35 m, and dry coastal ecosystem. — [source 1](https://dgcine.gob.do/locaciones/en/es_do/location/dunes-of-bani-dunas-de-las-calderas/), [source 2](https://www.visitdominicanrepublic.org/dunes-of-bani); accessed 2026-11-28.
+- Worldwide peers: Maspalomas (Spain), Lençóis Maranhenses (Brazil), Huacachina (Peru), coastal dunes elsewhere.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9 / 8.9 / 8.7 / 8.7 / 8.5. Strong dune scenery and uncommon Caribbean setting; more modest scale than world-class deserts; walking and varied coastal habitat support experience.
+- Categories: nature: 9.2, photography: 9.3, adventure: 8.9.
+- Overall: **88.20**. No perfect 10.
+- Limitations: Official film commission coordinates converted from DMS; access and heat conditions unverified.
+
+### sight-do-faro-a-colon — Faro a Colón Monument and Museum — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/faro-a-colon.yaml)
+- Action: new
+- Precise subject: Monumental cross-shaped memorial and interpretive displays, distinct from colonial city.
+- Location: 18.479, -69.868; representative point.
+- Evidence status: source-linked-unverified (search excerpts and/or pages inspected; independent validation incomplete).
+- Evidence: Government film commission describes 230-metre cross-shaped structure; historical memorial association informs provisional rating. — [source 1](https://dgcine.gob.do/locaciones/en/location/faro-a-colon/), [source 2](https://www.godominicanrepublic.com/); accessed 2026-11-28.
+- Worldwide peers: José Martí Memorial (Cuba), National Heroes Park (Jamaica), Monumento a los Héroes (Dominican Republic), monumental memorials elsewhere.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.6 / 8.9 / 8.7 / 8.4 / 8.5. Monumental geometry gives impact; distinctive design and historical subject support uniqueness and significance; focused interpretation supports experience.
+- Categories: architecture: 9.1, history: 9, photography: 8.9.
+- Overall: **86.55**. No perfect 10.
+- Limitations: Approximate monument point; disputed remains not asserted, current galleries and access unverified.
+

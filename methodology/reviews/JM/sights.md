@@ -1809,3 +1809,6 @@ Scope decisions: Seville Emancipation Jubilee is a major public vigil (https://j
 
 Retain Fort Charles (81.65) as the focused standing fort visitor experience, within the larger Port Royal archaeological landscape (91.75). Treat parent and component as non-additive; no new underwater diving claim. The Kingston Grand Gala record is limited to Kingston public performances and the stadium programme; Seville Jubilee is a distinct place-specific vigil at the archaeological park, not a duplicate of ordinary park visits. The prior pass 476 exclusion is superseded on this narrower scope. No legacy numerical values changed.
 
+## Pass 480 — bounded queue closure (2026-11-28)
+
+84 ranked, 22 >=90, zero unassessed. 58 additions and three flagship promotions since baseline. Government post-event reporting confirms Seville Jubilee took place July 31–August 1 2026: https://jis.gov.jm/culture-minister-encourages-jamaicans-to-deepen-understanding-of-nations-history . The current named discovery queue is concluded; this is not exhaustive factual verification. Existing approximate locations and independent diagnostics remain outstanding. Reopen for concrete significant omissions.
