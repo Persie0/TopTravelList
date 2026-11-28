@@ -1,0 +1,16 @@
+id: sight-jm-national-heroes-park
+name: "National Heroes Park and Memorial Monuments"
+location:
+  country_code: JM
+  latitude: 17.98255
+  longitude: -76.78873
+scores:
+  impact: 8.3
+  uniqueness: 8.5
+  significance: 9.2
+  experience: 8.2
+  depth: 8.3
+  categories:
+    history: 9.3
+    architecture: 8.9
+    culture: 8.9

@@ -1417,3 +1417,105 @@ Initial inventory, not exhaustive. Numeric ratings are provisional editorial dec
 - Overall: **85.70**. No perfect 10.
 - Limitations: Approximate waterfall point https://www.waterfallworldmap.com/de/jamaica; current route, water conditions and permission unverified.
 
+## Pass 476 — Jamaican sporting heritage, archaeology and memorials (2026-11-28)
+
+### sight-jm-issa-champs — ISSA Boys and Girls Championships (CHAMPS) — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/issa-champs.yaml)
+- Action: new
+- Precise subject: Annual school athletics competition with public spectator experience, distinct from the Grand Gala despite shared stadium.
+- Location: 18.00143, -76.77263; representative point.
+- Evidence status: source-linked-unverified (pages and/or search excerpts inspected, full independent verification incomplete).
+- Evidence: World Athletics records the 1910 foundation and awarded the competition its heritage plaque in 2019, noting its production of Olympic talent. JIS reports over 100 schools and 2,000 athletes anticipated for March 2026; published results confirm the meet occurred. — [source 1](https://worldathletics.org/heritage/plaque/list/jamaica-inter-secondary-schools-boys-and-girls-championships), [source 2](https://jis.gov.jm/radio_programs/launch-of-the-2026-issa-boys-and-girls-champs/); accessed 2026-11-28.
+- Worldwide peers: Penn Relays (USA): larger international relay meeting; Hakone Ekiden (Japan): comparable distinctive student sporting tradition; Koshien baseball (Japan): similarly influential youth sport culture; Reggae Sumfest (Jamaica): different national cultural experience.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.2 / 9.3 / 9.5 / 9.3 / 9. Live competition and atmosphere give impact; national school sprint pipeline creates unusual identity; contribution to world athletics supports significance; multi-day competition provides experience and breadth.
+- Categories: culture: 9.4, history: 9.2.
+- Overall: **92.80**. High-score challenge: worldwide significance and documented visitor experience support 90+; global peers exceed this experience in breadth or scale. No perfect 10.
+- Limitations: Historical National Stadium point inherited from Grand Gala record; next edition schedule and venue not confirmed. Results https://athleticsja.org/events/issa-grace-kennedy-boys-and-girls-championships/ .
+
+### sight-jm-liberty-hall-garvey-museum — Liberty Hall and Marcus Garvey Multimedia Museum — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/liberty-hall-garvey-museum.yaml)
+- Action: new
+- Precise subject: Original Kingston UNIA headquarters and museum, not all national-hero memorials.
+- Location: 17.97323, -76.7922; representative point.
+- Evidence status: source-linked-unverified (pages and/or search excerpts inspected, full independent verification incomplete).
+- Evidence: JNHT identifies the building as the Kingston division's headquarters; the museum documents interactive exhibitions, films and a research library of approximately 10,000 holdings. — [source 1](https://www.jnht.gov.jm/site_liberty_hall.php), [source 2](https://libertyhall-ioj.org.jm/); accessed 2026-11-28.
+- Worldwide peers: National Civil Rights Museum (USA): more extensive civil rights narrative; Apartheid Museum (South Africa): greater exhibition breadth; W.E.B. Du Bois Centre (Ghana): comparable Pan-African intellectual heritage; Trench Town Culture Yard (Jamaica): comparable original community heritage with different subject.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 9.3 / 9.5 / 9 / 8.8. Original movement headquarters gives impact and uniqueness; Garvey's international influence supports significance; multimedia interpretation adds engagement; focused exhibits and research resources offer depth. History 9.5 reflects site-specific international significance, not approval of every historical viewpoint.
+- Categories: history: 9.5, culture: 9.4.
+- Overall: **90.65**. High-score challenge: worldwide significance and documented visitor experience support 90+; global peers exceed this experience in breadth or scale. No perfect 10.
+- Limitations: Mapped building https://mapcarta.com/W754357986; current access and exhibit availability not checked.
+
+### sight-jm-sabina-park-cricket — Sabina Park West Indies Cricket Heritage and Match Experience — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/sabina-park-cricket.yaml)
+- Action: new
+- Precise subject: Historic cricket venue and public match experience, not a claim of a completed museum or routine tour.
+- Location: 17.97797, -76.78259; representative point.
+- Evidence status: source-linked-unverified (pages and/or search excerpts inspected, full independent verification incomplete).
+- Evidence: Official tourism documents international cricket since 1930, CPL matches and cricket heritage mural and statue; map identifies the ground. — [source 1](https://www.visitjamaica.com/blog/post/cpl-2026-sabina-park-jamaica/), [source 2](https://mapcarta.com/34490206); accessed 2026-11-28.
+- Worldwide peers: Lord's (UK): broader historic cricket collection; Melbourne Cricket Ground (Australia): greater stadium scale; Kensington Oval (Barbados): comparable West Indies cricket heritage; Fenway Park (USA): comparable national sport tradition.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.8 / 9.2 / 9.1 / 8.6. Match atmosphere gives impact; Caribbean cricket culture distinguishes it; international history supports significance; public matches offer engagement; venue and sporting interpretation have moderate depth.
+- Categories: culture: 9.2, history: 9.3.
+- Overall: **89.05**. No perfect 10.
+- Limitations: No claim of routine guided tours; event schedule not verified.
+
+### sight-jm-white-marl-taino-midden — White Marl Taíno Midden and Museum — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/white-marl-taino-midden.yaml)
+- Action: new
+- Precise subject: Archaeological midden and associated museum, not the adjacent school or unrestricted excavation.
+- Location: 17.99886, -76.91209; representative point.
+- Evidence status: source-linked-unverified (pages and/or search excerpts inspected, full independent verification incomplete).
+- Evidence: JNHT identifies White Marl as an important Caribbean Taíno site; 2023 academic paper discusses archaeology and heritage significance. — [source 1](https://www.jnht.gov.jm/site_white_marl_taino_midden_and_museum.php), [source 2](https://www.tandfonline.com/doi/full/10.1080/14655187.2023.2279414); accessed 2026-11-28.
+- Worldwide peers: El Chorro de Maíta (Cuba): clearer documented museum experience; Joya de Cerén (El Salvador): stronger visible settlement remains; Los Buchillones (Cuba): rare organic preservation; Caguana (Puerto Rico): more visible ceremonial features.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8 / 9 / 9.3 / 7.8 / 8.6. Material remains provide modest visual impact; important Indigenous archaeological record supports rarity and significance; limited confirmed visitor interpretation constrains experience; research depth is substantial.
+- Categories: history: 9.3, culture: 9.
+- Overall: **85.40**. No perfect 10.
+- Limitations: Proxy coordinates of adjacent White Marl school per https://www.mindat.org/feature-9295774.html and JNHT location description; not a verified entrance. Current museum condition unverified.
+
+### sight-jm-mountain-river-cave — Mountain River Cave Taíno Rock Art — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/mountain-river-cave.yaml)
+- Action: new
+- Precise subject: Individual protected rock-art cave, distinct from White Marl midden; lawful heritage viewing only.
+- Location: 18.05408, -77.08019; representative point.
+- Evidence status: source-linked-unverified (pages and/or search excerpts inspected, full independent verification incomplete).
+- Evidence: JNHT describes a substantial collection of Taíno paintings and several rock carvings; mapped cave point corroborates locality. — [source 1](https://www.jnht.gov.jm/site_mountain_river_cave.php), [source 2](https://mapcarta.com/N7076484745); accessed 2026-11-28.
+- Worldwide peers: Cueva de las Manos (Argentina): larger iconic painted panels; Serra da Capivara (Brazil): greater archaeological breadth; Yara–Majayara (Cuba): wider terrace and cave circuit; Cueva de las Maravillas (Dominican Republic): more established interpretation.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.5 / 9 / 9.2 / 8.1 / 8.4. Cave art gives impact; rare local Indigenous paintings support uniqueness; archaeological importance gives significance; focused protected-site experience is limited; multiple images support depth.
+- Categories: history: 9.3, culture: 9.1, nature: 8.8.
+- Overall: **86.95**. No perfect 10.
+- Limitations: Permission, condition and current visitor access unverified; no touching or collecting.
+
+### sight-jm-national-heroes-park — National Heroes Park and Memorial Monuments — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/national-heroes-park.yaml)
+- Action: new
+- Precise subject: National memorial park and burial monuments, not individual duplicate hero tombs.
+- Location: 17.98255, -76.78873; representative point.
+- Evidence status: source-linked-unverified (pages and/or search excerpts inspected, full independent verification incomplete).
+- Evidence: JNHT describes historical uses and war memorial; government treasury identifies burial sites of national heroes and cultural leaders. — [source 1](https://www.jnht.gov.jm/site_national_heroes_park.php), [source 2](https://www.treasury.gov.jm/staff_news/national-heroes-park/); accessed 2026-11-28.
+- Worldwide peers: Santa Ifigenia (Cuba): more extensive cemetery heritage; Arlington (USA): greater memorial scale; Père Lachaise (France): broader cultural burial heritage; José Martí Memorial (Cuba): more monumental individual architecture.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.3 / 8.5 / 9.2 / 8.2 / 8.3. Monuments and open setting give impact; national pantheon adds distinction; political and cultural history supports significance; public walking experience is focused; multiple monuments add depth.
+- Categories: history: 9.3, architecture: 8.9, culture: 8.9.
+- Overall: **85.15**. No perfect 10.
+- Limitations: Coordinates https://en.wikipedia.org/wiki/National_Heroes_Park; current condition and entry unverified.
+
+### sight-jm-castleton-botanical-gardens — Castleton Botanical Gardens — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/castleton-botanical-gardens.yaml)
+- Action: new
+- Precise subject: Individual historical botanical garden, not Hope Gardens or Blue Mountain forest.
+- Location: 18.17108, -76.8227; representative point.
+- Evidence status: source-linked-unverified (pages and/or search excerpts inspected, full independent verification incomplete).
+- Evidence: Agriculture ministry documents its former prominence as a Caribbean botanical collection; JNHT records the garden's historical role. — [source 1](https://www.moa.gov.jm/content/castleton-botanical-gardens), [source 2](https://www.jnht.gov.jm/site_castleton_botanical_garden.php); accessed 2026-11-28.
+- Worldwide peers: Kew (UK): greater scientific collections; Singapore Botanic Gardens: stronger preserved botanical heritage; Cienfuegos Botanical Garden (Cuba): comparable tropical collection; Hope Gardens (Jamaica): separate garden.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8 / 8.3 / 8.5 / 8.3 / 8.3. Tropical gardens provide impact; historical collection adds distinction; regional botanical history supports significance; walking offers engagement; collection breadth is moderately substantial.
+- Categories: nature: 8.9, history: 8.6, relaxation: 8.8.
+- Overall: **82.50**. No perfect 10.
+- Limitations: Mapped park https://mapcarta.com/W751318755; present collection and conditions unverified.
+
+Scope decisions: Seville Emancipation Jubilee is a major public vigil (https://jis.gov.jm/seville-emancipation-jubilee-tickets-available-from-july-20/) already conceptually within the existing Emancipendence festival entry; no duplicate until scopes are narrowed. Wassi Art pottery tour identified (https://www.visitjamaica.com/discover-jamaica/music-culture/art/); representative coordinate not yet independently established, next pass.
+
