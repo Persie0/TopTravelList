@@ -1,0 +1,16 @@
+id: sight-dm-hike-fest
+name: "Dominica Hike Fest Guided Hiking and Community Tourism Festival"
+location:
+  country_code: DM
+  latitude: 15.39
+  longitude: -61.34
+scores:
+  impact: 8.6
+  uniqueness: 8.5
+  significance: 8.3
+  experience: 9.0
+  depth: 8.9
+  categories:
+    adventure: 9.4
+    nature: 9.3
+    culture: 9.0

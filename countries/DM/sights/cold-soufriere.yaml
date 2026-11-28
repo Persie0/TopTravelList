@@ -1,15 +1,15 @@
 id: sight-dm-cold-soufriere
-name: "Cold Soufrière"
+name: "Cold Soufrière Bubbling Cold Mineral Springs and Volcanic Crater"
 location:
   country_code: DM
   latitude: 15.617
   longitude: -61.424
 scores:
-  impact: 7.9
-  uniqueness: 8.8
-  significance: 7.0
-  experience: 7.9
-  depth: 5.9
+  impact: 8.2
+  uniqueness: 9.1
+  significance: 8.2
+  experience: 8.1
+  depth: 7.4
   categories:
-    nature: 8.8
-    photography: 8.5
+    nature: 9.2
+    photography: 8.7

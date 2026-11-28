@@ -1,16 +1,16 @@
 id: sight-dm-sari-sari-falls
-name: "Sari-Sari Falls"
+name: "Sari-Sari Falls Remote Atlantic Rainforest Waterfall and River Hike"
 location:
   country_code: DM
   latitude: 15.328
   longitude: -61.259
 scores:
-  impact: 8.7
-  uniqueness: 8.5
-  significance: 6.6
-  experience: 8.0
-  depth: 6.9
+  impact: 8.9
+  uniqueness: 8.6
+  significance: 7.8
+  experience: 8.6
+  depth: 8.2
   categories:
-    nature: 9.0
-    photography: 9.2
-    adventure: 8.8
+    nature: 9.3
+    photography: 9.3
+    adventure: 9.2

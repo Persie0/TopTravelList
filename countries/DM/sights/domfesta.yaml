@@ -1,0 +1,15 @@
+id: sight-dm-domfesta
+name: "DOMFESTA Dominica Festival of Arts and Creative Heritage"
+location:
+  country_code: DM
+  latitude: 15.298
+  longitude: -61.386
+scores:
+  impact: 8.4
+  uniqueness: 8.6
+  significance: 8.9
+  experience: 8.8
+  depth: 8.8
+  categories:
+    culture: 9.5
+    nightlife: 9.0

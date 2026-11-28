@@ -1,0 +1,16 @@
+id: sight-dm-toucari-douglas-bay
+name: "Toucari and Douglas Bay Coral Reef Snorkeling and Coastal Fishing Heritage"
+location:
+  country_code: DM
+  latitude: 15.609
+  longitude: -61.466
+scores:
+  impact: 8.6
+  uniqueness: 8.5
+  significance: 8.0
+  experience: 8.9
+  depth: 8.5
+  categories:
+    nature: 9.1
+    wildlife: 9.2
+    adventure: 9.2

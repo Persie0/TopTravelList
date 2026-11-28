@@ -1,16 +1,16 @@
 id: sight-dm-victoria-falls
-name: "Victoria Falls"
+name: "Victoria Falls Remote Rainforest River Gorge and Waterfall Trek"
 location:
   country_code: DM
   latitude: 15.273
   longitude: -61.276
 scores:
-  impact: 8.9
-  uniqueness: 8.7
-  significance: 6.8
-  experience: 8.2
-  depth: 7.2
+  impact: 9.1
+  uniqueness: 8.8
+  significance: 8.0
+  experience: 8.7
+  depth: 8.3
   categories:
-    nature: 9.2
-    photography: 9.3
-    adventure: 8.9
+    nature: 9.4
+    photography: 9.5
+    adventure: 9.3
