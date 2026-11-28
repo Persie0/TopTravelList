@@ -1,0 +1,16 @@
+id: sight-ag-cades-reef
+name: "Cades Reef Coral Reef Snorkeling and Diving"
+location:
+  country_code: AG
+  latitude: 17.017
+  longitude: -61.911
+scores:
+  impact: 8.7
+  uniqueness: 8.3
+  significance: 8.2
+  experience: 9.0
+  depth: 8.5
+  categories:
+    wildlife: 9.2
+    nature: 9.2
+    adventure: 9.3

@@ -1,0 +1,16 @@
+id: sight-ag-green-island
+name: "Green Island Coastal Sailing and Reef Snorkeling"
+location:
+  country_code: AG
+  latitude: 17.067
+  longitude: -61.661
+scores:
+  impact: 8.6
+  uniqueness: 8.1
+  significance: 7.4
+  experience: 8.8
+  depth: 8.0
+  categories:
+    beaches: 9.0
+    nature: 8.9
+    adventure: 9.0
