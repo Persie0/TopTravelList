@@ -1,0 +1,16 @@
+id: sight-mf-grand-case-salines
+name: "Grand Case Historic Salt Pans and Wetland Birdlife"
+location:
+  country_code: MF
+  latitude: 18.10017
+  longitude: -63.0532
+scores:
+  impact: 7.7
+  uniqueness: 8.0
+  significance: 8.5
+  experience: 7.6
+  depth: 7.9
+  categories:
+    history: 8.8
+    wildlife: 8.8
+    nature: 8.5

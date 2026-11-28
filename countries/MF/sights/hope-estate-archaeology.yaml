@@ -1,0 +1,15 @@
+id: sight-mf-hope-estate-archaeology
+name: "Hope Estate Pre-Columbian Archaeological Settlement"
+location:
+  country_code: MF
+  latitude: 18.095
+  longitude: -63.04
+scores:
+  impact: 7.5
+  uniqueness: 8.6
+  significance: 9.2
+  experience: 6.8
+  depth: 8.1
+  categories:
+    history: 9.4
+    culture: 9.0
