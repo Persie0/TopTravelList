@@ -1,15 +1,16 @@
 id: sight-mw-kasungu-national-park
-name: "Kasungu National Park"
+name: "Kasungu National Park Elephant Restoration and Woodland Wildlife Safaris"
 location:
   country_code: MW
-  latitude: -13.00
+  latitude: -13
   longitude: 33.12
 scores:
-  impact: 8.0
-  uniqueness: 8.1
-  significance: 8.0
-  experience: 8.0
-  depth: 8.0
+  impact: 8.4
+  uniqueness: 8.6
+  significance: 9.0
+  experience: 8.3
+  depth: 8.5
   categories:
-    nature: 8.7
-    wildlife: 8.7
+    wildlife: 9.2
+    nature: 9.0
+    photography: 8.8
