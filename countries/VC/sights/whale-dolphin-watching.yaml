@@ -1,0 +1,16 @@
+id: sight-vc-whale-dolphin-watching
+name: "Saint Vincent Offshore Whale and Dolphin Watching"
+location:
+  country_code: VC
+  latitude: 13.15
+  longitude: -61.26
+scores:
+  impact: 9.0
+  uniqueness: 8.8
+  significance: 8.6
+  experience: 9.1
+  depth: 8.7
+  categories:
+    wildlife: 9.5
+    nature: 9.4
+    photography: 9.3

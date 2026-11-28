@@ -1,0 +1,16 @@
+id: sight-vc-capital-wrecks-diving
+name: "Kingstown Capital Wrecks Guided Shipwreck Diving"
+location:
+  country_code: VC
+  latitude: 13.144
+  longitude: -61.229
+scores:
+  impact: 8.6
+  uniqueness: 8.8
+  significance: 8.7
+  experience: 9.0
+  depth: 8.8
+  categories:
+    adventure: 9.5
+    history: 9.2
+    photography: 9.2
