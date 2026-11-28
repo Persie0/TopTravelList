@@ -1,15 +1,16 @@
 id: sight-br-maracana-stadium
-name: "Maracanã Stadium"
+name: "Rio de Janeiro Maracanã Stadium Football Heritage and Guided Tour"
 location:
   country_code: BR
   latitude: -22.9121
   longitude: -43.2302
 scores:
-  impact: 8.3
-  uniqueness: 8.7
-  significance: 9.2
-  experience: 8.4
-  depth: 7.3
+  impact: 9.1
+  uniqueness: 9.3
+  significance: 9.6
+  experience: 8.8
+  depth: 8.8
   categories:
-    culture: 9.4
-    history: 9.2
+    culture: 9.6
+    history: 9.6
+    architecture: 9.0

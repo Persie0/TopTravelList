@@ -1,15 +1,16 @@
 id: sight-br-sao-paulo-museum-of-art-masp
-name: "São Paulo Museum of Art (MASP)"
+name: "São Paulo Museum of Art MASP Lina Bo Bardi Architecture and International Collections"
 location:
   country_code: BR
   latitude: -23.5614
   longitude: -46.6559
 scores:
-  impact: 8.5
-  uniqueness: 8.9
-  significance: 9.2
-  experience: 8.7
-  depth: 8.4
+  impact: 9.2
+  uniqueness: 9.5
+  significance: 9.5
+  experience: 9.1
+  depth: 9.4
   categories:
-    architecture: 9.4
-    culture: 9.5
+    architecture: 9.7
+    culture: 9.7
+    history: 9.2
