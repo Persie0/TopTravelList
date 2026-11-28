@@ -2616,3 +2616,234 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: 86.10/100.
 - High-score challenge: Narrower global distinction or visitor scope. No perfect score proposed.
 - Remaining verification: coordinates, numerical international peer comparisons, Python validation and current access.
+
+## Cuba completeness screening — pass 463 — 2026-11-28
+
+- UNESCO State Party list checked: https://whc.unesco.org/en/statesparties/cu; all nine inscribed properties represented in existing records. Tentative-listed properties are not inscriptions. Not proof of exhaustive coverage.
+- Exact coordinate collision groups retained for manual location refinement; shared city or component coordinates alone are not evidence of duplicate identities: 22.494, -79.545 (Las Parrandas de Remedios; Historic Centre of Remedios and San Juan Bautista Church) | 20.025, -75.821 (La Caridad de Oriente Tumba Francesa Tradition (Santiago de Cuba); Santiago de Cuba Historical Settings) | 21.805, -79.983 (Trinidad and the Valley de los Ingenios; Sites of Memory of Slavery in Cuba) | 23.045, -81.577 (Matanzas Afro-Cuban Rumba Performance Tradition; Triolet French Drugstore Museum) | 20.012, -75.625 (Archaeological Landscape of the First Coffee Plantations in the South-East of Cuba; La Isabelica Coffee Plantation Museum) | 22.145, -80.453 (Teatro Tomás Terry (Cienfuegos); Urban Historic Centre of Cienfuegos) | 23.136, -82.383 (Napoleonic Museum (Havana); University of Havana Central Campus).
+- Reassess nine legacy scores and add six distinct visitor scopes. No country quota or automatic UNESCO bonus. No full Python validation claimed.
+
+## sight-cu-alejandro-de-humboldt-national-park — Alejandro de Humboldt National Park — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/alejandro-de-humboldt-national-park.yaml)
+- Action: revise existing; preserve identity and coordinates (pass 463)
+- Precise subject: Largest conserved remnant of Cuban mountain ecosystems, exceptional endemism and evolutionary processes; visitor experience limited to authorized trails, not all protected habitats.
+- Evidence status: source-linked-unverified; retrieved web excerpts consulted; editorial scores.
+- Sources consulted: https://whc.unesco.org/en/list/839/.
+- Worldwide peers (qualitative; numerical comparison outstanding except stated historic benchmark): Monteverde (CR); El Triunfo (MX); Galápagos (EC); Sierra del Rosario (CU).
+- Previous core 8.8 / 9.1 / 9.4 / 8.2 / 8.8; previous overall 89.05.
+- Individual scores: impact 9.1, uniqueness 9.5, significance 9.7, experience 8.6, depth 9.2.
+- Categories: nature 9.6, wildlife 9.6, adventure 9.0.
+- Overall: 92.55/100.
+- High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
+- Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.
+
+## sight-cu-desembarco-del-granma-national-park — Desembarco del Granma National Park — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/desembarco-del-granma-national-park.yaml)
+- Action: revise existing; preserve identity and coordinates (pass 463)
+- Precise subject: Exceptional uplifted marine terraces, cliffs and karst landscape, with limited visitor scope compared with larger accessible parks.
+- Evidence status: source-linked-unverified; retrieved web excerpts consulted; editorial scores.
+- Sources consulted: https://whc.unesco.org/en/list/889/.
+- Worldwide peers (qualitative; numerical comparison outstanding except stated historic benchmark): El Pinacate (MX); Giant's Causeway (GB); Dorset Jurassic Coast (GB); Cabo de Gata (ES).
+- Previous core 8.7 / 9.0 / 9.0 / 8.0 / 8.5; previous overall 87.10.
+- Individual scores: impact 9.3, uniqueness 9.4, significance 9.4, experience 8.5, depth 8.9.
+- Categories: nature 9.6, photography 9.3, adventure 9.0.
+- Overall: 91.85/100.
+- High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
+- Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.
+
+## sight-cu-san-pedro-de-la-roca-castle — San Pedro de la Roca Castle — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/san-pedro-de-la-roca-castle.yaml)
+- Action: revise existing; preserve identity and coordinates (pass 463)
+- Precise subject: Coherent Renaissance military engineering ensemble on dramatic coastal slopes, with outstanding preservation; not equivalent to whole Santiago historic landscape.
+- Evidence status: source-linked-unverified; retrieved web excerpts consulted; editorial scores.
+- Sources consulted: https://whc.unesco.org/en/list/841.
+- Worldwide peers (qualitative; numerical comparison outstanding except stated historic benchmark): Morro–Cabaña (CU); Hohensalzburg (AT), 91.65 historical benchmark; San Juan de Ulúa (MX); Cartagena fortifications (CO).
+- Previous core 8.9 / 8.7 / 9.0 / 8.5 / 8.2; previous overall 87.40.
+- Individual scores: impact 9.2, uniqueness 9.1, significance 9.4, experience 8.9, depth 8.8.
+- Categories: architecture 9.4, history 9.4, photography 9.4.
+- Overall: 91.30/100.
+- High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
+- Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.
+
+## sight-cu-national-schools-of-art — National Schools of Art, Cubanacán — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/national-schools-of-art.yaml)
+- Action: revise existing; preserve identity and coordinates (pass 463)
+- Precise subject: Five architecturally distinctive schools; tentative-listed, not inscribed. Restricted scope and varied building condition constrain experience.
+- Evidence status: source-linked-unverified; retrieved web excerpts consulted; editorial scores.
+- Sources consulted: https://whc.unesco.org/en/tentativelists/6740/.
+- Worldwide peers (qualitative; numerical comparison outstanding except stated historic benchmark): UNAM campus (MX); Ciudad Universitaria Caracas (VE); Luis Barragán House (MX); Chandigarh Capitol Complex (IN).
+- Previous core 8.4 / 9.0 / 8.8 / 7.3 / 8.1; previous overall 84.35.
+- Individual scores: impact 9.0, uniqueness 9.5, significance 9.3, experience 8.3, depth 8.8.
+- Categories: architecture 9.6, culture 9.3, history 9.1, photography 9.2.
+- Overall: 90.60/100.
+- High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
+- Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.
+
+## sight-cu-tropicana — Tropicana Cabaret — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/tropicana.yaml)
+- Action: revise existing; preserve identity and coordinates (pass 463)
+- Precise subject: Historic 1939 cabaret, distinctive 1950s open-air architectural additions and stage tradition. UNESCO tentative nomination, not inscription.
+- Evidence status: source-linked-unverified; retrieved web excerpts consulted; editorial scores.
+- Sources consulted: https://whc.unesco.org/en/tentativelists/6743/.
+- Worldwide peers (qualitative; numerical comparison outstanding except stated historic benchmark): Apollo Theater (US); Moulin Rouge (FR); Ryman Auditorium (US); Casa de la Trova (CU).
+- Previous core 8.1 / 8.5 / 8.4 / 8.6 / 7.3; previous overall 82.55.
+- Individual scores: impact 9.0, uniqueness 9.2, significance 9.1, experience 9.3, depth 8.4.
+- Categories: nightlife 9.5, culture 9.3, architecture 9.2.
+- Overall: 90.55/100.
+- High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
+- Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.
+
+## sight-cu-great-cavern-santo-tomas — Great Cavern of Santo Tomás — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/great-cavern-santo-tomas.yaml)
+- Action: revise existing; preserve identity and coordinates (pass 463)
+- Precise subject: Extensive multilevel cave system of over 46 km reported by travel reference; score limited to authorized visitor routes, not total cave length.
+- Evidence status: source-linked-unverified; retrieved web excerpts consulted; editorial scores.
+- Sources consulted: https://www.visitarcuba.org/gran-caverna-santo-tomas-vinales.
+- Worldwide peers (qualitative; numerical comparison outstanding except stated historic benchmark): Postojna (SI); Cacahuamilpa (MX); Bellamar (CU); Sistema Huautla (MX).
+- Previous core 8.3 / 8.5 / 8.1 / 8.2 / 7.8; previous overall 82.45.
+- Individual scores: impact 8.8, uniqueness 8.9, significance 8.7, experience 8.7, depth 8.8.
+- Categories: nature 9.2, adventure 9.2, photography 8.8.
+- Overall: 87.90/100.
+- High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
+- Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.
+
+## sight-cu-vinales-valley — Viñales Valley — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/vinales-valley.yaml)
+- Action: revise existing; preserve identity and coordinates (pass 463)
+- Precise subject: Outstanding karst landscape with traditional agriculture and vernacular architecture; integrated landscape experience, excludes separately ranked climbing itinerary.
+- Evidence status: source-linked-unverified; retrieved web excerpts consulted; editorial scores.
+- Sources consulted: https://whc.unesco.org/en/list/840.
+- Worldwide peers (qualitative; numerical comparison outstanding except stated historic benchmark): Ha Long Bay (VN), 97.85 historical benchmark; Guilin karst (CN); Tequila landscape (MX); Sierra Gorda (MX).
+- Previous core 9.2 / 9.2 / 8.7 / 9.0 / 8.8; previous overall 90.30.
+- Individual scores: impact 9.4, uniqueness 9.3, significance 9.2, experience 9.1, depth 9.0.
+- Categories: nature 9.5, photography 9.5, adventure 9.1, culture 9.2.
+- Overall: 92.50/100.
+- High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
+- Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.
+
+## sight-cu-trinidad-valley-de-los-ingenios — Trinidad and the Valley de los Ingenios — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/trinidad-valley-de-los-ingenios.yaml)
+- Action: revise existing; preserve identity and coordinates (pass 463)
+- Precise subject: Integrated colonial urban ensemble and sugar-production landscape, including archaeology and slavery history; no automatic transfer of score to plantation components.
+- Evidence status: source-linked-unverified; retrieved web excerpts consulted; editorial scores.
+- Sources consulted: https://whc.unesco.org/en/list/460/.
+- Worldwide peers (qualitative; numerical comparison outstanding except stated historic benchmark): Old Havana (CU); Ouro Preto (BR); Cartagena (CO); Guanajuato (MX).
+- Previous core 8.9 / 9.1 / 9.2 / 8.8 / 9.0; previous overall 90.05.
+- Individual scores: impact 9.1, uniqueness 9.2, significance 9.5, experience 9.0, depth 9.3.
+- Categories: history 9.5, architecture 9.3, culture 9.2, photography 9.3.
+- Overall: 92.10/100.
+- High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
+- Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.
+
+## sight-cu-national-museum-fine-arts — National Museum of Fine Arts (Havana) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/national-museum-fine-arts.yaml)
+- Action: revise existing; preserve identity and coordinates (pass 463)
+- Precise subject: Cuban and international art buildings, distinguished national collection; official tourism page confirms two buildings but detailed collection and current access not fully checked; conservative below 90.
+- Evidence status: source-linked-unverified; retrieved web excerpts consulted; editorial scores.
+- Sources consulted: https://www.cuba.travel/destinos/lahabana/quehacer/cultura.
+- Worldwide peers (qualitative; numerical comparison outstanding except stated historic benchmark): MUNAL (MX); Museo Nacional de Bellas Artes (AR); Museo de Arte Moderno (MX); Museo de Arte de Puerto Rico (PR).
+- Previous core 8.2 / 8.4 / 8.7 / 8.4 / 8.8; previous overall 84.40.
+- Individual scores: impact 8.7, uniqueness 8.8, significance 9.1, experience 8.8, depth 9.2.
+- Categories: culture 9.4, history 9.0, architecture 8.8.
+- Overall: 88.70/100.
+- High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
+- Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.
+
+## sight-cu-san-severino-slave-route — Castillo de San Severino and Slave Route Museum — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/san-severino-slave-route.yaml)
+- Action: new (pass 463)
+- Precise subject: National monument with four interpretive rooms on slavery, archaeology and African heritage; individual component of the tentative serial property. Coordinates converted from UNESCO DMS.
+- Evidence status: source-linked-unverified; retrieved web excerpts consulted; editorial scores.
+- Sources consulted: https://www.cipdh.gob.ar/memorias-situadas/en/lugar-de-memoria/castillo-de-san-severino-museo-de-la-ruta-del-esclavo/; https://whc.unesco.org/en/tentativelists/6748.
+- Worldwide peers (qualitative; numerical comparison outstanding except stated historic benchmark): Gorée (SN); Elmina (GH); Whitney Plantation (US); Manaca Iznaga (CU).
+- Location: 23.056111, -81.559444; UNESCO DMS converted to decimal.
+- Individual scores: impact 8.6, uniqueness 9.0, significance 9.5, experience 8.7, depth 9.0.
+- Categories: history 9.5, culture 9.3, architecture 9.0.
+- Overall: 89.35/100.
+- High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
+- Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.
+
+## sight-cu-la-demajagua — La Demajagua Historic Sugar Mill and Independence Museum — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/la-demajagua.yaml)
+- Action: new (pass 463)
+- Precise subject: Sugar mill remnants and museum associated with beginning of Cuban independence war in 1868; interpret slavery and liberation historically.
+- Evidence status: source-linked-unverified; retrieved web excerpts consulted; editorial scores.
+- Sources consulted: https://whc.unesco.org/en/tentativelists/6748; https://www.lonelyplanet.com/points-of-interest/museo-historico-la-demajagua/1117870.
+- Worldwide peers (qualitative; numerical comparison outstanding except stated historic benchmark): San Isidro (CU); Céspedes birthplace (CU); Dolores Hidalgo (MX); Whitney Plantation (US).
+- Location: 20.29, -77.14; approximate representative point, not independently verified.
+- Individual scores: impact 8.3, uniqueness 8.9, significance 9.5, experience 8.5, depth 8.6.
+- Categories: history 9.5, culture 9.0.
+- Overall: 87.50/100.
+- High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
+- Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.
+
+## sight-cu-ambrosio-varahicacos — Ambrosio Cave Rock Art and Varahicacos Ecological Reserve — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/ambrosio-varahicacos.yaml)
+- Action: new (pass 463)
+- Precise subject: More than 70 geometric and figurative drawings reported across five cave galleries; combined adjacent reserve trails and cave, avoid duplication. No private or restricted access assumed.
+- Evidence status: source-linked-unverified; retrieved web excerpts consulted; editorial scores.
+- Sources consulted: https://archaeology.org/issues/january-february-2024/off-the-grid/ambrosio-cave-cuba/; https://www.cuba.travel/en/destinations/matanzas/nature.
+- Worldwide peers (qualitative; numerical comparison outstanding except stated historic benchmark): Punta del Este (CU); El Chorro (CU); El Vallecito (MX); Cueva de las Manos (AR).
+- Location: 23.194, -81.14; approximate representative point, not independently verified.
+- Individual scores: impact 8.6, uniqueness 8.9, significance 9.0, experience 8.6, depth 8.5.
+- Categories: history 9.2, nature 9.0, culture 9.0.
+- Overall: 87.45/100.
+- High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
+- Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.
+
+## sight-cu-cueva-los-portales — Cueva de los Portales and Cold War Heritage Museum — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/cueva-los-portales.yaml)
+- Action: new (pass 463)
+- Precise subject: Natural cave and national monument associated with 1962 Cuban Missile Crisis history, separate from other cave systems.
+- Evidence status: source-linked-unverified; retrieved web excerpts consulted; editorial scores.
+- Sources consulted: https://www.cuba.travel/destinos/pinar-del-rio/naturaleza; https://www.tripcuba.org/cueva-de-los-portales-cave.
+- Worldwide peers (qualitative; numerical comparison outstanding except stated historic benchmark): Comandancia La Plata (CU); Presidio Modelo (CU); Cold War Museum (DE); Bellamar (CU).
+- Location: 22.666, -83.418; approximate representative point, not independently verified.
+- Individual scores: impact 8.7, uniqueness 8.9, significance 9.1, experience 8.6, depth 8.6.
+- Categories: history 9.3, nature 9.0, photography 9.0.
+- Overall: 88.05/100.
+- High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
+- Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.
+
+## sight-cu-havana-classic-car-heritage — Havana Classic Car Heritage and City Tour — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/havana-classic-car-heritage.yaml)
+- Action: new (pass 463)
+- Precise subject: Specific vintage automobile and restoration heritage tour, not whole city's streets or monuments; representative Parque Central point.
+- Evidence status: source-linked-unverified; retrieved web excerpts consulted; editorial scores.
+- Sources consulted: https://www.lonelyplanet.com/articles/classic-cars-cuba; https://www.cubagrouptour.com/havana-day-tours/havana-car-mechanic-tour.
+- Worldwide peers (qualitative; numerical comparison outstanding except stated historic benchmark): Hershey Railway (CU); vintage tram tours (PT); classic car museums (US); El Chepe (MX).
+- Location: 23.137, -82.358; approximate representative point, not independently verified.
+- Individual scores: impact 8.9, uniqueness 9.2, significance 8.5, experience 9.2, depth 8.4.
+- Categories: culture 9.2, photography 9.4.
+- Overall: 88.90/100.
+- High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
+- Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.
+
+## sight-cu-san-juan-camagueyano — San Juan Camagüeyano Festival and Casabe Food Traditions — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/san-juan-camagueyano.yaml)
+- Action: new (pass 463)
+- Precise subject: Specific public festival incorporating traditional cassava bread; multinational UNESCO recognition applies to cassava bread-making, not the entire festival.
+- Evidence status: source-linked-unverified; retrieved web excerpts consulted; editorial scores.
+- Sources consulted: https://ich.unesco.org/en/RL/traditional-knowledge-and-practices-for-the-making-and-consumption-of-cassava-bread-02118; https://www.cuba.travel/en/destinations/camaguey/cultural-scenario/traditions-and-customs.
+- Worldwide peers (qualitative; numerical comparison outstanding except stated historic benchmark): Parrandas (CU); Jornada Cucalambeana (CU); Oaxaca markets (MX); Garifuna cassava food traditions (BZ).
+- Location: 21.38, -77.919; approximate representative point, not independently verified.
+- Individual scores: impact 8.5, uniqueness 8.9, significance 9.1, experience 8.8, depth 8.7.
+- Categories: culture 9.3, food 9.2, photography 8.8.
+- Overall: 87.85/100.
+- High-score challenge: site-specific scope and comparative merit; no automatic heritage designation bonus or perfect score.
+- Remaining verification: full Python validation, current numerical international peers, current access, independent coordinates except cited official reference.

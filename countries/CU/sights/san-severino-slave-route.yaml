@@ -1,0 +1,16 @@
+id: sight-cu-san-severino-slave-route
+name: "Castillo de San Severino and Slave Route Museum"
+location:
+  country_code: CU
+  latitude: 23.056111
+  longitude: -81.559444
+scores:
+  impact: 8.6
+  uniqueness: 9.0
+  significance: 9.5
+  experience: 8.7
+  depth: 9.0
+  categories:
+    history: 9.5
+    culture: 9.3
+    architecture: 9.0
