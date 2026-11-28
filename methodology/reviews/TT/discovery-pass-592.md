@@ -1,0 +1,20 @@
+# Trinidad and Tobago discovery review — pass 592
+
+Provisional worldwide ratings. UNESCO [official country inventory](https://whc.unesco.org/en/statesparties/tt) confirms three tentative properties and zero inscribed properties. Yerette operator homepage states up to fifteen of eighteen national hummingbird species may visit; [about page](https://www.yerettett.com/story) gives fourteen, so use no guaranteed species count. Appointment-only educational scope; qualitative peers hummingbird gardens around Mindo, La Paz Waterfall Gardens, San Jorge reserves and Asa Wright (91.65); no independently checked numerical calibration, sightings or feeder conditions. Ramleela government schedule establishes public community theatre, [2026 presidential programme](https://otp.tt/ramleela-returns-to-the-presidents-house/) confirms continuing tradition but not a public presidential-house tour; no new UNESCO claim. Paramin National Trust tours establish village heritage; Blue Devils during Carnival overlap with Carnival and are not separately scored. Buccoo Easter event is distinct from Tobago Heritage Festival, which can also feature races; no animal welfare endorsement or verification. [2026 event report](https://www.ttt.live/from-village-tradition-to-national-spotlight-buccoo-goat-and-crab-race-festival-evolves/). Red House tour includes Parliament and museum, not separate records. Bamboo Cathedral is a bamboo-lined road, not religious architecture; generated keyword-based type may misclassify it. Nariva protected-area official source reports approximately 11,340 ha; [CSO](https://cso.gov.tt/report-on-socio-economic-survey-related-to-protected-areas/) states Bush Bush requires a permit; [operator](https://limelandtours.com/nariva-swamp/index.html) documents guided wildlife observation, no guaranteed sightings or access. Matura inland waterfall distinct from beach turtle observation. All coordinates approximate locality proxies, not verified entrances or trailheads. Sub-90 ratings provisional overview assessments. Full Python validation and independent numerical calibration outstanding.
+
+| Entry | Score /100 | Reference |
+| --- | ---: | --- |
+| Yerette Home of the Hummingbird Guided Wildlife Photography and Education | 90.25 | [Source](https://www.yerettett.com/) |
+| Trinidad Ramleela Traditional Open Air Ramayana Theatre in Felicity and Other Villages | 89.60 | [Source](https://mccd.gov.tt/ramleela-performance-schedule/) |
+| Paramin Mountain Village Parang Music Patois Heritage and Agricultural Tours | 87.55 | [Source](https://nationaltrust.tt/product/paramin-heritage-recreation-tour-october-2026/) |
+| Buccoo Easter Goat and Crab Race Festival | 86.25 | [Source](https://visittobago.gov.tt/node/556) |
+| Red House Parliament Chambers and Parliamentary Museum Guided Tour | 85.75 | [Source](https://www.ttparliament.org/get-involved/) |
+| Paria Bay and Waterfall Northern Range Coastal Rainforest Trek | 85.30 | [Source](https://visittrinidad.tt/things-to-do/hiking/paria-bay-and-waterfall/) |
+| Chaguaramas Bamboo Cathedral and Historic Tracking Station Trail | 84.60 | [Source](https://nationaltrust.tt/location/bamboo-cathedral/) |
+| Pointe a Pierre Wildfowl Trust Wetland Bird Conservation Centre | 84.65 | [Source](https://visittrinidad.tt/attractions/pointe-a-pierre-wildfowl-trust/) |
+| Chaguaramas Military History and Aviation Museum (confirm opening) | 83.95 | [Source](https://nationaltrust.tt/book-your-tour/) |
+| Rio Seco Waterfall and Matura Rainforest Hike | 82.00 | [Source](https://visittrinidad.tt/things-to-do/hiking/rio-seco-waterfall/) |
+| Trinidad Phagwa Holi Community Festival and Chowtal Singing | 86.05 | [Source](https://visittrinbago.tt/festivals/phagwa/) |
+| Nariva Swamp and Bush Bush Wildlife Sanctuary Guided Wetland and Monkey Observation | 88.60 | [Source](https://biodiversity.gov.tt/index.php/protected-areas-and-species/environmentally-sensitive-areas-esas/nariva-swamp-managed-resource-protected-area.html) |
+
+Previous Nariva score: 83.95.
