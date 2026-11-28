@@ -3418,3 +3418,89 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: **83.80**. No perfect 10.
 - Limitations: Coordinates https://mapcarta.com/19477108; current water quality, flows and bathing permission not verified.
 
+## Pass 470 — Cuban endemic birding, music and historic houses (2026-11-28)
+
+### sight-cu-la-belen-endemic-birding — La Belén and Sierra de Najasa Endemic Birdwatching Circuit — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/la-belen-endemic-birding.yaml)
+- Action: new
+- Precise subject: Specialist guided birding in savannah and dry forest, not the separate Najasa fossil deposits.
+- Location: 20.99706, -77.71223; representative point.
+- Evidence status: source-linked-unverified (sources inspected at page or excerpt level; remaining location/access limitations noted; editorial score).
+- Evidence: Birdingplaces (updated January 2026) describes the guided circular trail and target species including Cuban Palm Crow and Giant Kingbird. Calidris' 2026 itinerary describes a two-night stay and a dedicated day searching for localized threatened birds. — [source 1](https://www.birdingplaces.eu/en/birdingplaces/cuba/sendero-de-las-aves-la-belen), [source 2](https://calidrisbirdingtours.com/cuba-endemics-birding-tour/); accessed 2026-11-28.
+- Worldwide peers: Zapata (Cuba): more endemic wetland specialists; Mindo (Ecuador): greater overall avian diversity; Monteverde (Costa Rica): broader forest ecology and interpretation; Point Pelee (Canada): strong migrant spectacle rather than Cuban endemics.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 9.4 / 9.3 / 8.9 / 9.1. Impact: rare-bird encounters are memorable to specialists; uniqueness: localized Cuban species; significance: conservation of restricted-range birds; experience: established guided trail; depth: several habitats and multiple target species.
+- Categories: wildlife: 9.4, nature: 9.1, photography: 8.9.
+- Overall: **90.95**. High-score challenge: documented localized heritage or wildlife combined with meaningful multi-site experience warrants 90+, below stronger world peers in scope and diversity. No perfect 10.
+- Limitations: Representative La Belén base point reused from the fossil-forest review, not a trailhead verification; the 2026 itinerary is not proof of completed tours. Sightings and current permits not guaranteed.
+
+### sight-cu-jardines-del-rey-endemic-birding — Jardines del Rey Endemic Birding Circuit (Cayo Coco, Guillermo and Paredón Grande) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/jardines-del-rey-endemic-birding.yaml)
+- Action: new
+- Precise subject: Specialist multi-cay birding circuit distinct from resort beaches and the broad Cayo Coco record.
+- Location: 22.52, -78.42; representative point.
+- Evidence status: source-linked-unverified (sources inspected at page or excerpt level; remaining location/access limitations noted; editorial score).
+- Evidence: Calidris describes wetland and coastal-thicket birding for Cuban Black Hawk, Bahama Mockingbird, Thick-billed Vireo and Zapata Sparrow subspecies; official tourism describes substantial flamingo colonies and birdwatching potential. — [source 1](https://calidrisbirdingtours.com/cuba-endemics-birding-tour/), [source 2](https://www.cuba.travel/en/destinations/ciego-de-avila/nature); accessed 2026-11-28.
+- Worldwide peers: Zapata (Cuba): stronger concentration of strictly localized endemics; Celestún (Mexico): more focused flamingo landscape; Bharatpur (India): greater waterbird spectacle; Mindo (Ecuador): much higher tropical forest diversity.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9 / 9.3 / 9.2 / 9.1 / 9.2. Impact: mixed flamingos and coastal birds; uniqueness: range-restricted island populations; significance: habitat for regional specialists; experience: documented multi-day circuit; depth: several islands and habitat types.
+- Categories: wildlife: 9.4, nature: 9.2, photography: 9.2.
+- Overall: **91.50**. High-score challenge: documented localized heritage or wildlife combined with meaningful multi-site experience warrants 90+, below stronger world peers in scope and diversity. No perfect 10.
+- Limitations: Representative point is the existing Cayo Coco record; birding circuit extends beyond it. Current access, abundance and sightings not guaranteed. No numerical colony-size claim.
+
+### sight-cu-pepe-sanchez-trova-festival — Pepe Sánchez Trova Music Festival (Santiago de Cuba) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/pepe-sanchez-trova-festival.yaml)
+- Action: new
+- Precise subject: Annual multi-venue trova festival; distinct from the existing Casa de la Trova venue and ordinary performances.
+- Location: 20.021, -75.829; representative point.
+- Evidence status: source-linked-unverified (sources inspected at page or excerpt level; remaining location/access limitations noted; editorial score).
+- Evidence: Cultura Cubana dates the annual festival to the early 1960s and documents concerts, workshops and talks at several venues; 2022 reporting describes the 59th edition. — [source 1](https://culturacubana.net/11-14-2-festival-internacional-de-la-trova-pepe-sanchez/), [source 2](https://www.cubainformacion.tv/cuba/20220321/96321/96321-concluyo-festival-de-la-trova-pepe-sanchez-en-santiago-de-cuba); accessed 2026-11-28.
+- Worldwide peers: Festival Cervantino (Mexico): broader arts scale; WOMAD (UK): more varied global music; Newport Folk Festival (USA): larger international folk recognition; Casa de la Trova (Cuba): smaller permanent venue rather than festival.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 9.2 / 9.3 / 9.2 / 9. Impact: live performances and interaction; uniqueness: distinct Cuban trova lineage; significance: long-running genre-specific cultural exchange; experience: multi-venue performances and workshops; depth: varied generations and programme formats.
+- Categories: culture: 9.4, nightlife: 9.2, history: 9.
+- Overall: **90.80**. High-score challenge: documented localized heritage or wildlife combined with meaningful multi-site experience warrants 90+, below stronger world peers in scope and diversity. No perfect 10.
+- Limitations: Primary venue coordinates inherited from existing Casa de la Trova record; exact future schedule unverified. Second source search excerpt only.
+
+### sight-cu-carlos-finlay-birthplace — Carlos J. Finlay Birthplace Museum (Camagüey) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/carlos-finlay-birthplace.yaml)
+- Action: new
+- Precise subject: Birthplace museum, not a general medical history institution.
+- Location: 21.37831, -77.91942; representative point.
+- Evidence status: source-linked-unverified (sources inspected at page or excerpt level; remaining location/access limitations noted; editorial score).
+- Evidence: Mapped museum at 5 Cristo, and CubaAtlas identifies it among the city's museums; association with Finlay's yellow-fever research is the biographical context, not a claim about specific exhibits. — [source 1](https://mapcarta.com/N3762089381), [source 2](https://cubaatlas.com/en/museums-in-camaguey); accessed 2026-11-28.
+- Worldwide peers: Florence Nightingale Museum (UK): more developed medical-history interpretation; Robert Koch Museum (Germany): comparable scientist biography; Pasteur Museum (France): more extensive scientific setting; ordinary historic house museums: less scientific significance.
+- Dimensions (impact / uniqueness / significance / experience / depth): 7.9 / 8.6 / 9.2 / 8 / 7.8. Impact: modest historic house; uniqueness: association with a pioneering scientist; significance: medical history; experience: focused museum visit; depth: limited house-scale scope.
+- Categories: history: 9.2, culture: 8.7.
+- Overall: **83.40**. No perfect 10.
+- Limitations: Coordinates verified against Mapcarta; precise displays and admission unverified.
+
+### sight-cu-jose-marti-birthplace — José Martí Birthplace Museum (Havana) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/jose-marti-birthplace.yaml)
+- Action: new
+- Precise subject: Birthplace and house museum, separate from Martí Memorial and Santa Ifigenia mausoleum.
+- Location: 23.12998, -82.35368; representative point.
+- Evidence status: source-linked-unverified (sources inspected at page or excerpt level; remaining location/access limitations noted; editorial score).
+- Evidence: Official Havana tourism lists the birthplace museum; Mapcarta maps the two-storey house on Leonor Pérez street. — [source 1](https://www.cuba.travel/en/wheretogo/havana/whattodo/culture), [source 2](https://mapcarta.com/W23872475); accessed 2026-11-28.
+- Worldwide peers: Shakespeare's Birthplace (UK): stronger international literary recognition and developed visitor circuit; Anne Frank House (Netherlands): more powerful site-specific historical narrative; Nelson Mandela House (South Africa): similar political biography; Finca Vigía (Cuba): greater preserved estate scope.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.2 / 8.7 / 9.3 / 8.2 / 8.1. Impact: intimate historic setting; uniqueness: original biographical association; significance: Cuban independence and literature; experience: focused house visit; depth: modest building footprint.
+- Categories: history: 9.3, culture: 9.
+- Overall: **85.35**. No perfect 10.
+- Limitations: Specific exhibits and current admission unverified.
+
+### sight-cu-el-templete-havana — El Templete and Havana Founding Monument — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/el-templete-havana.yaml)
+- Action: new
+- Precise subject: Small founding monument, not Plaza de Armas or Old Havana as a whole.
+- Location: 23.14057, -82.34894; representative point.
+- Evidence status: source-linked-unverified (sources inspected at page or excerpt level; remaining location/access limitations noted; editorial score).
+- Evidence: Getty's cultural-object record identifies the 1828 Classical Revival monument; Mapcarta identifies the building and coordinates; Cuban official tourism lists it among city landmarks. — [source 1](https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700073048), [source 2](https://mapcarta.com/W31868962); accessed 2026-11-28.
+- Worldwide peers: Plymouth Rock (USA): similarly focused founding symbolism; Monumento a los Fundadores (Mexico): comparable civic commemorative function; La Isabela (Dominican Republic): broader archaeological context; Havana Cathedral (Cuba): greater architectural scope.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8 / 8.5 / 8.9 / 7.9 / 7.5. Impact: modest neoclassical monument; uniqueness: city founding associations; significance: colonial urban history; experience: short focused stop; depth: limited scope.
+- Categories: architecture: 8.9, history: 9.1, culture: 8.8.
+- Overall: **82.40**. No perfect 10.
+- Limitations: Current interior access and specific ceremonies not verified.
+
