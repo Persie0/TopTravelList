@@ -1,16 +1,17 @@
 id: sight-co-cabo-de-la-vela
-name: "Cabo de la Vela"
+name: "Cabo de la Vela Coastal Desert Landscape and Wayúu Guided Kiteboarding"
 location:
   country_code: CO
-  latitude: 12.2030
-  longitude: -72.1480
+  latitude: 12.203
+  longitude: -72.148
 scores:
-  impact: 8.5
-  uniqueness: 8.6
-  significance: 7.6
-  experience: 8.2
-  depth: 7.7
+  impact: 8.8
+  uniqueness: 8.8
+  significance: 8.5
+  experience: 9.0
+  depth: 8.6
   categories:
-    photography: 9.1
-    culture: 8.8
-    nature: 8.7
+    adventure: 9.5
+    beaches: 9.3
+    culture: 9.0
+    photography: 9.4

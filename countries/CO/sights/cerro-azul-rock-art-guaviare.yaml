@@ -1,16 +1,16 @@
 id: sight-co-cerro-azul-rock-art-guaviare
-name: "Cerro Azul Rock Art (Guaviare)"
+name: "Serranía de La Lindosa Cerro Azul and Authorized Rock Art Archaeological Visitor Sites"
 location:
   country_code: CO
-  latitude: 2.5400
-  longitude: -72.8600
+  latitude: 2.54
+  longitude: -72.86
 scores:
-  impact: 8.5
-  uniqueness: 9.2
-  significance: 9.1
-  experience: 8.2
-  depth: 7.6
+  impact: 9.1
+  uniqueness: 9.5
+  significance: 9.5
+  experience: 8.8
+  depth: 9.0
   categories:
-    history: 9.5
-    culture: 9.3
-    photography: 8.9
+    history: 9.7
+    culture: 9.6
+    photography: 9.4

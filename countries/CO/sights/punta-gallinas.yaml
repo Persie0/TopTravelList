@@ -1,16 +1,16 @@
 id: sight-co-punta-gallinas
-name: "Punta Gallinas"
+name: "Punta Gallinas and Taroa Dunes Guided Coastal Desert Landscape"
 location:
   country_code: CO
-  latitude: 12.4500
-  longitude: -71.6660
+  latitude: 12.45
+  longitude: -71.666
 scores:
-  impact: 8.9
-  uniqueness: 8.8
-  significance: 7.6
-  experience: 8.1
-  depth: 7.9
+  impact: 9.0
+  uniqueness: 8.9
+  significance: 8.4
+  experience: 8.8
+  depth: 8.5
   categories:
-    photography: 9.4
-    nature: 9.0
-    culture: 8.5
+    nature: 9.4
+    photography: 9.6
+    adventure: 9.3

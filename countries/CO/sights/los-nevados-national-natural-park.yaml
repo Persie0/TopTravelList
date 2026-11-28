@@ -1,16 +1,16 @@
 id: sight-co-los-nevados-national-natural-park
-name: "Los Nevados National Natural Park"
+name: "Los Nevados National Natural Park Authorized High Andes Páramo and Volcanic Trails"
 location:
   country_code: CO
-  latitude: 4.8500
-  longitude: -75.3500
+  latitude: 4.85
+  longitude: -75.35
 scores:
-  impact: 9.3
+  impact: 9.2
   uniqueness: 9.1
-  significance: 8.9
-  experience: 8.4
-  depth: 8.9
+  significance: 9.1
+  experience: 8.8
+  depth: 9.1
   categories:
-    nature: 9.5
+    nature: 9.6
+    adventure: 9.5
     photography: 9.5
-    adventure: 9.4

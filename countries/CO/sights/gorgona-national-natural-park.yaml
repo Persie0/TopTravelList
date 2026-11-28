@@ -1,16 +1,17 @@
 id: sight-co-gorgona-national-natural-park
-name: "Gorgona National Natural Park"
+name: "Gorgona National Natural Park Pacific Reef Diving Rainforest and Historic Prison Trail"
 location:
   country_code: CO
-  latitude: 2.9700
-  longitude: -78.1800
+  latitude: 2.97
+  longitude: -78.18
 scores:
-  impact: 8.8
-  uniqueness: 8.9
-  significance: 8.8
-  experience: 8.3
-  depth: 8.3
+  impact: 9.1
+  uniqueness: 9.2
+  significance: 9.2
+  experience: 9.0
+  depth: 9.0
   categories:
-    nature: 9.4
-    wildlife: 9.5
-    adventure: 9.1
+    nature: 9.5
+    wildlife: 9.6
+    adventure: 9.5
+    history: 8.8
