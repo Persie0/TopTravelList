@@ -1,16 +1,16 @@
 id: sight-lc-mount-gimie
-name: "Mount Gimie"
+name: "Mount Gimie Highest Summit Rainforest Trek"
 location:
   country_code: LC
-  latitude: 13.850
+  latitude: 13.85
   longitude: -61.014
 scores:
-  impact: 8.6
-  uniqueness: 8.5
-  significance: 7.5
-  experience: 8.4
-  depth: 7.6
+  impact: 8.8
+  uniqueness: 8.8
+  significance: 8.2
+  experience: 8.6
+  depth: 8.5
   categories:
-    adventure: 9.2
-    nature: 9.0
-    photography: 8.8
+    nature: 9.4
+    adventure: 9.5
+    photography: 9.2
