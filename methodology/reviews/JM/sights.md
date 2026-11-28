@@ -930,3 +930,90 @@ Initial inventory, not exhaustive. Numeric ratings are provisional editorial dec
 - Desk-based provisional judgment, no independent factual verification.
 - Qualitative comparison leads for the primary category (not individually recalibrated): Galapagos (Ecuador), Namib Sand Sea (Namibia), Plitvice (Croatia), Cocos Island (Costa Rica).
 - Core overall 88.10/100 retained; all other fields unchanged. Unselected categories are not asserted applicable. No current access or encounter guarantee.
+
+## Pass 471 — Jamaican music, Maroon heritage and endemic wildlife (2026-11-28)
+
+### sight-jm-accompong-maroon-festival — Accompong Maroon Festival and Living Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/accompong-maroon-festival.yaml)
+- Action: new
+- Precise subject: Annual January 6 public cultural celebration, excluding private or sacred ceremonies.
+- Location: 18.233333, -77.75; representative point.
+- Evidence status: source-linked-unverified (source search excerpts inspected; full independent factual verification incomplete).
+- Evidence: UNESCO documents the 2025 event commemorating the 1738 treaty and honoring Cudjoe; Jamaica Information Service reports thousands attending historical editions. — [source 1](https://www.unesco.org/en/articles/honoring-jamaicas-rich-heritage-maroon-fest-2025?hub=66636), [source 2](https://jis.gov.jm/thousands-attend-maroon-festival/); accessed 2026-11-28.
+- Worldwide peers: Las Parrandas (Cuba): more monumental visual spectacle; Bonfim pilgrimage (Brazil): similarly distinctive living heritage; Festival Cervantino (Mexico): larger arts programming; local heritage festivals: less consequential history.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.1 / 9.5 / 9.5 / 9.1 / 9. Public festivities deliver memorable impact; autonomous Maroon community traditions make the event unusually distinctive; resistance and treaty history confer international significance; public music and commemorations reward participation; community-wide scope offers depth. Culture 9.6 and uniqueness/significance 9.5 reflect the specific living heritage, not attendance alone.
+- Categories: culture: 9.6, history: 9.4, photography: 9.1.
+- Overall: **92.70**. No perfect 10.
+- Limitations: Representative village point from geographic.org; event access and programme may vary. UNESCO's Moore Town inscription is separate, not a designation of this festival.
+
+### sight-jm-reggae-sumfest — Reggae Sumfest Music Festival — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/reggae-sumfest.yaml)
+- Action: new
+- Precise subject: Recurring reggae and dancehall festival, not a fixed venue or city-wide nightlife rating.
+- Location: 18.46238, -77.9281; representative point.
+- Evidence status: source-linked-unverified (source search excerpts inspected; full independent factual verification incomplete).
+- Evidence: Jamaica Ministry of Tourism dates the festival to 1993 and describes it as a major Caribbean music event. Organiser confirms 2026 relocation to Plantation Cove, St Ann, following disruption to its usual venue. — [source 1](https://www.mot.gov.jm/node/715), [source 2](https://reggaesumfest.com/media/latest-news); accessed 2026-11-28.
+- Worldwide peers: Rototom Sunsplash (Spain): large international reggae festival but outside the genre's homeland; WOMAD (UK): broader world music; Montreux Jazz Festival (Switzerland): greater genre breadth; Pepe Sánchez Trova Festival (Cuba): comparable place-specific music lineage, smaller scale.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.3 / 9.3 / 9.4 / 9.4 / 9.1. High-energy live music drives impact; homeland reggae/dancehall focus distinguishes the event; global genre influence underpins significance; major live programme provides experience; varied acts offer depth. Nightlife 9.6 and culture 9.5 reflect the festival's genre-specific international stature.
+- Categories: culture: 9.5, nightlife: 9.6, photography: 9.
+- Overall: **93.15**. No perfect 10.
+- Limitations: Point is historical Catherine Hall venue (WorldPlaces); 2026 event took place elsewhere. Future venue and schedule not assumed.
+
+### sight-jm-ecclesdown-hardwar-gap-birding — Ecclesdown Road and Hardwar Gap Endemic Birdwatching Circuit — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/ecclesdown-hardwar-gap-birding.yaml)
+- Action: new
+- Precise subject: Two complementary specialist birding locations, separate from the broad mountain World Heritage landscape and peak hike.
+- Location: 18.0626, -76.3387; representative point.
+- Evidence status: source-linked-unverified (source search excerpts inspected; full independent factual verification incomplete).
+- Evidence: Caribbean Birding Trail identifies Ecclesdown as exceptionally endemic-rich and Hardwar Gap as habitat for 24 endemic birds. Field Guides February 2026 trip report documents actual sightings on Ecclesdown Road. — [source 1](https://caribbeanbirdingtrail.org/sites/jamaica/ecclesdown-road/), [source 2](https://fieldguides.com/triplists/jam26a/); accessed 2026-11-28.
+- Worldwide peers: Zapata endemic birding (Cuba): more wetland specialists; Mindo (Ecuador): greater overall species diversity; Monteverde (Costa Rica): larger developed forest visitor experience; Point Pelee (Canada): different migration-focused spectacle.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.1 / 9.5 / 9.4 / 9.1 / 9.2. Rare bird encounters support impact; concentration of island endemics gives 9.5 uniqueness; restricted-range habitat supports significance; completed guided trips evidence experience; complementary forest sites provide depth. Wildlife 9.6 is specialist endemic richness, not absolute global diversity.
+- Categories: wildlife: 9.6, nature: 9.3, photography: 9.1.
+- Overall: **92.70**. No perfect 10.
+- Limitations: Ecclesdown representative point from Orniverse, other route stop not encoded separately; see https://caribbeanbirdingtrail.org/sites/jamaica/hardwar-gap/ . Sightings not guaranteed.
+
+### sight-jm-trench-town-culture-yard — Trench Town Culture Yard Reggae Heritage Museum — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/trench-town-culture-yard.yaml)
+- Action: new
+- Precise subject: Original community yard and museum, separate from the Bob Marley Museum and later recording studio.
+- Location: 17.98171, -76.80539; representative point.
+- Evidence status: source-linked-unverified (source search excerpts inspected; full independent factual verification incomplete).
+- Evidence: Jamaica National Heritage Trust records protected heritage designation and objects associated with Marley, Tosh and Wailer. The museum describes community operation and visits. — [source 1](https://www.jnht.gov.jm/site_trench_town_culture_yard.php), [source 2](https://www.ttcultureyard.com/about); accessed 2026-11-28.
+- Worldwide peers: Motown Museum (USA): comparable original recording-era heritage; Beatles Story (UK): larger curated exhibition; Sun Studio (USA): comparable music birthplace significance; Casa de la Trova (Cuba): live performance emphasis.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 9.3 / 9.5 / 8.8 / 8.4. Authentic courtyard supplies impact; musical origins create unusual identity; formative global reggae history supports significance 9.5; community interpretation gives engaging visits; modest museum footprint limits depth. Culture 9.5 reflects original genre history.
+- Categories: culture: 9.5, history: 9.3.
+- Overall: **90.25**. No perfect 10.
+- Limitations: Mapped OSM point via Geoview; present access not verified.
+
+### sight-jm-tuff-gong-studio — Tuff Gong International Recording Studio Heritage Tour — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/tuff-gong-studio.yaml)
+- Action: new
+- Precise subject: Working recording studio tour rather than Marley residence museum.
+- Location: 17.995892, -76.826352; representative point.
+- Evidence status: source-linked-unverified (source search excerpts inspected; full independent factual verification incomplete).
+- Evidence: Bob Marley Museum offers a studio tour; Tuff Gong reported a renovated studio relaunch in March 2026 and a guided first tour. — [source 1](https://www.bobmarleymuseum.com/tuff-gong-studio-tour/), [source 2](https://tuffgongmusic.com/2026/03/10/newly-renovated-tuff-gong-international-studios-brings-entertainment-industry-heavyweights-together-at-official-relaunch/); accessed 2026-11-28.
+- Worldwide peers: Sun Studio (USA): comparable production heritage; Motown Museum (USA): greater origin-site historical concentration; Abbey Road (UK): iconic but limited routine interior access; Trench Town (Jamaica): formative community history rather than production.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 9.1 / 9.2 / 8.9 / 8.6. Studio context creates impact; reggae production heritage is distinctive; global music associations provide significance; documented guided tour offers experience; studio footprint limits depth.
+- Categories: culture: 9.3, history: 9.
+- Overall: **89.20**. No perfect 10.
+- Limitations: Representative business point from near-place; tour availability unverified.
+
+### sight-jm-rocklands-bird-sanctuary — Rocklands Bird Sanctuary and Hummingbird Experience — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/rocklands-bird-sanctuary.yaml)
+- Action: new
+- Precise subject: Small free-flying bird feeding station and garden, not a broad mountain reserve.
+- Location: 18.4257, -77.9409; representative point.
+- Evidence status: source-linked-unverified (source search excerpts inspected; full independent factual verification incomplete).
+- Evidence: Sanctuary describes free-flying birds and feeding patios; Lonely Planet reports hummingbird encounters including Jamaican mango and red-billed streamertail. — [source 1](https://rocklandsbirdsanctuary.com/the-experience/), [source 2](https://www.lonelyplanet.com/points-of-interest/rocklands-bird-feeding-station/1417815); accessed 2026-11-28.
+- Worldwide peers: Mindo hummingbird gardens (Ecuador): greater species diversity; Monteverde (Costa Rica): broader forest setting; La Belén (Cuba): more extensive endemic trail; ordinary bird feeding stations: less distinctive native species.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9 / 8.6 / 9.2 / 8.3. Close hummingbird viewing offers impact; endemic species make the experience distinctive; local conservation context supports significance; accessible observation gives high experience; small property limits depth.
+- Categories: wildlife: 9.3, nature: 9, photography: 9.3.
+- Overall: **88.50**. No perfect 10.
+- Limitations: Representative Orniverse coordinates; sightings, feeding conditions and operations may change.
+

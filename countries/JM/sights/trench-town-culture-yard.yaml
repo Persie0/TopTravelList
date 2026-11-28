@@ -1,0 +1,15 @@
+id: sight-jm-trench-town-culture-yard
+name: "Trench Town Culture Yard Reggae Heritage Museum"
+location:
+  country_code: JM
+  latitude: 17.98171
+  longitude: -76.80539
+scores:
+  impact: 8.8
+  uniqueness: 9.3
+  significance: 9.5
+  experience: 8.8
+  depth: 8.4
+  categories:
+    culture: 9.5
+    history: 9.3

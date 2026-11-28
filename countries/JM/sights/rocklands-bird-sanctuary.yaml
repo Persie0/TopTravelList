@@ -1,0 +1,16 @@
+id: sight-jm-rocklands-bird-sanctuary
+name: "Rocklands Bird Sanctuary and Hummingbird Experience"
+location:
+  country_code: JM
+  latitude: 18.4257
+  longitude: -77.9409
+scores:
+  impact: 8.9
+  uniqueness: 9.0
+  significance: 8.6
+  experience: 9.2
+  depth: 8.3
+  categories:
+    wildlife: 9.3
+    nature: 9.0
+    photography: 9.3
