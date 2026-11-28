@@ -1,16 +1,16 @@
 id: sight-ar-ruins-of-quilmes
-name: "Ruins of Quilmes"
+name: "Ciudad Sagrada de Quilmes Archaeological Ruins and Indigenous Interpretation Centre"
 location:
   country_code: AR
-  latitude: -26.4670
-  longitude: -66.0370
+  latitude: -26.467
+  longitude: -66.037
 scores:
-  impact: 8.5
-  uniqueness: 9.0
-  significance: 9.0
-  experience: 8.2
-  depth: 7.8
+  impact: 9.0
+  uniqueness: 9.3
+  significance: 9.5
+  experience: 8.8
+  depth: 8.9
   categories:
-    history: 9.4
-    architecture: 8.9
-    culture: 9.3
+    history: 9.6
+    architecture: 9.2
+    culture: 9.5

@@ -1,16 +1,16 @@
 id: sight-ar-jesuit-block-and-estancias-of-cordoba
-name: "Jesuit Block and Estancias of Córdoba"
+name: "Jesuit Block and Estancias of Córdoba Historic University and Rural Estate Heritage Circuit"
 location:
   country_code: AR
-  latitude: -31.4200
-  longitude: -64.1880
+  latitude: -31.42
+  longitude: -64.188
 scores:
-  impact: 8.6
-  uniqueness: 9.0
-  significance: 9.4
-  experience: 8.6
-  depth: 9.1
+  impact: 8.9
+  uniqueness: 9.2
+  significance: 9.6
+  experience: 9.0
+  depth: 9.3
   categories:
-    history: 9.6
-    architecture: 9.4
-    culture: 9.1
+    history: 9.7
+    architecture: 9.5
+    culture: 9.3

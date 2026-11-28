@@ -1,16 +1,16 @@
 id: sight-ar-la-trochita
-name: "La Trochita Old Patagonian Express Heritage Railway"
+name: "La Trochita Old Patagonian Express Steam Railway and Railway Heritage Museum"
 location:
   country_code: AR
   latitude: -42.91
   longitude: -71.31
 scores:
-  impact: 8.9
-  uniqueness: 9.1
-  significance: 9.0
-  experience: 8.8
-  depth: 8.7
+  impact: 9.0
+  uniqueness: 9.4
+  significance: 9.2
+  experience: 9.0
+  depth: 8.8
   categories:
-    history: 9.3
-    culture: 9.2
-    photography: 9.2
+    history: 9.5
+    culture: 9.3
+    photography: 9.4
