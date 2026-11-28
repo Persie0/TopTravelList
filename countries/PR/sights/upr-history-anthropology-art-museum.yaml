@@ -1,0 +1,16 @@
+id: sight-pr-upr-history-anthropology-art-museum
+name: "University of Puerto Rico Museum of History, Anthropology and Art"
+location:
+  country_code: PR
+  latitude: 18.404
+  longitude: -66.05
+scores:
+  impact: 8.8
+  uniqueness: 9.2
+  significance: 9.5
+  experience: 8.9
+  depth: 9.3
+  categories:
+    culture: 9.6
+    history: 9.6
+    architecture: 8.8

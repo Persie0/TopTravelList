@@ -1,0 +1,16 @@
+id: sight-pr-maricao-state-forest
+name: "Maricao State Forest and Endemic Elfin-woods Warbler Birdwatching"
+location:
+  country_code: PR
+  latitude: 18.145
+  longitude: -66.976
+scores:
+  impact: 8.8
+  uniqueness: 9.3
+  significance: 9.3
+  experience: 8.6
+  depth: 9.0
+  categories:
+    nature: 9.5
+    wildlife: 9.7
+    adventure: 9.0

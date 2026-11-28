@@ -1,0 +1,16 @@
+id: sight-pr-laguna-tortuguero
+name: "Laguna Tortuguero Nature Reserve and Wetland Birdwatching"
+location:
+  country_code: PR
+  latitude: 18.458
+  longitude: -66.438
+scores:
+  impact: 8.3
+  uniqueness: 8.6
+  significance: 8.9
+  experience: 8.1
+  depth: 8.3
+  categories:
+    nature: 9.3
+    wildlife: 9.2
+    photography: 8.9

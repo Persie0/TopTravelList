@@ -1,0 +1,16 @@
+id: sight-pr-ciales-coffee-museum
+name: "Ciales Museo del Café and Paseo Aroma de Café"
+location:
+  country_code: PR
+  latitude: 18.337
+  longitude: -66.468
+scores:
+  impact: 8.0
+  uniqueness: 8.5
+  significance: 8.7
+  experience: 8.6
+  depth: 8.5
+  categories:
+    food: 9.3
+    history: 9.1
+    culture: 9.0

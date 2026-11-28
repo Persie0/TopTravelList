@@ -1,0 +1,16 @@
+id: sight-pr-rio-espiritu-santo
+name: "Río Espíritu Santo Nature Reserve and River Boat Excursions"
+location:
+  country_code: PR
+  latitude: 18.393
+  longitude: -65.831
+scores:
+  impact: 8.4
+  uniqueness: 8.5
+  significance: 8.7
+  experience: 8.6
+  depth: 8.4
+  categories:
+    nature: 9.2
+    wildlife: 9.0
+    adventure: 8.8
