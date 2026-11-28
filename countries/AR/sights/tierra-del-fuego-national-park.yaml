@@ -1,16 +1,16 @@
 id: sight-ar-tierra-del-fuego-national-park
-name: "Tierra del Fuego National Park"
+name: "Tierra del Fuego National Park Lapataia Bay Coastal Forests and Mountain Trails"
 location:
   country_code: AR
-  latitude: -54.8500
-  longitude: -68.5500
+  latitude: -54.85
+  longitude: -68.55
 scores:
-  impact: 9.0
-  uniqueness: 9.0
-  significance: 8.8
-  experience: 8.8
-  depth: 8.7
+  impact: 9.3
+  uniqueness: 9.2
+  significance: 9.0
+  experience: 9.0
+  depth: 9.1
   categories:
-    nature: 9.4
-    photography: 9.4
-    adventure: 8.9
+    nature: 9.6
+    photography: 9.5
+    adventure: 9.2

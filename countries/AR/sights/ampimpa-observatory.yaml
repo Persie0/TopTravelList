@@ -1,0 +1,16 @@
+id: sight-ar-ampimpa-observatory
+name: "Tucumán Ampimpa Astronomical Observatory Overnight Sky Observation"
+location:
+  country_code: AR
+  latitude: -26.65
+  longitude: -65.85
+scores:
+  impact: 8.9
+  uniqueness: 9.0
+  significance: 8.7
+  experience: 9.2
+  depth: 9.1
+  categories:
+    nature: 9.2
+    photography: 9.5
+    family: 9.1
