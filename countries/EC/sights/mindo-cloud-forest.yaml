@@ -1,16 +1,17 @@
 id: sight-ec-mindo-cloud-forest
-name: "Mindo Cloud Forest"
+name: "Mindo Cloud Forest Guided Birdwatching Waterfalls and Nature Trails"
 location:
   country_code: EC
-  latitude: -0.0600
-  longitude: -78.7700
+  latitude: -0.06
+  longitude: -78.77
 scores:
-  impact: 8.7
-  uniqueness: 8.8
-  significance: 8.6
-  experience: 9.0
-  depth: 8.8
+  impact: 9.0
+  uniqueness: 9.0
+  significance: 9.0
+  experience: 9.2
+  depth: 9.2
   categories:
-    nature: 9.3
-    wildlife: 9.4
-    photography: 9.0
+    nature: 9.6
+    wildlife: 9.6
+    adventure: 9.3
+    photography: 9.4

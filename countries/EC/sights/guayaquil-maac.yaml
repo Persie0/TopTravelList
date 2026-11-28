@@ -1,0 +1,15 @@
+id: sight-ec-guayaquil-maac
+name: "Guayaquil Museum of Anthropology and Contemporary Art"
+location:
+  country_code: EC
+  latitude: -2.182
+  longitude: -79.876
+scores:
+  impact: 8.0
+  uniqueness: 8.4
+  significance: 8.8
+  experience: 8.4
+  depth: 8.7
+  categories:
+    history: 9.3
+    culture: 9.2
