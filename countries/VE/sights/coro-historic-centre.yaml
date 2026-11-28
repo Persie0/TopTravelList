@@ -1,16 +1,17 @@
 id: sight-ve-coro-historic-centre
-name: "Coro Historic Centre"
+name: "Coro Historic Centre Earthen Architecture and Colonial Urban Heritage (UNESCO property)"
 location:
   country_code: VE
   latitude: 11.409792
   longitude: -69.679228
 scores:
-  impact: 8.5
-  uniqueness: 9.1
-  significance: 9.4
-  experience: 7.7
-  depth: 7.9
+  impact: 9.0
+  uniqueness: 9.5
+  significance: 9.5
+  experience: 8.5
+  depth: 9.0
   categories:
-    architecture: 9.5
+    architecture: 9.7
     history: 9.5
-    culture: 8.9
+    culture: 9.3
+    photography: 9.3

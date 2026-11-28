@@ -1,0 +1,16 @@
+id: sight-ve-taima-taima
+name: "Taima Taima Archaeological and Paleontological Park (confirm restoration access)"
+location:
+  country_code: VE
+  latitude: 11.46
+  longitude: -69.49
+scores:
+  impact: 8.1
+  uniqueness: 9.0
+  significance: 9.5
+  experience: 8.0
+  depth: 8.6
+  categories:
+    history: 9.5
+    nature: 9.0
+    culture: 9.0
