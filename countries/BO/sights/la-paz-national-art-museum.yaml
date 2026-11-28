@@ -1,0 +1,16 @@
+id: sight-bo-la-paz-national-art-museum
+name: "La Paz Museo Nacional de Arte Colonial and Bolivian Art Collections"
+location:
+  country_code: BO
+  latitude: -16.495
+  longitude: -68.133
+scores:
+  impact: 8.3
+  uniqueness: 8.6
+  significance: 9.1
+  experience: 8.6
+  depth: 8.8
+  categories:
+    culture: 9.4
+    history: 9.3
+    architecture: 9.0

@@ -1,16 +1,16 @@
 id: sight-bo-casa-nacional-de-la-moneda
-name: "Casa Nacional de la Moneda"
+name: "Potosí Casa Nacional de la Moneda Historic Mint Museum and Colonial Art"
 location:
   country_code: BO
-  latitude: -19.5890
-  longitude: -65.7530
+  latitude: -19.589
+  longitude: -65.753
 scores:
-  impact: 8.5
-  uniqueness: 8.9
-  significance: 9.4
-  experience: 8.5
-  depth: 8.0
+  impact: 8.8
+  uniqueness: 9.3
+  significance: 9.7
+  experience: 8.8
+  depth: 9.0
   categories:
-    history: 9.5
-    culture: 9.0
-    architecture: 8.9
+    history: 9.7
+    architecture: 9.3
+    culture: 9.4

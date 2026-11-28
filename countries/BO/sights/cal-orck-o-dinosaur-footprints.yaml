@@ -1,15 +1,17 @@
 id: sight-bo-cal-orck-o-dinosaur-footprints
-name: "Cal Orck'o Dinosaur Footprints"
+name: "Cal Orck'o Dinosaur Footprints and Parque Cretácico Visitor Interpretation"
 location:
   country_code: BO
-  latitude: -19.0130
-  longitude: -65.2440
+  latitude: -19.013
+  longitude: -65.244
 scores:
-  impact: 8.8
-  uniqueness: 9.4
-  significance: 9.0
-  experience: 8.2
-  depth: 7.3
+  impact: 9.1
+  uniqueness: 9.5
+  significance: 9.6
+  experience: 8.4
+  depth: 8.6
   categories:
     nature: 9.4
-    photography: 8.7
+    history: 9.4
+    photography: 9.2
+    family: 9.0
