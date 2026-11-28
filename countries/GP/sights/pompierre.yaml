@@ -1,0 +1,16 @@
+id: sight-gp-pompierre
+name: "Terre-de-Haut Pompierre Beach and Sheltered Coastal Landscape"
+location:
+  country_code: GP
+  latitude: 15.876
+  longitude: -61.575
+scores:
+  impact: 8.7
+  uniqueness: 8.3
+  significance: 7.3
+  experience: 8.8
+  depth: 7.8
+  categories:
+    beaches: 9.3
+    nature: 9.0
+    relaxation: 9.2

@@ -1,15 +1,16 @@
 id: sight-gp-roches-gravees
-name: "Parc Archéologique des Roches Gravées Trois-Rivières Petroglyphs"
+name: "Parc Archéologique des Roches Gravées Trois-Rivières Indigenous Petroglyphs"
 location:
   country_code: GP
   latitude: 15.98
   longitude: -61.643
 scores:
-  impact: 8.5
-  uniqueness: 9.0
-  significance: 9.1
+  impact: 8.8
+  uniqueness: 9.3
+  significance: 9.5
   experience: 8.6
-  depth: 8.7
+  depth: 9.0
   categories:
-    history: 9.4
-    culture: 9.3
+    history: 9.7
+    culture: 9.5
+    nature: 9.0

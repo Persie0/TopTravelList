@@ -1,15 +1,16 @@
 id: sight-gp-edgar-clerc-museum
-name: "Musée Edgar Clerc Le Moule Indigenous Caribbean Archaeology Museum"
+name: "Musée Edgar Clerc Indigenous Caribbean Archaeology and Ethnobotanical Park"
 location:
   country_code: GP
   latitude: 16.335
   longitude: -61.371
 scores:
-  impact: 8.7
+  impact: 8.8
   uniqueness: 9.1
-  significance: 9.1
-  experience: 8.7
-  depth: 9.0
+  significance: 9.3
+  experience: 8.8
+  depth: 9.2
   categories:
-    history: 9.4
-    culture: 9.4
+    history: 9.6
+    culture: 9.5
+    nature: 8.7

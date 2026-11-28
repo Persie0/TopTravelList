@@ -1,0 +1,16 @@
+id: sight-gp-matouba-hot-springs
+name: "Matouba Hot Springs and Tropical Rainforest Hiking"
+location:
+  country_code: GP
+  latitude: 16.051
+  longitude: -61.696
+scores:
+  impact: 8.3
+  uniqueness: 8.5
+  significance: 8.0
+  experience: 8.6
+  depth: 8.2
+  categories:
+    nature: 9.0
+    adventure: 8.8
+    relaxation: 9.0

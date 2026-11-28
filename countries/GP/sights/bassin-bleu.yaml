@@ -1,0 +1,16 @@
+id: sight-gp-bassin-bleu
+name: "Gourbeyre Bassin Bleu Volcanic River Pool and Forest Trail"
+location:
+  country_code: GP
+  latitude: 16.013
+  longitude: -61.675
+scores:
+  impact: 8.5
+  uniqueness: 8.4
+  significance: 7.6
+  experience: 8.6
+  depth: 8.0
+  categories:
+    nature: 9.1
+    adventure: 8.9
+    photography: 9.0
