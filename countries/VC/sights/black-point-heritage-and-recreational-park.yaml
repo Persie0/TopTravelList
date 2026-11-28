@@ -1,16 +1,16 @@
 id: sight-vc-black-point-heritage-and-recreational-park
-name: "Black Point Heritage and Recreational Park"
+name: "Black Point Heritage Park Historic Sugar Transport Tunnel and Coastal Landscape"
 location:
   country_code: VC
   latitude: 13.262
   longitude: -61.119
 scores:
-  impact: 7.8
-  uniqueness: 8.4
-  significance: 8.7
-  experience: 8.3
-  depth: 7.7
+  impact: 8.4
+  uniqueness: 8.9
+  significance: 9.0
+  experience: 8.5
+  depth: 8.5
   categories:
-    history: 9.2
-    culture: 8.9
-    nature: 8.0
+    history: 9.5
+    culture: 9.2
+    nature: 8.8

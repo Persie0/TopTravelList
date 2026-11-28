@@ -1,16 +1,16 @@
 id: sight-vc-horseshoe-reef
-name: "Horseshoe Reef"
+name: "Horseshoe Reef Barrier Reef Snorkeling and Coral Habitat"
 location:
   country_code: VC
   latitude: 12.638
   longitude: -61.349
 scores:
-  impact: 8.8
-  uniqueness: 8.8
+  impact: 8.0
+  uniqueness: 8.6
   significance: 8.5
-  experience: 8.8
-  depth: 7.9
+  experience: 8.1
+  depth: 8.0
   categories:
-    nature: 9.3
-    wildlife: 9.2
-    adventure: 9.3
+    nature: 8.8
+    adventure: 8.7
+    wildlife: 8.7
