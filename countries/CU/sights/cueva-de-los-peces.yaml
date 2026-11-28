@@ -1,0 +1,16 @@
+id: sight-cu-cueva-de-los-peces
+name: "Cueva de los Peces Flooded Sinkhole"
+location:
+  country_code: CU
+  latitude: 22.1664
+  longitude: -81.1372
+scores:
+  impact: 8.6
+  uniqueness: 8.9
+  significance: 8.4
+  experience: 8.9
+  depth: 8.5
+  categories:
+    nature: 9.1
+    adventure: 9.1
+    photography: 8.9

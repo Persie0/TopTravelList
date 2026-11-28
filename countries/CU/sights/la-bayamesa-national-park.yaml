@@ -1,0 +1,16 @@
+id: sight-cu-la-bayamesa-national-park
+name: "Pico La Bayamesa National Park"
+location:
+  country_code: CU
+  latitude: 20.02
+  longitude: -76.58
+scores:
+  impact: 8.4
+  uniqueness: 8.5
+  significance: 8.7
+  experience: 8.3
+  depth: 8.7
+  categories:
+    nature: 9.1
+    wildlife: 9.0
+    adventure: 8.9

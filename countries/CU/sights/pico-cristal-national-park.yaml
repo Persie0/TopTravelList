@@ -1,0 +1,16 @@
+id: sight-cu-pico-cristal-national-park
+name: "Pico Cristal National Park and Mountain Forest"
+location:
+  country_code: CU
+  latitude: 20.55
+  longitude: -75.48
+scores:
+  impact: 8.5
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 8.2
+  depth: 8.8
+  categories:
+    nature: 9.2
+    wildlife: 9.2
+    adventure: 8.9

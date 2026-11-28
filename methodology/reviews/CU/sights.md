@@ -1776,3 +1776,213 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: 87.35/100.
 - High-score challenge: Narrower scope, distinction or visit depth relative to elite worldwide examples. No perfect score proposed.
 - Remaining verification: coordinates, numerical peer comparisons, Python validation and current access.
+
+## sight-cu-zapata-endemic-birding — Zapata Endemic Birdwatching Circuit (Bermejas and La Salina) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/zapata-endemic-birding.yaml)
+- Action: new (pass 459)
+- Precise subject: Specific guided birdwatching circuit across forest and wetland habitats, including bee hummingbirds and other Cuban endemics; not the entire Zapata park. Species sightings not guaranteed.
+- Location check: 22.13, -81.18; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://caribbeanbirdingtrail.org/sites/cuba/zapata-swamp/; https://www.audubon.org/content/reviving-cuban-christmas-bird-counts
+- Worldwide peers (qualitative, numerical comparison outstanding): Monteverde (CR): broader cloud forest wildlife; El Palmito (MX): narrower endemic bird experience; Veracruz River of Raptors (MX): 95.20, mass migration; Galápagos (EC): greater endemic fauna diversity.
+- Individual scores: impact 9.1, uniqueness 9.6, significance 9.5, experience 9.1, depth 9.3.
+- Categories: wildlife 9.7, nature 9.4, photography 9.2.
+- Overall: 93.25/100.
+- High-score challenge: Documented distinctive wildlife or diving experience supports 90+; constrained by global peers. No perfect score proposed.
+- Remaining verification: coordinates, quantitative peers, Python validation, current access and conditions.
+
+## sight-cu-guanahacabibes-turtle-nesting — Guanahacabibes Seasonal Sea Turtle Nesting Experience — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/guanahacabibes-turtle-nesting.yaml)
+- Action: new (pass 459)
+- Precise subject: Conservation-guided seasonal observation distinct from whole peninsula; representative coastal point, no sensitive nesting beach coordinates; visits only with authorization, current availability unverified.
+- Location check: 21.84, -84.52; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://pubmed.ncbi.nlm.nih.gov/24432544/; https://www.oceanicsociety.org/trip-reports/%E2%80%8Bexploring-cubas-natural-side/; https://www.unesco.org/en/mab/peninsula-de-guanahacabibes?hub=181426
+- Worldwide peers (qualitative, numerical comparison outstanding): Tortuguero (CR): larger established experience; Escobilla (MX): mass arribadas; Rancho Nuevo (MX): distinct endangered species conservation; Cayo Largo (CU): different nesting interpretation.
+- Individual scores: impact 9.1, uniqueness 9.1, significance 9.4, experience 8.9, depth 8.9.
+- Categories: wildlife 9.5, nature 9.3, photography 8.8.
+- Overall: 91.10/100.
+- High-score challenge: Documented distinctive wildlife or diving experience supports 90+; constrained by global peers. No perfect score proposed.
+- Remaining verification: coordinates, quantitative peers, Python validation, current access and conditions.
+
+## sight-cu-maria-la-gorda-diving — María la Gorda Coral Wall Diving — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/maria-la-gorda-diving.yaml)
+- Action: new (pass 459)
+- Precise subject: Specific established coral wall diving circuit within Guanahacabibes, not entire national park; black coral and varied marine life; operator superlatives not assumed.
+- Location check: 21.817, -84.495; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.cuba.travel/en/destinations/pinar-del-rio/sun-and-beach; https://www.roughguides.com/cuba/isla-la-juventud-cayo-largo/; https://pp.worldnomads.com/explore/caribbean/cuba/top-scuba-diving-sites-in-cuba
+- Worldwide peers (qualitative, numerical comparison outstanding): Jardines de la Reina (CU): 94.80, stronger pelagic wildlife; Xcalak (MX): 91.45, different barrier reef; Cozumel (MX): more established reef access; Punta Francés (CU): contrasting wrecks and walls.
+- Individual scores: impact 9.0, uniqueness 9.0, significance 9.1, experience 9.3, depth 9.1.
+- Categories: wildlife 9.4, nature 9.3, adventure 9.4, photography 9.1.
+- Overall: 90.75/100.
+- High-score challenge: Documented distinctive wildlife or diving experience supports 90+; constrained by global peers. No perfect score proposed.
+- Remaining verification: coordinates, quantitative peers, Python validation, current access and conditions.
+
+## sight-cu-punta-frances-diving — Punta Francés Marine Park and Reef Diving — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/punta-frances-diving.yaml)
+- Action: new (pass 459)
+- Precise subject: Specific marine protected area and dive circuit with walls, tunnels and wrecks; representative offshore point. Current boat services unverified.
+- Location check: 21.6, -83.17; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.cuba.travel/en/destinations/isla-de-la-juventud/nautical-activities; https://www.roughguides.com/cuba/isla-la-juventud-cayo-largo/
+- Worldwide peers (qualitative, numerical comparison outstanding): Jardines de la Reina (CU): 94.80, greater shark abundance; María la Gorda (CU): comparable coral wall diving; Cozumel (MX): broader infrastructure; Cabo Pulmo (MX): 92.05, distinctive recovery.
+- Individual scores: impact 9.0, uniqueness 9.0, significance 9.0, experience 9.2, depth 9.2.
+- Categories: wildlife 9.3, nature 9.3, adventure 9.4, photography 9.1.
+- Overall: 90.50/100.
+- High-score challenge: Documented distinctive wildlife or diving experience supports 90+; constrained by global peers. No perfect score proposed.
+- Remaining verification: coordinates, quantitative peers, Python validation, current access and conditions.
+
+## sight-cu-rio-maximo-wetlands — Río Máximo–Cagüey Wetlands and Flamingo Habitat — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/rio-maximo-wetlands.yaml)
+- Action: new (pass 459)
+- Precise subject: Important Ramsar coastal wetland and flamingo breeding habitat; representative broad wetland location, not a nesting colony point. Observation only from permitted areas, no visitor access assumed.
+- Location check: 21.89, -77.48; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.ramsar.org/country-profile/cuba; https://pmc.ncbi.nlm.nih.gov/articles/PMC7755198/; https://www.visitarcuba.org/refugio-fauna-silvestre-rio-maximo-camaguey
+- Worldwide peers (qualitative, numerical comparison outstanding): Ría Lagartos (MX): established flamingo tours; Lake Nakuru (KE): fluctuating flamingo aggregations; Bonaire salt pans (BQ): distinct breeding habitat; Zapata (CU): greater habitat breadth.
+- Individual scores: impact 9.0, uniqueness 9.1, significance 9.4, experience 7.9, depth 8.8.
+- Categories: wildlife 9.6, nature 9.3, photography 9.2.
+- Overall: 89.20/100.
+- High-score challenge: Narrower distinction or visit depth compared with international benchmarks. No perfect score proposed.
+- Remaining verification: coordinates, quantitative peers, Python validation, current access and conditions.
+
+## sight-cu-bellamar-caves — Bellamar Caves and Crystal Formations — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/bellamar-caves.yaml)
+- Action: new (pass 459)
+- Precise subject: Historic show caves with crystalline deposits; distinct from Santo Tomás cave system.
+- Location check: 23.031, -81.535; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.cuba.travel/en/destinations/matanzas/nature; https://www.cuba.travel/en/destinations/matanzas/excursions-in-varadero
+- Worldwide peers (qualitative, numerical comparison outstanding): Grutas de García (MX): larger scenic circuit; Postojna (SI): greater show-cave scale; Naica (MX): extraordinary crystal size; Santo Tomás (CU): broader cave system.
+- Individual scores: impact 8.9, uniqueness 8.8, significance 8.8, experience 8.9, depth 8.7.
+- Categories: nature 9.2, photography 9.2, adventure 8.9.
+- Overall: 88.35/100.
+- High-score challenge: Narrower distinction or visit depth compared with international benchmarks. No perfect score proposed.
+- Remaining verification: coordinates, quantitative peers, Python validation, current access and conditions.
+
+## sight-cu-bay-of-pigs-reef-diving — Bay of Pigs Shore Reef Diving (Punta Perdiz and Caleta Buena) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/bay-of-pigs-reef-diving.yaml)
+- Action: new (pass 459)
+- Precise subject: Grouped coastal reef snorkeling and diving, distinct from terrestrial Zapata and inland sinkholes.
+- Location check: 22.13, -81.12; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.lacienagadezapata.com/en/diving/; https://www.roughguides.com/cuba/matanzas/
+- Worldwide peers (qualitative, numerical comparison outstanding): María la Gorda (CU): stronger walls; Punta Francés (CU): broader wrecks; Akumal (MX): more focused turtle encounter; Xcalak (MX): broader reef landscape.
+- Individual scores: impact 8.8, uniqueness 8.6, significance 8.5, experience 9.2, depth 8.9.
+- Categories: wildlife 9.1, nature 9.1, adventure 9.2.
+- Overall: 87.60/100.
+- High-score challenge: Narrower distinction or visit depth compared with international benchmarks. No perfect score proposed.
+- Remaining verification: coordinates, quantitative peers, Python validation, current access and conditions.
+
+## sight-cu-cueva-de-los-peces — Cueva de los Peces Flooded Sinkhole — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/cueva-de-los-peces.yaml)
+- Action: new (pass 459)
+- Precise subject: Specific inland sinkhole, distinct from adjacent sea reef diving; overhead diving only for trained and authorized specialists.
+- Location check: 22.1664, -81.1372; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.roughguides.com/cuba/matanzas/; https://cubaatlas.com/es/dive-sites/cueva-de-los-peces
+- Worldwide peers (qualitative, numerical comparison outstanding): Dos Ojos (MX): more distinctive cavern system; Cenote Car Wash (MX): 86.85, comparable open cenote; El Pit (MX): more dramatic light; Saturno (CU): different swimming experience.
+- Individual scores: impact 8.6, uniqueness 8.9, significance 8.4, experience 8.9, depth 8.5.
+- Categories: nature 9.1, adventure 9.1, photography 8.9.
+- Overall: 86.70/100.
+- High-score challenge: Narrower distinction or visit depth compared with international benchmarks. No perfect score proposed.
+- Remaining verification: coordinates, quantitative peers, Python validation, current access and conditions.
+
+## sight-cu-mensura-pilotos-guayabo — Mensura–Pilotos National Park and Salto del Guayabo — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/mensura-pilotos-guayabo.yaml)
+- Action: new (pass 459)
+- Precise subject: Mountain forest and waterfall circuit, provisional representative location; distinct from Pico Cristal.
+- Location check: 20.54, -75.84; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.cuba.travel/en/destinations/holguin/natural-attractions
+- Worldwide peers (qualitative, numerical comparison outstanding): Topes de Collantes (CU): 88.35, greater waterfall circuit; Pico Cristal (CU): different forest; El Chico (MX): 89.15, distinctive rock formations; El Chiflón (MX): larger waterfall.
+- Individual scores: impact 8.8, uniqueness 8.6, significance 8.7, experience 8.8, depth 8.8.
+- Categories: nature 9.2, photography 9.1, adventure 9.0.
+- Overall: 87.30/100.
+- High-score challenge: Narrower distinction or visit depth compared with international benchmarks. No perfect score proposed.
+- Remaining verification: coordinates, quantitative peers, Python validation, current access and conditions.
+
+## sight-cu-pico-cristal-national-park — Pico Cristal National Park and Mountain Forest — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/pico-cristal-national-park.yaml)
+- Action: new (pass 459)
+- Precise subject: Distinct mountain protected area with endemic fauna and forest. Current trail access unknown.
+- Location check: 20.55, -75.48; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.cuba.travel/destinos/holguin/atractivos-naturales
+- Worldwide peers (qualitative, numerical comparison outstanding): Alejandro de Humboldt (CU): broader endemic diversity; Sierra del Rosario (CU): stronger community tourism; La Bayamesa (CU): different mountain forest; El Cielo (MX): cloud forest.
+- Individual scores: impact 8.5, uniqueness 8.7, significance 9.0, experience 8.2, depth 8.8.
+- Categories: nature 9.2, wildlife 9.2, adventure 8.9.
+- Overall: 86.35/100.
+- High-score challenge: Narrower distinction or visit depth compared with international benchmarks. No perfect score proposed.
+- Remaining verification: coordinates, quantitative peers, Python validation, current access and conditions.
+
+## sight-cu-comandancia-la-plata — Comandancia de La Plata Historic Forest Trail — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/comandancia-la-plata.yaml)
+- Action: new (pass 459)
+- Precise subject: Specific historical mountain trail and preserved revolutionary headquarters, distinct from Pico Turquino summit. No endorsement implied.
+- Location check: 19.99, -76.91; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.cuba.travel/en/destinations/granma/what-to-do-/excursions-in-granma; https://www.lonelyplanet.com/articles/best-hikes-in-cuba
+- Worldwide peers (qualitative, numerical comparison outstanding): Pico Turquino (CU): higher summit; Moncada (CU): urban museum; Presidio Modelo (CU): 90.45, different historic setting; mountain historical trails worldwide.
+- Individual scores: impact 8.6, uniqueness 8.8, significance 9.2, experience 8.7, depth 8.7.
+- Categories: history 9.3, nature 9.0, adventure 9.0.
+- Overall: 87.95/100.
+- High-score challenge: Narrower distinction or visit depth compared with international benchmarks. No perfect score proposed.
+- Remaining verification: coordinates, quantitative peers, Python validation, current access and conditions.
+
+## sight-cu-la-bayamesa-national-park — Pico La Bayamesa National Park — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/la-bayamesa-national-park.yaml)
+- Action: new (pass 459)
+- Precise subject: Provisional mountain forest assessment, separate protected area from Turquino.
+- Location check: 20.02, -76.58; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general overview only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative, numerical comparison outstanding): Pico Cristal (CU), Alejandro de Humboldt (CU), Turquino (CU), Sierra del Rosario (CU).
+- Individual scores: impact 8.4, uniqueness 8.5, significance 8.7, experience 8.3, depth 8.7.
+- Categories: nature 9.1, wildlife 9.0, adventure 8.9.
+- Overall: 85.00/100.
+- High-score challenge: Narrower distinction or visit depth compared with international benchmarks. No perfect score proposed.
+- Remaining verification: coordinates, quantitative peers, Python validation, current access and conditions.
+
+## sight-cu-cueva-saturno — Cueva de Saturno Swimming Cavern — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/cueva-saturno.yaml)
+- Action: new (pass 459)
+- Precise subject: Provisional assessment of natural flooded cavern swimming experience, distinct from Bellamar.
+- Location check: 23.057, -81.363; approximate representative point, independently unverified.
+- Evidence status: preliminary editorial; general overview only.
+- Sources consulted: None this pass.
+- Worldwide peers (qualitative, numerical comparison outstanding): Cueva de los Peces (CU), Dzitnup (MX), Cenote Zací (MX), Cueva del Indio (CU).
+- Individual scores: impact 8.6, uniqueness 8.4, significance 7.9, experience 8.8, depth 7.9.
+- Categories: nature 8.9, photography 9.0, relaxation 8.8.
+- Overall: 83.70/100.
+- High-score challenge: Narrower distinction or visit depth compared with international benchmarks. No perfect score proposed.
+- Remaining verification: coordinates, quantitative peers, Python validation, current access and conditions.
+
+## sight-cu-cayo-largo-turtle-conservation — Cayo Largo Sea Turtle Conservation Centre and Nesting Interpretation — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/cayo-largo-turtle-conservation.yaml)
+- Action: new (pass 459)
+- Precise subject: Conservation centre interpretation and only lawful guided nesting observation, distinct from general beach recreation. No touching or release experience assumed.
+- Location check: 21.623, -81.567; approximate representative point, independently unverified.
+- Evidence status: source-linked-unverified; source excerpts consulted.
+- Sources consulted: https://www.tripcuba.org/granja-de-las-tortugas-cayo-largo; https://seamap.env.duke.edu/widecast/?country=CU
+- Worldwide peers (qualitative, numerical comparison outstanding): Guanahacabibes (CU): more substantial wild nesting habitat; Tortuguero (CR): larger wild experience; Akumal (MX): different in-water observation; Rancho Nuevo (MX): stronger conservation significance.
+- Individual scores: impact 8.4, uniqueness 8.5, significance 8.8, experience 8.7, depth 8.5.
+- Categories: wildlife 9.1, nature 8.9, family 8.8.
+- Overall: 85.60/100.
+- High-score challenge: Narrower distinction or visit depth compared with international benchmarks. No perfect score proposed.
+- Remaining verification: coordinates, quantitative peers, Python validation, current access and conditions.

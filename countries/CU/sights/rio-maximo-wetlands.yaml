@@ -1,0 +1,16 @@
+id: sight-cu-rio-maximo-wetlands
+name: "Río Máximo–Cagüey Wetlands and Flamingo Habitat"
+location:
+  country_code: CU
+  latitude: 21.89
+  longitude: -77.48
+scores:
+  impact: 9.0
+  uniqueness: 9.1
+  significance: 9.4
+  experience: 7.9
+  depth: 8.8
+  categories:
+    wildlife: 9.6
+    nature: 9.3
+    photography: 9.2
