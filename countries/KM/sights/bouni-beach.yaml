@@ -1,0 +1,16 @@
+id: sight-km-bouni-beach
+name: "Bouni Beach and Volcanic Coastal Landscape"
+location:
+  country_code: KM
+  latitude: -11.54
+  longitude: 43.4
+scores:
+  impact: 8.6
+  uniqueness: 8.1
+  significance: 6.3
+  experience: 8.3
+  depth: 6.8
+  categories:
+    beaches: 9.0
+    photography: 8.9
+    relaxation: 8.7
