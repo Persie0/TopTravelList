@@ -1,0 +1,16 @@
+id: sight-bs-current-cut-drift-diving
+name: "Current Cut Drift Diving (Eleuthera)"
+location:
+  country_code: BS
+  latitude: 25.409
+  longitude: -76.785
+scores:
+  impact: 8.8
+  uniqueness: 8.8
+  significance: 8.1
+  experience: 9.2
+  depth: 8.2
+  categories:
+    adventure: 9.5
+    nature: 9.1
+    wildlife: 9.0

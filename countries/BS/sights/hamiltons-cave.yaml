@@ -1,0 +1,16 @@
+id: sight-bs-hamiltons-cave
+name: "Hamilton's Cave Limestone and Lucayan Heritage"
+location:
+  country_code: BS
+  latitude: 23.16
+  longitude: -75.12
+scores:
+  impact: 8.4
+  uniqueness: 8.7
+  significance: 8.8
+  experience: 8.4
+  depth: 8.4
+  categories:
+    nature: 9.1
+    history: 9.0
+    adventure: 8.9

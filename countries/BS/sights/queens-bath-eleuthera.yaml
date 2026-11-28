@@ -1,0 +1,16 @@
+id: sight-bs-queens-bath-eleuthera
+name: "Queen's Bath Tidal Pools (Eleuthera)"
+location:
+  country_code: BS
+  latitude: 25.425
+  longitude: -76.59
+scores:
+  impact: 8.8
+  uniqueness: 8.6
+  significance: 7.8
+  experience: 8.6
+  depth: 7.7
+  categories:
+    nature: 9.2
+    photography: 9.3
+    adventure: 8.8

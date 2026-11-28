@@ -1,0 +1,16 @@
+id: sight-bs-cat-island-oceanic-whitetip-diving
+name: "Cat Island Oceanic Whitetip Shark Diving"
+location:
+  country_code: BS
+  latitude: 24.15
+  longitude: -75.31
+scores:
+  impact: 9.4
+  uniqueness: 9.6
+  significance: 9.5
+  experience: 9.1
+  depth: 8.9
+  categories:
+    wildlife: 9.8
+    adventure: 9.6
+    photography: 9.5
