@@ -1,17 +1,17 @@
 id: sight-km-karthala-national-park
-name: "Karthala National Park"
+name: "Karthala National Park Endemic Montane Forest and Specialist Birdwatching"
 location:
   country_code: KM
-  latitude: -11.750000
+  latitude: -11.75
   longitude: 43.333333
 scores:
-  impact: 9.1
-  uniqueness: 9.0
-  significance: 8.9
-  experience: 8.5
+  impact: 9.0
+  uniqueness: 9.4
+  significance: 9.5
+  experience: 8.8
   depth: 9.0
   categories:
-    nature: 9.4
-    wildlife: 9.3
-    adventure: 9.2
+    wildlife: 9.8
+    nature: 9.5
+    adventure: 9.0
     photography: 9.2

@@ -1,17 +1,17 @@
 id: sight-km-mount-ntringui-national-park
-name: "Mount Ntringui National Park"
+name: "Mount Ntringui National Park Endemic Rainforest and Summit Hiking"
 location:
   country_code: KM
-  latitude: -12.2180
-  longitude: 44.4250
+  latitude: -12.218
+  longitude: 44.425
 scores:
-  impact: 8.6
-  uniqueness: 8.6
-  significance: 8.5
-  experience: 8.3
-  depth: 7.9
+  impact: 9.0
+  uniqueness: 9.2
+  significance: 9.4
+  experience: 8.7
+  depth: 8.9
   categories:
-    nature: 9.1
-    wildlife: 8.9
-    adventure: 8.7
-    photography: 8.9
+    nature: 9.5
+    wildlife: 9.6
+    adventure: 9.3
+    photography: 9.2
