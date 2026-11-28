@@ -1,16 +1,17 @@
 id: sight-mw-liwonde-national-park
-name: "Liwonde National Park"
+name: "Liwonde National Park Shire River Boat Safaris and Wildlife Restoration"
 location:
   country_code: MW
   latitude: -14.85
   longitude: 35.33
 scores:
-  impact: 8.8
-  uniqueness: 8.8
-  significance: 8.7
-  experience: 9.1
-  depth: 8.5
+  impact: 9.2
+  uniqueness: 9.1
+  significance: 9.3
+  experience: 9.4
+  depth: 9.1
   categories:
-    wildlife: 9.5
-    nature: 9.2
-    photography: 9.1
+    wildlife: 9.8
+    nature: 9.5
+    photography: 9.5
+    adventure: 9.2
