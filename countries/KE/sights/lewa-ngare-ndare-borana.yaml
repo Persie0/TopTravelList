@@ -1,15 +1,17 @@
 id: sight-ke-lewa-ngare-ndare-borana
-name: "Lewa–Ngare Ndare–Borana Conservation Landscape"
+name: "Lewa Borana and Ngare Ndare Connected Rhino Conservation and Forest Canopy Walk"
 location:
   country_code: KE
   latitude: 0.222222
   longitude: 37.464167
 scores:
-  impact: 8.9
-  uniqueness: 9.0
-  significance: 9.2
+  impact: 9.3
+  uniqueness: 9.3
+  significance: 9.6
   experience: 9.2
-  depth: 9.0
+  depth: 9.3
   categories:
-    nature: 9.3
-    wildlife: 9.4
+    wildlife: 9.8
+    nature: 9.6
+    adventure: 9.3
+    photography: 9.5

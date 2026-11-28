@@ -1,18 +1,17 @@
 id: sight-ke-diani-beach
-name: "Diani Beach"
+name: "Diani and Galu Beaches Reef Diving and Seasonal Kitesurfing"
 location:
   country_code: KE
   latitude: -4.32222
   longitude: 39.575
 scores:
   impact: 8.9
-  uniqueness: 8.1
-  significance: 6.8
-  experience: 9.1
-  depth: 8.2
+  uniqueness: 8.7
+  significance: 8.1
+  experience: 9.3
+  depth: 8.8
   categories:
-    beaches: 9.3
-    relaxation: 9.1
-    nature: 8.6
-    adventure: 8.7
-    photography: 8.9
+    beaches: 9.6
+    adventure: 9.5
+    relaxation: 9.4
+    nature: 9.0

@@ -1,15 +1,16 @@
 id: sight-ke-arabuko-sokoke
-name: "Arabuko Sokoke Forest"
+name: "Arabuko Sokoke Forest Endemic Wildlife Birdwatching and Mida Creek Mangroves"
 location:
   country_code: KE
   latitude: -3.266667
   longitude: 39.816667
 scores:
-  impact: 8.5
-  uniqueness: 9.1
-  significance: 9.3
+  impact: 8.8
+  uniqueness: 9.4
+  significance: 9.4
   experience: 8.7
-  depth: 8.8
+  depth: 9.0
   categories:
-    nature: 9.4
-    wildlife: 9.3
+    nature: 9.7
+    wildlife: 9.7
+    photography: 9.3
