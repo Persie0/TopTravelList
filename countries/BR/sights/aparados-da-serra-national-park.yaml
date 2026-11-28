@@ -1,16 +1,16 @@
 id: sight-br-aparados-da-serra-national-park
-name: "Aparados da Serra National Park"
+name: "Aparados da Serra National Park Itaimbezinho Canyon and Rio do Boi Trails"
 location:
   country_code: BR
-  latitude: -29.1500
-  longitude: -50.0800
+  latitude: -29.15
+  longitude: -50.08
 scores:
-  impact: 9.2
-  uniqueness: 8.9
-  significance: 8.3
-  experience: 8.7
-  depth: 8.4
+  impact: 9.4
+  uniqueness: 9.1
+  significance: 8.7
+  experience: 9.1
+  depth: 9.0
   categories:
     nature: 9.5
     photography: 9.6
-    adventure: 9.1
+    adventure: 9.5

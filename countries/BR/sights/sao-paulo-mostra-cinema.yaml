@@ -1,0 +1,15 @@
+id: sight-br-sao-paulo-mostra-cinema
+name: "São Paulo Mostra International Film Festival"
+location:
+  country_code: BR
+  latitude: -23.561
+  longitude: -46.656
+scores:
+  impact: 8.8
+  uniqueness: 9.0
+  significance: 9.3
+  experience: 9.4
+  depth: 9.5
+  categories:
+    culture: 9.6
+    history: 8.8
