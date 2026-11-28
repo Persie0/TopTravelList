@@ -1,0 +1,16 @@
+id: sight-gs-larsen-harbour
+name: "Larsen Harbour Marine Wildlife and Weddell Seal Expedition Viewing"
+location:
+  country_code: GS
+  latitude: -54.83
+  longitude: -36.03
+scores:
+  impact: 9.0
+  uniqueness: 9.2
+  significance: 9.0
+  experience: 8.5
+  depth: 8.4
+  categories:
+    wildlife: 9.6
+    nature: 9.5
+    photography: 9.4
