@@ -1,0 +1,16 @@
+id: sight-bs-grahams-harbour-national-park
+name: "Graham's Harbour Iguana and Seabird National Park"
+location:
+  country_code: BS
+  latitude: 24.1333
+  longitude: -74.4667
+scores:
+  impact: 8.9
+  uniqueness: 9.4
+  significance: 9.5
+  experience: 8.5
+  depth: 8.8
+  categories:
+    wildlife: 9.6
+    nature: 9.4
+    photography: 9.1

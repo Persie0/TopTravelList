@@ -1,0 +1,16 @@
+id: sight-bs-bimini-shark-lab
+name: "Bimini Shark Lab Marine Research and Education Experience"
+location:
+  country_code: BS
+  latitude: 25.7106
+  longitude: -79.2995
+scores:
+  impact: 8.6
+  uniqueness: 9.4
+  significance: 9.4
+  experience: 8.7
+  depth: 9.2
+  categories:
+    wildlife: 9.5
+    nature: 9.2
+    adventure: 8.9

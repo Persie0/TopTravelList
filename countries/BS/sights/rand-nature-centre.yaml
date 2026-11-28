@@ -1,0 +1,16 @@
+id: sight-bs-rand-nature-centre
+name: "Rand Nature Centre Pine Forest and Birdwatching"
+location:
+  country_code: BS
+  latitude: 26.54
+  longitude: -78.68
+scores:
+  impact: 7.9
+  uniqueness: 8.0
+  significance: 8.5
+  experience: 8.3
+  depth: 8.2
+  categories:
+    nature: 8.8
+    wildlife: 8.9
+    family: 8.5
