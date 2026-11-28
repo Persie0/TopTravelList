@@ -1,0 +1,20 @@
+# Caribbean Netherlands discovery review — pass 603 (Sint Eustatius)
+
+Provisional editorial ratings. National Geographic and Divers Alert Network document archaeological diving and maritime trading heritage. The 90+ archaeology score reflects guided visual interpretation of historic anchorage and wreck heritage, not a promise of artifact encounters or collection. Leave all artifacts in place and follow park/operator rules; coordinates are general island-side proxies, not site or navigation coordinates. Qualitative comparators Antilla (91.90), Bianca C (91.60), Carlisle Bay and archaeological diving in Alexandria; numerical independent comparison outstanding. Marine park general reef experience and archaeology component are non-additive; modern Charles L Brown artificial reef is a distinct dive. STENAPA describes 36 dive sites and forested volcanic trails; Quill rating raised but retained below 90 following comparison with other volcanic forest hikes. Statia Day 2026 government recap confirms special 250th anniversary; score reflects ordinary annual celebration and not guaranteed royal visits or exceptional anniversary programme. Fort Oranje and Lower Town remain grouped; separate museum interior and synagogue heritage are distinct visits but overlapping city walking time non-additive. Zeelandia scope authorized observation only; [DCNA conservation overview](https://dcnanature.org/stenapa-turtles/) and Caribbean Birding Trail explain monitoring; current visitor patrol availability unconfirmed and sightings rare. No independent entry to nesting habitat at night. Lynch Plantation and burial grounds deferred pending current access and community-defined respectful visitor scope. All coordinates approximate. Score bounds and row counts checked; full Python generator and independent validation not run. Bounded Statia queue complete; Saba remains pending.
+
+| Entry | Score /100 | Reference |
+| --- | ---: | --- |
+| Sint Eustatius Historic Anchorage Underwater Archaeological Heritage Diving | 91.60 | [Source](https://www.nationalgeographic.com/travel/article/this-tiny-island-is-best-place-to-dive-in-caribbean) |
+| Sint Eustatius Charles L Brown Cable Ship Wreck Diving | 86.15 | [Source](https://dan.org/alert-diver/article/a-salute-to-st-eustatius/) |
+| Statia Day First Salute Historical Commemoration and Cultural Festival | 88.85 | [Source](https://www.statiagovernment.com/nieuwsoverzicht/artikel/statia-day-250-concludes-with-gratitude-following-historic-week-of-celebrations) |
+| Sint Eustatius Carnival Street Parades and Community Music | 84.25 | [Source](https://www.lonelyplanet.com/articles/guide-to-st-eustatius-the-caribbean) |
+| Sint Eustatius Historical Foundation Museum Simon Doncker House | 85.55 | [Source](https://dutchcaribbeanheritage.org/en/landeiland-en/sint-eustatius-en/) |
+| Honen Dalim Synagogue Ruins and Jewish Heritage Sint Eustatius | 84.25 | [Source](https://www.fodors.com/world/caribbean/st-eustatius/things-to-do/sights) |
+| Zeelandia Beach Coastal Landscape and Authorized Seasonal Turtle Conservation Observation | 83.15 | [Source](https://caribbeanbirdingtrail.org/sites/sint-eustatius/zeelandia-beach/) |
+| Miriam C Schmidt Botanical Garden Native Plant and Birdwatching Trails | 80.40 | [Source](https://www.sinteustatius.com/things-to-do) |
+| Fort de Windt Historic Coastal Fortification and St Kitts Views | 80.40 | [Source](https://www.sinteustatius.com/things-to-do) |
+| The Quill Volcano Crater Rainforest and Rim Hiking (Sint Eustatius) | 89.85 | [Source](https://statiapark.org/hiking-2/) |
+| Sint Eustatius National Marine Park Volcanic Reefs and Guided Diving | 89.60 | [Source](https://statiapark.org/our-park/) |
+| Fort Oranje and Oranjestad Lower Town First Salute and Colonial Heritage (Sint Eustatius) | 88.55 | [Source](https://www.statiagovernment.com/nieuwsoverzicht/artikel/fort-oranje-formally-transferred-to-statia-government) |
+
+Previous ratings: quill 87.40; statia-marine-park 85.60; fort-oranje-statia 85.50.

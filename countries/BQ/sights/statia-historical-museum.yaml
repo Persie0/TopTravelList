@@ -1,0 +1,16 @@
+id: sight-bq-statia-historical-museum
+name: "Sint Eustatius Historical Foundation Museum Simon Doncker House"
+location:
+  country_code: BQ
+  latitude: 17.483
+  longitude: -62.986
+scores:
+  impact: 8.0
+  uniqueness: 8.8
+  significance: 9.2
+  experience: 8.3
+  depth: 8.7
+  categories:
+    history: 9.5
+    culture: 9.2
+    architecture: 8.8

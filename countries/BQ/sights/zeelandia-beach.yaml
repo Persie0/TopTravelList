@@ -1,0 +1,16 @@
+id: sight-bq-zeelandia-beach
+name: "Zeelandia Beach Coastal Landscape and Authorized Seasonal Turtle Conservation Observation"
+location:
+  country_code: BQ
+  latitude: 17.504
+  longitude: -62.969
+scores:
+  impact: 8.2
+  uniqueness: 8.5
+  significance: 8.6
+  experience: 8.0
+  depth: 8.1
+  categories:
+    nature: 9.1
+    wildlife: 9.2
+    photography: 9.0
