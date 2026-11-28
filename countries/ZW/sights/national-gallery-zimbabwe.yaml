@@ -1,0 +1,15 @@
+id: sight-zw-national-gallery-zimbabwe
+name: "National Gallery of Zimbabwe Harare Visual Art and Sculpture"
+location:
+  country_code: ZW
+  latitude: -17.826
+  longitude: 31.05
+scores:
+  impact: 8.2
+  uniqueness: 8.6
+  significance: 9.0
+  experience: 8.6
+  depth: 8.8
+  categories:
+    culture: 9.4
+    history: 9.0

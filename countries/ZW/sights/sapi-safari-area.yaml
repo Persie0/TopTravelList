@@ -1,15 +1,17 @@
 id: sight-zw-sapi-safari-area
-name: "Sapi Safari Area"
+name: "Sapi Safari Area UNESCO Zambezi Wilderness Walking Safaris"
 location:
   country_code: ZW
   latitude: -15.613889
   longitude: 29.850833
 scores:
-  impact: 8.9
-  uniqueness: 9.1
-  significance: 9.2
-  experience: 8.7
-  depth: 8.6
+  impact: 9.1
+  uniqueness: 9.2
+  significance: 9.4
+  experience: 9.1
+  depth: 9.2
   categories:
-    nature: 9.3
-    wildlife: 9.3
+    wildlife: 9.6
+    nature: 9.5
+    adventure: 9.5
+    photography: 9.4

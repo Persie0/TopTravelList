@@ -1,16 +1,17 @@
 id: sight-zw-gonarezhou-national-park
-name: "Gonarezhou National Park"
+name: "Gonarezhou National Park Chilojo Cliffs and Remote Elephant Wilderness Safaris"
 location:
   country_code: ZW
   latitude: -21.8052
   longitude: 31.7195
 scores:
-  impact: 9.2
-  uniqueness: 9.2
+  impact: 9.4
+  uniqueness: 9.3
   significance: 9.3
-  experience: 9.0
-  depth: 9.0
+  experience: 9.2
+  depth: 9.4
   categories:
-    nature: 9.4
-    wildlife: 9.4
-    photography: 9.3
+    wildlife: 9.7
+    nature: 9.6
+    photography: 9.6
+    adventure: 9.4
