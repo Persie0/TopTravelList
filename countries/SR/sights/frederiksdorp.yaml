@@ -1,16 +1,16 @@
 id: sight-sr-frederiksdorp
-name: "Frederiksdorp"
+name: "Frederiksdorp Plantation Boni Trail and Slavery Heritage Museum"
 location:
   country_code: SR
-  latitude: 5.9080
-  longitude: -55.0370
+  latitude: 5.908
+  longitude: -55.037
 scores:
-  impact: 7.8
-  uniqueness: 8.3
-  significance: 8.2
-  experience: 8.2
-  depth: 7.4
+  impact: 8.4
+  uniqueness: 8.9
+  significance: 9.2
+  experience: 8.7
+  depth: 8.9
   categories:
-    architecture: 8.6
-    history: 8.6
-    culture: 8.2
+    history: 9.6
+    culture: 9.4
+    architecture: 9.0

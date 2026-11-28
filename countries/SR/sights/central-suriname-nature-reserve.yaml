@@ -1,17 +1,17 @@
 id: sight-sr-central-suriname-nature-reserve
-name: "Central Suriname Nature Reserve"
+name: "Central Suriname Nature Reserve Authorized Rainforest and Inselberg Expeditions (UNESCO property)"
 location:
   country_code: SR
   latitude: 4
   longitude: -56.5
 scores:
-  impact: 9.1
-  uniqueness: 9.1
+  impact: 9.3
+  uniqueness: 9.3
   significance: 9.6
-  experience: 8.3
-  depth: 7.8
+  experience: 8.7
+  depth: 8.9
   categories:
-    nature: 9.6
-    wildlife: 9.4
-    adventure: 9.0
-    photography: 9.1
+    nature: 9.7
+    wildlife: 9.5
+    photography: 9.4
+    adventure: 9.3

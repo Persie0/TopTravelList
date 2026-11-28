@@ -1,16 +1,17 @@
 id: sight-sr-fredberg
-name: "Fredberg"
+name: "Fredberg Rainforest Summit Hiking and Guianan Cock of the Rock Birdwatching"
 location:
   country_code: SR
-  latitude: 4.5500
-  longitude: -55.8500
+  latitude: 4.55
+  longitude: -55.85
 scores:
-  impact: 8.5
-  uniqueness: 8.4
-  significance: 7.5
-  experience: 8.6
-  depth: 7.6
+  impact: 8.8
+  uniqueness: 8.8
+  significance: 8.5
+  experience: 9.0
+  depth: 8.8
   categories:
-    nature: 8.8
-    adventure: 8.9
-    photography: 9.0
+    nature: 9.5
+    wildlife: 9.4
+    adventure: 9.3
+    photography: 9.3
