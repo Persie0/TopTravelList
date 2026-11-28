@@ -1,16 +1,16 @@
 id: sight-gd-river-antoine-estate-distillery
-name: "River Antoine Estate Distillery"
+name: "River Antoine Estate Historic Waterwheel Sugarcane and Rum Distillery Tour"
 location:
   country_code: GD
   latitude: 12.184
   longitude: -61.62
 scores:
-  impact: 7.7
-  uniqueness: 9.0
-  significance: 8.5
-  experience: 8.5
-  depth: 7.6
+  impact: 8.7
+  uniqueness: 9.5
+  significance: 9.3
+  experience: 9.0
+  depth: 8.9
   categories:
-    history: 9.0
-    culture: 9.1
-    food: 8.7
+    history: 9.6
+    culture: 9.5
+    food: 9.5

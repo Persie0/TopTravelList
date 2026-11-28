@@ -177,7 +177,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Gibraltar](countries/GI/) (`GI`) | [1](countries/GI/cities.md) | [9](countries/GI/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Gibraltar) |
 | [Greece](countries/GR/) (`GR`) | [18](countries/GR/cities.md) | [111](countries/GR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Greece) |
 | [Greenland](countries/GL/) (`GL`) | [7](countries/GL/cities.md) | [12](countries/GL/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Greenland) |
-| [Grenada](countries/GD/) (`GD`) | [12](countries/GD/cities.md) | [41](countries/GD/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Grenada) |
+| [Grenada](countries/GD/) (`GD`) | [12](countries/GD/cities.md) | [50](countries/GD/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Grenada) |
 | [Guadeloupe](countries/GP/) (`GP`) | [5](countries/GP/cities.md) | [91](countries/GP/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guadeloupe) |
 | [Guam](countries/GU/) (`GU`) | [5](countries/GU/cities.md) | [17](countries/GU/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guam) |
 | [Guatemala](countries/GT/) (`GT`) | [12](countries/GT/cities.md) | [142](countries/GT/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guatemala) |

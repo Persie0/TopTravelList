@@ -1,16 +1,17 @@
 id: sight-gd-belmont-estate
-name: "Belmont Estate"
+name: "Belmont Estate Organic Cacao Tree to Bar Chocolate and Agricultural Heritage"
 location:
   country_code: GD
   latitude: 12.173
   longitude: -61.639
 scores:
-  impact: 7.8
-  uniqueness: 8.5
-  significance: 8.1
-  experience: 8.7
-  depth: 8.3
+  impact: 8.5
+  uniqueness: 9.0
+  significance: 8.9
+  experience: 9.3
+  depth: 9.0
   categories:
-    culture: 9.0
-    food: 9.1
-    history: 8.5
+    food: 9.6
+    culture: 9.3
+    history: 9.0
+    nature: 8.8

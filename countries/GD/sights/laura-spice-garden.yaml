@@ -1,0 +1,16 @@
+id: sight-gd-laura-spice-garden
+name: "Laura Herb and Spice Garden Ethnobotanical Tour"
+location:
+  country_code: GD
+  latitude: 12.045
+  longitude: -61.685
+scores:
+  impact: 7.9
+  uniqueness: 8.5
+  significance: 8.2
+  experience: 8.7
+  depth: 8.2
+  categories:
+    nature: 9.1
+    food: 9.3
+    culture: 9.0

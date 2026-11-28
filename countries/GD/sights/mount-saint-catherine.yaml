@@ -1,0 +1,16 @@
+id: sight-gd-mount-saint-catherine
+name: "Mount Saint Catherine Summit Rainforest Trek"
+location:
+  country_code: GD
+  latitude: 12.16
+  longitude: -61.675
+scores:
+  impact: 8.8
+  uniqueness: 8.6
+  significance: 8.3
+  experience: 8.8
+  depth: 8.6
+  categories:
+    adventure: 9.4
+    nature: 9.3
+    photography: 9.2

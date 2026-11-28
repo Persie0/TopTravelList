@@ -1,0 +1,16 @@
+id: sight-gd-high-north-nature-reserve
+name: "High North Nature Reserve Carriacou Summit and Dry Forest Hiking"
+location:
+  country_code: GD
+  latitude: 12.524
+  longitude: -61.449
+scores:
+  impact: 8.5
+  uniqueness: 8.4
+  significance: 8.3
+  experience: 8.6
+  depth: 8.2
+  categories:
+    nature: 9.2
+    photography: 9.3
+    adventure: 8.9

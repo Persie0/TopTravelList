@@ -1,16 +1,17 @@
 id: sight-gd-bianca-c-shipwreck
-name: "Bianca C Shipwreck"
+name: "Bianca C Passenger Liner Advanced Shipwreck Scuba Diving"
 location:
   country_code: GD
   latitude: 12.005
   longitude: -61.779
 scores:
-  impact: 8.9
-  uniqueness: 8.8
-  significance: 7.9
-  experience: 8.3
-  depth: 7.4
+  impact: 9.4
+  uniqueness: 9.3
+  significance: 8.8
+  experience: 9.1
+  depth: 8.9
   categories:
-    adventure: 9.3
-    photography: 8.8
-    history: 8.4
+    adventure: 9.7
+    photography: 9.3
+    history: 9.0
+    nature: 9.0
