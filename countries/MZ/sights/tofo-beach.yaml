@@ -1,16 +1,18 @@
 id: sight-mz-tofo-beach
-name: "Praia do Tofo"
+name: "Praia do Tofo Whale Shark Ocean Safaris and Manta Ray Reef Diving"
 location:
   country_code: MZ
   latitude: -23.8536
   longitude: 35.5472
 scores:
-  impact: 8.8
-  uniqueness: 8.7
-  significance: 8.1
-  experience: 9.0
-  depth: 8.5
+  impact: 9.5
+  uniqueness: 9.7
+  significance: 9.4
+  experience: 9.4
+  depth: 9.2
   categories:
+    wildlife: 9.9
+    nature: 9.6
+    adventure: 9.6
+    photography: 9.7
     beaches: 9.0
-    wildlife: 9.0
-    adventure: 9.0

@@ -1,16 +1,17 @@
 id: sight-mz-zinave-national-park
-name: "Zinave National Park"
+name: "Zinave National Park Big Five Wildlife Restoration and Wilderness Safaris"
 location:
   country_code: MZ
   latitude: -21.421944
   longitude: 33.861944
 scores:
-  impact: 8.6
-  uniqueness: 8.8
-  significance: 9.1
-  experience: 8.6
-  depth: 8.4
+  impact: 8.9
+  uniqueness: 8.9
+  significance: 9.4
+  experience: 8.8
+  depth: 8.9
   categories:
-    nature: 9.1
-    wildlife: 9.1
-    adventure: 8.7
+    wildlife: 9.6
+    nature: 9.3
+    photography: 9.2
+    adventure: 9.0

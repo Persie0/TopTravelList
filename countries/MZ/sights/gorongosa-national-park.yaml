@@ -1,15 +1,17 @@
 id: sight-mz-gorongosa-national-park
-name: "Gorongosa National Park"
+name: "Gorongosa National Park Wildlife Restoration Walking Safaris and Mountain Excursions"
 location:
   country_code: MZ
   latitude: -18.6903
   longitude: 34.3136
 scores:
-  impact: 9.2
-  uniqueness: 9.2
-  significance: 9.5
-  experience: 9.0
-  depth: 9.1
+  impact: 9.4
+  uniqueness: 9.4
+  significance: 9.7
+  experience: 9.3
+  depth: 9.4
   categories:
-    nature: 9.5
-    wildlife: 9.4
+    nature: 9.6
+    wildlife: 9.7
+    photography: 9.5
+    adventure: 9.4
