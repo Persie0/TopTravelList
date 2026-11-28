@@ -1,0 +1,17 @@
+id: sight-ag-sailing-week
+name: "Antigua Sailing Week International Regatta"
+location:
+  country_code: AG
+  latitude: 17.016
+  longitude: -61.775
+scores:
+  impact: 9.3
+  uniqueness: 9.2
+  significance: 9.3
+  experience: 9.4
+  depth: 9.1
+  categories:
+    adventure: 9.5
+    culture: 9.3
+    nightlife: 9.4
+    photography: 9.5

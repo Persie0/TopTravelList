@@ -1,0 +1,16 @@
+id: sight-ag-stingray-city
+name: "Stingray City Sandbar and Southern Stingray Observation"
+location:
+  country_code: AG
+  latitude: 17.108
+  longitude: -61.713
+scores:
+  impact: 8.7
+  uniqueness: 8.5
+  significance: 7.7
+  experience: 9.1
+  depth: 8.0
+  categories:
+    wildlife: 9.2
+    adventure: 9.0
+    nature: 8.9

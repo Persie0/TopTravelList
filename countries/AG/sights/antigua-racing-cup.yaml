@@ -1,0 +1,16 @@
+id: sight-ag-antigua-racing-cup
+name: "Antigua Racing Cup Performance Yacht Regatta"
+location:
+  country_code: AG
+  latitude: 17.013
+  longitude: -61.77
+scores:
+  impact: 8.8
+  uniqueness: 8.7
+  significance: 8.3
+  experience: 9.0
+  depth: 8.5
+  categories:
+    adventure: 9.3
+    photography: 9.1
+    culture: 8.8
