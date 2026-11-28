@@ -116,7 +116,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Bermuda](countries/BM/) (`BM`) | [3](countries/BM/cities.md) | [12](countries/BM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bermuda) |
 | [Bhutan](countries/BT/) (`BT`) | [33](countries/BT/cities.md) | [89](countries/BT/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bhutan) |
 | [Bolivia](countries/BO/) (`BO`) | [33](countries/BO/cities.md) | [132](countries/BO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bolivia) |
-| [Bonaire, Sint Eustatius and Saba](countries/BQ/) (`BQ`) | [5](countries/BQ/cities.md) | [41](countries/BQ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bonaire%2C%20Sint%20Eustatius%20and%20Saba) |
+| [Bonaire, Sint Eustatius and Saba](countries/BQ/) (`BQ`) | [5](countries/BQ/cities.md) | [50](countries/BQ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bonaire%2C%20Sint%20Eustatius%20and%20Saba) |
 | [Bosnia and Herzegovina](countries/BA/) (`BA`) | [44](countries/BA/cities.md) | [101](countries/BA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bosnia%20and%20Herzegovina) |
 | [Botswana](countries/BW/) (`BW`) | [22](countries/BW/cities.md) | [38](countries/BW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Botswana) |
 | [Bouvet Island](countries/BV/) (`BV`) | [0](countries/BV/cities.md) | [1](countries/BV/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bouvet%20Island) |

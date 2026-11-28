@@ -1,0 +1,16 @@
+id: sight-bq-saba-airport
+name: "Saba Juancho E Yrausquin Airport Scheduled Scenic Flight and Short Runway Arrival"
+location:
+  country_code: BQ
+  latitude: 17.645
+  longitude: -63.22
+scores:
+  impact: 9.0
+  uniqueness: 9.8
+  significance: 9.0
+  experience: 9.0
+  depth: 7.8
+  categories:
+    adventure: 9.6
+    photography: 9.3
+    history: 8.8
