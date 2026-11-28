@@ -1,16 +1,16 @@
 id: sight-mu-pieter-both-mountain
-name: "Pieter Both Mountain"
+name: "Pieter Both Mountain Guided Technical Summit Climbing"
 location:
   country_code: MU
-  latitude: -20.1900
-  longitude: 57.5380
+  latitude: -20.19
+  longitude: 57.538
 scores:
-  impact: 8.7
-  uniqueness: 8.8
-  significance: 7.2
-  experience: 8.0
-  depth: 7.0
+  impact: 8.9
+  uniqueness: 9.0
+  significance: 8.5
+  experience: 9.0
+  depth: 8.5
   categories:
-    adventure: 9.0
-    photography: 9.2
-    nature: 8.7
+    adventure: 9.6
+    nature: 9.2
+    photography: 9.5

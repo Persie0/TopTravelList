@@ -1,0 +1,16 @@
+id: sight-mu-dodo-trail
+name: "Mauritius Dodo Trail International Mountain Running Event"
+location:
+  country_code: MU
+  latitude: -20.36
+  longitude: 57.37
+scores:
+  impact: 9.0
+  uniqueness: 9.0
+  significance: 8.9
+  experience: 9.5
+  depth: 9.2
+  categories:
+    adventure: 9.7
+    nature: 9.4
+    photography: 9.1

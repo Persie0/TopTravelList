@@ -1,0 +1,16 @@
+id: sight-mu-trail-de-rodrigues
+name: "Trail de Rodrigues Island Endurance Running Event"
+location:
+  country_code: MU
+  latitude: -19.75
+  longitude: 63.37
+scores:
+  impact: 8.8
+  uniqueness: 9.1
+  significance: 8.7
+  experience: 9.4
+  depth: 9.2
+  categories:
+    adventure: 9.6
+    nature: 9.3
+    culture: 8.8

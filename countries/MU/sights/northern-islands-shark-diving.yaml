@@ -1,0 +1,17 @@
+id: sight-mu-northern-islands-shark-diving
+name: "Northern Islands Advanced Shark and Reef Scuba Diving (Variable Sightings)"
+location:
+  country_code: MU
+  latitude: -19.98
+  longitude: 57.65
+scores:
+  impact: 9.0
+  uniqueness: 9.3
+  significance: 9.0
+  experience: 8.4
+  depth: 8.8
+  categories:
+    wildlife: 9.5
+    adventure: 9.5
+    nature: 9.4
+    photography: 9.3
