@@ -1,0 +1,15 @@
+id: sight-tz-dar-national-museum
+name: "Dar es Salaam National Museum and House of Culture Human Evolution Collections"
+location:
+  country_code: TZ
+  latitude: -6.814
+  longitude: 39.294
+scores:
+  impact: 8.4
+  uniqueness: 9.1
+  significance: 9.7
+  experience: 8.3
+  depth: 8.9
+  categories:
+    history: 9.8
+    culture: 9.3

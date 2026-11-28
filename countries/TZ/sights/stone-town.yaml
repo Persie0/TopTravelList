@@ -1,16 +1,17 @@
 id: sight-tz-stone-town
-name: "Stone Town of Zanzibar"
+name: "Stone Town of Zanzibar UNESCO Swahili Architecture and Maritime and Abolition Heritage"
 location:
   country_code: TZ
   latitude: -6.162
   longitude: 39.19
 scores:
-  impact: 9.0
-  uniqueness: 9.3
-  significance: 9.5
-  experience: 9.0
-  depth: 9.0
+  impact: 9.3
+  uniqueness: 9.5
+  significance: 9.7
+  experience: 9.1
+  depth: 9.4
   categories:
-    history: 9.5
-    architecture: 9.4
-    culture: 9.4
+    history: 9.8
+    architecture: 9.7
+    culture: 9.6
+    photography: 9.4

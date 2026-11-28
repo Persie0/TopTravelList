@@ -1,0 +1,16 @@
+id: sight-tz-tanga-coelacanth-marine-park
+name: "Tanga Coelacanth Marine Park Coral Reefs and Coastal Conservation"
+location:
+  country_code: TZ
+  latitude: -5.14
+  longitude: 39.18
+scores:
+  impact: 8.5
+  uniqueness: 9.0
+  significance: 9.3
+  experience: 8.0
+  depth: 8.6
+  categories:
+    nature: 9.5
+    wildlife: 9.3
+    photography: 9.0
