@@ -1,15 +1,15 @@
 id: sight-py-museo-del-barro
-name: "Museo del Barro"
+name: "Asunción Museo del Barro Indigenous Popular and Contemporary Art Museum"
 location:
   country_code: PY
   latitude: -25.2725
   longitude: -57.5657
 scores:
-  impact: 8.0
-  uniqueness: 8.5
-  significance: 8.6
-  experience: 8.3
-  depth: 7.9
+  impact: 8.7
+  uniqueness: 9.2
+  significance: 9.4
+  experience: 8.9
+  depth: 9.2
   categories:
-    culture: 9.2
-    history: 8.6
+    culture: 9.6
+    history: 9.3
