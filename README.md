@@ -275,7 +275,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Réunion](countries/RE/) (`RE`) | [5](countries/RE/cities.md) | [30](countries/RE/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=R%C3%A9union) |
 | [Saint Barthélemy](countries/BL/) (`BL`) | [2](countries/BL/cities.md) | [34](countries/BL/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Saint%20Barth%C3%A9lemy) |
 | [Saint Helena, Ascension and Tristan da Cunha](countries/SH/) (`SH`) | [4](countries/SH/cities.md) | [14](countries/SH/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Saint%20Helena%2C%20Ascension%20and%20Tristan%20da%20Cunha) |
-| [Saint Kitts and Nevis](countries/KN/) (`KN`) | [11](countries/KN/cities.md) | [47](countries/KN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Saint%20Kitts%20and%20Nevis) |
+| [Saint Kitts and Nevis](countries/KN/) (`KN`) | [11](countries/KN/cities.md) | [54](countries/KN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Saint%20Kitts%20and%20Nevis) |
 | [Saint Lucia](countries/LC/) (`LC`) | [12](countries/LC/cities.md) | [27](countries/LC/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Saint%20Lucia) |
 | [Saint Martin (French part)](countries/MF/) (`MF`) | [2](countries/MF/cities.md) | [34](countries/MF/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Saint%20Martin%20%28French%20part%29) |
 | [Saint Pierre and Miquelon](countries/PM/) (`PM`) | [2](countries/PM/cities.md) | [15](countries/PM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Saint%20Pierre%20and%20Miquelon) |

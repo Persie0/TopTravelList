@@ -1,0 +1,16 @@
+id: sight-kn-national-museum
+name: "National Museum of Saint Kitts and Old Treasury Building"
+location:
+  country_code: KN
+  latitude: 17.294583
+  longitude: -62.723722
+scores:
+  impact: 7.6
+  uniqueness: 8.0
+  significance: 8.8
+  experience: 8.2
+  depth: 8.2
+  categories:
+    history: 9.2
+    culture: 8.9
+    architecture: 8.5

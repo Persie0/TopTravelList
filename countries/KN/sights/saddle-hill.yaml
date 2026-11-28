@@ -1,0 +1,16 @@
+id: sight-kn-saddle-hill
+name: "Saddle Hill Fortress and Nelson's Lookout Hiking Trail"
+location:
+  country_code: KN
+  latitude: 17.105
+  longitude: -62.578
+scores:
+  impact: 8.3
+  uniqueness: 8.3
+  significance: 8.7
+  experience: 8.4
+  depth: 8.0
+  categories:
+    history: 9.0
+    photography: 9.0
+    adventure: 8.8

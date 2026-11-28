@@ -1,9 +1,9 @@
 id: sight-kn-bat-cave-hike
-name: "Newton Ground Rainforest Bat Cave and Waterfall Hike"
+name: "Challengers Rainforest Bat Cave and Waterfall Hike"
 location:
   country_code: KN
-  latitude: 17.378
-  longitude: -62.831
+  latitude: 17.306
+  longitude: -62.787
 scores:
   impact: 8.4
   uniqueness: 8.5
