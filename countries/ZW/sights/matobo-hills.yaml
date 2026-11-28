@@ -1,17 +1,19 @@
 id: sight-zw-matobo-hills
-name: "Matobo Hills"
+name: "Matobo Hills UNESCO Rock Art Sacred Granite Landscape and Guided Rhino Tracking"
 location:
   country_code: ZW
   latitude: -20.5
   longitude: 28.5
 scores:
-  impact: 9.3
-  uniqueness: 9.4
-  significance: 9.5
-  experience: 9.1
-  depth: 9.2
+  impact: 9.5
+  uniqueness: 9.6
+  significance: 9.6
+  experience: 9.4
+  depth: 9.4
   categories:
-    nature: 9.4
-    history: 9.5
-    culture: 9.3
-    photography: 9.4
+    history: 9.7
+    nature: 9.6
+    photography: 9.6
+    culture: 9.5
+    wildlife: 9.5
+    adventure: 9.3
