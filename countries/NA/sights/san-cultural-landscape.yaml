@@ -1,14 +1,16 @@
 id: sight-na-san-cultural-landscape
-name: "Sān Living Cultural Landscape"
+name: "Ju/’Hoansi San Living Cultural Landscape and Grashoek Community-led Living Museum"
 location:
   country_code: NA
   latitude: -19.75
   longitude: 20.5
 scores:
-  impact: 8.3
-  uniqueness: 9.3
-  significance: 9.4
-  experience: 8.3
-  depth: 8.8
+  impact: 8.8
+  uniqueness: 9.4
+  significance: 9.5
+  experience: 9.0
+  depth: 9.2
   categories:
-    culture: 9.4
+    culture: 9.8
+    history: 9.4
+    nature: 8.8
