@@ -1,0 +1,16 @@
+id: sight-jm-ndtc-season-of-dance
+name: "National Dance Theatre Company Season of Dance"
+location:
+  country_code: JM
+  latitude: 17.99643
+  longitude: -76.782
+scores:
+  impact: 8.9
+  uniqueness: 9.2
+  significance: 9.3
+  experience: 9.1
+  depth: 8.9
+  categories:
+    culture: 9.5
+    history: 9.0
+    nightlife: 9.0

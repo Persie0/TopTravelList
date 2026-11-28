@@ -1303,3 +1303,117 @@ Initial inventory, not exhaustive. Numeric ratings are provisional editorial dec
 - Overall: **81.15**. No perfect 10.
 - Limitations: Representative cay coordinates; boat access, weather, swimming conditions and facilities not independently verified.
 
+## Pass 475 — Jamaican national arts, historic districts and forest waterfalls (2026-11-28)
+
+### sight-jm-independence-grand-gala — Jamaica Independence Grand Gala and Emancipendence Festival — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/independence-grand-gala.yaml)
+- Action: new
+- Precise subject: Kingston's recurring national festival and culminating stadium gala; grouped rather than separate overlapping song and folk competitions.
+- Location: 18.00143, -76.77263; representative point.
+- Evidence status: source-linked-unverified (indexed excerpts and map pages consulted; full independent verification incomplete).
+- Evidence: Government reporting confirms the August 6, 2026 gala took place, with reggae, gospel and festival-song performances. The six-night 2026 Independence Village programme included food, crafts, exhibitions and traditional performing arts. — [source 1](https://jis.gov.jm/culture-pride-and-resilience-shine-at-2026-grand-gala/), [source 2](https://jis.gov.jm/rich-calendar-of-activities-for-jamaica-64); accessed 2026-11-28.
+- Worldwide peers: Santiago Carnival (Cuba): more street-based parade heritage; Festival Cervantino (Mexico): larger international arts programme; Accompong (Jamaica): more community-specific historical tradition; Festival of the Caribbean (Cuba): broader cross-island arts exchange.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.2 / 9.2 / 9.4 / 9.3 / 9.2. Large-scale performance and participation support impact; distinctive Jamaican folk and popular arts synthesis gives uniqueness; emancipation and independence commemoration supports significance; numerous public events provide experience and depth. Culture 9.5 reflects documented range of living traditions, not government ceremony alone.
+- Categories: culture: 9.5, nightlife: 9.3, history: 9.2.
+- Overall: **92.55**. No perfect 10.
+- Limitations: Representative National Stadium coordinates https://mapcarta.com/W25748731; future venue may change with stadium redevelopment. No assumption of future schedule.
+
+### sight-jm-ndtc-season-of-dance — National Dance Theatre Company Season of Dance — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/ndtc-season-of-dance.yaml)
+- Action: new
+- Precise subject: Annual public dance season, not a standalone rating for the Little Theatre building or the company's private rehearsals.
+- Location: 17.99643, -76.782; representative point.
+- Evidence status: source-linked-unverified (indexed excerpts and map pages consulted; full independent verification incomplete).
+- Evidence: The company documents its 64th season in 2026 and repertoire combining Jamaican, African and Caribbean traditions with modern and classical dance. Jamaica Information Service independently confirms a 2026 season finale in Montego Bay. — [source 1](https://ndtcjamaica.org/season-64-hub/), [source 2](https://jis.gov.jm/ndtc-closes-season-of-dance-in-montego-bay-on-august-16); accessed 2026-11-28.
+- Worldwide peers: Havana International Ballet Festival (Cuba): broader international ballet programme; Jacob's Pillow (USA): more extensive dance festival; Edinburgh International Festival (UK): wider arts scope; Charles Town Maroon experience (Jamaica): different community tradition.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9.2 / 9.3 / 9.1 / 8.9. Distinctive choreography and live music create impact; regional folk forms integrated into concert dance support uniqueness; six decades of cultural heritage support significance; public performances reward engagement; varied repertoire supports depth. Culture 9.5 reflects sustained internationally acclaimed dance tradition.
+- Categories: culture: 9.5, history: 9, nightlife: 9.
+- Overall: **90.85**. No perfect 10.
+- Limitations: Representative Little Theatre coordinates https://maps.me/catalog/recreation/amenity-theatre/little-theatre-3583199559/ ; no guarantee of future schedule.
+
+### sight-jm-titchfield-peninsula — Titchfield Peninsula Historic Centre and Harbour Architecture — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/titchfield-peninsula.yaml)
+- Action: new
+- Precise subject: Designated historic district on the peninsula, including Fort George heritage context, not a separate school-campus tour or all Port Antonio.
+- Location: 18.18409, -76.45068; representative point.
+- Evidence status: source-linked-unverified (indexed excerpts and map pages consulted; full independent verification incomplete).
+- Evidence: National Heritage Trust defines the district including Fort George, military barracks and historic streets; Lonely Planet describes historic homes along King Street. — [source 1](https://www.jnht.gov.jm/site_titchfield_peninsula.php), [source 2](https://www.lonelyplanet.com/points-of-interest/titchfield-peninsula/1420887); accessed 2026-11-28.
+- Worldwide peers: Falmouth (Jamaica): more prominent planned Georgian port; Old Havana (Cuba): greater monument concentration; Bridgetown (Barbados): broader colonial ensemble; Spanish Town (Jamaica): deeper capital-city civic significance.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.5 / 8.6 / 8.8 / 8.5 / 8.4. Historic homes and harbour views offer impact; peninsula setting gives distinction; protected historic fabric supports significance; public walking offers experience; several streets and landmarks provide depth.
+- Categories: architecture: 9, history: 9, photography: 9.
+- Overall: **85.75**. No perfect 10.
+- Limitations: Mapped peninsula https://mapcarta.com/19322196; school and private building interiors not assumed accessible.
+
+### sight-jm-black-river-historic-centre — Black River Historic Centre and High Street Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/black-river-historic-centre.yaml)
+- Action: new
+- Precise subject: Protected historic town district, separate from Black River wildlife safari.
+- Location: 18.0256, -77.851; representative point.
+- Evidence status: source-linked-unverified (indexed excerpts and map pages consulted; full independent verification incomplete).
+- Evidence: National Heritage Trust describes the 1999 designation and historic warehouses, church and Hendricks building; National Library preserves High Street historical photographs. — [source 1](https://www.jnht.gov.jm/site_black_river.php), [source 2](https://nljdigital.nlj.gov.jm/items/show/5422); accessed 2026-11-28.
+- Worldwide peers: Falmouth (Jamaica): more coherent Georgian urban ensemble; Spanish Town (Jamaica): stronger civic history; Cienfuegos (Cuba): greater architectural breadth; historic Belize City (Belize): comparable Caribbean port heritage.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.2 / 8.6 / 9 / 8.1 / 8.4. Historic street facades provide moderate impact; early town infrastructure history adds distinction; colonial commerce supports significance; public street experience is relatively short; several buildings give depth.
+- Categories: history: 9.2, architecture: 8.9, photography: 8.8.
+- Overall: **84.65**. No perfect 10.
+- Limitations: Representative town centre https://en.wikipedia.org/wiki/Black_River%2C_Jamaica; current storm damage and restoration not assessed.
+
+### sight-jm-holywell-recreation-park — Holywell Recreation Park and Cloud Forest Trails — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/holywell-recreation-park.yaml)
+- Action: new
+- Precise subject: Specific visitor centre and short recreational nature trails, not Hardwar Gap specialist birding, the peak trail or national park aggregate.
+- Location: 18.08755, -76.72788; representative point.
+- Evidence status: source-linked-unverified (indexed excerpts and map pages consulted; full independent verification incomplete).
+- Evidence: Jamaica Tourist Board describes four nature trails and the national park visitor centre. — [source 1](https://www.visitjamaica.com/listing/holywell-recreational-park/257/), [source 2](https://mapcarta.com/W750267078); accessed 2026-11-28.
+- Worldwide peers: Monteverde (Costa Rica): larger cloud forest interpretation; Mindo (Ecuador): greater species diversity; La Belén (Cuba): stronger specialist endemics; Blue Mountain Peak (Jamaica): more demanding hike.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.5 / 8.4 / 8.7 / 8.8 / 8.6. Montane scenery gives impact; island cloud forest offers distinction; protected habitat supports significance; trails and visitor centre provide experience; several short walks add depth.
+- Categories: nature: 9.1, wildlife: 8.9, adventure: 8.8, photography: 9.
+- Overall: **85.70**. No perfect 10.
+- Limitations: Mapped recreation park; current trail conditions unverified.
+
+### sight-jm-mayfield-falls — Mayfield Falls and River Pool Circuit — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/mayfield-falls.yaml)
+- Action: new
+- Precise subject: Natural river cascade chain, not an operator-specific experience or separate pool entries.
+- Location: 18.3522, -78.08201; representative point.
+- Evidence status: source-linked-unverified (indexed excerpts and map pages consulted; full independent verification incomplete).
+- Evidence: Official tourism lists the secluded river attraction; geographical overview identifies 21 smaller cascades along the river. October 2026 local reporting could not confirm resumed tours. — [source 1](https://www.visitjamaica.com/listing/chukka-caribbean-adventures-at-mayfield-falls/52/), [source 2](https://en.wikipedia.org/wiki/Mayfield_Falls); accessed 2026-11-28.
+- Worldwide peers: Dunn's River Falls (Jamaica): more dramatic iconic cascade; El Nicho (Cuba): stronger waterfall panorama; Kuang Si (Laos): larger turquoise pool landscape; Semuc Champey (Guatemala): more extraordinary geological pools.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.6 / 8.4 / 7.9 / 8.9 / 8.3. Lush river scenery provides impact; multiple cascades give moderate rarity; ecological significance is regional; guided river walk is engaging; several pools support depth.
+- Categories: nature: 9, adventure: 9.1, photography: 8.9, relaxation: 8.8.
+- Overall: **84.25**. No perfect 10.
+- Limitations: Current operations unconfirmed https://jamaicahotelreview.com/visit-mayfield-falls-jamaica/; no reduction solely for closure.
+
+### sight-jm-konoko-falls — Konoko Falls and Botanical Gardens — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/konoko-falls.yaml)
+- Action: new
+- Precise subject: Specific waterfall and garden park, distinct from Dunn's River, Island Gully and other Ocho Rios gardens.
+- Location: 18.39743, -77.10614; representative point.
+- Evidence status: source-linked-unverified (indexed excerpts and map pages consulted; full independent verification incomplete).
+- Evidence: Jamaica Tourist Board lists Konoko among waterfall experiences and on its reopening list as open; mapped park confirms location. — [source 1](https://www.visitjamaica.com/experiences/natural-wonders/waterfalls-rivers/), [source 2](https://www.visitjamaica.com/travel-alerts/tours-attractions-reopenings/); accessed 2026-11-28.
+- Worldwide peers: Soroa (Cuba): comparable waterfall and garden mix; Dunn's River (Jamaica): more iconic climb; Hope Gardens (Jamaica): greater botanical breadth; El Nicho (Cuba): more extensive natural cascades.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.3 / 8.2 / 7.9 / 8.7 / 8.4. Waterfall and gardens provide impact; similar tropical parks limit rarity; regional nature significance; accessible walking and waterfall experience support engagement; combined garden and cascade add depth.
+- Categories: nature: 8.9, photography: 9, adventure: 8.7, family: 8.9.
+- Overall: **82.65**. No perfect 10.
+- Limitations: Mapped park https://mapcarta.com/W749075792; site-level conditions and garden inventory unverified.
+
+### sight-jm-nonsuch-falls — Nonsuch Falls Forest Hike and Waterfall Viewpoints — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/nonsuch-falls.yaml)
+- Action: new
+- Precise subject: Waterfall and documented guided hiking experience, not nearby Nonsuch Caves or independent abseiling.
+- Location: 18.1547, -76.4146; representative point.
+- Evidence status: source-linked-unverified (indexed excerpts and map pages consulted; full independent verification incomplete).
+- Evidence: Operator describes hiking to the waterfall top and guided access; official tourism lists Nonsuch Falls as open in its reopening overview. — [source 1](https://nonsuchfalls.com/rates/), [source 2](https://www.visitjamaica.com/travel-alerts/tours-attractions-reopenings/); accessed 2026-11-28.
+- Worldwide peers: Reach Falls (Jamaica): more direct river-pool experience; El Nicho (Cuba): varied cascade circuit; Salto del Guayabo (Cuba): comparable forest waterfall viewpoint; Kuang Si (Laos): more extensive iconic cascades.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 8.6 / 8 / 8.8 / 8.3. Tall forest cascade gives high impact; remote forest setting supports distinction; regional natural significance; guided hiking offers experience; focused route limits depth.
+- Categories: nature: 9.1, adventure: 9.2, photography: 9.3.
+- Overall: **85.70**. No perfect 10.
+- Limitations: Approximate waterfall point https://www.waterfallworldmap.com/de/jamaica; current route, water conditions and permission unverified.
+

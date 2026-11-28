@@ -1,0 +1,16 @@
+id: sight-jm-nonsuch-falls
+name: "Nonsuch Falls Forest Hike and Waterfall Viewpoints"
+location:
+  country_code: JM
+  latitude: 18.1547
+  longitude: -76.4146
+scores:
+  impact: 8.9
+  uniqueness: 8.6
+  significance: 8.0
+  experience: 8.8
+  depth: 8.3
+  categories:
+    nature: 9.1
+    adventure: 9.2
+    photography: 9.3

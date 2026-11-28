@@ -1,0 +1,17 @@
+id: sight-jm-holywell-recreation-park
+name: "Holywell Recreation Park and Cloud Forest Trails"
+location:
+  country_code: JM
+  latitude: 18.08755
+  longitude: -76.72788
+scores:
+  impact: 8.5
+  uniqueness: 8.4
+  significance: 8.7
+  experience: 8.8
+  depth: 8.6
+  categories:
+    nature: 9.1
+    wildlife: 8.9
+    adventure: 8.8
+    photography: 9.0
