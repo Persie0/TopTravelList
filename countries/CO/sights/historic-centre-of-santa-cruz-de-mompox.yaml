@@ -1,16 +1,17 @@
 id: sight-co-historic-centre-of-santa-cruz-de-mompox
-name: "Historic Centre of Santa Cruz de Mompox"
+name: "Historic Centre of Santa Cruz de Mompox Colonial River Port and Architectural Ensemble (UNESCO property)"
 location:
   country_code: CO
   latitude: 9.2414
   longitude: -74.4267
 scores:
-  impact: 8.6
+  impact: 8.9
   uniqueness: 9.0
-  significance: 9.3
-  experience: 8.3
-  depth: 8.5
+  significance: 9.5
+  experience: 8.9
+  depth: 9.0
   categories:
-    architecture: 9.4
+    architecture: 9.6
     history: 9.5
-    culture: 8.9
+    culture: 9.3
+    photography: 9.4

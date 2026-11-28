@@ -1,0 +1,16 @@
+id: sight-co-floresta-devonian-museum
+name: "Floresta Museo de la Vida Devonian Fossil Heritage (tentative property component)"
+location:
+  country_code: CO
+  latitude: 5.85992
+  longitude: -72.91886
+scores:
+  impact: 8.0
+  uniqueness: 8.9
+  significance: 9.3
+  experience: 8.2
+  depth: 8.4
+  categories:
+    history: 9.2
+    nature: 9.1
+    culture: 8.8

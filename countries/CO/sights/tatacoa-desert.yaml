@@ -1,15 +1,16 @@
 id: sight-co-tatacoa-desert
-name: "Tatacoa Desert"
+name: "Tatacoa Desert Badlands Scenic Trails and Observatory Stargazing"
 location:
   country_code: CO
-  latitude: 3.2340
-  longitude: -75.1680
+  latitude: 3.234
+  longitude: -75.168
 scores:
   impact: 8.9
-  uniqueness: 8.7
-  significance: 7.7
-  experience: 8.7
-  depth: 8.0
+  uniqueness: 8.8
+  significance: 8.3
+  experience: 8.9
+  depth: 8.9
   categories:
-    nature: 9.0
-    photography: 9.4
+    nature: 9.4
+    photography: 9.6
+    adventure: 9.2
