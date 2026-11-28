@@ -1,15 +1,17 @@
 id: sight-ug-queen-elizabeth-national-park
-name: "Queen Elizabeth National Park"
+name: "Queen Elizabeth National Park Kazinga Channel Boat Safaris and Savannah Wildlife"
 location:
   country_code: UG
   latitude: -0.2
   longitude: 30
 scores:
-  impact: 9.2
-  uniqueness: 9.2
-  significance: 9.3
-  experience: 9.2
+  impact: 9.4
+  uniqueness: 9.3
+  significance: 9.4
+  experience: 9.5
   depth: 9.3
   categories:
-    nature: 9.4
-    wildlife: 9.5
+    wildlife: 9.8
+    nature: 9.5
+    photography: 9.6
+    adventure: 9.2
