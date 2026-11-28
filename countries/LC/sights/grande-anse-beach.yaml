@@ -1,17 +1,17 @@
 id: sight-lc-grande-anse-beach
-name: "Grande Anse Beach"
+name: "Grande Anse Wild Atlantic Beach and Seasonal Authorized Leatherback Turtle Conservation Watches"
 location:
   country_code: LC
   latitude: 14.032
-  longitude: -60.900
+  longitude: -60.9
 scores:
-  impact: 8.7
-  uniqueness: 8.3
-  significance: 7.3
-  experience: 7.6
-  depth: 7.1
+  impact: 9.0
+  uniqueness: 9.3
+  significance: 9.2
+  experience: 8.7
+  depth: 8.8
   categories:
-    nature: 8.8
-    photography: 9.2
-    wildlife: 8.5
+    wildlife: 9.7
+    nature: 9.5
+    photography: 9.3
     beaches: 8.6

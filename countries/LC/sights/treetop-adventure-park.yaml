@@ -1,0 +1,16 @@
+id: sight-lc-treetop-adventure-park
+name: "Dennery Treetop Adventure Park Rainforest Zipline Circuit"
+location:
+  country_code: LC
+  latitude: 13.92
+  longitude: -60.94
+scores:
+  impact: 8.6
+  uniqueness: 8.1
+  significance: 7.4
+  experience: 9.2
+  depth: 8.4
+  categories:
+    adventure: 9.4
+    nature: 8.9
+    family: 8.9

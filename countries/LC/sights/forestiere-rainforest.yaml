@@ -1,0 +1,16 @@
+id: sight-lc-forestiere-rainforest
+name: "Forestière Historic French Road Rainforest and Birdwatching Trail"
+location:
+  country_code: LC
+  latitude: 13.968
+  longitude: -60.975
+scores:
+  impact: 8.3
+  uniqueness: 8.5
+  significance: 8.5
+  experience: 8.6
+  depth: 8.4
+  categories:
+    nature: 9.2
+    wildlife: 9.2
+    history: 8.9
