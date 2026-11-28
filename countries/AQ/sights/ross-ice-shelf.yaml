@@ -1,0 +1,17 @@
+id: sight-aq-ross-ice-shelf
+name: "Ross Ice Shelf Great Ice Barrier Expedition Navigation"
+location:
+  country_code: AQ
+  latitude: -78.1
+  longitude: 178
+scores:
+  impact: 9.7
+  uniqueness: 9.7
+  significance: 9.5
+  experience: 8.7
+  depth: 8.5
+  categories:
+    nature: 9.9
+    photography: 9.8
+    adventure: 9.3
+    history: 9.1

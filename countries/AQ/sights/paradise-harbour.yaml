@@ -1,15 +1,16 @@
 id: sight-aq-paradise-harbour
-name: "Paradise Harbour"
+name: "Paradise Harbour Glacial Amphitheatre and Zodiac Wildlife Viewing"
 location:
   country_code: AQ
   latitude: -64.85
   longitude: -62.9
 scores:
-  impact: 9.3
-  uniqueness: 9.0
-  significance: 8.4
-  experience: 8.9
-  depth: 8.4
+  impact: 9.6
+  uniqueness: 9.3
+  significance: 8.8
+  experience: 9.4
+  depth: 9.0
   categories:
-    nature: 9.3
-    photography: 9.3
+    nature: 9.7
+    photography: 9.8
+    wildlife: 9.4

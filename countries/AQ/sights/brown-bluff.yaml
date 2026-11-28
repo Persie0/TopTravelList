@@ -1,16 +1,16 @@
 id: sight-aq-brown-bluff
-name: "Brown Bluff"
+name: "Brown Bluff Volcanic Cliffs and Adélie and Gentoo Penguin Colonies"
 location:
   country_code: AQ
   latitude: -63.533333
   longitude: -56.866667
 scores:
-  impact: 9.0
-  uniqueness: 8.9
-  significance: 8.7
-  experience: 8.6
-  depth: 8.0
+  impact: 9.2
+  uniqueness: 9.1
+  significance: 8.9
+  experience: 9.0
+  depth: 8.7
   categories:
-    nature: 9.0
-    wildlife: 9.0
-    photography: 9.1
+    wildlife: 9.6
+    nature: 9.5
+    photography: 9.6

@@ -1,15 +1,16 @@
 id: sight-aq-taylor-valley
-name: "Taylor Valley (designated visitor zone)"
+name: "Taylor Valley McMurdo Dry Valleys Designated Visitor Zone"
 location:
   country_code: AQ
   latitude: -77.626389
   longitude: 163.056944
 scores:
-  impact: 9.0
-  uniqueness: 9.3
-  significance: 9.2
-  experience: 8.3
-  depth: 7.5
+  impact: 9.3
+  uniqueness: 9.8
+  significance: 9.5
+  experience: 8.4
+  depth: 8.5
   categories:
-    nature: 9.3
-    photography: 9.1
+    nature: 9.8
+    photography: 9.6
+    adventure: 9.1
