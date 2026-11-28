@@ -1,0 +1,16 @@
+id: sight-gd-grenada-sailing-week
+name: "Grenada Sailing Week International Yacht Racing"
+location:
+  country_code: GD
+  latitude: 12
+  longitude: -61.756
+scores:
+  impact: 8.5
+  uniqueness: 8.4
+  significance: 8.5
+  experience: 9.0
+  depth: 8.5
+  categories:
+    adventure: 9.4
+    photography: 9.0
+    culture: 8.7

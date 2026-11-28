@@ -1,0 +1,16 @@
+id: sight-gd-carriacou-carnival
+name: "Carriacou Kayak Mas Carnival and UNESCO Shakespeare Mas"
+location:
+  country_code: GD
+  latitude: 12.483
+  longitude: -61.458
+scores:
+  impact: 9.0
+  uniqueness: 9.6
+  significance: 9.5
+  experience: 9.0
+  depth: 8.9
+  categories:
+    culture: 9.8
+    history: 9.4
+    photography: 9.4

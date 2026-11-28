@@ -1,0 +1,16 @@
+id: sight-gd-house-of-chocolate
+name: "House of Chocolate Grenada Cacao Museum and Tasting"
+location:
+  country_code: GD
+  latitude: 12.051
+  longitude: -61.754
+scores:
+  impact: 7.8
+  uniqueness: 8.3
+  significance: 8.4
+  experience: 8.7
+  depth: 8.1
+  categories:
+    food: 9.3
+    culture: 8.9
+    history: 8.7
