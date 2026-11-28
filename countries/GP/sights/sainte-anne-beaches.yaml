@@ -1,0 +1,16 @@
+id: sight-gp-sainte-anne-beaches
+name: "Sainte-Anne La Caravelle and Bourg Beaches and Creole Waterfront"
+location:
+  country_code: GP
+  latitude: 16.221
+  longitude: -61.394
+scores:
+  impact: 8.9
+  uniqueness: 8.2
+  significance: 7.2
+  experience: 9.0
+  depth: 8.0
+  categories:
+    beaches: 9.5
+    relaxation: 9.3
+    photography: 9.2
