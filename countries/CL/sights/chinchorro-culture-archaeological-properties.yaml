@@ -1,15 +1,15 @@
 id: sight-cl-chinchorro-culture-archaeological-properties
-name: "Chinchorro Culture Archaeological Properties"
+name: "Chinchorro Culture Archaeological Properties and Azapa and Colón 10 Museum Visits"
 location:
   country_code: CL
-  latitude: -18.4800
-  longitude: -70.3100
+  latitude: -18.48
+  longitude: -70.31
 scores:
-  impact: 8.3
-  uniqueness: 9.6
+  impact: 8.8
+  uniqueness: 9.7
   significance: 9.8
-  experience: 8.2
-  depth: 8.0
+  experience: 8.5
+  depth: 8.8
   categories:
     history: 9.8
     culture: 9.5

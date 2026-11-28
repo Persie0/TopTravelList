@@ -1,0 +1,16 @@
+id: sight-cl-valparaiso-cerro-abajo
+name: "Valparaíso Cerro Abajo International Urban Downhill Mountain Bike Race"
+location:
+  country_code: CL
+  latitude: -33.045
+  longitude: -71.62
+scores:
+  impact: 9.0
+  uniqueness: 9.5
+  significance: 8.9
+  experience: 9.2
+  depth: 8.5
+  categories:
+    adventure: 9.6
+    photography: 9.5
+    culture: 9.1

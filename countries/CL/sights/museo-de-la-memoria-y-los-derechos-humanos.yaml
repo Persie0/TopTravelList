@@ -1,15 +1,15 @@
 id: sight-cl-museo-de-la-memoria-y-los-derechos-humanos
-name: "Museo de la Memoria y los Derechos Humanos"
+name: "Santiago Museo de la Memoria y los Derechos Humanos Documentary Exhibitions"
 location:
   country_code: CL
-  latitude: -33.4390
-  longitude: -70.6800
+  latitude: -33.439
+  longitude: -70.68
 scores:
-  impact: 7.8
-  uniqueness: 8.4
-  significance: 9.0
-  experience: 8.3
-  depth: 7.6
+  impact: 8.7
+  uniqueness: 9.0
+  significance: 9.6
+  experience: 9.0
+  depth: 9.1
   categories:
-    history: 9.4
-    culture: 8.8
+    history: 9.7
+    culture: 9.3

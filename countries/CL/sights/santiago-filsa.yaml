@@ -1,0 +1,16 @@
+id: sight-cl-santiago-filsa
+name: "Santiago International Book Fair FILSA at Estación Mapocho"
+location:
+  country_code: CL
+  latitude: -33.432
+  longitude: -70.654
+scores:
+  impact: 8.5
+  uniqueness: 8.5
+  significance: 9.0
+  experience: 8.9
+  depth: 8.8
+  categories:
+    culture: 9.4
+    history: 8.7
+    family: 8.8

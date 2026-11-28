@@ -1,16 +1,18 @@
 id: sight-cl-elqui-valley
-name: "Elqui Valley"
+name: "Elqui Valley Pisco Distillery Heritage and Andean Village Landscape"
 location:
   country_code: CL
-  latitude: -30.1000
-  longitude: -70.4500
+  latitude: -30.1
+  longitude: -70.45
 scores:
-  impact: 8.3
-  uniqueness: 8.2
-  significance: 7.3
-  experience: 8.7
-  depth: 8.4
+  impact: 8.8
+  uniqueness: 8.9
+  significance: 8.6
+  experience: 9.0
+  depth: 9.0
   categories:
-    photography: 8.9
-    food: 8.6
+    food: 9.3
+    culture: 9.3
+    nature: 9.2
+    photography: 9.2
     relaxation: 8.7
