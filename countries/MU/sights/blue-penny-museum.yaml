@@ -1,15 +1,15 @@
 id: sight-mu-blue-penny-museum
-name: "Blue Penny Museum"
+name: "Blue Penny Museum Original 1847 Post Office Stamps and Mauritian History"
 location:
   country_code: MU
-  latitude: -20.1620
-  longitude: 57.4960
+  latitude: -20.162
+  longitude: 57.496
 scores:
-  impact: 7.3
-  uniqueness: 8.7
-  significance: 8.6
-  experience: 8.0
-  depth: 7.3
+  impact: 8.6
+  uniqueness: 9.7
+  significance: 9.6
+  experience: 8.6
+  depth: 8.8
   categories:
-    history: 9.0
-    culture: 8.5
+    history: 9.7
+    culture: 9.4
