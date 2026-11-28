@@ -1619,3 +1619,89 @@ Scope decisions: Seville Emancipation Jubilee is a major public vigil (https://j
 - Overall: **86.80**. No perfect 10.
 - Limitations: Shared Institute complex location https://maps.me/catalog/education/amenity-college/institute-of-jamaica-9223372037230029296/; current exhibit selection not independently verified.
 
+## Pass 478 — Jamaican flagship recalibration and regional attractions (2026-11-28)
+
+### sight-jm-bob-marley-museum — Bob Marley Museum — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/bob-marley-museum.yaml)
+- Action: rating correction from 88.45
+- Precise subject: rating correction; original residence and personal recording studio at 56 Hope Road, excludes current Tuff Gong International studio at another address.
+- Location: 18.019, -76.782; representative point.
+- Evidence status: source-linked-unverified (primary pages and/or indexed excerpts consulted; full independent verification incomplete).
+- Evidence: Official tour documents original bedroom, studio, clothing, awards and international record collection; National Heritage Trust confirms historic original residence. The combined evidence justifies stronger significance and depth than the original 88.45. — [source 1](https://www.bobmarleymuseum.com/bob-marley-home-museum-tour/), [source 2](https://www.jnht.gov.jm/site_bob_marley_museum.php); accessed 2026-11-28.
+- Worldwide peers: Graceland (USA): greater estate and exhibition breadth; Motown Museum (USA): broader original label history; Finca Vigía (Cuba): comparable original residence; Nine Mile (Jamaica): distinct birthplace and burial place.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9 / 9.4 / 9.6 / 9 / 8.8. Original domestic and recording spaces make a strong impact; irreplaceable biographical context supports uniqueness; global reggae influence supports significance 9.6; established guided tour gives experience; original rooms and extensive collection support depth. Culture 9.6 reflects original musical heritage and collections.
+- Categories: culture: 9.6, history: 9.4.
+- Overall: **92.00**. No perfect 10.
+- Limitations: Existing coordinates retained; precise exhibit availability and admission unverified.
+
+### sight-jm-archaeological-ensemble-port-royal — The Archaeological Ensemble of 17th Century Port Royal — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/archaeological-ensemble-port-royal.yaml)
+- Action: rating correction from 89.20
+- Precise subject: rating correction; 17th-century terrestrial and submerged archaeological ensemble, with publicly accessible interpretation only; existing Fort Charles is a legacy component overlap, not an additional independent heritage value.
+- Location: 17.935, -76.842; representative point.
+- Evidence status: source-linked-unverified (primary pages and/or indexed excerpts consulted; full independent verification incomplete).
+- Evidence: UNESCO's 2025 inscription describes unusually well-preserved underwater remains and urban layout, global trade and enslaved Africans' historical role; committee decision requests completion of museum installation. This warrants stronger intrinsic scores than original 89.20, but not a full-access dive or completed museum assumption. — [source 1](https://whc.unesco.org/en/list/1595/), [source 2](https://whc.unesco.org/en/decisions/8966); accessed 2026-11-28.
+- Worldwide peers: Pompeii (Italy): much more visible extensive urban fabric; Pavlopetri (Greece): comparable submerged archaeology but different period; Cartagena (Colombia): greater standing architectural ensemble; Old Havana (Cuba): more immersive urban heritage.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9 / 9.5 / 9.7 / 8.4 / 9. Historic port context gives impact; unusually preserved submerged colonial town supports uniqueness 9.5; globally important trade, slavery and archaeology support significance 9.7; visible public heritage provides moderate experience; combined evidence and interpretation give depth. History 9.6 justified by original archaeological record rather than inscription alone.
+- Categories: history: 9.6, architecture: 8.6.
+- Overall: **91.75**. No perfect 10.
+- Limitations: Existing coordinates retained; few standing pre-earthquake structures; no assumed dive access, excavation, museum completion or viewing of submerged remains.
+
+### sight-jm-luminous-lagoon — Luminous Lagoon — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/luminous-lagoon.yaml)
+- Action: rating correction from 86.45
+- Precise subject: rating correction; bioluminescent lagoon observation on lawful night excursions, not unrelated rafting.
+- Location: 18.493, -77.629; representative point.
+- Evidence status: source-linked-unverified (primary pages and/or indexed excerpts consulted; full independent verification incomplete).
+- Evidence: Peer-reviewed marine research documents brilliant dinoflagellate bioluminescence in Falmouth Harbor and measurements of its intensity; government visitor overview confirms the attraction. Original 86.45 understated visual and ecological distinctiveness. — [source 1](https://elischolar.library.yale.edu/journal_of_marine_research/1062/), [source 2](https://jis.gov.jm/information/get-the-facts/attractive-water-features-in-jamaica/); accessed 2026-11-28.
+- Worldwide peers: Mosquito Bay (Puerto Rico): comparable bioluminescent spectacle; Laguna Grande (Puerto Rico): comparable dinoflagellate lagoon; Vaadhoo (Maldives): more intermittent beach phenomenon; Waitomo (New Zealand): distinct glowworm mechanism and cave setting.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.3 / 9.5 / 8.9 / 9.1 / 7.8. Exceptional moving-water light gives impact; sustained localized bioluminescence supports uniqueness 9.5; scientific research and ecosystem interest support significance; night observation is memorable; single focused phenomenon limits depth. Nature 9.5 reflects the documented unusual process, not a claim of global brightness rank.
+- Categories: nature: 9.5, photography: 9, adventure: 9.
+- Overall: **90.90**. No perfect 10.
+- Limitations: Existing coordinates retained; intensity varies and historical research does not establish present water quality or brightness.
+
+### sight-jm-firefly-estate — Firefly Estate and Noël Coward Historic House — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/firefly-estate.yaml)
+- Action: new
+- Precise subject: new; writer's historic house, burial site and coastal panorama.
+- Location: 18.393135, -76.897237; representative point.
+- Evidence status: source-linked-unverified (primary pages and/or indexed excerpts consulted; full independent verification incomplete).
+- Evidence: National Heritage Trust identifies Coward's former home; tourism board describes the estate and grounds. — [source 1](https://www.jnht.gov.jm/site_firefly_house.php), [source 2](https://www.visitjamaica.com/listing/firefly/525/); accessed 2026-11-28.
+- Worldwide peers: Finca Vigía (Cuba): greater preserved literary estate; Shakespeare's Birthplace (UK): greater global literary recognition; Villa Ephrussi (France): richer architecture and gardens; Greenwood (Jamaica): different plantation heritage.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.6 / 8.7 / 8.8 / 8.4 / 8.2. Panoramic setting supplies impact; artist's original home adds distinction; literary history supports significance; house and garden provide experience; modest footprint limits depth.
+- Categories: history: 9, culture: 9.1, photography: 9.1.
+- Overall: **85.95**. No perfect 10.
+- Limitations: Representative estate point https://en.wikipedia.org/wiki/Firefly_Estate ; exact entrance and current opening unverified.
+
+### sight-jm-mystic-mountain-adventure — Mystic Mountain Rainforest Chairlift and Bobsled Adventure — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/mystic-mountain-adventure.yaml)
+- Action: new
+- Precise subject: new; integrated aerial lift and themed rainforest adventure park, distinct from Dunn's River Falls.
+- Location: 18.41468, -77.12717; representative point.
+- Evidence status: source-linked-unverified (primary pages and/or indexed excerpts consulted; full independent verification incomplete).
+- Evidence: Official tourism describes chairlift panoramas; government visitor overview confirms rainforest bobsled ride. — [source 1](https://www.visitjamaica.com/listing/mystic-mountain/49/), [source 2](https://jis.gov.jm/jamaica/attractions/); accessed 2026-11-28.
+- Worldwide peers: Skyline Queenstown (New Zealand): broader mountain adventure panorama; Sentosa (Singapore): larger attractions portfolio; Parque Barrancas (Mexico): greater canyon scale; Dunn's River Falls (Jamaica): natural cascade rather than built rides.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.5 / 7.7 / 9.1 / 8.5. Canopy panoramas and rides give impact; Jamaica bobsled theme adds distinction; mainly recreational significance; multiple attractions provide strong experience and depth.
+- Categories: adventure: 9.2, family: 9.1, photography: 9.
+- Overall: **85.20**. No perfect 10.
+- Limitations: Mapped attraction https://mapcarta.com/W374192693; current ride status and safety unverified.
+
+### sight-jm-jamnesia-surf-culture — Jamnesia and Bull Bay Surf Culture Experience — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/jamnesia-surf-culture.yaml)
+- Action: new
+- Precise subject: new; locally rooted surfing experience and associated culture at Bull Bay, not accommodation quality or other surf beaches.
+- Location: 17.94128, -76.68779; representative point.
+- Evidence status: source-linked-unverified (primary pages and/or indexed excerpts consulted; full independent verification incomplete).
+- Evidence: Official tourism identifies Jamnesia as an established surf-learning location; mapped venue corroborates location. — [source 1](https://www.visitjamaica.com/experiences/things-to-do/outdoor-activities/surfing/), [source 2](https://mapcarta.com/N4574878963); accessed 2026-11-28.
+- Worldwide peers: Ericeira (Portugal): greater surf landscape and wave variety; North Shore Oahu (USA): greater international surf significance; Taghazout (Morocco): broader surf village; Boston Bay (Jamaica): distinct surf locality.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.4 / 8.8 / 8.5 / 8.9 / 8.4. Coastal waves and local culture support impact; home-grown surf scene provides uniqueness; regional sport culture supports significance; instruction and surfing offer experience; localized scope limits depth.
+- Categories: adventure: 9.1, culture: 9, nature: 8.6.
+- Overall: **85.95**. No perfect 10.
+- Limitations: Current instruction, sea conditions and event programming unverified.
+

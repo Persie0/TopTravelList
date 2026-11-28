@@ -1,0 +1,16 @@
+id: sight-jm-mystic-mountain-adventure
+name: "Mystic Mountain Rainforest Chairlift and Bobsled Adventure"
+location:
+  country_code: JM
+  latitude: 18.41468
+  longitude: -77.12717
+scores:
+  impact: 8.8
+  uniqueness: 8.5
+  significance: 7.7
+  experience: 9.1
+  depth: 8.5
+  categories:
+    adventure: 9.2
+    family: 9.1
+    photography: 9.0

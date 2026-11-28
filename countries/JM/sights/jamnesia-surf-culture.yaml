@@ -1,0 +1,16 @@
+id: sight-jm-jamnesia-surf-culture
+name: "Jamnesia and Bull Bay Surf Culture Experience"
+location:
+  country_code: JM
+  latitude: 17.94128
+  longitude: -76.68779
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 8.5
+  experience: 8.9
+  depth: 8.4
+  categories:
+    adventure: 9.1
+    culture: 9.0
+    nature: 8.6
