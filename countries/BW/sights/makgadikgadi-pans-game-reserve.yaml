@@ -1,16 +1,17 @@
 id: sight-bw-makgadikgadi-pans-game-reserve
-name: "Makgadikgadi Pans Game Reserve"
+name: "Makgadikgadi Pans Game Reserve Boteti River and Seasonal Zebra Migration Safaris"
 location:
   country_code: BW
-  latitude: -20.4500
-  longitude: 24.6500
+  latitude: -20.45
+  longitude: 24.65
 scores:
-  impact: 8.7
-  uniqueness: 8.8
-  significance: 8.3
-  experience: 8.8
-  depth: 8.3
+  impact: 9.3
+  uniqueness: 9.3
+  significance: 9.1
+  experience: 9.0
+  depth: 9.1
   categories:
-    wildlife: 9.3
-    nature: 9.2
-    photography: 9.0
+    wildlife: 9.8
+    nature: 9.5
+    photography: 9.5
+    adventure: 9.2

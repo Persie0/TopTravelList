@@ -1,17 +1,17 @@
 id: sight-bw-tsodilo-hills
-name: "Tsodilo Hills"
+name: "Tsodilo Hills UNESCO Rock Art Sacred Landscape and Guided Archaeological Trails"
 location:
   country_code: BW
-  latitude: -18.750000
+  latitude: -18.75
   longitude: 21.733333
 scores:
-  impact: 8.5
-  uniqueness: 9.3
-  significance: 9.6
-  experience: 8.2
-  depth: 8.2
+  impact: 9.0
+  uniqueness: 9.7
+  significance: 9.9
+  experience: 8.8
+  depth: 9.0
   categories:
-    history: 9.7
-    culture: 9.6
-    nature: 8.6
-    photography: 8.9
+    history: 9.9
+    culture: 9.8
+    nature: 9.0
+    photography: 9.3

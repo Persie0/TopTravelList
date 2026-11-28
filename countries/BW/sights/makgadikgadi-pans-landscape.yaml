@@ -1,16 +1,17 @@
 id: sight-bw-makgadikgadi-pans-landscape
-name: "Makgadikgadi Pans Landscape"
+name: "Makgadikgadi Salt Pans Landscape Guided Dry-season Expeditions Stargazing and Meerkat Observation"
 location:
   country_code: BW
-  latitude: -20.9000
-  longitude: 25.8200
+  latitude: -20.9
+  longitude: 25.82
 scores:
   impact: 9.6
-  uniqueness: 9.6
-  significance: 8.6
-  experience: 8.7
-  depth: 8.9
+  uniqueness: 9.7
+  significance: 9.0
+  experience: 9.3
+  depth: 9.3
   categories:
-    nature: 9.6
-    photography: 9.8
-    adventure: 9.1
+    nature: 9.7
+    photography: 9.9
+    adventure: 9.6
+    wildlife: 9.4

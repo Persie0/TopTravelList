@@ -1,16 +1,17 @@
 id: sight-bw-nxai-pan-national-park
-name: "Nxai Pan National Park"
+name: "Nxai Pan National Park Seasonal Chobe–Nxai Zebra Migration and Wildlife Safaris"
 location:
   country_code: BW
-  latitude: -19.9250
-  longitude: 24.7660
+  latitude: -19.925
+  longitude: 24.766
 scores:
-  impact: 8.6
-  uniqueness: 8.7
-  significance: 8.0
+  impact: 9.4
+  uniqueness: 9.4
+  significance: 9.3
   experience: 8.8
-  depth: 8.2
+  depth: 9.0
   categories:
-    nature: 9.1
-    wildlife: 9.1
-    photography: 9.0
+    wildlife: 9.8
+    nature: 9.6
+    photography: 9.5
+    adventure: 9.2

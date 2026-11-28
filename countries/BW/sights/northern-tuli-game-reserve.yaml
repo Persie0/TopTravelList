@@ -1,16 +1,17 @@
 id: sight-bw-northern-tuli-game-reserve
-name: "Northern Tuli Game Reserve"
+name: "Northern Tuli Game Reserve Mashatu Wildlife Cycling Walking and Photographic Hide Safaris"
 location:
   country_code: BW
-  latitude: -22.2000
-  longitude: 29.0500
+  latitude: -22.2
+  longitude: 29.05
 scores:
-  impact: 8.8
-  uniqueness: 8.7
-  significance: 8.4
-  experience: 8.7
-  depth: 8.4
+  impact: 9.2
+  uniqueness: 9.2
+  significance: 8.9
+  experience: 9.4
+  depth: 9.3
   categories:
-    nature: 9.1
-    wildlife: 9.4
-    photography: 9.1
+    wildlife: 9.7
+    nature: 9.4
+    photography: 9.8
+    adventure: 9.6
