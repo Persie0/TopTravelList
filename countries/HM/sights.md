@@ -14,7 +14,7 @@ This is the **complete ranking for this country's available dataset**, using abs
 
 | Rank | Destination (click for YAML) | Type | Overall /100 | Categories /10 (best first) | I / U / S / E / D | GPS → Google Maps | Name + country search |
 | ---: | --- | --- | ---: | --- | --- | --- | --- |
-| 1 | [Heard and McDonald Islands](sights/heard-mcdonald-islands.yaml) | Island | **88.85** | **Nature 9.2**, **Wildlife 9.1** | 8.9 / 9.3 / 9.2 / 8.0 / 8.5 | [-53.1, 73.5](https://www.google.com/maps/search/?api=1&query=-53.1,73.5) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Heard%20and%20McDonald%20Islands%2C%20Heard%20Island%20and%20McDonald%20Islands) |
+| 1 | [Heard and McDonald Islands Volcanic and Glacial UNESCO Natural Heritage (Permit Required)](sights/heard-mcdonald-islands.yaml) | Island | **91.85** | **Nature 9.2**, **Wildlife 9.1** | 9.3 / 9.7 / 9.6 / 8.0 / 8.5 | [-53.1, 73.5](https://www.google.com/maps/search/?api=1&query=-53.1,73.5) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Heard%20and%20McDonald%20Islands%20Volcanic%20and%20Glacial%20UNESCO%20Natural%20Heritage%20%28Permit%20Required%29%2C%20Heard%20Island%20and%20McDonald%20Islands) |
 
 ---
 

@@ -1,13 +1,13 @@
 id: sight-hm-heard-mcdonald-islands
-name: "Heard and McDonald Islands"
+name: "Heard and McDonald Islands Volcanic and Glacial UNESCO Natural Heritage (Permit Required)"
 location:
   country_code: HM
   latitude: -53.1
   longitude: 73.5
 scores:
-  impact: 8.9
-  uniqueness: 9.3
-  significance: 9.2
+  impact: 9.3
+  uniqueness: 9.7
+  significance: 9.6
   experience: 8.0
   depth: 8.5
   categories:
