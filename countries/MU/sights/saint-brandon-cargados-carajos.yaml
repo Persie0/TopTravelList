@@ -1,15 +1,17 @@
 id: sight-mu-saint-brandon-cargados-carajos
-name: "Saint Brandon (Cargados Carajos)"
+name: "Saint Brandon Cargados Carajos Remote Atoll Wildlife and Permitted Fly Fishing Expedition"
 location:
   country_code: MU
-  latitude: -16.6000
-  longitude: 59.6500
+  latitude: -16.6
+  longitude: 59.65
 scores:
-  impact: 8.7
-  uniqueness: 8.9
-  significance: 8.4
-  experience: 8.1
-  depth: 8.5
+  impact: 9.1
+  uniqueness: 9.4
+  significance: 9.2
+  experience: 8.9
+  depth: 9.1
   categories:
-    nature: 9.0
-    wildlife: 8.8
+    nature: 9.6
+    wildlife: 9.5
+    adventure: 9.5
+    photography: 9.4
