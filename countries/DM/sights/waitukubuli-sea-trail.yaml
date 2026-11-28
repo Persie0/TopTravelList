@@ -1,16 +1,17 @@
 id: sight-dm-waitukubuli-sea-trail
-name: "Waitukubuli Sea Trail"
+name: "Waitukubuli Sea Trail 60 km Coastal Kayaking Traverse"
 location:
   country_code: DM
-  latitude: 15.390
+  latitude: 15.39
   longitude: -61.435
 scores:
-  impact: 8.8
-  uniqueness: 9.0
-  significance: 7.2
-  experience: 8.7
-  depth: 8.9
+  impact: 9.1
+  uniqueness: 9.5
+  significance: 8.8
+  experience: 9.3
+  depth: 9.3
   categories:
-    adventure: 9.4
-    nature: 9.0
-    photography: 9.1
+    adventure: 9.7
+    photography: 9.4
+    nature: 9.4
+    culture: 8.8

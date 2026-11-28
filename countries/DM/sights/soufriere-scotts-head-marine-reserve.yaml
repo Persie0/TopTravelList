@@ -1,17 +1,17 @@
 id: sight-dm-soufriere-scotts-head-marine-reserve
-name: "Soufrière-Scotts Head Marine Reserve"
+name: "Soufrière–Scotts Head Marine Reserve Submerged Volcanic Crater and Coral Wall Diving"
 location:
   country_code: DM
-  latitude: 15.230000
+  latitude: 15.23
   longitude: -61.383333
 scores:
-  impact: 9.1
-  uniqueness: 9.0
-  significance: 8.5
-  experience: 9.0
-  depth: 8.7
+  impact: 9.4
+  uniqueness: 9.5
+  significance: 9.1
+  experience: 9.5
+  depth: 9.1
   categories:
-    nature: 9.4
-    wildlife: 9.2
-    adventure: 9.4
-    photography: 9.3
+    adventure: 9.7
+    nature: 9.6
+    photography: 9.5
+    wildlife: 9.5

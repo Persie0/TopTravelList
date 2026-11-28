@@ -1,0 +1,16 @@
+id: sight-dm-bwa-nef-falls
+name: "Bwa Nef Falls and Narrow Rainforest Canyon"
+location:
+  country_code: DM
+  latitude: 15.617
+  longitude: -61.409
+scores:
+  impact: 8.6
+  uniqueness: 8.6
+  significance: 7.8
+  experience: 8.6
+  depth: 8.1
+  categories:
+    nature: 9.2
+    photography: 9.2
+    adventure: 9.0

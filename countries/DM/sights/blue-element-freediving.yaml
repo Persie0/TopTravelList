@@ -1,0 +1,16 @@
+id: sight-dm-blue-element-freediving
+name: "Blue Element International Depth Freediving Competition and Training"
+location:
+  country_code: DM
+  latitude: 15.23
+  longitude: -61.36
+scores:
+  impact: 8.8
+  uniqueness: 9.2
+  significance: 9.0
+  experience: 9.2
+  depth: 8.8
+  categories:
+    adventure: 9.7
+    culture: 8.9
+    photography: 8.9

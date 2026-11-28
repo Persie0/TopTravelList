@@ -1,0 +1,16 @@
+id: sight-dm-soufriere-sulphur-springs
+name: "Soufrière Sulphur Springs Geothermal Valley and Mineral Pools"
+location:
+  country_code: DM
+  latitude: 15.235
+  longitude: -61.348
+scores:
+  impact: 8.5
+  uniqueness: 8.7
+  significance: 8.3
+  experience: 8.6
+  depth: 8.2
+  categories:
+    nature: 9.1
+    relaxation: 9.1
+    photography: 8.9
