@@ -1,0 +1,17 @@
+id: sight-tz-serengeti-balloon-safari
+name: "Serengeti Hot Air Balloon Wildlife and Seasonal Migration Safaris"
+location:
+  country_code: TZ
+  latitude: -2.45
+  longitude: 34.83
+scores:
+  impact: 9.8
+  uniqueness: 9.3
+  significance: 9.0
+  experience: 9.6
+  depth: 8.5
+  categories:
+    wildlife: 9.8
+    nature: 9.7
+    photography: 9.9
+    adventure: 9.4

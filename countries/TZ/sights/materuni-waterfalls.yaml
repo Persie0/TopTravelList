@@ -1,0 +1,18 @@
+id: sight-tz-materuni-waterfalls
+name: "Materuni Waterfall and Chagga Coffee Farm Cultural Hike"
+location:
+  country_code: TZ
+  latitude: -3.25
+  longitude: 37.38
+scores:
+  impact: 8.6
+  uniqueness: 8.5
+  significance: 8.1
+  experience: 8.9
+  depth: 8.5
+  categories:
+    nature: 9.2
+    photography: 9.3
+    culture: 9.0
+    food: 8.9
+    adventure: 9.0

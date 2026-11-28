@@ -1,15 +1,18 @@
 id: sight-tz-gombe-national-park
-name: "Gombe National Park"
+name: "Gombe National Park Chimpanzee Trekking and Long-term Primate Research Heritage"
 location:
   country_code: TZ
   latitude: -4.683333
   longitude: 29.758333
 scores:
-  impact: 9.1
-  uniqueness: 9.4
-  significance: 9.5
-  experience: 9.2
-  depth: 8.5
+  impact: 9.4
+  uniqueness: 9.6
+  significance: 9.8
+  experience: 9.3
+  depth: 9.0
   categories:
-    nature: 9.3
-    wildlife: 9.6
+    wildlife: 9.9
+    nature: 9.5
+    photography: 9.5
+    history: 9.3
+    adventure: 9.2
