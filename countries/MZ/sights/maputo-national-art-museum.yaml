@@ -1,0 +1,15 @@
+id: sight-mz-maputo-national-art-museum
+name: "Maputo National Art Museum Mozambican Modern Art"
+location:
+  country_code: MZ
+  latitude: -25.966
+  longitude: 32.575
+scores:
+  impact: 7.8
+  uniqueness: 8.6
+  significance: 9.0
+  experience: 8.3
+  depth: 8.5
+  categories:
+    culture: 9.5
+    history: 9.0

@@ -1,0 +1,16 @@
+id: sight-mz-maputo-fortress
+name: "Maputo Fortress of Nossa Senhora da Conceição Historical Museum"
+location:
+  country_code: MZ
+  latitude: -25.971
+  longitude: 32.574
+scores:
+  impact: 7.9
+  uniqueness: 8.4
+  significance: 8.8
+  experience: 8.1
+  depth: 7.9
+  categories:
+    history: 9.2
+    architecture: 8.8
+    culture: 8.7
