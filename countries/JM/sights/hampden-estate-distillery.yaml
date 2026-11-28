@@ -1,0 +1,16 @@
+id: sight-jm-hampden-estate-distillery
+name: "Hampden Estate Historic Distillery and Sugar Industry Tour"
+location:
+  country_code: JM
+  latitude: 18.44008
+  longitude: -77.74384
+scores:
+  impact: 8.5
+  uniqueness: 9.0
+  significance: 8.9
+  experience: 8.7
+  depth: 8.8
+  categories:
+    history: 9.1
+    culture: 9.2
+    food: 8.8

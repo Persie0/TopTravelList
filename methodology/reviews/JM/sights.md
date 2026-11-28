@@ -1103,3 +1103,103 @@ Initial inventory, not exhaustive. Numeric ratings are provisional editorial dec
 - Overall: **85.60**. No perfect 10.
 - Limitations: Representative northern park waters, not exact excursion meeting point; coral condition and current operations unverified.
 
+## Pass 473 — Jamaican living heritage, food, industrial estates and coastal cliffs (2026-11-28)
+
+### sight-jm-charles-town-maroon-museum — Charles Town Maroon Museum and Asafu Yard Cultural Experience — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/charles-town-maroon-museum.yaml)
+- Action: new
+- Precise subject: Community-led museum, public performances and heritage yard, excluding private ceremonies or duplication of Moore Town and Accompong.
+- Location: 18.2356, -76.6557; representative point.
+- Evidence status: fact-checked (material identity and documented experience; current operations not verified).
+- Evidence: National Heritage Trust identifies Charles Town as one of four major Maroon settlements, with a museum, library and annual celebrations at Asafu Ground. National park management describes guided visits incorporating songs and dance, with nearby hikes. — [source 1](https://www.jnht.gov.jm/CharlesTown.php), [source 2](https://www.blueandjohncrowmountains.org/sustainable-tourism/community-buffer-zones-sites/charles-town-maroons); accessed 2026-11-28.
+- Worldwide peers: Moore Town (Jamaica): stronger distinct mountain-waterfall component; Accompong (Jamaica): larger annual festival experience; San Basilio de Palenque (Colombia): comparable living resistance heritage; Trench Town Culture Yard (Jamaica): different musical origin narrative.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 9.3 / 9.4 / 9.2 / 8.9. Original community setting gives impact; distinctive Windward Maroon identity gives rarity; resistance heritage and local continuity give significance; host-led interpretation and public performances deepen engagement; museum, yard and optional hikes support depth.
+- Categories: culture: 9.4, history: 9.4, nature: 8.7.
+- Overall: **91.15**. No perfect 10.
+- Limitations: Representative council location https://jamaica.worldplaces.me/view-place/79345807-charles-town-maroon-council.html; community consent and current programming required. Two primary sources inspected in full, coordinates based on a directory.
+
+### sight-jm-cunha-cunha-pass — Cunha Cunha Pass Maroon Heritage Trail and Giant Swallowtail Habitat — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/cunha-cunha-pass.yaml)
+- Action: new
+- Precise subject: Bowden Pen guided historical forest traverse and butterfly habitat, excluding Ecclesdown birding and the mountain summit route.
+- Location: 18.01834, -76.38083; representative point.
+- Evidence status: fact-checked (material identity and documented experience; current operations not verified).
+- Evidence: National park management confirms centuries-old Maroon trails, community walking tours and giant swallowtail habitat. Jamaica Tour Society describes restoration of the pass in 2002 and a two-day guided experience. NEPA recovery-plan page confirms the butterfly's Jamaican endemism. — [source 1](https://www.blueandjohncrowmountains.org/do/community-tours), [source 2](https://www.jamaica-tour-society.com/jts2/?q=node/192); accessed 2026-11-28.
+- Worldwide peers: Comandancia de La Plata (Cuba): distinct historical forest trek; Waitukubuli National Trail (Dominica): much longer route; Camino de Cruces (Panama): similar historic forest passage; Monteverde (Costa Rica): more extensive biodiversity interpretation.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9 / 9.3 / 9.3 / 8.9 / 9. Immersive forest hike supplies impact; historical Maroon routes and localized butterfly give distinctiveness; combined conservation and human history support significance; guided walking offers rewarding experience; multi-stage route gives depth.
+- Categories: nature: 9.3, adventure: 9.3, wildlife: 9.2, history: 9.
+- Overall: **91.20**. No perfect 10.
+- Limitations: Coordinates are representative Bowden Pen settlement https://mapcarta.com/N6980153915, not exact wildlife location; no guaranteed butterfly sighting or current access. NEPA https://www.nepa.gov.jm/index.php/node/541 supports endemism; no current Red List status assumed.
+
+### sight-jm-boston-jerk-heritage — Boston Jerk Centre and Traditional Jamaican Jerk Cooking Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/boston-jerk-heritage.yaml)
+- Action: new
+- Precise subject: Historic cluster of jerk pits and culinary experience, not a rating of individual restaurants or Boston Beach.
+- Location: 18.15991, -76.35687; representative point.
+- Evidence status: source-linked-unverified (indexed excerpts and/or pages checked; provisional editorial score).
+- Evidence: Official tourism credits Boston with early commercial jerk cooking and identifies existing historic pit sites. National Library describes Portland's jerk culinary heritage. Jamaica Star reported actual visitors and traditional cooking in 2025 (indexed excerpt only; full page returned 502). — [source 1](https://www.visitjamaica.com/listing/boston/515/), [source 2](https://nlj.gov.jm/history-notes-jamaica/); accessed 2026-11-28.
+- Worldwide peers: Djemaa el-Fnaa (Morocco): larger market and performance setting; Oaxaca's traditional markets (Mexico): broader food diversity; Penang hawker heritage (Malaysia): more extensive urban culinary circuit; Baracoa cacao route (Cuba): deeper production tour.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.5 / 9.3 / 9.3 / 9.1 / 8. Sensory cooking and sampling provide impact; origin-linked jerk technique gives distinction; global culinary influence supports significance; authentic food experience is rewarding; compact food cluster limits depth. Food 9.5 reflects traditional origin-linked cooking rather than luxury or market size.
+- Categories: food: 9.5, culture: 9.3, history: 8.9.
+- Overall: **89.00**. No perfect 10.
+- Limitations: Representative centre point https://jamaica.worldplaces.me/review/182738993-boston-jerk-centre.html. Exact origin chronology disputed; no sole-inventor claim. Current sanitation/operation not checked.
+
+### sight-jm-hampden-estate-distillery — Hampden Estate Historic Distillery and Sugar Industry Tour — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/hampden-estate-distillery.yaml)
+- Action: new
+- Precise subject: Historic production landscape and industrial tour, distinct from Appleton and coffee estates.
+- Location: 18.44008, -77.74384; representative point.
+- Evidence status: source-linked-unverified (indexed excerpts and/or pages checked; provisional editorial score).
+- Evidence: Jamaica Information Service describes a two-hour plantation visit covering fermentation and distillation; Lonely Planet describes the estate grounds and historic production atmosphere. — [source 1](https://jis.gov.jm/jamaica/hampden-estate-rum-jamaican-spirits-cuisine-visit-jamaica/), [source 2](https://www.lonelyplanet.com/points-of-interest/hampden-estate/1629855); accessed 2026-11-28.
+- Worldwide peers: Völklingen Ironworks (Germany): larger industrial heritage; Jameson Bow St (Ireland): more polished visitor presentation; Santiago Rum Museum (Cuba): smaller museum rather than working estate; Appleton (Jamaica): different production site and more developed visitor interpretation.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.5 / 9 / 8.9 / 8.7 / 8.8. Working machinery and estate setting provide impact; traditional fermentation and local production identity give rarity; sugar industry history supports significance; guided production tour offers engagement; estate and production stages give depth.
+- Categories: history: 9.1, culture: 9.2, food: 8.8.
+- Overall: **87.65**. No perfect 10.
+- Limitations: Coordinates https://mapcarta.com/N7080206220; current factory operations and tour access unverified. Rating is industrial and cultural, not alcohol purchase.
+
+### sight-jm-appleton-estate-heritage — Appleton Estate Sugarcane and Distillery Heritage Experience — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/appleton-estate-heritage.yaml)
+- Action: new
+- Precise subject: Working estate and interpretive production experience, not lodging or drink quality.
+- Location: 18.16462, -77.72899; representative point.
+- Evidence status: source-linked-unverified (indexed excerpts and/or pages checked; provisional editorial score).
+- Evidence: Official Jamaica tourism describes a theatre, observation tower, distillery and ageing house; WIRSPA describes historical sugarcane milling interpretation and molasses production. — [source 1](https://www.visitjamaica.com/listing/joy-spence-appleton-estate-rum-experience/3/), [source 2](https://www.wirspa.com/caribbean-rum-trail/appleton-estate-distillery/); accessed 2026-11-28.
+- Worldwide peers: Guinness Storehouse (Ireland): larger urban visitor complex; Völklingen Ironworks (Germany): more monumental industrial heritage; Hampden (Jamaica): less polished working-estate experience; Craighton (Jamaica): distinct coffee production.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 8.7 / 8.9 / 9.2 / 8.9. Estate panorama and industrial exhibits provide impact; production identity is distinctive but not globally singular; long agricultural industry history supports significance; developed interpretive route drives experience; several stations provide depth.
+- Categories: culture: 9.2, history: 9.1, food: 9.1, photography: 8.8.
+- Overall: **88.35**. No perfect 10.
+- Limitations: Tour entrance directory coordinates https://jamaica.worldplaces.me/view-place/81887476-appleton-estate-rum-tours.html; no assurance of current admission.
+
+### sight-jm-greenwood-great-house — Greenwood Great House and Plantation-Era Museum — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/greenwood-great-house.yaml)
+- Action: new
+- Precise subject: Individual historic plantation house and museum, distinct from Rose Hall and Seville.
+- Location: 18.50325, -77.74251; representative point.
+- Evidence status: source-linked-unverified (indexed excerpts and/or pages checked; provisional editorial score).
+- Evidence: Jamaica National Heritage Trust describes the late eighteenth-century house; official archives identify it as a particularly well-preserved plantation-era example. October 2026 local guide references substantial damage in Hurricane Melissa, not independently verified in this pass. — [source 1](https://www.jnht.gov.jm/site_greenwood_great_house.php), [source 2](https://jard.gov.jm/media-gallery/detail/31/79); accessed 2026-11-28.
+- Worldwide peers: Whitney Plantation (USA): stronger slavery-focused interpretation; Destrehan Plantation (USA): comparable historic house; Manaca Iznaga (Cuba): broader sugar landscape; Rose Hall (Jamaica): separate property and heritage.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.4 / 8.8 / 9 / 8.4 / 8.6. Historic interior and architecture offer impact; preserved plantation-house identity supports distinction; colonial economy and enslavement history give significance; museum experience is focused; furnishings and rooms add depth.
+- Categories: architecture: 9, history: 9.3, culture: 8.9.
+- Overall: **86.40**. No perfect 10.
+- Limitations: Mapped building https://mapcarta.com/W751703897; historic intrinsic rating, damage and current opening require confirmation; see https://jamaicahotelreview.com/greenwood-great-house/ .
+
+### sight-jm-negril-west-end-cliffs — Negril West End Cliffs and Sunset Viewpoints — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/negril-west-end-cliffs.yaml)
+- Action: new
+- Precise subject: Above-water coastal cliff scenery and sunset viewpoints, separate from marine park diving and Seven Mile Beach.
+- Location: 18.25346, -78.36279; representative point.
+- Evidence status: source-linked-unverified (indexed excerpts and/or pages checked; provisional editorial score).
+- Evidence: Rick's Cafe describes the West End cliff location and its history as a public gathering place; mapped photo guide documents sunset viewing from the cliffs. — [source 1](https://www.rickscafejamaica.com/index.html), [source 2](https://www.shothotspot.com/hotspot/negril/ricks-cafe); accessed 2026-11-28.
+- Worldwide peers: Cliffs of Moher (Ireland): vastly more monumental coastline; Uluwatu (Indonesia): stronger religious and cliffscape significance; Cabo Girão (Portugal): greater vertical scale; Seven Mile Beach (Jamaica): different coastal landscape.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.5 / 7.8 / 8.8 / 8. Sea cliffs and sunset give strong impact; similar coastal scenery elsewhere limits uniqueness; modest natural and cultural significance; viewpoints offer rewarding experience; short coastal stop limits depth.
+- Categories: photography: 9.3, nature: 8.8, relaxation: 9.1.
+- Overall: **84.45**. No perfect 10.
+- Limitations: Representative public viewpoint at Rick's Cafe. No cliff jumping recommendation; access and cliff safety conditions unverified.
+
