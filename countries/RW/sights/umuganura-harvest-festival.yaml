@@ -1,0 +1,16 @@
+id: sight-rw-umuganura-harvest-festival
+name: "Umuganura National Harvest Festival"
+location:
+  country_code: RW
+  latitude: -1.95
+  longitude: 30.06
+scores:
+  impact: 9.0
+  uniqueness: 9.2
+  significance: 9.5
+  experience: 8.5
+  depth: 8.5
+  categories:
+    culture: 9.7
+    history: 9.4
+    food: 8.9
