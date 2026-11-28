@@ -1,16 +1,17 @@
 id: sight-cl-bernardo-o-higgins-national-park
-name: "Bernardo O’Higgins National Park Patagonian Fjords and Balmaceda Serrano Glacier Navigation"
+name: "Bernardo O’Higgins National Park Southern Ice Field Fjord and Glacier Expedition Navigation"
 location:
   country_code: CL
-  latitude: -49
-  longitude: -74
+  latitude: -49.0
+  longitude: -74.0
 scores:
-  impact: 9.3
-  uniqueness: 9.2
+  impact: 9.5
+  uniqueness: 9.4
   significance: 9.2
-  experience: 9.1
-  depth: 8.9
+  experience: 9.2
+  depth: 9.4
   categories:
-    nature: 9.7
-    photography: 9.6
-    adventure: 9.2
+    nature: 9.8
+    photography: 9.8
+    adventure: 9.5
+    wildlife: 9.1

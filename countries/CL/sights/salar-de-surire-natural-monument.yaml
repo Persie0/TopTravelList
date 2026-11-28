@@ -1,16 +1,17 @@
 id: sight-cl-salar-de-surire-natural-monument
-name: "Salar de Surire Natural Monument"
+name: "Salar de Surire Natural Monument Flamingo Wetlands and Polloquere Thermal Landscape"
 location:
   country_code: CL
-  latitude: -18.8400
-  longitude: -69.0300
+  latitude: -18.84
+  longitude: -69.03
 scores:
-  impact: 8.8
-  uniqueness: 8.9
-  significance: 8.6
-  experience: 7.9
-  depth: 7.8
+  impact: 9.2
+  uniqueness: 9.3
+  significance: 8.8
+  experience: 8.7
+  depth: 8.6
   categories:
-    nature: 9.3
-    wildlife: 9.4
-    photography: 9.1
+    nature: 9.6
+    wildlife: 9.5
+    photography: 9.6
+    relaxation: 8.8
