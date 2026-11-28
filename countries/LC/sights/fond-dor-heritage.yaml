@@ -1,0 +1,16 @@
+id: sight-lc-fond-dor-heritage
+name: "Fond d'Or Nature and Heritage Park Archaeology and Historic Sugar Works"
+location:
+  country_code: LC
+  latitude: 13.929
+  longitude: -60.895
+scores:
+  impact: 8.1
+  uniqueness: 8.6
+  significance: 8.9
+  experience: 8.1
+  depth: 8.4
+  categories:
+    history: 9.4
+    nature: 9.0
+    culture: 9.0

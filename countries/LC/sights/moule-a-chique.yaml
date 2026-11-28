@@ -1,0 +1,16 @@
+id: sight-lc-moule-a-chique
+name: "Moule à Chique Historic Lighthouse and Atlantic Coastal Viewpoint"
+location:
+  country_code: LC
+  latitude: 13.709
+  longitude: -60.95
+scores:
+  impact: 8.7
+  uniqueness: 8.3
+  significance: 8.0
+  experience: 8.4
+  depth: 7.6
+  categories:
+    photography: 9.4
+    nature: 9.0
+    history: 8.6

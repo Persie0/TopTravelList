@@ -1,17 +1,17 @@
 id: sight-lc-pigeon-island-national-landmark
-name: "Pigeon Island National Landmark"
+name: "Pigeon Island National Landmark Fort Rodney Military Heritage and Signal Peak"
 location:
   country_code: LC
   latitude: 14.092
   longitude: -60.963
 scores:
-  impact: 8.6
-  uniqueness: 8.5
-  significance: 8.8
-  experience: 8.8
-  depth: 8.3
+  impact: 9.0
+  uniqueness: 8.9
+  significance: 9.2
+  experience: 9.0
+  depth: 8.8
   categories:
-    history: 9.2
-    photography: 9.3
-    nature: 8.6
-    architecture: 8.5
+    history: 9.6
+    photography: 9.5
+    architecture: 9.2
+    nature: 8.9
