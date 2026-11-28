@@ -1203,3 +1203,103 @@ Initial inventory, not exhaustive. Numeric ratings are provisional editorial dec
 - Overall: **84.45**. No perfect 10.
 - Limitations: Representative public viewpoint at Rick's Cafe. No cliff jumping recommendation; access and cliff safety conditions unverified.
 
+## Pass 474 — Jamaican roots music, historic districts and coastal wetlands (2026-11-28)
+
+### sight-jm-rebel-salute — Rebel Salute Roots Reggae Music Festival — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/rebel-salute.yaml)
+- Action: new
+- Precise subject: Jamaican roots and conscious reggae festival, distinct from Sumfest's broader dancehall programme.
+- Location: 18.45509, -77.23241; representative point.
+- Evidence status: source-linked-unverified (primary pages and/or indexed excerpts checked; full independent verification incomplete).
+- Evidence: UNESCO policy monitoring describes its 1994 founding, cultural preservation focus, local artists and family-oriented environment. Jamaica Tourist Board describes the Plantation Cove coastal venue. The 2026 Jamaica edition was canceled after Hurricane Melissa; an overseas event was staged in Florida. — [source 1](https://www.unesco.org/creativity/en/policy-monitoring-platform/rebel-salute-0), [source 2](https://www.visitjamaica.com/blog/post/rebel-salute/); accessed 2026-11-28.
+- Worldwide peers: Rototom Sunsplash (Spain): larger European reggae gathering; Reggae Sumfest (Jamaica): broader high-energy programme; WOMAD (UK): more diverse musical traditions; Pepe Sánchez Trova (Cuba): comparable roots tradition but smaller.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.1 / 9.3 / 9.3 / 9.3 / 9. Live performances supply impact; roots-conscious focus in reggae's homeland supplies distinction; decades supporting local music provide significance; sustained performances and arts programme support experience and depth. Culture 9.5 reflects specific preservation mission and cultural impact, not a festival UNESCO inscription.
+- Categories: culture: 9.5, nightlife: 9.4.
+- Overall: **92.10**. No perfect 10.
+- Limitations: Historical Plantation Cove point https://mapcarta.com/N6219597585; cancellation https://www.reggaeville.com/dates/festival-details/rebel-salute-2026/details/ and Florida edition https://www.jamaicaobserver.com/2026/04/18/set-magical-rebel-salute-debut-miramar/ . Future Jamaica edition not guaranteed.
+
+### sight-jm-rastafari-indigenous-village — Rastafari Indigenous Village Living Cultural Experience — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/rastafari-indigenous-village.yaml)
+- Action: new
+- Precise subject: Community-hosted public cultural exchange, gardens, traditional crafts, cuisine and music; excludes drug-related activities and private religious practice.
+- Location: 18.4598, -77.88706; representative point.
+- Evidence status: source-linked-unverified (primary pages and/or indexed excerpts checked; full independent verification incomplete).
+- Evidence: Community tour page describes artisan and music encounters and special interest workshops; Jamaica Tourist Board independently describes organic farming, vegan cuisine, craft and live music. — [source 1](https://rastavillage.com/tours/), [source 2](https://www.visitjamaica.com/blog/post/explore-rastafarian-culture-at-rastafari-indigenous-village/); accessed 2026-11-28.
+- Worldwide peers: Moore Town (Jamaica): deeper resistance heritage; Whakarewarewa (New Zealand): distinct Maori traditions and geothermal setting; San Basilio de Palenque (Colombia): comparable Afro-descendant cultural continuity; Trench Town (Jamaica): narrower reggae history.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9.4 / 9.3 / 9.2 / 9. Community setting creates memorable impact; living Rastafari practice provides uncommon cultural specificity; global movement's Jamaican origin supports significance; hands-on host-led activities sustain experience; multiple skills offer depth. Culture 9.5 refers to living interpretation rather than fame.
+- Categories: culture: 9.5, food: 9.1, history: 9.
+- Overall: **91.60**. No perfect 10.
+- Limitations: Mapped village https://mapcarta.com/N7064313685; hosts limit guest numbers, arrangements and specific workshops require consent; no private ritual or substance-related recommendation.
+
+### sight-jm-nine-mile-bob-marley-mausoleum — Nine Mile Bob Marley Birthplace and Mausoleum — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/nine-mile-bob-marley-mausoleum.yaml)
+- Action: new
+- Precise subject: Birthplace, family home, museum and resting place, distinct from Kingston residence, studio and Trench Town.
+- Location: 18.29765, -77.27828; representative point.
+- Evidence status: source-linked-unverified (primary pages and/or indexed excerpts checked; full independent verification incomplete).
+- Evidence: Family-operated site's tour page documents the house, memorabilia and mausoleum; Jamaica Tourist Board identifies the site as a reggae heritage pilgrimage destination. — [source 1](https://9milereggaeland.com/bob-marley-mausoleum/), [source 2](https://www.visitjamaica.com/experiences/things-to-do/history-museums/); accessed 2026-11-28.
+- Worldwide peers: Graceland (USA): more extensive musical estate; Shakespeare's Birthplace (UK): similarly concentrated original biography; Finca Vigía (Cuba): deeper preserved literary estate; Bob Marley Museum (Jamaica): later residence and recording history.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9.3 / 9.5 / 8.8 / 8.6. Original home and memorial evoke impact; dual birthplace/resting-place association is distinctive; global musical influence supports significance 9.5; documented guided visit engages visitors; modest site limits depth. Culture 9.5 reflects its original biographical connection.
+- Categories: culture: 9.5, history: 9.3.
+- Overall: **90.75**. No perfect 10.
+- Limitations: Coordinates https://mapcarta.com/N3201267866; live music programme and current admission not guaranteed.
+
+### sight-jm-falmouth-historic-centre — Falmouth Historic Centre and Georgian Architecture — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/falmouth-historic-centre.yaml)
+- Action: new
+- Precise subject: Designated historic urban district around Water Square, not cruise terminal or town-wide rating.
+- Location: 18.49239, -77.65262; representative point.
+- Evidence status: source-linked-unverified (primary pages and/or indexed excerpts checked; full independent verification incomplete).
+- Evidence: National Heritage Trust documents the planned street grid and 1996 national monument designation; National Library identifies Water Square as the main square. — [source 1](https://jnht.gov.jm/site_falmouth.php), [source 2](https://nljdigital.nlj.gov.jm/items/show/2955); accessed 2026-11-28.
+- Worldwide peers: Historic Centre of Cienfuegos (Cuba): larger UNESCO urban ensemble; Bridgetown (Barbados): comparable British Caribbean heritage; Cartagena (Colombia): stronger monumental fortifications; Spanish Town (Jamaica): former capital civic heritage.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.7 / 8.8 / 9 / 8.7 / 8.8. Georgian streets provide impact; planned port layout adds distinction; colonial commerce and enslavement context provide significance; walkable public streets engage; multiple historic buildings sustain depth.
+- Categories: architecture: 9.2, history: 9.2, photography: 9.
+- Overall: **87.95**. No perfect 10.
+- Limitations: Water Square mapped https://mapcarta.com/W753779803; building interiors and current condition unverified.
+
+### sight-jm-spanish-town-historic-centre — Spanish Town Historic Centre and Emancipation Square — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/spanish-town-historic-centre.yaml)
+- Action: new
+- Precise subject: Historic civic ensemble and former capital's public heritage, not the entire modern settlement.
+- Location: 17.99, -76.95; representative point.
+- Evidence status: source-linked-unverified (primary pages and/or indexed excerpts checked; full independent verification incomplete).
+- Evidence: National Heritage Trust documents the national monument district and Georgian civic ensemble; government heritage overview identifies Emancipation Square. — [source 1](https://jnht.gov.jm/site_spanish_town.php), [source 2](https://jis.gov.jm/information/jamaica-heritage-sites/st-catherine-heritage-sites/); accessed 2026-11-28.
+- Worldwide peers: Santo Domingo Colonial City (Dominican Republic): greater intact colonial scope; Old Havana (Cuba): broader monumental district; Falmouth (Jamaica): more port-oriented architecture; Bridgetown (Barbados): similar British colonial civic context.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.5 / 8.8 / 9.3 / 8.4 / 8.7. Historic architecture offers visual impact; former capital's layered heritage adds uniqueness; colonial administration and emancipation support significance; interpretation and access may vary; ensemble has several distinct monuments.
+- Categories: history: 9.4, architecture: 9.1, culture: 8.9.
+- Overall: **87.40**. No perfect 10.
+- Limitations: Approximate square coordinates https://plizio.com/en/jamaica/jm/spanish-town-square/; current safety and individual building entry not assessed.
+
+### sight-jm-portland-bight-wetland-circuit — Portland Bight Protected Wetlands and Salt River Discovery Centre — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/portland-bight-wetland-circuit.yaml)
+- Action: new
+- Precise subject: Conservation-led mangrove interpretation and lawful wetland excursions, not all restricted islands or Hellshire dry forest.
+- Location: 17.83278, -77.17578; representative point.
+- Evidence status: source-linked-unverified (primary pages and/or indexed excerpts checked; full independent verification incomplete).
+- Evidence: CCAM documents discovery centre mangrove boardwalk, wildlife hide and educational facilities; its conservation reports identify threatened turtles, ducks and crocodiles in protected wetlands. — [source 1](https://ccam.org.jm/ecotourism/portland-bight-discovery-center/), [source 2](https://ccam.org.jm/what-we-do/publications-and-reports/); accessed 2026-11-28.
+- Worldwide peers: Everglades (USA): greater landscape and wildlife scale; Celestún (Mexico): stronger flamingo spectacle; Zapata (Cuba): more extensive endemic habitats; Black River (Jamaica): more focused crocodile river safari.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.6 / 8.8 / 9.1 / 8.6 / 8.8. Mangrove scenery provides impact; southern wetland mosaic adds distinction; threatened wildlife supports ecological significance; boardwalk and guided interpretation offer experience; multiple habitat types support depth.
+- Categories: wildlife: 9.2, nature: 9.2, photography: 8.9.
+- Overall: **87.70**. No perfect 10.
+- Limitations: Salt River settlement proxy https://mapcarta.com/19322992, not exact centre entrance; current guided boat access and wildlife sightings not guaranteed.
+
+### sight-jm-lime-cay — Lime Cay Offshore Island Beach and Snorkeling — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/lime-cay.yaml)
+- Action: new
+- Precise subject: Small offshore cay and boat-access beach, distinct from Port Royal historic ensemble.
+- Location: 17.91843, -76.81999; representative point.
+- Evidence status: source-linked-unverified (primary pages and/or indexed excerpts checked; full independent verification incomplete).
+- Evidence: Jamaica Tourist Board describes the island's short boat journey, beaches and lack of facilities; geographic reference provides cay coordinates. — [source 1](https://www.visitjamaica.com/listing/lime-cay/453/), [source 2](https://en.wikipedia.org/wiki/Lime_Cay); accessed 2026-11-28.
+- Worldwide peers: Caye Caulker (Belize): much greater island activity breadth; Klein Curaçao (Curaçao): comparable offshore beach; Cayo Jutías (Cuba): larger beach landscape; Doctor's Cave (Jamaica): more developed mainland bathing.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.5 / 8 / 7.5 / 8.7 / 7.6. Clear-water island scenery supports impact; small cays are globally common; modest intrinsic heritage significance; boat and beach experience is appealing; narrow island footprint limits depth.
+- Categories: beaches: 9.1, relaxation: 9, nature: 8.7, photography: 8.8.
+- Overall: **81.15**. No perfect 10.
+- Limitations: Representative cay coordinates; boat access, weather, swimming conditions and facilities not independently verified.
+

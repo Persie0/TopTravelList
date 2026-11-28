@@ -1,0 +1,16 @@
+id: sight-jm-portland-bight-wetland-circuit
+name: "Portland Bight Protected Wetlands and Salt River Discovery Centre"
+location:
+  country_code: JM
+  latitude: 17.83278
+  longitude: -77.17578
+scores:
+  impact: 8.6
+  uniqueness: 8.8
+  significance: 9.1
+  experience: 8.6
+  depth: 8.8
+  categories:
+    wildlife: 9.2
+    nature: 9.2
+    photography: 8.9

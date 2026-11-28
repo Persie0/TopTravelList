@@ -1,0 +1,17 @@
+id: sight-jm-lime-cay
+name: "Lime Cay Offshore Island Beach and Snorkeling"
+location:
+  country_code: JM
+  latitude: 17.91843
+  longitude: -76.81999
+scores:
+  impact: 8.5
+  uniqueness: 8.0
+  significance: 7.5
+  experience: 8.7
+  depth: 7.6
+  categories:
+    beaches: 9.1
+    relaxation: 9.0
+    nature: 8.7
+    photography: 8.8
