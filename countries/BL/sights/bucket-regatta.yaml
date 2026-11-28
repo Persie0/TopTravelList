@@ -1,0 +1,16 @@
+id: sight-bl-bucket-regatta
+name: "St Barths Bucket Regatta International Superyacht Racing"
+location:
+  country_code: BL
+  latitude: 17.899
+  longitude: -62.853
+scores:
+  impact: 9.4
+  uniqueness: 9.4
+  significance: 9.1
+  experience: 9.2
+  depth: 9.0
+  categories:
+    adventure: 9.2
+    photography: 9.7
+    culture: 9.0

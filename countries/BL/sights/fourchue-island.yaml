@@ -1,0 +1,16 @@
+id: sight-bl-fourchue-island
+name: "Île Fourchue Authorized Anchorage and Marine Wildlife Viewing"
+location:
+  country_code: BL
+  latitude: 17.956
+  longitude: -62.906
+scores:
+  impact: 8.7
+  uniqueness: 8.6
+  significance: 8.5
+  experience: 8.7
+  depth: 8.2
+  categories:
+    nature: 9.2
+    wildlife: 9.1
+    adventure: 8.8

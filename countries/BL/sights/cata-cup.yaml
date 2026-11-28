@@ -1,0 +1,15 @@
+id: sight-bl-cata-cup
+name: "Saint-Barth Cata Cup International Catamaran Regatta"
+location:
+  country_code: BL
+  latitude: 17.904
+  longitude: -62.837
+scores:
+  impact: 8.8
+  uniqueness: 8.6
+  significance: 8.5
+  experience: 8.9
+  depth: 8.5
+  categories:
+    adventure: 9.3
+    photography: 9.2

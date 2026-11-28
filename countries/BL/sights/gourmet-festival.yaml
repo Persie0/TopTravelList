@@ -1,0 +1,15 @@
+id: sight-bl-gourmet-festival
+name: "Saint-Barth Gourmet Festival and International Chef Experiences"
+location:
+  country_code: BL
+  latitude: 17.898
+  longitude: -62.85
+scores:
+  impact: 9.1
+  uniqueness: 9.0
+  significance: 9.0
+  experience: 9.5
+  depth: 9.0
+  categories:
+    food: 9.7
+    culture: 9.1
