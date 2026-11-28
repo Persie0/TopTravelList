@@ -1,0 +1,16 @@
+id: sight-sx-seaside-nature-park
+name: "Seaside Nature Park Coastal Horseback Trails"
+location:
+  country_code: SX
+  latitude: 18.022
+  longitude: -63.087
+scores:
+  impact: 8.1
+  uniqueness: 8.2
+  significance: 7.5
+  experience: 8.8
+  depth: 8.1
+  categories:
+    adventure: 9.0
+    nature: 8.7
+    family: 8.6

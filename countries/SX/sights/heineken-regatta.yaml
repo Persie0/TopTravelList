@@ -1,0 +1,17 @@
+id: sight-sx-heineken-regatta
+name: "Sint Maarten Heineken Regatta and International Sailing Festival"
+location:
+  country_code: SX
+  latitude: 18.035
+  longitude: -63.097
+scores:
+  impact: 9.3
+  uniqueness: 9.2
+  significance: 9.2
+  experience: 9.4
+  depth: 9.0
+  categories:
+    adventure: 9.5
+    culture: 9.2
+    nightlife: 9.4
+    photography: 9.3

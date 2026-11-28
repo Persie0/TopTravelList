@@ -1,0 +1,16 @@
+id: sight-sx-philipsburg-front-street
+name: "Philipsburg Historic Front Street, Courthouse and Boardwalk"
+location:
+  country_code: SX
+  latitude: 18.024
+  longitude: -63.047
+scores:
+  impact: 8.0
+  uniqueness: 7.9
+  significance: 8.4
+  experience: 8.6
+  depth: 8.2
+  categories:
+    culture: 8.8
+    architecture: 8.5
+    food: 8.5
