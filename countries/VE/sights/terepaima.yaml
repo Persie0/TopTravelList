@@ -1,0 +1,16 @@
+id: sight-ve-terepaima
+name: "Terepaima National Park Cloud Forest and Established Hiking Routes"
+location:
+  country_code: VE
+  latitude: 9.92
+  longitude: -69.28
+scores:
+  impact: 8.1
+  uniqueness: 8.1
+  significance: 8.6
+  experience: 8.2
+  depth: 8.4
+  categories:
+    nature: 9.1
+    wildlife: 8.8
+    adventure: 8.8
