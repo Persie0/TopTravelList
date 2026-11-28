@@ -1,0 +1,16 @@
+id: sight-gp-basse-terre-cathedral
+name: "Basse-Terre Notre-Dame de Guadeloupe Cathedral and Historic Religious Architecture"
+location:
+  country_code: GP
+  latitude: 16.001
+  longitude: -61.73
+scores:
+  impact: 8.0
+  uniqueness: 8.2
+  significance: 8.8
+  experience: 8.1
+  depth: 8.0
+  categories:
+    architecture: 9.1
+    history: 9.2
+    culture: 8.8

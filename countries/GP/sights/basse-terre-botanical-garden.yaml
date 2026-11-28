@@ -1,0 +1,16 @@
+id: sight-gp-basse-terre-botanical-garden
+name: "Basse-Terre Historic Botanical Garden and Biodiversity Collections"
+location:
+  country_code: GP
+  latitude: 16.001
+  longitude: -61.724
+scores:
+  impact: 7.9
+  uniqueness: 8.0
+  significance: 8.6
+  experience: 8.1
+  depth: 8.1
+  categories:
+    nature: 9.0
+    history: 8.7
+    relaxation: 8.8
