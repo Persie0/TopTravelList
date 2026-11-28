@@ -1,0 +1,16 @@
+id: sight-ms-cultural-centre
+name: "Montserrat Cultural Centre and George Martin Cultural Legacy"
+location:
+  country_code: MS
+  latitude: 16.803
+  longitude: -62.203
+scores:
+  impact: 7.7
+  uniqueness: 8.1
+  significance: 8.6
+  experience: 8.0
+  depth: 8.1
+  categories:
+    culture: 9.1
+    history: 8.9
+    architecture: 8.0
