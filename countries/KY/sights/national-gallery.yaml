@@ -1,0 +1,16 @@
+id: sight-ky-national-gallery
+name: "National Gallery of the Cayman Islands and Sculpture Gardens"
+location:
+  country_code: KY
+  latitude: 19.319
+  longitude: -81.378
+scores:
+  impact: 8.2
+  uniqueness: 8.5
+  significance: 8.9
+  experience: 8.5
+  depth: 8.7
+  categories:
+    culture: 9.3
+    history: 8.9
+    photography: 8.7

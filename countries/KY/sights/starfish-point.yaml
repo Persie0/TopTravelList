@@ -1,0 +1,16 @@
+id: sight-ky-starfish-point
+name: "Starfish Point and Shallow Coastal Habitat"
+location:
+  country_code: KY
+  latitude: 19.355
+  longitude: -81.277
+scores:
+  impact: 8.5
+  uniqueness: 8.3
+  significance: 7.7
+  experience: 8.7
+  depth: 7.5
+  categories:
+    wildlife: 9.0
+    beaches: 9.0
+    relaxation: 8.9
