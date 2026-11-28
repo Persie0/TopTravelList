@@ -1,0 +1,16 @@
+id: sight-bs-allens-cays-rock-iguanas
+name: "Allen's Cays Rock Iguana Wildlife Observation"
+location:
+  country_code: BS
+  latitude: 24.7482
+  longitude: -76.8383
+scores:
+  impact: 9.1
+  uniqueness: 9.4
+  significance: 9.3
+  experience: 8.9
+  depth: 8.2
+  categories:
+    wildlife: 9.6
+    nature: 9.3
+    photography: 9.3
