@@ -1,14 +1,16 @@
 id: sight-aq-cape-royds
-name: "Shackleton's Nimrod Hut (Cape Royds)"
+name: "Cape Royds Shackleton Nimrod Expedition Hut (Permit Required)"
 location:
   country_code: AQ
   latitude: -77.553056
   longitude: 166.168611
 scores:
-  impact: 8.5
-  uniqueness: 9.2
-  significance: 9.3
-  experience: 8.6
-  depth: 7.5
+  impact: 9.0
+  uniqueness: 9.6
+  significance: 9.8
+  experience: 8.7
+  depth: 8.8
   categories:
-    history: 9.3
+    history: 9.9
+    culture: 9.4
+    photography: 9.1

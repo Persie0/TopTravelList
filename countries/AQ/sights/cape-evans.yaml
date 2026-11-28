@@ -1,14 +1,16 @@
 id: sight-aq-cape-evans
-name: "Scott's Terra Nova Hut (Cape Evans)"
+name: "Cape Evans Scott Terra Nova Expedition Hut (Permit Required)"
 location:
   country_code: AQ
   latitude: -77.636667
   longitude: 166.420833
 scores:
-  impact: 8.5
-  uniqueness: 9.2
-  significance: 9.3
-  experience: 8.7
-  depth: 7.8
+  impact: 9.0
+  uniqueness: 9.6
+  significance: 9.8
+  experience: 8.8
+  depth: 9.0
   categories:
-    history: 9.3
+    history: 9.9
+    culture: 9.4
+    photography: 9.1

@@ -1,15 +1,16 @@
 id: sight-aq-lemaire-channel
-name: "Lemaire Channel"
+name: "Lemaire Channel Glaciated Mountain and Iceberg Expedition Navigation"
 location:
   country_code: AQ
   latitude: -65.133
   longitude: -64
 scores:
-  impact: 9.5
-  uniqueness: 9.2
-  significance: 8.3
-  experience: 9.0
-  depth: 8.1
+  impact: 9.7
+  uniqueness: 9.5
+  significance: 8.9
+  experience: 9.4
+  depth: 9.0
   categories:
-    nature: 9.4
-    photography: 9.5
+    photography: 9.9
+    nature: 9.7
+    adventure: 9.3

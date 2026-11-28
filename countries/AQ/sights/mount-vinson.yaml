@@ -1,0 +1,16 @@
+id: sight-aq-mount-vinson
+name: "Mount Vinson Seven Summits Mountaineering Expedition"
+location:
+  country_code: AQ
+  latitude: -78.525
+  longitude: -85.617
+scores:
+  impact: 9.5
+  uniqueness: 9.7
+  significance: 9.4
+  experience: 9.2
+  depth: 9.5
+  categories:
+    adventure: 9.9
+    nature: 9.6
+    photography: 9.7
