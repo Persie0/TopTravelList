@@ -1,0 +1,15 @@
+id: sight-mf-festival-gastronomie
+name: "Saint Martin Festival de la Gastronomie and International Culinary Workshops"
+location:
+  country_code: MF
+  latitude: 18.101
+  longitude: -63.055
+scores:
+  impact: 8.9
+  uniqueness: 9.1
+  significance: 9.0
+  experience: 9.4
+  depth: 9.1
+  categories:
+    food: 9.7
+    culture: 9.3
