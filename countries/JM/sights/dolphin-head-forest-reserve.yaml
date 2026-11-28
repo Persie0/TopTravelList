@@ -1,0 +1,16 @@
+id: sight-jm-dolphin-head-forest-reserve
+name: "Dolphin Head Forest Reserve and Endemic Biodiversity"
+location:
+  country_code: JM
+  latitude: 18.3833
+  longitude: -78.1667
+scores:
+  impact: 8.3
+  uniqueness: 8.9
+  significance: 9.3
+  experience: 7.8
+  depth: 8.5
+  categories:
+    wildlife: 9.3
+    nature: 9.3
+    adventure: 8.6
