@@ -1,0 +1,16 @@
+id: sight-sc-north-island
+name: "North Island Native Forest Restoration and Seychelles White-eye Conservation"
+location:
+  country_code: SC
+  latitude: -4.393
+  longitude: 55.246
+scores:
+  impact: 8.8
+  uniqueness: 8.9
+  significance: 9.0
+  experience: 8.9
+  depth: 8.6
+  categories:
+    wildlife: 9.5
+    nature: 9.4
+    photography: 9.2

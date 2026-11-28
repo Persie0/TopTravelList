@@ -1,0 +1,16 @@
+id: sight-sc-denis-island
+name: "Denis Island Endemic Bird Recovery and Private Conservation Island Guided Nature Walks"
+location:
+  country_code: SC
+  latitude: -3.806
+  longitude: 55.666
+scores:
+  impact: 9.0
+  uniqueness: 9.3
+  significance: 9.3
+  experience: 9.0
+  depth: 8.8
+  categories:
+    wildlife: 9.7
+    nature: 9.5
+    photography: 9.3

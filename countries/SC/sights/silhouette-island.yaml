@@ -1,16 +1,17 @@
 id: sight-sc-silhouette-island
-name: "Silhouette Island"
+name: "Silhouette Island National Park Grand Barbe Rainforest and Endemic Wildlife Trekking"
 location:
   country_code: SC
-  latitude: -4.4840
-  longitude: 55.2330
+  latitude: -4.484
+  longitude: 55.233
 scores:
-  impact: 8.9
-  uniqueness: 8.8
-  significance: 8.4
-  experience: 8.4
-  depth: 8.3
+  impact: 9.2
+  uniqueness: 9.1
+  significance: 9.2
+  experience: 8.9
+  depth: 9.1
   categories:
-    nature: 9.2
-    adventure: 8.7
-    photography: 9.0
+    nature: 9.6
+    adventure: 9.5
+    wildlife: 9.4
+    photography: 9.5
