@@ -1,15 +1,16 @@
 id: sight-br-sugarloaf-mountain-pao-de-acucar
-name: "Sugarloaf Mountain (Pão de Açúcar)"
+name: "Sugarloaf Mountain Pão de Açúcar Historic Cable Car and Panoramic Park"
 location:
   country_code: BR
   latitude: -22.9486
   longitude: -43.1566
 scores:
-  impact: 9.5
-  uniqueness: 9.1
-  significance: 8.0
+  impact: 9.6
+  uniqueness: 9.2
+  significance: 8.8
   experience: 9.3
-  depth: 7.6
+  depth: 8.4
   categories:
-    nature: 9.3
+    nature: 9.4
     photography: 9.8
+    history: 8.9

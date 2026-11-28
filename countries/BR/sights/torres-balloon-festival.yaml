@@ -1,0 +1,16 @@
+id: sight-br-torres-balloon-festival
+name: "Torres International Hot Air Balloon Festival and Mass Ascensions"
+location:
+  country_code: BR
+  latitude: -29.34
+  longitude: -49.74
+scores:
+  impact: 9.2
+  uniqueness: 9.1
+  significance: 8.7
+  experience: 9.3
+  depth: 8.7
+  categories:
+    photography: 9.6
+    adventure: 9.2
+    family: 9.2
