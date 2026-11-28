@@ -1,0 +1,17 @@
+id: sight-na-namibrand-dark-sky
+name: "NamibRand Nature Reserve Dark Sky Stargazing and Desert Landscape Expeditions"
+location:
+  country_code: NA
+  latitude: -25.05
+  longitude: 15.95
+scores:
+  impact: 9.5
+  uniqueness: 9.5
+  significance: 9.3
+  experience: 9.4
+  depth: 9.3
+  categories:
+    nature: 9.8
+    photography: 9.9
+    adventure: 9.3
+    relaxation: 9.4

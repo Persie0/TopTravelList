@@ -1,16 +1,16 @@
 id: sight-na-fish-river-canyon
-name: "Fish River Canyon"
+name: "Fish River Canyon Panoramic Rim and Seasonal Multi-day Canyon Trek"
 location:
   country_code: NA
   latitude: -27.589293
   longitude: 17.597587
 scores:
-  impact: 9.5
+  impact: 9.7
   uniqueness: 9.3
-  significance: 9.0
-  experience: 9.0
-  depth: 8.7
+  significance: 9.2
+  experience: 9.3
+  depth: 9.5
   categories:
-    nature: 9.5
-    photography: 9.5
-    adventure: 9.1
+    nature: 9.8
+    adventure: 9.8
+    photography: 9.7
