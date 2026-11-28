@@ -1,0 +1,16 @@
+id: sight-tt-national-museum-art-gallery
+name: "National Museum and Art Gallery Royal Victorian Institute (temporarily closed)"
+location:
+  country_code: TT
+  latitude: 10.661
+  longitude: -61.509
+scores:
+  impact: 8.2
+  uniqueness: 8.4
+  significance: 9.2
+  experience: 8.5
+  depth: 9.0
+  categories:
+    history: 9.5
+    culture: 9.4
+    architecture: 8.8

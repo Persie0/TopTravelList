@@ -1,0 +1,16 @@
+id: sight-tt-corbin-local-wildlife
+name: "Corbin Local Wildlife Park Conservation Education and Forest Walks"
+location:
+  country_code: TT
+  latitude: 11.216
+  longitude: -60.704
+scores:
+  impact: 8.0
+  uniqueness: 8.4
+  significance: 8.7
+  experience: 8.6
+  depth: 8.5
+  categories:
+    wildlife: 9.3
+    nature: 9.1
+    family: 9.0
