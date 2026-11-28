@@ -1705,3 +1705,107 @@ Scope decisions: Seville Emancipation Jubilee is a major public vigil (https://j
 - Overall: **85.95**. No perfect 10.
 - Limitations: Current instruction, sea conditions and event programming unverified.
 
+## Pass 479 — Jamaican regional heritage and scope reconciliation (2026-11-28)
+
+### sight-jm-seville-emancipation-jubilee — Seville Emancipation Jubilee and Ancestral Vigil — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/seville-emancipation-jubilee.yaml)
+- Action: new
+- Precise subject: Recurring public ancestral vigil at Seville, distinct from the Kingston stadium Grand Gala and ordinary archaeological park visits; shared Emancipendence calendar does not make them additive.
+- Location: 18.4467, -77.2128; approximate representative point.
+- Evidence status: source-linked provisional; earlier pass documented the JIS event reference, fresh full independent verification not performed.
+- Evidence context: Jamaica Information Service documents the annual Jubilee at Seville, with traditional performances and the midnight commemoration marking emancipation. — [reference 1](https://jis.gov.jm/seville-emancipation-jubilee-tickets-available-from-july-20/), [reference 2](https://www.jnht.gov.jm/site_seville.php).
+- Worldwide peers: Accompong (Jamaica): distinct treaty commemoration; Juneteenth public heritage events (USA): related emancipation theme but different history; Las Parrandas (Cuba): stronger visual spectacle; Grand Gala (Jamaica): larger national stage programme.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 9.2 / 9.4 / 9.1 / 8.8. Public vigil and performances provide impact; place-specific ancestral traditions distinguish it; emancipation history supports significance; multi-hour public programme rewards engagement; focused annual event offers depth.
+- Categories: culture: 9.5, history: 9.4.
+- Overall: **90.65**. No perfect 10.
+- Limitations: Representative Seville park area; precise stage and future programme not verified. No private ritual access.
+
+### sight-jm-roaring-river-cave — Roaring River and Blue Hole Cave (Westmoreland) — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/roaring-river-cave.yaml)
+- Action: new
+- Precise subject: Karst spring, river and cave excursion in Westmoreland, not Island Gully Blue Hole.
+- Location: 18.289, -78.1; approximate representative point.
+- Evidence status: editorial-only provisional assessment; background references for later verification, not newly checked.
+- Evidence context: Regional visitor descriptions identify the spring-fed river and cave as a community attraction. — [reference 1](https://www.visitjamaica.com/), [reference 2](https://www.openstreetmap.org/?mlat=18.289&mlon=-78.100#map=15/18.289/-78.100).
+- Worldwide peers: Cueva de Saturno (Cuba): comparable swimming cavern; Semuc Champey (Guatemala): greater pool scale; Green Grotto (Jamaica): deeper historic cave interpretation; Mayfield Falls (Jamaica): distinct river cascades.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.6 / 8.6 / 8 / 8.7 / 8.3. Clear karst waters provide impact; cave and spring combination gives moderate distinction; regional geological interest; guided visits offer experience; compact site limits depth.
+- Categories: nature: 9, adventure: 8.9, photography: 8.9.
+- Overall: **84.65**. No perfect 10.
+- Limitations: Approximate locality only; current water conditions, access and guide arrangements unverified.
+
+### sight-jm-bluefields-bay — Bluefields Bay Fish Sanctuary and Coastal Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/bluefields-bay.yaml)
+- Action: new
+- Precise subject: Coastal community and marine conservation interpretation, excluding claims of unrestricted fishing or access to protected zones.
+- Location: 18.1667, -78.0333; approximate representative point.
+- Evidence status: editorial-only provisional assessment; background references for later verification, not newly checked.
+- Evidence context: Bluefields Bay community fish sanctuary is an established conservation initiative; regional tourism documents the public beach and coastline. — [reference 1](https://www.nepa.gov.jm/), [reference 2](https://www.visitjamaica.com/).
+- Worldwide peers: Portland Bight (Jamaica): larger conservation landscape; Hol Chan (Belize): stronger wildlife encounter scope; Negril marine park (Jamaica): greater dive variety; Bluefields (Nicaragua): different coastal ecosystem.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.4 / 8.5 / 8.7 / 8.5 / 8.3. Coastal scenery provides impact; community conservation adds distinction; marine habitat supports significance; beach and lawful observation support experience; local scale limits depth.
+- Categories: nature: 8.9, wildlife: 8.9, relaxation: 8.8.
+- Overall: **84.90**. No perfect 10.
+- Limitations: Approximate bay locality; current reef condition, tours and protected-zone regulations unverified.
+
+### sight-jm-bath-fountain — Bath Fountain Mineral Springs and Historic Spa — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/bath-fountain.yaml)
+- Action: new
+- Precise subject: Historic mineral spring and bathing heritage, not a medical treatment recommendation.
+- Location: 17.948, -76.346; approximate representative point.
+- Evidence status: editorial-only provisional assessment; background references for later verification, not newly checked.
+- Evidence context: Bath is historically associated with thermal mineral springs and a historic spa; Jamaica heritage and tourism inventories identify its regional importance. — [reference 1](https://www.jnht.gov.jm/), [reference 2](https://www.visitjamaica.com/).
+- Worldwide peers: Bath (UK): greater architectural spa ensemble; Băile Herculane (Romania): larger historic resort; Sabeto (Fiji): similar tropical bathing experience; Soroa (Cuba): different garden-waterfall scope.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.1 / 8.6 / 8.7 / 8.4 / 8. Natural spring gives moderate impact; Caribbean thermal bathing tradition adds distinctiveness; long spa history provides significance; bathing experience is focused; modest site limits depth.
+- Categories: history: 8.9, nature: 8.8, relaxation: 8.9.
+- Overall: **83.80**. No perfect 10.
+- Limitations: Representative town area, not a verified bathing entrance; no claims of health benefits, safe temperatures or current operation.
+
+### sight-jm-emancipation-park-kingston — Emancipation Park and Redemption Song Sculpture — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/emancipation-park-kingston.yaml)
+- Action: new
+- Precise subject: Public urban memorial park and monumental sculpture, not the annual national festival.
+- Location: 18.0047, -76.7888; approximate representative point.
+- Evidence status: editorial-only provisional assessment; background references for later verification, not newly checked.
+- Evidence context: The park's public memorial design and Redemption Song sculpture commemorate emancipation; the park is a distinct modern civic landscape. — [reference 1](https://www.emancipationpark.org.jm/), [reference 2](https://www.visitjamaica.com/).
+- Worldwide peers: National Heroes Park (Jamaica): broader memorial history; Plaza de la Revolución (Cuba): greater monumental scale; Freedom Park (South Africa): deeper interpretive complex; public sculpture parks: comparable civic experience.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.3 / 8.4 / 8.8 / 8.4 / 8. Sculpture and landscaped setting support impact; distinctive emancipation symbolism provides uniqueness; civic heritage supports significance; accessible walking gives experience; compact park limits depth.
+- Categories: culture: 9, history: 9, photography: 8.9.
+- Overall: **84.10**. No perfect 10.
+- Limitations: Approximate park point; current access not independently verified.
+
+### sight-jm-st-james-parish-church — St James Parish Church Historic Architecture (Montego Bay) — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/st-james-parish-church.yaml)
+- Action: new
+- Precise subject: Individual historic church and memorials, excluding the entire Montego Bay town centre.
+- Location: 18.4751, -77.9218; approximate representative point.
+- Evidence status: editorial-only provisional assessment; background references for later verification, not newly checked.
+- Evidence context: National heritage inventories identify the historic parish church and its colonial architecture and memorials. — [reference 1](https://www.jnht.gov.jm/), [reference 2](https://www.visitjamaica.com/).
+- Worldwide peers: Havana Cathedral (Cuba): greater architectural scale; St Michael Cathedral (Barbados): comparable colonial ecclesiastical heritage; Falmouth (Jamaica): wider urban ensemble; Spanish Town (Jamaica): broader civic heritage.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.3 / 8.3 / 8.8 / 8 / 8.1. Historic architecture supplies impact; parish heritage adds moderate distinction; historical fabric and memorials support significance; focused visit limits experience and depth.
+- Categories: architecture: 9, history: 9.
+- Overall: **83.35**. No perfect 10.
+- Limitations: Approximate church point; interior and service access unverified.
+
+### sight-jm-blue-mountain-john-crow-gap-drive — Newcastle Historic Barracks and Mountain Scenic Road — 2026-11-28
+
+- YAML: [source](../../../countries/JM/sights/blue-mountain-john-crow-gap-drive.yaml)
+- Action: new
+- Precise subject: Public scenic road and historic military landscape near Newcastle, excluding entry to operational military facilities and Holywell trails.
+- Location: 18.074, -76.721; approximate representative point.
+- Evidence status: editorial-only provisional assessment; background references for later verification, not newly checked.
+- Evidence context: Newcastle is a historic mountain military station with a distinctive high-elevation road setting; heritage significance is assessed without assuming barracks access. — [reference 1](https://www.jnht.gov.jm/), [reference 2](https://www.blueandjohncrowmountains.org/).
+- Worldwide peers: La Farola (Cuba): greater road engineering spectacle; Blue Mountain Peak (Jamaica): more immersive summit hike; historic mountain garrisons elsewhere: comparable military history; Holywell (Jamaica): distinct forest trail experience.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.5 / 8.4 / 8.7 / 8.4 / 8.2. Mountain panorama supplies impact; garrison-road combination adds distinction; historic military role supports significance; public scenic driving provides experience; restricted interior limits depth.
+- Categories: history: 9, photography: 9, nature: 8.8.
+- Overall: **84.70**. No perfect 10.
+- Limitations: Representative Newcastle locality; no permission to enter military grounds implied.
+
+### Scope reconciliation — Port Royal / Fort Charles and national celebrations
+
+Retain Fort Charles (81.65) as the focused standing fort visitor experience, within the larger Port Royal archaeological landscape (91.75). Treat parent and component as non-additive; no new underwater diving claim. The Kingston Grand Gala record is limited to Kingston public performances and the stadium programme; Seville Jubilee is a distinct place-specific vigil at the archaeological park, not a duplicate of ordinary park visits. The prior pass 476 exclusion is superseded on this narrower scope. No legacy numerical values changed.
+
