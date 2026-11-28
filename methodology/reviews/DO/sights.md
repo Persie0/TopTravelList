@@ -1384,3 +1384,117 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: **86.55**. No perfect 10.
 - Limitations: Approximate monument point; disputed remains not asserted, current galleries and access unverified.
 
+## Pass 481 — Dominican pilgrimage, dance, highlands and geology (2026-11-28)
+
+### sight-do-higuey-altagracia-pilgrimage — Higüey Basilica of La Altagracia and National Pilgrimage — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/higuey-altagracia-pilgrimage.yaml)
+- Action: new
+- Precise subject: National Marian sanctuary, annual January 21 pilgrimage and Via Sacra; grouped rather than separate church and festival.
+- Location: 18.61551, -68.71687; representative point.
+- Evidence status: source-linked-unverified (indexed evidence and selected map pages checked; independent validation incomplete).
+- Evidence: Official tourism identifies the most important Marian sanctuary in the country and thousands of annual pilgrims; government documents the 69-metre arch and 2024 pilgrimage boulevard. — [source 1](https://www.godominicanrepublic.com/things-to-do/basilica-cathedral-of-our-lady-of-la-altagracia), [source 2](https://dgcine.gob.do/locaciones/en/es_do/location/basilica-de-higuey/); accessed 2026-11-28.
+- Worldwide peers: El Cobre (Cuba), San Lázaro El Rincón (Cuba), Aparecida (Brazil), Lourdes (France).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.1 / 9.2 / 9.5 / 9.1 / 9. Monumental modern architecture and living pilgrimage support impact; nationally specific devotional heritage gives uniqueness and significance; public religious celebration and architecture support experience and depth. Culture 9.5 reflects scale and continuity rather than faith claims.
+- Categories: architecture: 9.3, culture: 9.5, history: 9.2.
+- Overall: **91.95**. No perfect 10.
+- Limitations: Mapped basilica building https://mapcarta.com/W191929310 ; current procession route and opening not verified.
+
+### sight-do-valle-nuevo-national-park — Valle Nuevo National Park and Highland Landscape — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/valle-nuevo-national-park.yaml)
+- Action: new
+- Precise subject: High-altitude cloud forest, pine and grassland trekking and Las Pirámides landmark grouped; excludes Pico Duarte summit.
+- Location: 18.84684, -70.74294; representative point.
+- Evidence status: source-linked-unverified (indexed evidence and selected map pages checked; independent validation incomplete).
+- Evidence: Official tourism describes 902 square kilometres of cloud forest, alpine grasslands and exceptional birdwatching; Las Pirámides landmark lies near 2,300 metres elevation. — [source 1](https://www.godominicanrepublic.com/things-to-do/valle-nuevo-national-park), [source 2](https://www.godominicanrepublic.com/things-to-do/las-piramides); accessed 2026-11-28.
+- Worldwide peers: Blue and John Crow Mountains (Jamaica), Sierra de Bahoruco (Dominican Republic), Chirripó (Costa Rica), Cajas (Ecuador).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.2 / 9.2 / 9.2 / 8.9 / 9.1. Unusual Caribbean highland scenery supplies impact and uniqueness; habitat diversity supports significance; trekking provides experience and varied landscapes supply depth. Nature 9.5 reflects distinct elevation and habitat mosaic.
+- Categories: nature: 9.5, wildlife: 9.2, adventure: 9.2, photography: 9.3.
+- Overall: **91.45**. No perfect 10.
+- Limitations: Representative park coordinates https://mapcarta.com/30937062 ; not trailhead, current fire/road conditions unverified.
+
+### sight-do-santo-domingo-bachata-festival — Santo Domingo Bachata Festival and Social Dance Experience — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/santo-domingo-bachata-festival.yaml)
+- Action: new
+- Precise subject: Capital-city festival workshops, live performances and social dancing, distinct from merengue celebrations and generic nightlife.
+- Location: 18.476, -69.885; representative point.
+- Evidence status: source-linked-unverified (indexed evidence and selected map pages checked; independent validation incomplete).
+- Evidence: UNESCO documents bachata as a living Dominican social tradition and its transmission by over 100 schools. Event listings and partner BailaMar document planned December 2026 festival workshops, concerts and social events. — [source 1](https://ich.unesco.org/en/RL/music-and-dance-of-dominican-bachata-01514?RL=01514), [source 2](https://es.bailamar.com/); accessed 2026-11-28.
+- Worldwide peers: Santo Domingo Merengue Festival, Pepe Sánchez Trova (Cuba), Reggae Sumfest (Jamaica), Buenos Aires tango festivals (Argentina).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9.2 / 9.4 / 9.3 / 9. Live music and participatory instruction support impact; origin-country tradition supports distinctiveness and significance; multi-day programme supports experience and depth. Culture 9.5 for direct participation in a living genre, not a UNESCO listing of the individual festival.
+- Categories: culture: 9.5, nightlife: 9.4.
+- Overall: **91.45**. No perfect 10.
+- Limitations: Representative Colonial Zone point, venue-specific coordinates not established; December 2026 edition announced, not yet occurred. Programme and future continuity unverified. Additional listing https://socialmap.dance/festivals/santo-domingo-bachata-festival/.
+
+### sight-do-san-pedro-cocolo-guloyas — San Pedro de Macorís Cocolo Dance Drama and Guloyas Tradition — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/san-pedro-cocolo-guloyas.yaml)
+- Action: new
+- Precise subject: Public street performances of the Guloyas, not private cultural practices or a rating of the entire city.
+- Location: 18.4617, -69.3032; representative point.
+- Evidence status: source-linked-unverified (indexed evidence and selected map pages checked; independent validation incomplete).
+- Evidence: UNESCO documents the combination of African music and dance with European dramatic narratives and traditional Christmas, St Peter's Day and carnival performances. Ministry of Culture documents a free public 2021 performance with the Guloyas; safeguarding project continues in 2025–26. — [source 1](https://ich.unesco.org/es/RL/la-tradicin-del-teatro-bailado-cocolo-00104), [source 2](https://old.cultura.gob.do/index.php/noticias/item/1880-ministerio-de-cultura-y-unesco-ofrecen-espectaculo-navidad-con-identidad); accessed 2026-11-28.
+- Worldwide peers: La Caridad de Oriente Tumba Francesa (Cuba), Accompong (Jamaica), Garifuna public performances (Belize), La Vega Carnival.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 9.5 / 9.5 / 8.8 / 8.8. Distinctive dramatic synthesis provides rarity; historic Afro-Caribbean sugar-worker heritage gives significance; public performances support experience; focused repertoire limits depth. Culture 9.6 reflects living expression and uncommon tradition.
+- Categories: culture: 9.6, history: 9.3, photography: 9.
+- Overall: **91.45**. No perfect 10.
+- Limitations: City-centre representative point https://mapcarta.com/San_Pedro_de_Macoris ; no current public performance date verified. UNESCO safeguarding https://ich.unesco.org/en/assistances/strengthening-the-capacities-of-la-cofradia-del-espiritu-santo-de-los-congos-de-villa-mella-and-el-teatro-cocolo-danzante-de-los-guloyas-de-san-pedro-to-safeguard-their-heritage-02003.
+
+### sight-do-puerto-plata-amber-museum — Dominican Amber Museum (Puerto Plata) — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/puerto-plata-amber-museum.yaml)
+- Action: new
+- Precise subject: Museum fossil inclusions and amber interpretation in historic residence, not mining tunnels or purchase experience.
+- Location: 19.79637, -70.69218; representative point.
+- Evidence status: source-linked-unverified (indexed evidence and selected map pages checked; independent validation incomplete).
+- Evidence: Government museum directory describes guided tours and the first dedicated Dominican amber museum; official tourism confirms fossils exhibited across several floors. — [source 1](https://museosrd.gob.do/museos/amber-museum-experience/), [source 2](https://www.godominicanrepublic.com/things-to-do/museo-del-ambar); accessed 2026-11-28.
+- Worldwide peers: Amber Museum Gdańsk (Poland), Natural History Museum (UK), La Brea Tar Pits (USA), Larimar Museum (Dominican Republic).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.6 / 9.1 / 9.2 / 8.5 / 8.6. Fossil inclusions offer impact; unusual tropical amber preserves ancient biodiversity; scientific value supports significance; compact museum constrains experience and depth.
+- Categories: nature: 9.2, history: 8.8, culture: 8.8.
+- Overall: **88.30**. No perfect 10.
+- Limitations: Mapped museum https://mapcarta.com/36019650 ; actual specimen availability unverified.
+
+### sight-do-santo-domingo-larimar-museum — Dominican Larimar Museum and Gemstone Craft Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/santo-domingo-larimar-museum.yaml)
+- Action: new
+- Precise subject: Museum interpretation of blue pectolite, local gemstone craft and geology; no mine access or retail rating.
+- Location: 18.47248, -69.88341; representative point.
+- Evidence status: source-linked-unverified (indexed evidence and selected map pages checked; independent validation incomplete).
+- Evidence: Government museum directory identifies local geological interpretation, guided visits and the only known larimar deposit. — [source 1](https://museosrd.gob.do/museos/museo-del-larimar-dominicano/), [source 2](https://www.godominicanrepublic.com/things-to-do/larimar-museum); accessed 2026-11-28.
+- Worldwide peers: Amber Museum (Dominican Republic), Emerald Museum (Colombia), gem collections elsewhere, mining museums in Germany.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.2 / 9.2 / 8.9 / 8.4 / 8.1. Rare gemstone supports uniqueness and significance; small exhibition limits impact and depth; guided interpretation supports experience.
+- Categories: nature: 9.2, culture: 9.1, history: 8.5.
+- Overall: **86.10**. No perfect 10.
+- Limitations: Mapped museum https://mapcarta.com/W406783863 ; current exhibitions unverified.
+
+### sight-do-catalina-island-reef-diving — Isla Catalina Reef Wall Diving and Marine Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/catalina-island-reef-diving.yaml)
+- Action: new
+- Precise subject: Catalina reef wall and Aquarium dive circuit; no additional rating for beach or protected wreck access.
+- Location: 18.357902, -69.007195; representative point.
+- Evidence status: source-linked-unverified (indexed evidence and selected map pages checked; independent validation incomplete).
+- Evidence: Official tourism identifies the 100-foot wall, Aquarium and underwater cultural heritage linked to Captain Kidd's wreck discovery near the island. — [source 1](https://www.godominicanrepublic.com/things-to-do/isla-catalina), [source 2](https://dgcine.gob.do/locaciones/en/location/isla-catalina/); accessed 2026-11-28.
+- Worldwide peers: Cozumel (Mexico), Bonaire (Caribbean Netherlands), María la Gorda (Cuba), Negril Marine Park (Jamaica).
+- Dimensions (impact / uniqueness / significance / experience / depth): 9 / 8.8 / 8.9 / 9.1 / 9. Wall scenery supports impact; archaeological context adds distinction but does not establish wreck access; coral environments support significance; multiple dive sites provide experience and depth.
+- Categories: nature: 9.2, wildlife: 9.1, adventure: 9.4, photography: 9.1.
+- Overall: **89.45**. No perfect 10.
+- Limitations: GeoNames island centroid https://www.geonames.org/advanced-search.html?continentCode=&country=DO&featureClass=&q=Island ; reef condition and wreck access unverified; no exact wreck coordinates.
+
+### sight-do-hoyo-azul-cenote — Hoyo Azul Cenote and Limestone Cliff — 2026-11-28
+
+- YAML: [source](../../../countries/DO/sights/hoyo-azul-cenote.yaml)
+- Action: new
+- Precise subject: Specific spring-fed cenote, not all Scape Park attractions.
+- Location: 18.4787, -68.44101; representative point.
+- Evidence status: source-linked-unverified (indexed evidence and selected map pages checked; independent validation incomplete).
+- Evidence: Official tourism confirms freshwater swimming experience inside Scape Park. — [source 1](https://www.godominicanrepublic.com/things-to-do/hoyo-azul), [source 2](https://mapcarta.com/N4867335721); accessed 2026-11-28.
+- Worldwide peers: Ik Kil (Mexico), Cueva de Saturno (Cuba), Blue Hole (Jamaica), Cenote Dos Ojos (Mexico).
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.6 / 8 / 8.8 / 7.9. Vivid pool and limestone cliff give impact; cenotes elsewhere constrain uniqueness; natural feature supports regional significance; compact swimming visit limits depth.
+- Categories: nature: 9.1, photography: 9.3, adventure: 8.7.
+- Overall: **85.00**. No perfect 10.
+- Limitations: Mapped sinkhole; access, water conditions and current admission unverified.
+
