@@ -1,0 +1,16 @@
+id: sight-dm-dive-fest
+name: "Dominica Dive Fest Marine Festival and Watersports"
+location:
+  country_code: DM
+  latitude: 15.23
+  longitude: -61.383
+scores:
+  impact: 8.5
+  uniqueness: 8.5
+  significance: 8.3
+  experience: 9.0
+  depth: 8.5
+  categories:
+    adventure: 9.4
+    wildlife: 9.0
+    culture: 8.8

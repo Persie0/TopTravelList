@@ -1,0 +1,16 @@
+id: sight-dm-world-creole-music-festival
+name: "World Creole Music Festival Roseau"
+location:
+  country_code: DM
+  latitude: 15.302
+  longitude: -61.384
+scores:
+  impact: 9.2
+  uniqueness: 9.3
+  significance: 9.3
+  experience: 9.4
+  depth: 9.1
+  categories:
+    culture: 9.8
+    nightlife: 9.7
+    photography: 9.2

@@ -1,16 +1,16 @@
 id: sight-dm-titou-gorge
-name: "Titou Gorge"
+name: "Titou Gorge Volcanic Slot Canyon Swimming and Guided Canyoning"
 location:
   country_code: DM
   latitude: 15.328
   longitude: -61.319
 scores:
-  impact: 8.8
+  impact: 9.1
   uniqueness: 9.0
-  significance: 6.8
-  experience: 8.6
-  depth: 6.5
+  significance: 8.0
+  experience: 9.3
+  depth: 8.6
   categories:
-    nature: 9.1
-    adventure: 9.0
-    photography: 9.1
+    adventure: 9.6
+    nature: 9.4
+    photography: 9.3

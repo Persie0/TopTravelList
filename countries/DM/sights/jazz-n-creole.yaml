@@ -1,0 +1,16 @@
+id: sight-dm-jazz-n-creole
+name: "Jazz 'n Creole Music Festival at Fort Shirley"
+location:
+  country_code: DM
+  latitude: 15.586
+  longitude: -61.475
+scores:
+  impact: 8.7
+  uniqueness: 8.6
+  significance: 8.5
+  experience: 9.1
+  depth: 8.5
+  categories:
+    culture: 9.3
+    nightlife: 9.3
+    photography: 9.0

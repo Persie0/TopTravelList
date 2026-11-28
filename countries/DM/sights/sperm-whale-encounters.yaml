@@ -1,0 +1,17 @@
+id: sight-dm-sperm-whale-encounters
+name: "Dominica Sperm Whale Reserve Watching and Authorized In-Water Encounters"
+location:
+  country_code: DM
+  latitude: 15.29
+  longitude: -61.42
+scores:
+  impact: 9.8
+  uniqueness: 9.8
+  significance: 9.5
+  experience: 9.7
+  depth: 9.3
+  categories:
+    wildlife: 9.9
+    nature: 9.8
+    adventure: 9.7
+    photography: 9.7
