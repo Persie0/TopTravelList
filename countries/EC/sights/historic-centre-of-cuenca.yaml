@@ -1,17 +1,17 @@
 id: sight-ec-historic-centre-of-cuenca
-name: "Historic Centre of Cuenca"
+name: "Historic Centre of Cuenca Andean Colonial Architecture and Urban Heritage (UNESCO property)"
 location:
   country_code: EC
   latitude: -2.8975
   longitude: -79.0045
 scores:
   impact: 8.9
-  uniqueness: 8.7
-  significance: 9.2
-  experience: 8.9
-  depth: 8.9
+  uniqueness: 9.1
+  significance: 9.4
+  experience: 8.8
+  depth: 9.1
   categories:
-    architecture: 9.4
-    history: 9.3
-    photography: 9.1
-    culture: 9.1
+    architecture: 9.6
+    history: 9.4
+    culture: 9.3
+    photography: 9.3

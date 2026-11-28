@@ -1,16 +1,16 @@
 id: sight-ec-otavalo-plaza-de-ponchos
-name: "Otavalo Plaza de Ponchos"
+name: "Otavalo Plaza de Ponchos Kichwa Textile and Artisan Market"
 location:
   country_code: EC
   latitude: 0.2343
   longitude: -78.2607
 scores:
-  impact: 8.1
-  uniqueness: 8.6
-  significance: 8.0
-  experience: 8.6
-  depth: 7.6
+  impact: 8.8
+  uniqueness: 9.3
+  significance: 9.2
+  experience: 9.0
+  depth: 8.9
   categories:
-    culture: 9.2
-    photography: 8.8
-    food: 8.0
+    culture: 9.6
+    history: 9.2
+    photography: 9.3

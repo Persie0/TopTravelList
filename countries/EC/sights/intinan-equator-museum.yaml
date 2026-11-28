@@ -1,0 +1,16 @@
+id: sight-ec-intinan-equator-museum
+name: "Quito Intiñan Equator Museum and Cultural Interpretation"
+location:
+  country_code: EC
+  latitude: -0.001
+  longitude: -78.455
+scores:
+  impact: 8.0
+  uniqueness: 8.4
+  significance: 8.4
+  experience: 8.5
+  depth: 8.1
+  categories:
+    culture: 8.9
+    history: 8.8
+    family: 8.9
