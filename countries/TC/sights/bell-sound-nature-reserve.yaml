@@ -1,0 +1,16 @@
+id: sight-tc-bell-sound-nature-reserve
+name: "Bell Sound Nature Reserve and Shallow-Water Kayaking"
+location:
+  country_code: TC
+  latitude: 21.52
+  longitude: -71.535
+scores:
+  impact: 8.4
+  uniqueness: 8.5
+  significance: 8.7
+  experience: 8.4
+  depth: 8.2
+  categories:
+    nature: 9.2
+    wildlife: 9.1
+    adventure: 8.9

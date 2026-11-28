@@ -1,0 +1,16 @@
+id: sight-tc-thursday-fish-fry
+name: "Providenciales Thursday Fish Fry and Local Music"
+location:
+  country_code: TC
+  latitude: 21.778
+  longitude: -72.218
+scores:
+  impact: 8.2
+  uniqueness: 8.4
+  significance: 8.3
+  experience: 8.9
+  depth: 8.0
+  categories:
+    food: 9.3
+    culture: 9.0
+    nightlife: 8.8

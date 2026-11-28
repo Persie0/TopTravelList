@@ -1,0 +1,16 @@
+id: sight-tc-bight-reef
+name: "Bight Reef (Coral Gardens) Shore Snorkeling"
+location:
+  country_code: TC
+  latitude: 21.784
+  longitude: -72.211
+scores:
+  impact: 8.5
+  uniqueness: 8.2
+  significance: 8.2
+  experience: 9.0
+  depth: 8.0
+  categories:
+    wildlife: 9.2
+    nature: 9.1
+    adventure: 8.9

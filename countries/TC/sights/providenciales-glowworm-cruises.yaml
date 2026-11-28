@@ -1,0 +1,16 @@
+id: sight-tc-providenciales-glowworm-cruises
+name: "Providenciales Lunar Glowworm Bioluminescence Cruises"
+location:
+  country_code: TC
+  latitude: 21.815
+  longitude: -72.15
+scores:
+  impact: 9.1
+  uniqueness: 9.3
+  significance: 8.6
+  experience: 8.8
+  depth: 7.8
+  categories:
+    nature: 9.4
+    wildlife: 9.2
+    photography: 8.7

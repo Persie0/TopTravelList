@@ -1,0 +1,16 @@
+id: sight-tc-south-caicos-salinas
+name: "South Caicos Salt Salinas and Boiling Hole"
+location:
+  country_code: TC
+  latitude: 21.496
+  longitude: -71.531
+scores:
+  impact: 8.4
+  uniqueness: 8.9
+  significance: 9.1
+  experience: 8.1
+  depth: 8.5
+  categories:
+    history: 9.3
+    nature: 8.9
+    photography: 9.0

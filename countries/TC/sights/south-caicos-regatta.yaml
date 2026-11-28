@@ -1,0 +1,16 @@
+id: sight-tc-south-caicos-regatta
+name: "South Caicos Regatta and Traditional Sloop Racing"
+location:
+  country_code: TC
+  latitude: 21.491
+  longitude: -71.536
+scores:
+  impact: 8.5
+  uniqueness: 8.8
+  significance: 8.8
+  experience: 8.8
+  depth: 8.3
+  categories:
+    culture: 9.3
+    history: 9.0
+    photography: 9.0

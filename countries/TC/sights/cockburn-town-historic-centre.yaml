@@ -1,0 +1,16 @@
+id: sight-tc-cockburn-town-historic-centre
+name: "Cockburn Town Historic Centre and Front Street Architecture"
+location:
+  country_code: TC
+  latitude: 21.467
+  longitude: -71.138
+scores:
+  impact: 8.2
+  uniqueness: 8.4
+  significance: 8.9
+  experience: 8.5
+  depth: 8.5
+  categories:
+    history: 9.2
+    architecture: 9.0
+    culture: 8.8
