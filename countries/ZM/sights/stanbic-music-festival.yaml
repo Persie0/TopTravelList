@@ -1,0 +1,15 @@
+id: sight-zm-stanbic-music-festival
+name: "Lusaka Stanbic International Music Festival"
+location:
+  country_code: ZM
+  latitude: -15.39
+  longitude: 28.32
+scores:
+  impact: 8.5
+  uniqueness: 8.5
+  significance: 8.4
+  experience: 9.0
+  depth: 8.5
+  categories:
+    culture: 9.0
+    nightlife: 9.4

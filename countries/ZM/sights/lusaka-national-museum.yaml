@@ -1,0 +1,15 @@
+id: sight-zm-lusaka-national-museum
+name: "Lusaka National Museum Political History and Contemporary Art"
+location:
+  country_code: ZM
+  latitude: -15.42
+  longitude: 28.29
+scores:
+  impact: 7.8
+  uniqueness: 8.3
+  significance: 8.9
+  experience: 8.2
+  depth: 8.5
+  categories:
+    history: 9.2
+    culture: 9.0
