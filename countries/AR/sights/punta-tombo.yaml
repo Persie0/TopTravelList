@@ -1,15 +1,16 @@
 id: sight-ar-punta-tombo
-name: "Punta Tombo"
+name: "Punta Tombo Protected Area Magellanic Penguin Colony and Interpretation Trails"
 location:
   country_code: AR
-  latitude: -44.0410
-  longitude: -65.1910
+  latitude: -44.041
+  longitude: -65.191
 scores:
-  impact: 8.7
-  uniqueness: 8.8
-  significance: 8.6
-  experience: 8.6
-  depth: 7.5
+  impact: 9.4
+  uniqueness: 9.5
+  significance: 9.3
+  experience: 9.1
+  depth: 8.5
   categories:
-    wildlife: 9.6
-    nature: 9.1
+    wildlife: 9.8
+    nature: 9.5
+    photography: 9.5

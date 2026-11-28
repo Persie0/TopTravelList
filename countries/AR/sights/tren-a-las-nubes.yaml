@@ -1,16 +1,16 @@
 id: sight-ar-tren-a-las-nubes
-name: "Tren a las Nubes"
+name: "Salta Tren a las Nubes High Andean Railway and La Polvorilla Viaduct"
 location:
   country_code: AR
-  latitude: -24.1950
-  longitude: -66.4200
+  latitude: -24.195
+  longitude: -66.42
 scores:
-  impact: 8.5
-  uniqueness: 8.9
-  significance: 7.9
-  experience: 8.4
-  depth: 7.4
+  impact: 9.2
+  uniqueness: 9.4
+  significance: 8.8
+  experience: 9.0
+  depth: 8.6
   categories:
-    photography: 9.2
-    history: 8.4
-    adventure: 8.3
+    photography: 9.6
+    history: 9.1
+    adventure: 9.0

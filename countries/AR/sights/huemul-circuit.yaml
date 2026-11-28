@@ -1,0 +1,16 @@
+id: sight-ar-huemul-circuit
+name: "El Chaltén Huemul Circuit and Southern Patagonian Ice Field Trek"
+location:
+  country_code: AR
+  latitude: -49.333
+  longitude: -72.886
+scores:
+  impact: 9.5
+  uniqueness: 9.3
+  significance: 8.9
+  experience: 9.0
+  depth: 9.5
+  categories:
+    nature: 9.7
+    adventure: 9.8
+    photography: 9.6

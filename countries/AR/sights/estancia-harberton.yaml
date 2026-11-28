@@ -1,0 +1,16 @@
+id: sight-ar-estancia-harberton
+name: "Estancia Harberton Historic Homestead and Acatushun Marine Natural History Museum"
+location:
+  country_code: AR
+  latitude: -54.871
+  longitude: -67.33
+scores:
+  impact: 8.5
+  uniqueness: 9.0
+  significance: 9.2
+  experience: 8.7
+  depth: 9.0
+  categories:
+    history: 9.4
+    culture: 9.2
+    wildlife: 9.1
