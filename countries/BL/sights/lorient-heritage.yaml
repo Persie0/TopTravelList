@@ -1,0 +1,16 @@
+id: sight-bl-lorient-heritage
+name: "Lorient Church of Our Lady of the Assumption and Historic Cemetery"
+location:
+  country_code: BL
+  latitude: 17.907
+  longitude: -62.818
+scores:
+  impact: 7.7
+  uniqueness: 8.0
+  significance: 8.4
+  experience: 7.8
+  depth: 7.6
+  categories:
+    history: 8.8
+    culture: 8.6
+    architecture: 8.3

@@ -1,0 +1,15 @@
+id: sight-bl-film-festival
+name: "St Barth Film Festival Cinéma Caraïbes"
+location:
+  country_code: BL
+  latitude: 17.898
+  longitude: -62.85
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 8.8
+  experience: 8.8
+  depth: 8.6
+  categories:
+    culture: 9.3
+    history: 8.6

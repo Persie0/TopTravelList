@@ -1,0 +1,16 @@
+id: sight-bl-transat-paprec
+name: "Transat Paprec Transatlantic Sailing Race Arrival in Gustavia"
+location:
+  country_code: BL
+  latitude: 17.899
+  longitude: -62.852
+scores:
+  impact: 8.9
+  uniqueness: 9.2
+  significance: 9.2
+  experience: 8.5
+  depth: 8.5
+  categories:
+    culture: 9.1
+    photography: 9.2
+    adventure: 8.9
