@@ -1,0 +1,16 @@
+id: sight-kn-st-marys-turtle-conservation
+name: "St Mary's Biosphere Reserve and Authorized Sea Turtle Ecotours"
+location:
+  country_code: KN
+  latitude: 17.343
+  longitude: -62.719
+scores:
+  impact: 8.7
+  uniqueness: 8.8
+  significance: 9.2
+  experience: 8.5
+  depth: 8.7
+  categories:
+    wildlife: 9.5
+    nature: 9.3
+    adventure: 8.6
