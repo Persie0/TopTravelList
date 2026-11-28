@@ -1,0 +1,16 @@
+id: sight-zm-lusaka-national-park
+name: "Lusaka National Park Wildlife Discovery Centre and Elephant Rescue Education"
+location:
+  country_code: ZM
+  latitude: -15.54
+  longitude: 28.39
+scores:
+  impact: 8.1
+  uniqueness: 8.7
+  significance: 8.9
+  experience: 8.6
+  depth: 8.3
+  categories:
+    wildlife: 9.2
+    family: 9.1
+    nature: 8.8

@@ -1,0 +1,15 @@
+id: sight-zm-kabwata-cultural-village
+name: "Lusaka Kabwata Cultural Village Craft and Artist Workshops"
+location:
+  country_code: ZM
+  latitude: -15.44
+  longitude: 28.31
+scores:
+  impact: 7.8
+  uniqueness: 8.3
+  significance: 8.6
+  experience: 8.3
+  depth: 8.1
+  categories:
+    culture: 9.1
+    history: 8.6

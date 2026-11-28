@@ -1,16 +1,17 @@
 id: sight-zm-south-luangwa-national-park
-name: "South Luangwa National Park"
+name: "South Luangwa National Park Night Safaris and Specialist Wildlife Photography Hides"
 location:
   country_code: ZM
   latitude: -12.8297
   longitude: 31.6956
 scores:
-  impact: 9.5
-  uniqueness: 9.4
+  impact: 9.6
+  uniqueness: 9.5
   significance: 9.5
-  experience: 9.5
-  depth: 9.4
+  experience: 9.6
+  depth: 9.5
   categories:
-    nature: 9.5
-    wildlife: 9.7
+    wildlife: 9.9
+    nature: 9.6
     adventure: 9.4
+    photography: 9.8
