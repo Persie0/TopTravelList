@@ -1,0 +1,17 @@
+id: sight-na-naukluft-mountains
+name: "Naukluft Mountains Multi-day Canyon and Mountain Hiking Trails"
+location:
+  country_code: NA
+  latitude: -24.26
+  longitude: 16.24
+scores:
+  impact: 9.2
+  uniqueness: 9.1
+  significance: 8.9
+  experience: 9.4
+  depth: 9.6
+  categories:
+    nature: 9.6
+    adventure: 9.8
+    photography: 9.4
+    wildlife: 9.0
