@@ -1,0 +1,15 @@
+id: sight-ke-magical-kenya-open
+name: "Magical Kenya Open International Golf Tournament"
+location:
+  country_code: KE
+  latitude: -1.25
+  longitude: 36.83
+scores:
+  impact: 8.3
+  uniqueness: 8.5
+  significance: 8.8
+  experience: 8.8
+  depth: 8.4
+  categories:
+    culture: 8.8
+    relaxation: 8.8

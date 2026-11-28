@@ -1,0 +1,15 @@
+id: sight-ke-safari-sevens
+name: "Nairobi Safari Sevens International Rugby Tournament"
+location:
+  country_code: KE
+  latitude: -1.304
+  longitude: 36.825
+scores:
+  impact: 8.4
+  uniqueness: 8.6
+  significance: 8.8
+  experience: 9.0
+  depth: 8.5
+  categories:
+    culture: 9.3
+    nightlife: 8.8
