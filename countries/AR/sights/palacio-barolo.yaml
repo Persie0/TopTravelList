@@ -1,16 +1,16 @@
 id: sight-ar-palacio-barolo
-name: "Palacio Barolo"
+name: "Palacio Barolo Divine Comedy Architecture and Lighthouse Guided Tour"
 location:
   country_code: AR
-  latitude: -34.6090
-  longitude: -58.3860
+  latitude: -34.609
+  longitude: -58.386
 scores:
-  impact: 8.3
-  uniqueness: 9.0
-  significance: 8.4
-  experience: 8.5
-  depth: 7.2
+  impact: 8.9
+  uniqueness: 9.3
+  significance: 8.8
+  experience: 8.9
+  depth: 8.1
   categories:
-    architecture: 9.3
-    photography: 9.1
-    history: 8.8
+    architecture: 9.5
+    photography: 9.4
+    history: 9.0

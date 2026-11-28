@@ -1,0 +1,16 @@
+id: sight-ar-museo-de-arte-tigre
+name: "Tigre Art Museum Historic Tigre Club and Argentine Figurative Art"
+location:
+  country_code: AR
+  latitude: -34.409
+  longitude: -58.586
+scores:
+  impact: 8.6
+  uniqueness: 8.6
+  significance: 8.8
+  experience: 8.6
+  depth: 8.3
+  categories:
+    architecture: 9.3
+    culture: 9.1
+    history: 8.8
