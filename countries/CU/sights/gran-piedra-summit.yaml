@@ -1,0 +1,16 @@
+id: sight-cu-gran-piedra-summit
+name: "La Gran Piedra Mountain and Summit Boulder"
+location:
+  country_code: CU
+  latitude: 20.0114
+  longitude: -75.6268
+scores:
+  impact: 8.9
+  uniqueness: 8.8
+  significance: 8.7
+  experience: 8.8
+  depth: 8.5
+  categories:
+    nature: 9.2
+    photography: 9.3
+    adventure: 8.9

@@ -1,0 +1,16 @@
+id: sight-cu-panaderos-cave
+name: "Cueva de los Panaderos Karst Cave (Gibara)"
+location:
+  country_code: CU
+  latitude: 21.10591
+  longitude: -76.13825
+scores:
+  impact: 8.6
+  uniqueness: 8.6
+  significance: 8.5
+  experience: 8.9
+  depth: 8.6
+  categories:
+    nature: 9.0
+    adventure: 9.0
+    photography: 8.8

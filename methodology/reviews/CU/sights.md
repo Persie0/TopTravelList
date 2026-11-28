@@ -3090,3 +3090,117 @@ Initial inventory, not exhaustive. [UNESCO country list](https://whc.unesco.org/
 - Overall: **82.35**. No perfect 10.
 - Limitations: Current access and facilities unverified.
 
+## Pass 467 — Cuban diving, mountain landmarks and museums (2026-11-28)
+
+### sight-cu-santiago-1898-wreck-diving — Santiago de Cuba Underwater Archaeological Park and 1898 Shipwreck Diving — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/santiago-1898-wreck-diving.yaml)
+- Action: new
+- Precise subject: Underwater wreck heritage and lawful guided diving only; excludes land fortifications and broad Santiago historic settings.
+- Location: 19.96236, -75.99452; representative point, see sources and notes.
+- Evidence status: fact-checked (material identity, heritage and documented dive experience; current access unverified).
+- Evidence: UNESCO tentative-list description identifies the underwater archaeological remains and their international historic importance. Cuba Travel lists Colón, Merrimac and Oquendo among named dive sites. — [source 1](https://whc.unesco.org/en/tentativelists/6747/), [source 2](https://www.cuba.travel/en/destinations/santiago-de-cuba/what-to-do/nautical-activities); accessed 2026-11-28.
+- Worldwide peers: Scapa Flow (UK): larger fleet wreck-diving network; Truk Lagoon (Micronesia): greater wreck density; SS Thistlegorm (Egypt): more concentrated iconic single wreck; Bay of Pigs (Cuba): primarily reef rather than maritime archaeology.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.1 / 9.3 / 9.4 / 8.9 / 9. Multiple historic wrecks provide strong underwater impact; shared historical context distinguishes the group; major international historical significance; qualified diving offers meaningful but skill-dependent immersion; several separate sites sustain depth.
+- Categories: history: 9.5, adventure: 9.3, nature: 8.7, photography: 9.
+- Overall: **91.70**. High-score challenge: the rare combination of scope and documented experience justifies the total; the global flagship peers identified above exceed this site in scale or breadth. No perfect 10.
+- Limitations: Representative coastal point at Playa Juan González, not precise wreck GPS: https://mapcarta.com/W563498796. Current permissions, site conditions, and diver qualifications must be checked. History 9.5 reflects material remains of a consequential historical transition, below world-leading comprehensive heritage sites.
+
+### sight-cu-tanque-azul-cave — Tanque Azul Flooded Cave and Cenote Diving (Caletones) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/tanque-azul-cave.yaml)
+- Action: new
+- Precise subject: Individual flooded cave and entrance pool; excludes the entire Caletones reserve and other cenotes.
+- Location: 21.20986, -76.25421; representative point, see sources and notes.
+- Evidence status: fact-checked (material identity, heritage and documented dive experience; current access unverified).
+- Evidence: Cuba Travel lists the Tanque Azul route and diving in its natural attractions. OnCuba documents the wooded approach and large clear-water cenote, identifying the system as Cuba's largest known flooded cave at the time of reporting. — [source 1](https://www.cuba.travel/en/destinations/holguin/natural-attractions), [source 2](https://oncubanews.com/canaldigital/galerias/por-el-camino/el-tanque-azul-testigo-del-tiempo/); accessed 2026-11-28.
+- Worldwide peers: Sistema Sac Actun (Mexico): far larger connected cave system; Dos Ojos (Mexico): more established cenote diving; Blue Hole Dahab (Egypt): different marine sinkhole setting; Cueva de los Peces (Cuba): less extensive documented cave exploration.
+- Dimensions (impact / uniqueness / significance / experience / depth): 9.1 / 9.3 / 8.9 / 8.9 / 9. Clear-water entrance and submerged passages provide impact; unusually extensive flooded karst increases rarity; geological value is substantial but not globally defining; guided specialist diving and surface landscape offer engagement; meaningful cave depth is high for properly qualified divers.
+- Categories: nature: 9.3, adventure: 9.4, photography: 9.2.
+- Overall: **90.70**. High-score challenge: the rare combination of scope and documented experience justifies the total; the global flagship peers identified above exceed this site in scale or breadth. No perfect 10.
+- Limitations: Mapped entrance https://mapcarta.com/N7906023645 lists permission restrictions. No claim of current access, dive safety or unrestricted exploration.
+
+### sight-cu-gran-piedra-summit — La Gran Piedra Mountain and Summit Boulder — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/gran-piedra-summit.yaml)
+- Action: new
+- Precise subject: Summit boulder and immediate ascent, excluding the larger Baconao reserve and coffee estate.
+- Location: 20.0114, -75.6268; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (source excerpts inspected; provisional editorial assessment).
+- Evidence: The Gran Piedra national geopark declaration identifies its geological landscape; visitor guide describes the summit attraction and surrounding mountains. — [source 1](https://www.cibercuba.com/s/gacetaoficial/acuerdo-9864-de-2024-de-consejo-de-ministros), [source 2](https://www.visitarcuba.org/la-gran-piedra-santiago-de-cuba); accessed 2026-11-28.
+- Worldwide peers: Sigiriya (Sri Lanka): greater architectural history; Pedra da Gávea (Brazil): more dramatic mountain-coast ascent; El Peñol (Colombia): similar monumental boulder and viewpoint; Pico Turquino (Cuba): greater trekking depth.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.9 / 8.8 / 8.7 / 8.8 / 8.5. Prominent boulder and wide views drive impact; unusual summit morphology but comparable global monoliths; geologic interest is strong; ascent and panorama reward visitors; bounded summit limits depth.
+- Categories: nature: 9.2, photography: 9.3, adventure: 8.9.
+- Overall: **87.80**. No perfect 10.
+- Limitations: Representative summit mapped at https://cubaatlas.com/en/destinations/gran-piedra; current trail conditions unverified.
+
+### sight-cu-guanabacoa-municipal-museum — Guanabacoa Municipal Museum and Afro-Cuban Religious Heritage — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/guanabacoa-municipal-museum.yaml)
+- Action: new
+- Precise subject: Museum exhibits only, not private religious ceremonies or all Guanabacoa cultural traditions.
+- Location: 23.12539, -82.30627; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (source excerpts inspected; provisional editorial assessment).
+- Evidence: Museum's own exhibition description identifies Afro-Cuban religious instruments and objects, including batá drums and other musical instruments. — [source 1](https://museoafrocuba.wordpress.com/salas-de-exposicion/), [source 2](https://mapcarta.com/W432951254); accessed 2026-11-28.
+- Worldwide peers: Museu Afro Brasil (Brazil): much larger diaspora art collections; International Slavery Museum (UK): broader historical narrative; Musée du quai Branly (France): much larger ethnographic scope; Callejón de Hamel (Cuba): live street culture rather than museum interpretation.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.5 / 9.2 / 9.2 / 8.6 / 8.7. Material culture provides distinctive insight; concentration on Afro-Cuban religions is unusual globally; important cultural heritage; interpretive displays support meaningful engagement; modest museum scale limits depth.
+- Categories: culture: 9.4, history: 9.2.
+- Overall: **88.50**. No perfect 10.
+- Limitations: Current galleries and access not independently verified.
+
+### sight-cu-panaderos-cave — Cueva de los Panaderos Karst Cave (Gibara) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/panaderos-cave.yaml)
+- Action: new
+- Precise subject: Individual cave and established approach route, distinct from Tanque Azul flooded system.
+- Location: 21.10591, -76.13825; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (source excerpts inspected; provisional editorial assessment).
+- Evidence: Cuba Travel lists the cave route; official Holguín geosite declaration describes karst features and aquatic fauna. — [source 1](https://www.cuba.travel/en/destinations/holguin/natural-attractions), [source 2](https://www.cibercuba.com/s/gacetaoficial/resolucion-96-de-2022-de-ministerio-de-energia-y-minas); accessed 2026-11-28.
+- Worldwide peers: Son Doong (Vietnam): incomparable chamber scale; Postojna (Slovenia): larger established show-cave experience; Cueva de Nerja (Spain): more monumental interior; Bellamar (Cuba): more striking crystal formations.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.6 / 8.6 / 8.5 / 8.9 / 8.6. Cave formations offer memorable impact; regional karst and fauna give distinction; geological interest is good; walking route provides engagement; cave exploration supports moderate depth.
+- Categories: nature: 9, adventure: 9, photography: 8.8.
+- Overall: **86.25**. No perfect 10.
+- Limitations: Entrance map https://mapcarta.com/N4881869221; current permitted itinerary unverified.
+
+### sight-cu-plaza-vieja-camera-oscura — Plaza Vieja and Cámara Oscura (Havana) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/plaza-vieja-camera-oscura.yaml)
+- Action: new
+- Precise subject: Individual restored historic square and optical panorama; excludes the entire Old Havana UNESCO ensemble.
+- Location: 23.13639, -82.34973; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (source excerpts inspected; provisional editorial assessment).
+- Evidence: Cuba Travel identifies the square and camera obscura as visitor landmarks; specialist camera obscura directory describes the rooftop optical panorama. — [source 1](https://www.cuba.travel/destinos/lahabana/quehacer/ciudad), [source 2](https://camaraoscuraworld.com/en/havana-camera-obscura-gomez-vila-plaza-vieja/); accessed 2026-11-28.
+- Worldwide peers: Grand Place (Belgium): more monumental architectural ensemble; Piazza San Marco (Italy): greater historical and visual scale; Torre Tavira (Spain): closely comparable optical device; Havana Cathedral Square (Cuba): distinct church-focused experience.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.8 / 8.7 / 8.8 / 8.9 / 8.4. Colorful facades and live optical views support impact; unusual combination of square and device improves uniqueness; colonial context adds significance; active public space and panorama reward visitors; limited individual square scope restrains depth.
+- Categories: architecture: 9.2, photography: 9.3, culture: 9.
+- Overall: **87.50**. No perfect 10.
+- Limitations: Optical device point https://mapcarta.com/es/N343277553; current operation not verified.
+
+### sight-cu-national-dance-museum — National Dance Museum (Havana) — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/national-dance-museum.yaml)
+- Action: new
+- Precise subject: Museum of dance history, not live ballet performances or festival.
+- Location: 23.14127, -82.39197; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (source excerpts inspected; provisional editorial assessment).
+- Evidence: Cuba Travel lists the museum; visitor guide describes dance history collections in Vedado. — [source 1](https://www.cuba.travel/destinos/lahabana/quehacer/cultura), [source 2](https://www.visitarcuba.org/museo-de-la-danza); accessed 2026-11-28.
+- Worldwide peers: Dansmuseet (Sweden): comparable specialized dance museum; V&A theatre and performance collections (UK): broader collection; National Museum of Korea (South Korea): far greater general cultural scope; Havana ballet festival (Cuba): live experience rather than museum.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.2 / 8.8 / 8.8 / 8.3 / 8.5. Focused exhibits provide cultural interest; specialist dance subject distinguishes it; Cuban ballet heritage adds significance; static interpretation offers a different and more limited experience than performance; collections support focused exploration.
+- Categories: culture: 9.1, history: 8.9, architecture: 8.6.
+- Overall: **85.15**. No perfect 10.
+- Limitations: Mapped building https://mapcarta.com/W349688748; current exhibits and opening unknown.
+
+### sight-cu-silla-de-gibara — Silla de Gibara Karst Mountain — 2026-11-28
+
+- YAML: [source](../../../countries/CU/sights/silla-de-gibara.yaml)
+- Action: new
+- Precise subject: Individual saddle-shaped karst peak, not all Maniabón hills.
+- Location: 21.02657, -76.08386; representative point, see sources and notes.
+- Evidence status: source-linked-unverified (source excerpts inspected; provisional editorial assessment).
+- Evidence: Cuba Travel lists Silla de Gibara among the Maniabón karst hills; map identifies its 239 m summit. — [source 1](https://www.cuba.travel/en/destinations/holguin/natural-attractions), [source 2](https://mapcarta.com/19462298); accessed 2026-11-28.
+- Worldwide peers: Sugarloaf Mountain (Brazil): more dramatic iconic skyline; Arthur's Seat (UK): similar relatively accessible prominence; El Yunque (Cuba): greater forested summit experience; La Gran Piedra (Cuba): larger visual focal point.
+- Dimensions (impact / uniqueness / significance / experience / depth): 8.3 / 8.4 / 8.1 / 8.5 / 8. Recognizable saddle shape gives visual interest; karst silhouettes have international peers; local geologic context gives significance; hill ascent and scenery can reward visitors; limited peak scope restrains depth.
+- Categories: nature: 8.9, photography: 8.9, adventure: 8.6.
+- Overall: **82.85**. No perfect 10.
+- Limitations: Specific hiking route and current permission not verified.
+
