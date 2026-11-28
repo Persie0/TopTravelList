@@ -1,0 +1,16 @@
+id: sight-ug-rwenzori-marathon
+name: "Kasese Rwenzori Marathon International Road Running Event"
+location:
+  country_code: UG
+  latitude: 0.18
+  longitude: 30.08
+scores:
+  impact: 8.7
+  uniqueness: 8.8
+  significance: 8.8
+  experience: 9.1
+  depth: 8.7
+  categories:
+    adventure: 9.4
+    culture: 9.0
+    photography: 9.0

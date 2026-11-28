@@ -1,0 +1,15 @@
+id: sight-ug-uganda-national-museum
+name: "Uganda National Museum Archaeology Ethnography and Musical Instrument Collections"
+location:
+  country_code: UG
+  latitude: 0.337
+  longitude: 32.583
+scores:
+  impact: 8.0
+  uniqueness: 8.7
+  significance: 9.2
+  experience: 8.1
+  depth: 8.7
+  categories:
+    history: 9.5
+    culture: 9.4

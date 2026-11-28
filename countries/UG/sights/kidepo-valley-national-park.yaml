@@ -1,15 +1,17 @@
 id: sight-ug-kidepo-valley-national-park
-name: "Kidepo Valley National Park"
+name: "Kidepo Valley National Park Remote Savannah Safaris and Rhino Restoration Heritage"
 location:
   country_code: UG
   latitude: 3.809186
   longitude: 33.631872
 scores:
-  impact: 9.2
-  uniqueness: 9.2
-  significance: 9.1
-  experience: 8.9
-  depth: 9.0
+  impact: 9.3
+  uniqueness: 9.3
+  significance: 9.4
+  experience: 9.1
+  depth: 9.2
   categories:
-    nature: 9.4
-    wildlife: 9.4
+    wildlife: 9.7
+    nature: 9.6
+    photography: 9.7
+    adventure: 9.2

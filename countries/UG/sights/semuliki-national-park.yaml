@@ -1,15 +1,16 @@
 id: sight-ug-semuliki-national-park
-name: "Semuliki National Park"
+name: "Semuliki National Park Sempaya Hot Springs and Lowland Rainforest Birding"
 location:
   country_code: UG
   latitude: 0.82181
   longitude: 30.062529
 scores:
-  impact: 8.5
-  uniqueness: 8.9
-  significance: 9.0
-  experience: 8.5
-  depth: 8.5
+  impact: 8.7
+  uniqueness: 9.1
+  significance: 9.2
+  experience: 8.7
+  depth: 8.8
   categories:
-    nature: 9.2
-    wildlife: 9.0
+    nature: 9.6
+    wildlife: 9.5
+    photography: 9.1
