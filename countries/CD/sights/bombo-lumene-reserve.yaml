@@ -1,0 +1,16 @@
+id: sight-cd-bombo-lumene-reserve
+name: "Bombo-Lumene Reserve"
+location:
+  country_code: CD
+  latitude: -4.4639
+  longitude: 16.1054
+scores:
+  impact: 8.1
+  uniqueness: 8.3
+  significance: 8.3
+  experience: 8.4
+  depth: 7.9
+  categories:
+    nature: 8.9
+    wildlife: 8.7
+    adventure: 8.6
