@@ -1,0 +1,16 @@
+id: sight-gh-fort-gross-friedrichsburg
+name: "Fort Groß Friedrichsburg (Princes Town)"
+location:
+  country_code: GH
+  latitude: 4.791083
+  longitude: -2.133889
+scores:
+  impact: 8.1
+  uniqueness: 8.5
+  significance: 9.1
+  experience: 7.9
+  depth: 7.9
+  categories:
+    history: 9.3
+    architecture: 8.7
+    photography: 8.5
