@@ -1,0 +1,17 @@
+id: sight-gh-afrofuture-festival
+name: "Accra AfroFuture Music and Culture Festival"
+location:
+  country_code: GH
+  latitude: 5.556
+  longitude: -0.196
+scores:
+  impact: 9.1
+  uniqueness: 8.9
+  significance: 9
+  experience: 9.3
+  depth: 8.9
+  categories:
+    culture: 9.3
+    nightlife: 9.6
+    photography: 8.9
+    food: 8.5

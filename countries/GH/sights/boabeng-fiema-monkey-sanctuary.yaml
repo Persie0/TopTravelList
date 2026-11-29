@@ -1,0 +1,16 @@
+id: sight-gh-boabeng-fiema-monkey-sanctuary
+name: "Boabeng-Fiema Monkey Sanctuary"
+location:
+  country_code: GH
+  latitude: 7.7
+  longitude: -1.683333
+scores:
+  impact: 8.4
+  uniqueness: 9
+  significance: 8.8
+  experience: 8.6
+  depth: 8.1
+  categories:
+    wildlife: 9.1
+    culture: 8.9
+    nature: 8.8

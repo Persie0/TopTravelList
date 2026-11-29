@@ -1,0 +1,16 @@
+id: sight-gh-bui-national-park
+name: "Bui National Park"
+location:
+  country_code: GH
+  latitude: 8.35
+  longitude: -2.35
+scores:
+  impact: 8.3
+  uniqueness: 8.4
+  significance: 8.7
+  experience: 8.2
+  depth: 8.3
+  categories:
+    nature: 8.8
+    wildlife: 8.8
+    adventure: 8.5

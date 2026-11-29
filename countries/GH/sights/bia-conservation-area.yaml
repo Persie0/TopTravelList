@@ -1,0 +1,16 @@
+id: sight-gh-bia-conservation-area
+name: "Bia National Park and Resource Reserve"
+location:
+  country_code: GH
+  latitude: 6.48
+  longitude: -3.08
+scores:
+  impact: 8.2
+  uniqueness: 8.6
+  significance: 9.2
+  experience: 8
+  depth: 8.6
+  categories:
+    nature: 9.2
+    wildlife: 8.8
+    adventure: 8.5

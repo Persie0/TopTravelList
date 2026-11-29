@@ -1,0 +1,16 @@
+id: sight-gh-ankasa-conservation-area
+name: "Ankasa Conservation Area and Nini-Suhien National Park"
+location:
+  country_code: GH
+  latitude: 5.25
+  longitude: -2.6
+scores:
+  impact: 8.7
+  uniqueness: 9
+  significance: 9.5
+  experience: 8.3
+  depth: 8.9
+  categories:
+    nature: 9.5
+    wildlife: 9.2
+    adventure: 8.8
