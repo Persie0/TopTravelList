@@ -1,0 +1,16 @@
+id: sight-gm-brufut-woods
+name: "Brufut Woods Community Nature Reserve"
+location:
+  country_code: GM
+  latitude: 13.372924
+  longitude: -16.756894
+scores:
+  impact: 7.9
+  uniqueness: 8.3
+  significance: 8.2
+  experience: 8.3
+  depth: 8
+  categories:
+    wildlife: 9
+    nature: 8.6
+    photography: 8.5

@@ -1,0 +1,16 @@
+id: sight-gm-juffureh-village-heritage-museum
+name: "Juffureh Village Heritage Museum"
+location:
+  country_code: GM
+  latitude: 13.336311
+  longitude: -16.382361
+scores:
+  impact: 8
+  uniqueness: 8.7
+  significance: 8.7
+  experience: 8.4
+  depth: 8.6
+  categories:
+    culture: 9.3
+    history: 9
+    architecture: 8.7
