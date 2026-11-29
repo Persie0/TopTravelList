@@ -214,3 +214,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1088 — Western Pacific
 
 - PH, TL, PG, PW fresh short screening: [report](worldwide-major-omission-pass-1088.md). Seven additions. All eight inscribed country-property scopes represented. Fresh screened count 140/250. Not exhaustive.
+
+## Pass 1089 — Central Pacific
+
+- FM, MH, NR, KI fresh short screening: [report](worldwide-major-omission-pass-1089.md). Three additions; no forced additions in MH or NR. All three inscribed scopes represented. Fresh screened count 144/250.

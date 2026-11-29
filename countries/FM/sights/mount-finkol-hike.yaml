@@ -1,0 +1,16 @@
+id: sight-fm-mount-finkol-hike
+name: "Mount Finkol Rainforest Hike"
+location:
+  country_code: FM
+  latitude: 5.31126176
+  longitude: 162.99140453
+scores:
+  impact: 8.1
+  uniqueness: 8.0
+  significance: 7.7
+  experience: 8.4
+  depth: 7.9
+  categories:
+    nature: 8.8
+    adventure: 8.9
+    photography: 8.3

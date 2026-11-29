@@ -258,3 +258,7 @@ Core values are I/U/S/E/D in that order. Earlier qualitative comparisons remain;
 - Approved 10 registry: none.
 - Final decision: provisional assessment of the ordinary guided visible landscape, not a recommendation to enter active mines or private land.
 - Verification still needed: precise permitted paths, visitor arrangements and condition of landscape.
+
+## Pass 1089 short screening
+
+- Principal natural and historical attractions represented; Anibare pinnacles and Moqua caves covered by existing scopes. Six records retained. [Regional review](../worldwide-major-omission-pass-1089.md).

@@ -740,3 +740,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 ### Pass 219 scope decisions
 
 Pakin locally hosted visitor arrangements described by Pohnpei tourism; ocean conditions and host permission required. Two existing unassessed retained. Bounded queue closed.
+
+## Pass 1089 additions
+
+- [Individual decisions](sights-pass-1089.md)

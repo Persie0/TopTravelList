@@ -1164,3 +1164,7 @@ Outer reef and channel diving excludes lagoon sailing and other atolls. No remot
 - [YAML](../../../countries/MH/sights/taka-atoll.yaml) · **editorial-only** · wildlife null → 8.7/10. Remote reef and islet wildlife potential, with less documented concentration than Bikar or Bokak.
 - Comparative context: Aldabra (9.8), Galápagos (9.9), Belize Barrier Reef (9.5), Banc d’Arguin (9.7): compare concentrated wildlife with breadth of habitats. Desk-based editorial estimate; no independent source or population verification.
 - Core ratings and other fields unchanged; access restrictions not a penalty.
+
+## Pass 1089 short screening
+
+- Bikini wreck diving already incorporated in existing nuclear-test-site record and prior review. No separate duplicate. 25 records retained. [Regional review](../worldwide-major-omission-pass-1089.md).
