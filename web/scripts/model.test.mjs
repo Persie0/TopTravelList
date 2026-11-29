@@ -53,3 +53,12 @@ test('decimal threshold is inclusive for overall and category scores',()=>{
  assert.deepEqual(match(rows,{metric:'nature',min:parseMinimumScore('8.7','nature')}).map(r=>r.id),['equal','above']);
  assert.equal(match(rows,{min:parseMinimumScore('')}).length,4);
 });
+
+test('sight categories exclude cities and rank within the selected category',()=>{
+ const rows=[{...row('a','Museum A',80,5),type:'Museum'},{...row('b','Temple',99,5),type:'Religious site'},{...row('c','Museum C',90,5),type:'Museum'},{...row('d','City D',95,5),kind:'cities',type:'Museum'},{...row('e','Museum E',92,5),country:'DE',type:'Museum'}];
+ const scope=ranked(match(rows,{sightType:'Museum',country:'AT'}));
+ assert.deepEqual(scope.map(r=>[r.id,r.rank]),[['c',1],['a',2]]);
+ assert.deepEqual(match(scope,{sightType:'Museum',min:85}).map(r=>r.id),['c']);
+ assert.equal(match(rows,{kind:'cities',sightType:'Museum'}).length,0);
+ assert.equal(match(rows,{sightType:''}).length,5);
+});

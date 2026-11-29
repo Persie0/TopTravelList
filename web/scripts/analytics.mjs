@@ -43,6 +43,6 @@ function validCenter(center){return Array.isArray(center)&&center.length===2&&ce
 export function countryDrilldown(state,code,{markers=false}={}){
  const directory=state.mode==='countries';
  return {...state,country:code,region:'',mode:'places',limit:50,
-  ...(directory?{query:'',kind:'',metric:'overall',min:0,unranked:true,top:0,sort:'score'}:{}),
+  ...(directory?{query:'',kind:'',sightType:'',metric:'overall',min:0,unranked:true,top:0,sort:'score'}:{}),
   ...(markers?{display:'rank'}:{})};
 }
