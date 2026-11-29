@@ -1,9 +1,9 @@
 id: sight-st-lagoa-amelia-trail
-name: "Lagoa Amélia Trail"
+name: "Lagoa Amélia and Caminho dos Fugidos Trail"
 location:
   country_code: ST
-  latitude: 0.2800
-  longitude: 6.5880
+  latitude: 0.28
+  longitude: 6.588
 scores:
   impact: 8.3
   uniqueness: 8.4

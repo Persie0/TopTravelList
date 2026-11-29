@@ -1,0 +1,16 @@
+id: sight-st-principe-praia-grande-turtle-conservation
+name: "Príncipe Praia Grande Sea Turtle Conservation"
+location:
+  country_code: ST
+  latitude: 1.6394
+  longitude: 7.4195
+scores:
+  impact: 8.5
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 8.4
+  depth: 8.4
+  categories:
+    wildlife: 9.4
+    nature: 9.0
+    family: 8.5
