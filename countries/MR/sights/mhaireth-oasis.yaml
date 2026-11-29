@@ -1,0 +1,16 @@
+id: sight-mr-mhaireth-oasis
+name: "Mhaïreth Oasis"
+location:
+  country_code: MR
+  latitude: 20.26389
+  longitude: -13.00556
+scores:
+  impact: 8.6
+  uniqueness: 8.7
+  significance: 8.3
+  experience: 8.5
+  depth: 8.2
+  categories:
+    nature: 9
+    photography: 9.1
+    culture: 8.8
