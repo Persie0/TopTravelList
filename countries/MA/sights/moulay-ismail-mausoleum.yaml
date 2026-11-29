@@ -1,0 +1,17 @@
+id: sight-ma-moulay-ismail-mausoleum
+name: "Mausoleum of Moulay Ismail"
+location:
+  country_code: MA
+  latitude: 33.89106
+  longitude: -5.56271
+scores:
+  impact: 8.6
+  uniqueness: 8.6
+  significance: 9.0
+  experience: 8.4
+  depth: 8.2
+  categories:
+    architecture: 9.1
+    history: 9.2
+    culture: 8.9
+    photography: 8.8
