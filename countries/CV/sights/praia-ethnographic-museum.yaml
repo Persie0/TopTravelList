@@ -1,0 +1,15 @@
+id: sight-cv-praia-ethnographic-museum
+name: "Praia Ethnographic Museum"
+location:
+  country_code: CV
+  latitude: 14.9209
+  longitude: -23.5072
+scores:
+  impact: 7.7
+  uniqueness: 8.3
+  significance: 8.7
+  experience: 8
+  depth: 8.4
+  categories:
+    culture: 9.2
+    history: 8.8

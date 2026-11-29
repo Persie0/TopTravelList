@@ -1,0 +1,16 @@
+id: sight-cv-mindelo-maritime-museum
+name: "Mindelo Maritime Museum (Torre de Belém)"
+location:
+  country_code: CV
+  latitude: 16.8843432
+  longitude: -24.9898732
+scores:
+  impact: 7.8
+  uniqueness: 8.2
+  significance: 8.7
+  experience: 7.9
+  depth: 8.2
+  categories:
+    history: 9
+    culture: 8.7
+    architecture: 8.4
