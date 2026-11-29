@@ -15,6 +15,13 @@ Started 2026-11-29 (pass 1042). This is a new short-review phase, distinct from 
 | SS South Sudan | 30 | 1/1 | 1 major cultural experience added | Camp coordinates approximate; migration landscape and national parks should maintain distinct scopes |
 | EH Western Sahara | 5 | N/A | No major omission identified | Dragon Island considered within Dakhla Lagoon experience; geographic registry unchanged |
 
+| ET Ethiopia | 83 | 12/12 | 1 major standalone cliff church added | Sacred Landscapes parent remains independently scoped |
+| ER Eritrea | 42 | 1/1 | No major omission; Dahlak access-related revision | Other historic access wording flagged |
+| DJ Djibouti | 38 | 0/0 | No new record; major whale shark experience reassessed in existing Arta Beach | Gulf remains broader marine landscape |
+| SO Somalia | 24 | 0/0 | No major omission identified | Existing registry scope includes Somaliland sights; no political inference |
+| KE Kenya | 98 | 8/8 | No major omission identified | 42 of 98 sights score at least 90; prioritize future peer calibration of specialist experiences, no automatic reduction |
+| UG Uganda | 62 | 3/3 | No major omission identified | 21 of 62 sights score at least 90; prioritize future peer calibration, no automatic reduction |
+
 ## Sources and brief checks
 
 - MA: [UNESCO](https://whc.unesco.org/en/statesparties/ma/), [national tourism nature highlights](https://www.visitmorocco.com/en/see-do/nature), [airline country guide](https://www.royalairmaroc.com/en/morocco-travel-guide). See [individual decisions](MA/major-omission-pass-1042.md). Dakhla Lagoon already represented in EH.
@@ -33,3 +40,14 @@ Repository open-PR search returned zero after PR 399 merged. Local or historical
 - EH: [Dakhla regional visitor guide](https://visitdakhla.ma/en/). Dakhla lagoon, White Dune and Imlili covered. Herné (Dragon) Island is a lagoon excursion; no clear additional major standalone attraction established from the short screen. Dakhla Lagoon 89.15 broadly plausible. No separate UNESCO state-party list; registry indexing not a political claim.
 
 Open repository PR search before this pass returned zero. Recent library ZIP listing (100 items) contained no matching country archive names; older pages and unindexed archives not comprehensively checked. No claim that unavailable drafts are absent. All current existing scores preserved.
+
+## Pass 1044 — Horn and East Africa (2026-11-29)
+
+- ET: [UNESCO](https://whc.unesco.org/en/statesparties/et/), [government destination overview](https://ethiopia.gov.et/pathways/explore), [Gheralta tourism](https://www.visitethiopia.et/space/gheralta). All twelve inscribed properties covered; Danakil/Dallol, Erta Ale, Lake Tana, festivals and Omo cultural visits present. Lalibela 97.40 and Simien 95.10 plausible at screening level. One missing independently notable church; [decision](ET/major-omission-pass-1044.md).
+- ER: [UNESCO](https://whc.unesco.org/en/statesparties/er), [embassy tourism](https://us.embassyeritrea.org/tourism/). Asmara and tentative Qoahito, Massawa, Dahlak, railway, Danakil and Debre Bizen present. Asmara 92.75 plausible. [Dahlak revision](ER/major-omission-pass-1044.md).
+- DJ: [UNESCO](https://whc.unesco.org/en/statesparties/dj), [visitor highlights](https://www.visit-djibouti.com/en/experiences/), [Arta study](https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.7400). Assal, Abbé, Abourma, Day Forest, Moucha/Maskali, marine areas and Goubet represented. Lake Abbe 90.65 and Assal 90.15 plausible. [Arta reassessment](DJ/major-omission-pass-1044.md).
+- SO: [UNESCO](https://whc.unesco.org/en/statesparties/so), [government tourism](https://www.somalia.gov.so/about-somalia/tourism), [regional tour highlights](https://www.anbessa.travel/destinations/somaliland). All three tentative properties, Laas Geel, Dhambalin, Mogadishu, Berbera, Zeila, Daallo and Liido present. Laas Geel 92.45 broadly plausible.
+- KE: [UNESCO](https://whc.unesco.org/en/statesparties/ke), [national adventure tourism](https://tourkenya.go.ke/tourism/adventure-tourism/), [embassy highlights](https://www.kenyaembassyaddis.org/about-kenya/kenya-at-a-glance/). All eight properties represented, including serial Turkana parks, Rift lakes and Kaya forests; Maasai Mara, Amboseli, Tsavo, Samburu, Diani, Watamu, major Nairobi attractions present. Maasai Mara 96.30 plausible; unusually numerous 90+ specialist records deserve future case-by-case comparison, not distribution-based recalibration.
+- UG: [UNESCO](https://whc.unesco.org/en/statesparties/ug), [tourism association highlights](https://utauganda.org/explore-uganda/). Bwindi, Rwenzori, Kasubi, Murchison, Kibale, Queen Elizabeth, Kidepo, Jinja and Sipi represented. Bwindi 97.40 plausible; unusually many 90+ specialist records deserve future case-by-case comparison, not an automatic reduction.
+
+No open repository PR after prior pass merge (search to be reconfirmed at end); historical offline archives not exhaustively checked. No claim of complete country coverage or independent verification of all records.

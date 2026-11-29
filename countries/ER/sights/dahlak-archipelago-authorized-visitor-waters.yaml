@@ -1,5 +1,5 @@
 id: sight-er-dahlak-archipelago-authorized-visitor-waters
-name: "Dahlak Archipelago (authorized visitor waters)"
+name: "Dahlak Archipelago"
 location:
   country_code: ER
   latitude: 15.68
@@ -8,7 +8,7 @@ scores:
   impact: 8.8
   uniqueness: 8.9
   significance: 8.6
-  experience: 8.5
+  experience: 8.8
   depth: 8.7
   categories:
     nature: 9.3
