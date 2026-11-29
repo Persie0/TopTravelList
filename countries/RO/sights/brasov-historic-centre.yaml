@@ -1,0 +1,16 @@
+id: sight-ro-brasov-historic-centre
+name: "Brașov Historic Centre and Council Square"
+location:
+  country_code: RO
+  latitude: 45.64221
+  longitude: 25.58905
+scores:
+  impact: 8.8
+  uniqueness: 8.6
+  significance: 8.8
+  experience: 8.9
+  depth: 8.8
+  categories:
+    architecture: 9.2
+    history: 9.1
+    culture: 9.0

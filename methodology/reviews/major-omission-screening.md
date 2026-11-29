@@ -142,3 +142,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1070 — Central and Eastern Europe
 
 - PL, CZ, SK, BY: [report](worldwide-major-omission-pass-1070.md). Nine additions, 47 inscribed properties represented at property or component level. Fresh screened count 77/250 upon publication. Not exhaustive.
+
+## Pass 1071 — Eastern Europe
+
+- UA, MD, RO, HU: [report](worldwide-major-omission-pass-1071.md). Nine additions, 28 inscribed properties represented at property or component level. Fresh screened count 81/250 upon publication. Not exhaustive.

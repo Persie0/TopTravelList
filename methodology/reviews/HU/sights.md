@@ -1856,3 +1856,7 @@ Impact, Uniqueness, Significance, Experience, Depth (worldwide v2 core fields).
 - Final decision: Scope-limited editorial rating: Distinct national rural architecture collection; Multiple regional building ensembles.
 - Earlier decision: none.
 - Verification still needed: independent facts, access, GPS and closer worldwide peer comparisons.
+
+## Pass 1071 additions
+
+- [Individual decisions](sights-pass-1071.md)

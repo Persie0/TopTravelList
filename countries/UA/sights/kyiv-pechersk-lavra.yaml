@@ -1,0 +1,16 @@
+id: sight-ua-kyiv-pechersk-lavra
+name: "Kyiv-Pechersk Lavra Monastic Complex and Caves"
+location:
+  country_code: UA
+  latitude: 50.4339333
+  longitude: 30.558375
+scores:
+  impact: 9.1
+  uniqueness: 9.2
+  significance: 9.4
+  experience: 9.0
+  depth: 9.1
+  categories:
+    architecture: 9.5
+    history: 9.5
+    culture: 9.5

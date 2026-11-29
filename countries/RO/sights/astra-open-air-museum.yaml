@@ -1,0 +1,16 @@
+id: sight-ro-astra-open-air-museum
+name: "ASTRA Open-Air Museum of Traditional Folk Civilization"
+location:
+  country_code: RO
+  latitude: 45.75394
+  longitude: 24.11459
+scores:
+  impact: 8.9
+  uniqueness: 9.0
+  significance: 8.9
+  experience: 9.2
+  depth: 9.3
+  categories:
+    culture: 9.4
+    history: 9.2
+    architecture: 9.3

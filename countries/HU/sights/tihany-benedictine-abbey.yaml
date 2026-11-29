@@ -1,0 +1,16 @@
+id: sight-hu-tihany-benedictine-abbey
+name: "Tihany Benedictine Abbey"
+location:
+  country_code: HU
+  latitude: 46.91384
+  longitude: 17.88968
+scores:
+  impact: 8.5
+  uniqueness: 8.6
+  significance: 8.9
+  experience: 8.6
+  depth: 8.3
+  categories:
+    architecture: 9.0
+    history: 9.1
+    culture: 8.9

@@ -2193,3 +2193,7 @@ Impact, Uniqueness, Significance, Experience, Depth (worldwide v2 core fields).
 - Verification still needed: independent corroboration and current access.
 
 - [Pass 1047 grouped-backlog individual review](sights-pass-1047.md)
+
+## Pass 1071 additions
+
+- [Individual decisions](sights-pass-1071.md)

@@ -699,3 +699,7 @@
 - [UNESCO national inventory](https://whc.unesco.org/en/statesparties/md/) confirms one inscribed property and four tentative entries; all represented. The paired wineries are a single tentative nomination but separate physical experiences. The [Cucuteni-Trypillia nomination](https://whc.unesco.org/en/tentativelists/7018/) remains unassessed for visitor scope.
 
 All four cited winery comparator vectors checked against current canonical main YAML and match. No change to existing categories, coordinates or global weights. All 18 city and 33 sight records now have at least a relevant source link; these are not comprehensive independent verification of all ratings and coordinates.
+
+## Pass 1071 additions
+
+- [Individual decisions](sights-pass-1071.md)

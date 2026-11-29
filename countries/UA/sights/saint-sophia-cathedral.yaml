@@ -1,0 +1,16 @@
+id: sight-ua-saint-sophia-cathedral
+name: "Saint Sophia Cathedral and Monastic Precinct, Kyiv"
+location:
+  country_code: UA
+  latitude: 50.4528556
+  longitude: 30.5143278
+scores:
+  impact: 9.1
+  uniqueness: 9.2
+  significance: 9.5
+  experience: 8.8
+  depth: 8.6
+  categories:
+    architecture: 9.5
+    history: 9.6
+    culture: 9.4

@@ -1730,3 +1730,7 @@
 - Verification still needed: independent claim-level corroboration, current condition and permitted access, narrower worldwide peers.
 
 - [Dated worldwide reassessment pass 62 — 2026-11-26](worldwide-deferred-pass62-2026-11-26.md)
+
+## Pass 1071 additions
+
+- [Individual decisions](sights-pass-1071.md)
