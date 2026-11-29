@@ -1,0 +1,15 @@
+id: sight-ci-mont-peko-national-park
+name: "Mont Péko National Park"
+location:
+  country_code: CI
+  latitude: 7.010004
+  longitude: -7.251357
+scores:
+  impact: 8
+  uniqueness: 8.5
+  significance: 8.9
+  experience: 7.5
+  depth: 8.2
+  categories:
+    nature: 9
+    wildlife: 8.8

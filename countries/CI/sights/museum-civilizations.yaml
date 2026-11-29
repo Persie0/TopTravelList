@@ -1,0 +1,15 @@
+id: sight-ci-museum-civilizations
+name: "Museum of Civilizations of Côte d’Ivoire"
+location:
+  country_code: CI
+  latitude: 5.33355
+  longitude: -4.02418
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 9.3
+  experience: 8.2
+  depth: 8.8
+  categories:
+    culture: 9.4
+    history: 9.5

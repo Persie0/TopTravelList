@@ -1,0 +1,16 @@
+id: sight-ci-grand-bereby-marine-turtles
+name: "Grand-Béréby Marine Turtle Conservation and Ecotourism"
+location:
+  country_code: CI
+  latitude: 4.648
+  longitude: -6.923
+scores:
+  impact: 8.6
+  uniqueness: 9
+  significance: 9.2
+  experience: 8.6
+  depth: 8.4
+  categories:
+    wildlife: 9.3
+    nature: 9.1
+    beaches: 8.7
