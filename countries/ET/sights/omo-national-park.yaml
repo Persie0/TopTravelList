@@ -1,0 +1,16 @@
+id: sight-et-omo-national-park
+name: "Omo National Park"
+location:
+  country_code: ET
+  latitude: 6
+  longitude: 35.833333
+scores:
+  impact: 8.5
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 6.7
+  depth: 8.4
+  categories:
+    nature: 9.2
+    wildlife: 9.1
+    adventure: 8.6

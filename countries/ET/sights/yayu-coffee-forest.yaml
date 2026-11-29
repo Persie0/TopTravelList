@@ -1,0 +1,16 @@
+id: sight-et-yayu-coffee-forest
+name: "Yayu Coffee Forest Biosphere Reserve"
+location:
+  country_code: ET
+  latitude: 8.38
+  longitude: 35.82
+scores:
+  impact: 7.8
+  uniqueness: 9.0
+  significance: 9.3
+  experience: 6.8
+  depth: 8.4
+  categories:
+    nature: 9.2
+    culture: 8.7
+    food: 8.8
