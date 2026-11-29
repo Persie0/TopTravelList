@@ -3341,3 +3341,7 @@ Peer dimensions taken from current ranking rows; individual peer YAML checks pen
 - Verification still needed: independent corroboration.
 
 - [Pass 1048 grouped-backlog individual review](sights-pass-1048.md)
+
+## Pass 1077 additions
+
+- [Individual decisions](sights-pass-1077.md)

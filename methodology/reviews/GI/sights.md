@@ -314,3 +314,6 @@ Additional incomplete archaeological parallels: [Belgian Neanderthal sites](../.
 - Earlier decision: none.
 - Verification still needed: independent claim verification, current authorized access and precise representative geography.
 
+## Pass 1077 additions
+
+- [Individual decisions](sights-pass-1077.md)

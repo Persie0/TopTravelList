@@ -1,0 +1,16 @@
+id: sight-pt-madeira-whale-watching
+name: "Madeira Dolphin and Whale Watching"
+location:
+  country_code: PT
+  latitude: 32.646
+  longitude: -16.91
+scores:
+  impact: 8.6
+  uniqueness: 8.6
+  significance: 8.2
+  experience: 9.0
+  depth: 8.2
+  categories:
+    wildlife: 9.1
+    nature: 9.0
+    photography: 9.0

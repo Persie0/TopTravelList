@@ -1,0 +1,16 @@
+id: sight-pt-azores-whale-watching
+name: "Azores Whale Watching (Pico Island)"
+location:
+  country_code: PT
+  latitude: 38.398
+  longitude: -28.252
+scores:
+  impact: 9.1
+  uniqueness: 9.0
+  significance: 8.7
+  experience: 9.2
+  depth: 8.7
+  categories:
+    wildlife: 9.5
+    nature: 9.3
+    photography: 9.2

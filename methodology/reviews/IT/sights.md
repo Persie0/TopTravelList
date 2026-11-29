@@ -6292,3 +6292,7 @@ Peer profiles matched to ranking rows; individual YAML checks pending.
 - Verification still needed: independent corroboration.
 
 - [Pass 1047 grouped-backlog individual review](sights-pass-1047.md)
+
+## Pass 1077 additions
+
+- [Individual decisions](sights-pass-1077.md)

@@ -1,0 +1,16 @@
+id: sight-it-trevi-fountain
+name: "Trevi Fountain"
+location:
+  country_code: IT
+  latitude: 41.9009
+  longitude: 12.4833
+scores:
+  impact: 9.1
+  uniqueness: 8.9
+  significance: 9.0
+  experience: 8.7
+  depth: 7.5
+  categories:
+    architecture: 9.5
+    photography: 9.4
+    history: 9.0

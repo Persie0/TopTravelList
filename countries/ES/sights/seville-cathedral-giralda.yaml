@@ -1,0 +1,16 @@
+id: sight-es-seville-cathedral-giralda
+name: "Seville Cathedral and Giralda"
+location:
+  country_code: ES
+  latitude: 37.3861
+  longitude: -5.9925
+scores:
+  impact: 9.3
+  uniqueness: 9.1
+  significance: 9.4
+  experience: 9.1
+  depth: 9.1
+  categories:
+    architecture: 9.6
+    history: 9.4
+    culture: 9.4
