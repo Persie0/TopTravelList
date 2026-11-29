@@ -725,3 +725,44 @@
 ## Pass 898 reconciliation
 
 Further Nafusa granaries, Jadu/Yefren/Gharyan heritage, Al Kouf National Park and Al Athrun coastal sites remain for scope and access review. Existing Tripoli museum and Red Castle/medina overlap unresolved. [January 2026 museum ticket reporting](https://en.alwasat.ly/news/culture/503335) confirms public admission after reopening but no current access guaranteed. Travel advice remains restrictive. No credit for proposed Nalut museum building or geopark designation.
+
+
+## sight-ly-gharyan-troglodyte-houses — Gharyan Troglodyte Houses — 2026-11-29 (pass 899)
+
+- [YAML](../../../countries/LY/sights/gharyan-troglodyte-houses.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: [AFP/Africanews](https://www.africanews.com/amp/2022/04/18/in-libya-the-troglodytes-of-gharyan-want-to-come-out-of-the-shadows/) documents a restored show house and historical public admission; [LANA](https://lana.gov.ly/post.php?id=249577&lang=en) reports 2022 Islamic heritage listing; [historical architectural study](https://link.springer.com/chapter/10.1007/978-3-030-00145-2_5); [town proxy](https://en.wikipedia.org/wiki/Gharyan). Scope is consent-based heritage visits to documented show houses, not private homes or abandoned structures. No current admission asserted.
+- Coordinates 32.16972, 13.01667: representative point, not access instructions.
+- Comparison anchors: [matmata-troglodyte-homes (TN)](../../../countries/TN/sights/matmata-troglodyte-homes.yaml); [chenini-heritage-village (TN)](../../../countries/TN/sights/chenini-heritage-village.yaml); [ksar-ouled-soltane (TN)](../../../countries/TN/sights/ksar-ouled-soltane.yaml); [qasr-kabaw (LY)](../../../countries/LY/sights/qasr-kabaw.yaml). Comparable to Matmata's underground architecture, but less documented visitor breadth; narrower than Chenini and Ouled Soltane; similar distinctive vernacular architecture to Kabaw. Peer ranking rows consulted; independent peer YAML verification pending.
+- I/U/S/E/D: 8.4 / 9 / 8.8 / 8 / 7.8; overall 85.10/100. Current safety and access not assessed.
+
+
+## sight-ly-houn-autumn-tourism-festival — Houn International Autumn Tourism Festival — 2026-11-29 (pass 899)
+
+- [YAML](../../../countries/LY/sights/houn-autumn-tourism-festival.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: [LANA 30th edition opening, 22 October 2026](https://lana.gov.ly/post.php?id=368253&lang=ar) confirms craft, food and art exhibitions and describes three-day planned programme; [2025 opening](https://lana.gov.ly/post.php?id=345220&lang=ar); [Libya Observer festival history](https://libyaobserver.ly/inbrief/preparations-underway-30th-edition-hun-international-autumn-tourism-festival) documents origin in 1996; [town proxy](https://www.geodatos.net/en/coordinates/libya/hon). Distinct from Ghat and Ghadames festivals; no future dates or completion of all 2026 events asserted.
+- Coordinates 29.12684, 15.94772: representative point, not access instructions.
+- Comparison anchors: [ghat-international-tourism-festival (LY)](../../../countries/LY/sights/ghat-international-tourism-festival.yaml); [ghadames-heritage-festival (LY)](../../../countries/LY/sights/ghadames-heritage-festival.yaml); [national-eritrean-festival (ER)](../../../countries/ER/sights/national-eritrean-festival.yaml); [marula-festival (SZ)](../../../countries/SZ/sights/marula-festival.yaml). Similar scale and cultural depth to Ghat and Ghadames festivals, broader documented programme than Marula; comparable to National Eritrean Festival. Peer ranking rows consulted; independent peer YAML verification pending.
+- I/U/S/E/D: 8.4 / 8.8 / 8.9 / 8.5 / 8.8; overall 86.55/100. Current safety and access not assessed.
+
+
+## sight-ly-tocra-archaeological-site-museum — Tocra Archaeological Site and Museum — 2026-11-29 (pass 899)
+
+- [YAML](../../../countries/LY/sights/tocra-archaeological-site-museum.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: [Excavations study](https://www.cambridge.org/core/journals/libyan-studies/article/abs/excavations-at-tocra-19851992/1D41FEC5B99636811705EE92E45ACECA), [historic monuments and museum](https://libyaobserver.ly/culture/town-tokra), [Livius museum](https://www.livius.org/museum/tocra-archaeological-museum-of-taucheira/), [mapped museum](https://vici.org/vici/23679/). Group historic walls, baths, fort and small associated museum; separate from Ptolemais and Apollonia. Historical scope only, museum collection and admission now unverified.
+- Coordinates 32.540588, 20.567936: representative point, not access instructions.
+- Comparison anchors: [ptolemais (LY)](../../../countries/LY/sights/ptolemais.yaml); [apollonia (LY)](../../../countries/LY/sights/apollonia.yaml); [gadara-archaeological-site-umm-qais (JO)](../../../countries/JO/sights/gadara-archaeological-site-umm-qais.yaml); [pella-archaeological-site (JO)](../../../countries/JO/sights/pella-archaeological-site.yaml). Below Ptolemais, Apollonia and Gadara in monumental scope; above Pella in documented defensive architecture and associated collections. Peer ranking rows consulted; independent peer YAML verification pending.
+- I/U/S/E/D: 8.1 / 8.7 / 9.1 / 7.9 / 8.5; overall 84.60/100. Current safety and access not assessed.
+
+
+## sight-ly-al-athrun-byzantine-churches — Al Athrun Byzantine Churches — 2026-11-29 (pass 899)
+
+- [YAML](../../../countries/LY/sights/al-athrun-byzantine-churches.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: [Geosite research](https://www.researchgate.net/publication/365402591_An_Inventory_Study_of_the_Geosites_in_the_Area_From_Susa_to_Darnah_in_Al_Jabal_al_Akhdar_Libya_a_Proposed_Geopark), [historical visitor profile](https://tourism-libya.com/destinations/al-athrun-erythron/), [operator](https://cruiselibya.com/portfolio-item/al-atrun-byzantine-church/), [basilica coordinate](https://vici.org/vici/34358/). Group both churches, separate from Ras al-Hilal landscape and Qasr Libya mosaic museum; no current access or conservation status asserted.
+- Coordinates 32.873405, 22.276119: representative point, not access instructions.
+- Comparison anchors: [qasr-libya-mosaic-museum (LY)](../../../countries/LY/sights/qasr-libya-mosaic-museum.yaml); [apollonia (LY)](../../../countries/LY/sights/apollonia.yaml); [pella-archaeological-site (JO)](../../../countries/JO/sights/pella-archaeological-site.yaml); [ras-al-hilal-coastal-landscape (LY)](../../../countries/LY/sights/ras-al-hilal-coastal-landscape.yaml). Below Qasr Libya for mosaic collections and Apollonia for broader ancient urban scope; comparable to Pella in smaller archaeological scope; distinct from coastal cliffs of Ras al-Hilal. Peer ranking rows consulted; independent peer YAML verification pending.
+- I/U/S/E/D: 8 / 8.6 / 8.8 / 7.7 / 7.5; overall 82.15/100. Current safety and access not assessed.
+
+
+## Pass 899 reconciliation
+
+Al Kouf: [KBA factsheet](https://www.keybiodiversityareas.org/en/site/factsheet/6471) confirms conservation importance and broad tourism potential, but KBA extent is not park boundary; [mapped Wadi viewpoint](https://mapcarta.com/N3244990153) does not establish whole-park visitor scope. Defer park rating pending boundary and documented visitor itineraries. [Australian advisory](https://www.smartraveller.gov.au/destinations/africa/libya) and [NZ advisory](https://www.safetravel.govt.nz/Destinations/Libya), current 28 November 2026, advise against all travel. Red Castle and Medina overlap unresolved. No current safety assessed.
