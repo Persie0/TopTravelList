@@ -1,0 +1,18 @@
+id: sight-mz-quirimbas-national-park
+name: "Quirimbas National Park — Mainland Forests and Southern Islands"
+location:
+  country_code: MZ
+  latitude: -12.14559
+  longitude: 40.56266
+scores:
+  impact: 9.2
+  uniqueness: 9.2
+  significance: 9.2
+  experience: 9.0
+  depth: 9.3
+  categories:
+    nature: 9.4
+    wildlife: 9.3
+    photography: 9.3
+    adventure: 9.2
+    culture: 9.0

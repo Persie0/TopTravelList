@@ -1,0 +1,15 @@
+id: sight-za-hector-pieterson-museum
+name: "Hector Pieterson Memorial and Museum"
+location:
+  country_code: ZA
+  latitude: -26.23524
+  longitude: 27.90801
+scores:
+  impact: 8.6
+  uniqueness: 8.8
+  significance: 9.3
+  experience: 8.7
+  depth: 8.5
+  categories:
+    history: 9.4
+    culture: 9.2

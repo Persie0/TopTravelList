@@ -1,0 +1,16 @@
+id: sight-zm-lukusuzi-national-park
+name: "Lukusuzi National Park"
+location:
+  country_code: ZM
+  latitude: -12.7667
+  longitude: 32.6
+scores:
+  impact: 8.2
+  uniqueness: 8.1
+  significance: 8.5
+  experience: 8.0
+  depth: 8.5
+  categories:
+    nature: 8.8
+    wildlife: 8.4
+    adventure: 8.6

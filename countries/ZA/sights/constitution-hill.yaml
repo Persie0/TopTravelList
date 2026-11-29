@@ -1,0 +1,16 @@
+id: sight-za-constitution-hill
+name: "Constitution Hill Human Rights Precinct and Museum"
+location:
+  country_code: ZA
+  latitude: -26.189
+  longitude: 28.04
+scores:
+  impact: 8.7
+  uniqueness: 9.0
+  significance: 9.5
+  experience: 9.0
+  depth: 9.1
+  categories:
+    history: 9.4
+    culture: 9.3
+    architecture: 8.8

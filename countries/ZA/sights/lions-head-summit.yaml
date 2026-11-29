@@ -1,0 +1,16 @@
+id: sight-za-lions-head-summit
+name: "Lion’s Head Summit Hike"
+location:
+  country_code: ZA
+  latitude: -33.93472
+  longitude: 18.38917
+scores:
+  impact: 9.3
+  uniqueness: 8.9
+  significance: 8.0
+  experience: 9.1
+  depth: 8.1
+  categories:
+    nature: 9.0
+    photography: 9.4
+    adventure: 9.2
