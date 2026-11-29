@@ -3815,3 +3815,7 @@ Ulva Island deferred because DOC confirms most is within Rakiura National Park (
 - [Pass 1048 grouped-backlog individual review](sights-pass-1048.md)
 
 - [Pass 1049 grouped-backlog individual review](sights-pass-1049.md)
+
+## Pass 1095 additions
+
+- [Individual decisions](sights-pass-1095.md)

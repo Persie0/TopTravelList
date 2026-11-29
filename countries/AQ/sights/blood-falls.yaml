@@ -1,0 +1,15 @@
+id: sight-aq-blood-falls
+name: "Blood Falls (Taylor Glacier)"
+location:
+  country_code: AQ
+  latitude: -77.71655
+  longitude: 162.26658
+scores:
+  impact: 9.1
+  uniqueness: 9.5
+  significance: 9.1
+  experience: 8.6
+  depth: 7.8
+  categories:
+    nature: 9.5
+    photography: 9.4

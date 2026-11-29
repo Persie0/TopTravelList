@@ -238,3 +238,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1094 — Remote island territories
 
 - CX, CC, HM, UM fresh short screening: [report](worldwide-major-omission-pass-1094.md). Three additions; no forced additions in HM or UM. Fresh screened count 164/250.
+
+## Pass 1095 — Australia, New Zealand and Antarctic territories
+
+- AU, NZ, AQ, TF fresh short screening: [report](worldwide-major-omission-pass-1095.md). Five additions; no forced additions for TF. Fresh screened count 168/250.

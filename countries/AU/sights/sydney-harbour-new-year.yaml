@@ -1,0 +1,16 @@
+id: sight-au-sydney-harbour-new-year
+name: "Sydney Harbour New Year's Eve Fireworks"
+location:
+  country_code: AU
+  latitude: -33.8523
+  longitude: 151.2108
+scores:
+  impact: 9.3
+  uniqueness: 8.7
+  significance: 8.4
+  experience: 9.2
+  depth: 8.1
+  categories:
+    photography: 9.6
+    nightlife: 9.3
+    culture: 8.7

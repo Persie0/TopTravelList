@@ -6180,3 +6180,7 @@ Rowley Shoals deferred: AIMS reports 61–90% coral mortality across monitored s
 - [Pass 1047 grouped-backlog individual review](sights-pass-1047.md)
 
 - [Pass 1050 grouped-backlog individual review](sights-pass-1050.md)
+
+## Pass 1095 additions
+
+- [Individual decisions](sights-pass-1095.md)
