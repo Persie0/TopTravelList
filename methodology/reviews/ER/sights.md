@@ -584,3 +584,39 @@ Follow-up 2026-11-25: UNESCO 1/1 inscribed and 1/1 tentative property confirmed.
 - High-score challenge: Not applicable. No approved 10.
 - Evidence: [Reference](https://whc.unesco.org/en/tentativelists/5600/) — Opened state submission describes plateau and trade history; https://explore-eritrea.com/eritrea-attractions/ opened guide names Matara and Danakil; tour excerpt https://dahlaktours.com/trip/archeological-tour-to-eritrea/; page or excerpt accessed 2026-11-25. Full material verification incomplete.
 - Remaining gaps: Normal permitted visitor experience and scope not established.
+
+
+## sight-er-national-eritrean-festival — National Eritrean Festival — 2026-11-29 (pass 884)
+
+- [YAML](../../../countries/ER/sights/national-eritrean-festival.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Seasonal cultural programme, distinct from static modernist ensemble. [2026 official opening](https://shabait.com/2026/07/18/national-eritrean-festival-2026-commences/), [closing](https://shabait.com/2026/07/27/national-festival-2026-colorfully-concludes/), [cultural villages](https://shabait.com/2026/07/21/cultural-villages-contribute-to-preservation-of-societal-culture/), [mapped Expo venue](https://mapcarta.com/W459186617). Government sources document event; no independent attendance estimate, future dates or unrestricted photography assumed.
+- GPS 15.31697, 38.91717: representative point.
+- Worldwide ranking-row peers: [festival-internasional-kreol (MU)](../../../countries/MU/sights/festival-internasional-kreol.yaml); [national-arts-festival (ZA)](../../../countries/ZA/sights/national-arts-festival.yaml); [dithubaruba-cultural-festival (BW)](../../../countries/BW/sights/dithubaruba-cultural-festival.yaml); [luju-food-lifestyle-festival (SZ)](../../../countries/SZ/sights/luju-food-lifestyle-festival.yaml). Broader national cultural representation than Luju or Maitisong, below Kreol and Makhanda in established international visitor scope; comparable heritage breadth to Dithubaruba. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.3 / 8.8 / 8.9 / 8.4 / 8.8; overall 86.10/100. Categories provisional.
+
+
+## sight-er-keskese-archaeological-site — Keskese Archaeological Site — 2026-11-29 (pass 884)
+
+- [YAML](../../../countries/ER/sights/keskese-archaeological-site.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Distinct archaeological locality, not inside Qoahito plateau: [UNESCO tentative description](https://whc.unesco.org/en/tentativelists/5600/), [tourism profile](https://www.visiteritrea.net/keskese), [mapped site](https://mapcarta.com/N10921116068). No precise monument height, dating or open access assumed. Border-region advisories apply; score intrinsic heritage, not recommendation or current permit availability.
+- GPS 14.74835, 39.4255: representative point.
+- Worldwide ranking-row peers: [jerash-archaeological-city (JO)](../../../countries/JO/sights/jerash-archaeological-city.yaml); [gadara-archaeological-site-umm-qais (JO)](../../../countries/JO/sights/gadara-archaeological-site-umm-qais.yaml); [pella-archaeological-site (JO)](../../../countries/JO/sights/pella-archaeological-site.yaml); [domboshaba-ruins (BW)](../../../countries/BW/sights/domboshaba-ruins.yaml). Below Jerash and Gadara in visible remains and visitor infrastructure, comparable Pella in historic scope but less interpretation, below Domboshaba's established community experience. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.6 / 8.7 / 9 / 6.9 / 7.7; overall 80.60/100. Categories provisional.
+
+
+## sight-er-northern-red-sea-regional-museum — Northern Red Sea Regional Museum — 2026-11-29 (pass 884)
+
+- [YAML](../../../countries/ER/sights/northern-red-sea-regional-museum.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Distinct regional institution, not Massawa Old Town or national museum in Asmara. [Museum outreach and tourist visits](https://shabait.com/2017/11/29/museums-and-society-experiences-drawn-from-the-northern-red-sea-regional-museum/), [tour itinerary](https://explore-eritrea.com/to_book/tour-5-archeological-tour-to-eritrea/), [Massawa locality coordinates](https://latlong.info/eritrea/northern-red-sea-region/massawa). City proxy rather than verified entrance; current opening hours unverified.
+- GPS 15.60811, 39.47455: representative point.
+- Worldwide ranking-row peers: [national-history-museum-mahebourg (MU)](../../../countries/MU/sights/national-history-museum-mahebourg.yaml); [national-museum-of-eswatini (SZ)](../../../countries/SZ/sights/national-museum-of-eswatini.yaml); [botswana-national-museum (BW)](../../../countries/BW/sights/botswana-national-museum.yaml); [intercontinental-slavery-museum (MU)](../../../countries/MU/sights/intercontinental-slavery-museum.yaml). Comparable Mahebourg, Eswatini and Botswana national museums in local historical interpretation; smaller documented collection and thematic scope than Intercontinental Slavery Museum. Independent peer YAML verification pending.
+- I/U/S/E/D: 7 / 8 / 8.5 / 7.5 / 7.6; overall 76.85/100. Categories provisional.
+
+
+## sight-er-fenkil-commemoration — Fenkil Commemoration in Massawa — 2026-11-29 (pass 884)
+
+- [YAML](../../../countries/ER/sights/fenkil-commemoration.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Recurring civic commemoration, distinct seasonal cultural and remembrance programme, not a static battle site or military tourism. [2026 announcement](https://shabait.com/2026/02/07/commemoration-of-36th-anniversary-of-operation-fenkil/), [2026 ceremony](https://shabait.com/2026/02/14/official-commemoration-of-operation-fenkil-5/), [Massawa locality proxy](https://latlong.info/eritrea/northern-red-sea-region/massawa). Government accounts establish occurrence, not independent political assessment; score cultural performances and remembrance only; no future dates, sensitive military visits or photography permission assumed.
+- GPS 15.60811, 39.47455: representative point.
+- Worldwide ranking-row peers: [dithubaruba-cultural-festival (BW)](../../../countries/BW/sights/dithubaruba-cultural-festival.yaml); [national-arts-festival (ZA)](../../../countries/ZA/sights/national-arts-festival.yaml); [freedom-park (ZA)](../../../countries/ZA/sights/freedom-park.yaml); [anglo-boer-war-museum (ZA)](../../../countries/ZA/sights/anglo-boer-war-museum.yaml). National historical significance comparable to Dithubaruba, more concentrated event and lower visitor breadth than Makhanda; less extensive permanent interpretive depth than Freedom Park and Anglo-Boer War Museum. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.8 / 8.5 / 9 / 7.8 / 8; overall 82.35/100. Categories provisional.
