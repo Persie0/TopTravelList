@@ -1,0 +1,16 @@
+id: sight-gh-red-clay-studio
+name: "Red Clay Studio Contemporary Art Centre"
+location:
+  country_code: GH
+  latitude: 9.48252
+  longitude: -0.79366
+scores:
+  impact: 8.7
+  uniqueness: 9.2
+  significance: 8.9
+  experience: 8.5
+  depth: 8.6
+  categories:
+    culture: 9.3
+    architecture: 8.9
+    photography: 9.1
