@@ -1,0 +1,16 @@
+id: sight-za-featherbed-nature-reserve
+name: "Featherbed Nature Reserve — Western Head Ferry and Coastal Walk"
+location:
+  country_code: ZA
+  latitude: -34.0774
+  longitude: 23.0532
+scores:
+  impact: 8.7
+  uniqueness: 8.5
+  significance: 8.1
+  experience: 8.8
+  depth: 8.3
+  categories:
+    nature: 9.0
+    photography: 9.1
+    adventure: 8.5
