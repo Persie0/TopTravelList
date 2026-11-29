@@ -1168,3 +1168,6 @@
 | [Dana Biosphere Reserve](../../../countries/JO/sights/dana-biosphere-reserve.yaml) | 9.0 / 8.8 / 8.9 / 9.0 / 9.1 | 89.40/100 | Defined trail system. |
 | [Aldabra Atoll](../../../countries/SC/sights/aldabra-atoll.yaml) | 9.5 / 9.8 / 9.8 / 8.0 / 7.6 | 92.20/100 | Conditional controlled visit; unlike Río Plátano, a documented visitor policy was checked. |
 
+## Pass 1097 additions
+
+- [Individual decisions](sights-pass-1097.md)

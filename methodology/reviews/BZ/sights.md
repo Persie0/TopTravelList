@@ -3404,3 +3404,7 @@ Nine additions, one researched fact-checked high-score decision and eight provis
 - Great Blue Hole scenic flights: two operators' opened pages confirm aerial observation of the sinkhole and reef (https://www.tropicair.com/tropic-air-tours/the-great-blue-hole-tour/ and https://www.mayaislandair.com/the-great-blue-hole-tour/). Existing `blue-hole-natural-monument-great-blue-hole` assessment explicitly covers aerial viewing and qualified diving (92.85). Retain existing rating; no duplicate flyover entry. Multi-atoll scenery also covered by existing reef landscape assessment.
 - Freshwater Creek and Honey Camp former protected-area designations are covered by the corridor entry, rather than duplicated as separate forest sites. Existing lagoon and Shipstern entries remain distinct.
 - No claim of exhaustive national inventory or full independent verification.
+
+## Pass 1097 additions
+
+- [Individual decisions](sights-pass-1097.md)

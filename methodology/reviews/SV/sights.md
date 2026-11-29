@@ -1927,3 +1927,7 @@ Six additions and one rescore: three fact-checked assessments and four provision
 - High-score challenge: No 90+ total or 9.5+ field. No approved 10 requested.
 - Earlier decision: Prior entries in this file retained.
 - Remaining verification: precise visitor route/venue, current peer YAML and full diagnostics; search-only evidence remains provisional. No access guarantees.
+
+## Pass 1097 additions
+
+- [Individual decisions](sights-pass-1097.md)

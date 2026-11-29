@@ -246,3 +246,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1096 — North America and Bermuda
 
 - CA, US, MX, BM fresh short screening: [report](worldwide-major-omission-pass-1096.md). Eight additions. Fresh screened count 172/250. Full heritage reconciliation not exhaustive.
+
+## Pass 1097 — Central America
+
+- GT, BZ, HN, SV fresh short screening: [report](worldwide-major-omission-pass-1097.md). Five additions. All eight inscribed scopes represented. Fresh screened count 176/250.

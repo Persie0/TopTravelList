@@ -4147,3 +4147,7 @@ Seven additional attractions; all provisional source-linked, numerically complet
 - High-score challenge: No 90+ overall or 9.5+ field. No approved 10 requested.
 - Earlier decision: none.
 - Remaining verification: exact entrance and public access, numerical peer comparison and full diagnostics.
+
+## Pass 1097 additions
+
+- [Individual decisions](sights-pass-1097.md)
