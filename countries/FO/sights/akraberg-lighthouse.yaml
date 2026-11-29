@@ -1,0 +1,16 @@
+id: sight-fo-akraberg-lighthouse
+name: "Akraberg Lighthouse and Southern Headland"
+location:
+  country_code: FO
+  latitude: 61.394
+  longitude: -6.67917
+scores:
+  impact: 8.3
+  uniqueness: 8.2
+  significance: 7.9
+  experience: 8.3
+  depth: 7.7
+  categories:
+    photography: 8.9
+    nature: 8.7
+    history: 8.4
