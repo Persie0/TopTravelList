@@ -605,3 +605,39 @@
 ## Follow-up: sight-sz-ludzidzini-royal-village — 2026-11-25 (access scope)
 
 - Retain **unassessed**: [Eswatini Tourism Authority](https://www.thekingdomofeswatini.com/eswatini-experiences/events/umhlanga-reed-dance/) documents public arena access during the Reed Dance, while [Lonely Planet](https://www.lonelyplanet.com/points-of-interest/eludzidzini-royal-residence/1202995) identifies the residence as closed outside festivities. Do not rate the entire residence as an unrestricted attraction or substitute a special event for the normal site visit. The public ceremonial experience could be separately scoped and assessed if cataloged.
+
+
+## sight-sz-shebas-breast-hiking-trail — Sheba's Breast Hiking Trail — 2026-11-29 (pass 879)
+
+- [YAML](../../../countries/SZ/sights/shebas-breast-hiking-trail.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Separate trail from Lidwala Lodge, not Execution Rock or the Mantenga waterfall circuit; trailhead proxy. [Tourism authority](https://www.thekingdomofeswatini.com/central-eswatini/shebas-breasts-execution-rock/), [trail operator](https://lidwala.co.sz/activities-tours/shebas-breast-hiking-trail/), [operator coordinates](https://lidwala.co.sz/).
+- GPS -26.42414, 31.17721: representative point.
+- Worldwide ranking-row peers: [table-mountain (ZA)](../../../countries/ZA/sights/table-mountain.yaml); [swartberg-pass (ZA)](../../../countries/ZA/sights/swartberg-pass.yaml); [rax-mountain (AT)](../../../countries/AT/sights/rax-mountain.yaml); [black-river-gorges-national-park (MU)](../../../countries/MU/sights/black-river-gorges-national-park.yaml). Local panorama and short hike; lower scale and depth than Table Mountain, Swartberg Pass and Rax; shorter and less diverse than Black River Gorges. Individual peer YAML verification pending.
+- I/U/S/E/D: 7.9 / 7.7 / 7 / 8.4 / 7.2; overall 76.75/100. Categories provisional; no 9.5+ fields.
+
+
+## sight-sz-malkerns-weaving-batik-workshops — Malkerns Weaving and Batik Workshops — 2026-11-29 (pass 879)
+
+- [YAML](../../../countries/SZ/sights/malkerns-weaving-batik-workshops.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Group Gone Rural weaving and Baobab Batik hands-on activities; excludes candle centre and festival tickets; mapped Batik studio proxy. [Tourism guide](https://www.thekingdomofeswatini.com/central-eswatini/malkerns/), [2026 workshop](https://www.thekingdomofeswatini.com/news-blogs/discover-the-art-of-batik-with-a-hands-on-workshop-at-baobab-batik/), [mapped studio](https://mapcarta.com/W1330127267). Community visits require consent.
+- GPS -26.50093, 31.20092: representative point.
+- Worldwide ranking-row peers: [bat-trang-pottery-village (VN)](../../../countries/VN/sights/bat-trang-pottery-village.yaml); [stuebing-open-air-museum (AT)](../../../countries/AT/sights/stuebing-open-air-museum.yaml); [vietnam-museum-ethnology (VN)](../../../countries/VN/sights/vietnam-museum-ethnology.yaml); [vietnam-womens-museum (VN)](../../../countries/VN/sights/vietnam-womens-museum.yaml). Strong participatory craft experience but smaller historical landscape than Bat Trang and Stübing; less comprehensive than ethnology and women's museums. Individual peer YAML verification pending.
+- I/U/S/E/D: 7.5 / 8.1 / 7.9 / 8.5 / 7.8; overall 79.10/100. Categories provisional; no 9.5+ fields.
+
+
+## sight-sz-kamsholo-bushveld-safaris — KaMsholo Bushveld Safaris (Nisela) — 2026-11-29 (pass 879)
+
+- [YAML](../../../countries/SZ/sights/kamsholo-bushveld-safaris.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Former Nisela, one reserve, distinct from Mkhaya and Mhlosinga. [Operator](https://biggameparks.org/properties/kamsholo-bushveld-safaris), [renaming confirmation](https://www.thekingdomofeswatini.com/news-blogs/big-game-parks-take-over-nisela-safaris-now-named-kamsholo-bushveld-safaris/), [mapped reserve](https://mapcarta.com/W324501151). Score wild reserve activities, not captive encounters or accommodation; no sightings guaranteed.
+- GPS -26.9885, 31.9413: representative point.
+- Worldwide ranking-row peers: [phinda-private-reserve (ZA)](../../../countries/ZA/sights/phinda-private-reserve.yaml); [madikwe-game-reserve (ZA)](../../../countries/ZA/sights/madikwe-game-reserve.yaml); [mountain-zebra-national-park (ZA)](../../../countries/ZA/sights/mountain-zebra-national-park.yaml); [bras-d-eau-national-park (MU)](../../../countries/MU/sights/bras-d-eau-national-park.yaml). Much smaller safari scope than Phinda, Madikwe and Mountain Zebra; comparable compact nature outing to Bras d'Eau with stronger safari experience. Individual peer YAML verification pending.
+- I/U/S/E/D: 7.6 / 7.5 / 7.5 / 8.2 / 7.2; overall 76.05/100. Categories provisional; no 9.5+ fields.
+
+
+## sight-sz-eswatini-sugarcane-museum — Eswatini Sugarcane Museum — 2026-11-29 (pass 879)
+
+- [YAML](../../../countries/SZ/sights/eswatini-sugarcane-museum.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Distinct industrial museum at Tambankulu, not a mill tour. [EU launch](https://www.eeas.europa.eu/node/31306_en), [industry history](https://www.eswatinisugar.co.sz/about-us/sugar-industry/), [2026 tourism profile](https://www.thekingdomofeswatini.com/news-blogs/eswatini-autumn-escape-a-sweet-journey-through-time/), [mapped museum](https://mapcarta.com/W428720720). Opening hours unverified.
+- GPS -26.1055, 31.9217: representative point.
+- Worldwide ranking-row peers: [stuebing-open-air-museum (AT)](../../../countries/AT/sights/stuebing-open-air-museum.yaml); [vietnam-museum-ethnology (VN)](../../../countries/VN/sights/vietnam-museum-ethnology.yaml); [vietnam-womens-museum (VN)](../../../countries/VN/sights/vietnam-womens-museum.yaml); [rhumerie-de-chamarel (MU)](../../../countries/MU/sights/rhumerie-de-chamarel.yaml). Focused agricultural history, less extensive than Stübing, ethnology and Vietnamese Women's Museum; lower experiential scope than Chamarel's production visit but stronger historical emphasis. Individual peer YAML verification pending.
+- I/U/S/E/D: 6.8 / 7.7 / 8 / 7.6 / 7.1; overall 74.15/100. Categories provisional; no 9.5+ fields.
