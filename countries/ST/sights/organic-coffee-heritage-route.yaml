@@ -1,0 +1,18 @@
+id: sight-st-organic-coffee-heritage-route
+name: "Organic Coffee Heritage Route"
+location:
+  country_code: ST
+  latitude: 0.300611
+  longitude: 6.639722
+scores:
+  impact: 7.7
+  uniqueness: 8.3
+  significance: 8.4
+  experience: 8.4
+  depth: 8.0
+  categories:
+    culture: 8.9
+    food: 8.9
+    history: 8.6
+    nature: 8.4
+    adventure: 8.0

@@ -1,5 +1,5 @@
 id: sight-st-morro-peixe-turtle-centre
-name: "Morro Peixe Sea Turtle Conservation Centre"
+name: "Morro Peixe Sea Turtle Conservation Centre and Museum of the Sea"
 location:
   country_code: ST
   latitude: 0.406408
@@ -7,10 +7,10 @@ location:
 scores:
   impact: 8.5
   uniqueness: 8.8
-  significance: 9
+  significance: 9.0
   experience: 8.5
   depth: 8.5
   categories:
     wildlife: 9.4
-    nature: 9
+    nature: 9.0
     family: 8.8
