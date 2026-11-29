@@ -1,0 +1,16 @@
+id: sight-et-ethiopian-science-museum
+name: "Ethiopian Science Museum"
+location:
+  country_code: ET
+  latitude: 9.02141
+  longitude: 38.76205
+scores:
+  impact: 8.0
+  uniqueness: 8.3
+  significance: 8.1
+  experience: 8.7
+  depth: 8.3
+  categories:
+    family: 9.1
+    architecture: 8.7
+    culture: 8.0

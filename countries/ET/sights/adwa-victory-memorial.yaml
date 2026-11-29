@@ -1,0 +1,16 @@
+id: sight-et-adwa-victory-memorial
+name: "Adwa Victory Memorial Museum"
+location:
+  country_code: ET
+  latitude: 9.0332
+  longitude: 38.7533
+scores:
+  impact: 8.4
+  uniqueness: 8.6
+  significance: 9.3
+  experience: 8.7
+  depth: 8.7
+  categories:
+    history: 9.5
+    culture: 9.0
+    architecture: 8.6
