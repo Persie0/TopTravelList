@@ -1,0 +1,16 @@
+id: sight-et-sheka-forest-biosphere-reserve
+name: "Sheka Forest Biosphere Reserve"
+location:
+  country_code: ET
+  latitude: 7.56
+  longitude: 35.4
+scores:
+  impact: 8.0
+  uniqueness: 8.8
+  significance: 9.2
+  experience: 6.6
+  depth: 8.5
+  categories:
+    nature: 9.3
+    wildlife: 8.8
+    culture: 8.4

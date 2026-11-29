@@ -1,0 +1,17 @@
+id: sight-et-menagesha-suba-forest
+name: "Menagesha Suba Forest"
+location:
+  country_code: ET
+  latitude: 8.988
+  longitude: 38.576
+scores:
+  impact: 7.9
+  uniqueness: 8.1
+  significance: 8.5
+  experience: 8.4
+  depth: 8.0
+  categories:
+    nature: 8.9
+    adventure: 8.5
+    wildlife: 8.4
+    photography: 8.3
