@@ -1,0 +1,15 @@
+id: sight-cg-national-museum-of-congo
+name: "National Museum of Congo Brazzaville"
+location:
+  country_code: CG
+  latitude: -4.25962
+  longitude: 15.29816
+scores:
+  impact: 8.4
+  uniqueness: 8.6
+  significance: 9.3
+  experience: 8.6
+  depth: 8.8
+  categories:
+    culture: 9.4
+    history: 9.4
