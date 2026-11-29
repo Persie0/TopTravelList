@@ -1,0 +1,16 @@
+id: sight-ao-okifica-craft-market
+name: "Okifica Craft Market"
+location:
+  country_code: AO
+  latitude: -8.96333
+  longitude: 13.10778
+scores:
+  impact: 7.4
+  uniqueness: 8.3
+  significance: 8.4
+  experience: 8.2
+  depth: 7.6
+  categories:
+    culture: 9.0
+    shopping: 8.9
+    photography: 8.1
