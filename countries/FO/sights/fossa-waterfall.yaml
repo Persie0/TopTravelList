@@ -1,0 +1,15 @@
+id: sight-fo-fossa-waterfall
+name: "Fossá Waterfall"
+location:
+  country_code: FO
+  latitude: 62.2510936
+  longitude: -7.0776693
+scores:
+  impact: 8.8
+  uniqueness: 8.3
+  significance: 7.5
+  experience: 8.2
+  depth: 7.4
+  categories:
+    nature: 8.8
+    photography: 9.1
