@@ -1,9 +1,9 @@
 id: sight-st-cacau-cultural-centre
-name: "CACAU Cultural Centre"
+name: "CACAU Cultural Centre and History Museum"
 location:
   country_code: ST
-  latitude: 0.3360
-  longitude: 6.7350
+  latitude: 0.336
+  longitude: 6.735
 scores:
   impact: 7.1
   uniqueness: 7.8
