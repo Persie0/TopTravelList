@@ -1,0 +1,16 @@
+id: sight-gh-national-theatre-ghana
+name: "National Theatre of Ghana and Performing Arts"
+location:
+  country_code: GH
+  latitude: 5.55367
+  longitude: -0.20059
+scores:
+  impact: 8.4
+  uniqueness: 8.5
+  significance: 8.7
+  experience: 8.7
+  depth: 8.4
+  categories:
+    architecture: 8.9
+    culture: 9.2
+    history: 8.5

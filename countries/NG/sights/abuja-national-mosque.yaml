@@ -1,0 +1,16 @@
+id: sight-ng-abuja-national-mosque
+name: "Abuja National Mosque"
+location:
+  country_code: NG
+  latitude: 9.060144
+  longitude: 7.489597
+scores:
+  impact: 8.7
+  uniqueness: 8.3
+  significance: 8.6
+  experience: 8.3
+  depth: 7.9
+  categories:
+    architecture: 9.1
+    culture: 8.9
+    history: 8.5

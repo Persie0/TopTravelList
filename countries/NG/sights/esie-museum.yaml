@@ -1,0 +1,15 @@
+id: sight-ng-esie-museum
+name: "Èṣìẹ Museum and Soapstone Sculptures"
+location:
+  country_code: NG
+  latitude: 8.19633
+  longitude: 4.88821
+scores:
+  impact: 8.7
+  uniqueness: 9.3
+  significance: 9.3
+  experience: 8.5
+  depth: 8.5
+  categories:
+    culture: 9.4
+    history: 9.4
