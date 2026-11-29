@@ -1,0 +1,16 @@
+id: sight-ma-banasa-archaeological-site
+name: "Banasa Archaeological Site"
+location:
+  country_code: MA
+  latitude: 34.601
+  longitude: -6.115
+scores:
+  impact: 8.0
+  uniqueness: 8.3
+  significance: 9.0
+  experience: 8.0
+  depth: 8.3
+  categories:
+    history: 9.2
+    architecture: 8.2
+    culture: 8.4
