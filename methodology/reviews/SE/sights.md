@@ -1378,3 +1378,24 @@ The [Rise of Systematic Biology nomination](https://whc.unesco.org/en/tentativel
 ## Pass 1068 additions
 
 - [Individual decisions](sights-pass-1068.md)
+
+## sight-se-abba-the-museum — ABBA The Museum Stockholm Music Heritage Experience — 2026-11-29
+
+- [YAML](../../../countries/SE/sights/abba-the-museum.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Permanent ABBA music heritage exhibitions, memorabilia and documented interactive music experiences; excludes unrelated Djurgarden attractions and live concert attendance. Representative published point https://en.wikipedia.org/wiki/ABBA_The_Museum. 59.325, 18.09639.
+- Evidence: [primary source](https://abbathemuseum.com/en/exhibitions) and [additional source](https://www.visitstockholm.com/o/abba-the-museum-swedish-music-hall-of-fame/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Country Music Hall of Fame and Museum Nashville (US)](../../../countries/US/sights/country-music-hall.yaml) — 9.0 / 9.3 / 9.3 / 9.1 / 9.2 (91.70/100). Country Music Hall covers a wider musical tradition.
+  - [Rock and Roll Hall of Fame Cleveland (US)](../../../countries/US/sights/rock-roll-hall-fame.yaml) — 8.8 / 8.9 / 8.9 / 8.9 / 8.9 (88.70/100). Rock Hall covers many artists and genres.
+  - [Motown Museum Hitsville U.S.A. Detroit (US)](../../../countries/US/sights/motown-museum.yaml) — 8.7 / 9.0 / 9.1 / 8.8 / 8.6 (88.60/100). Motown comparable focused heritage, different industry history.
+  - [Nobel Prize Museum (SE)](../../../countries/SE/sights/nobel-prize-museum.yaml) — 8.0 / 8.8 / 9.0 / 8.5 / 7.9 (84.65/100). Nobel museum broader scientific and cultural history, less participatory.
+- Impact 8.7: Original memorabilia and staged music displays.
+- Uniqueness 9: Distinctive single-band heritage and participatory music format.
+- Significance 8.7: Internationally important popular music history with narrow artist focus.
+- Experience 9.2: Interactive performance and recording experiences.
+- Depth 8.5: Focused career chronology and memorabilia collection.
+- Categories: culture:9.3, history:8.9, family:9.1. Culture reflects living ritual, history historical continuity, photography visual composition.
+- Computed overall: 88.30/100.
+- High-score challenge: Below 90; no automatic popularity bonus.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).

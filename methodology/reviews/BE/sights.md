@@ -2276,3 +2276,66 @@
 ## Pass 1075 additions
 
 - [Individual decisions](sights-pass-1075.md)
+
+## sight-be-oldmasters-museum-brussels — Oldmasters Museum Brussels European Painting and Sculpture — 2026-11-29
+
+- [YAML](../../../countries/BE/sights/oldmasters-museum-brussels.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: European painting and sculpture, principally fifteenth through eighteenth centuries; independent Old Masters collection, excludes Magritte Museum and other Royal Museums. Representative coordinates https://en.wikipedia.org/wiki/Oldmasters_Museum. 50.84194, 4.35778.
+- Evidence: [primary source](https://fine-arts-museum.be/en/the-collection) and [additional source](https://www.brusselsmuseums.be/en/museums/old-masters-museum), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Royal Museum of Fine Arts Antwerp (BE)](../../../countries/BE/sights/kmska.yaml) — 8.8 / 8.8 / 9.0 / 9.0 / 8.9 (88.80/100). Comparable major Flemish collections; distinct Brussels institution.
+  - [Magritte Museum, Brussels (BE)](../../../countries/BE/sights/magritte-museum.yaml) — 8.5 / 9.0 / 9.0 / 8.8 / 8.9 (88.10/100). Magritte is narrower single-artist collection.
+  - [Pinacoteca di Brera Milan (IT)](../../../countries/IT/sights/pinacoteca-brera.yaml) — 9.0 / 9.0 / 9.2 / 8.9 / 9.0 (90.25/100). Comparable historic fine-art institution.
+  - [Thyssen-Bornemisza National Museum (ES)](../../../countries/ES/sights/thyssen-bornemisza-museum.yaml) — 9.0 / 9.0 / 9.1 / 9.1 / 9.2 (90.55/100). Thyssen covers a wider chronological range.
+- Impact 8.9: Major historic paintings and coherent galleries.
+- Uniqueness 9: Distinctive Flemish and Southern Netherlands collection.
+- Significance 9.2: Important European fine-art heritage.
+- Experience 9: Substantial collection-based museum visit.
+- Depth 9.1: Several centuries and schools of European art.
+- Categories: culture:9.4, history:9.2, architecture:8.8. Culture and history reflect collections, architecture the historic gallery setting.
+- Computed overall: 90.20/100.
+- High-score challenge: 90+ review: institution and Brussels Museums substantiate independent scope, coordinate reference and four peer scores. No high-score exceptions.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
+
+## sight-be-train-world — Train World Brussels Belgian Railway Heritage Museum — 2026-11-29
+
+- [YAML](../../../countries/BE/sights/train-world.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: National railway museum and historic Schaerbeek station, original locomotive and carriage collection and interactive displays, not all SNCB railway routes. OSM representative point https://mapcarta.com/W471602226. 50.87886, 4.38116.
+- Evidence: [primary source](https://trainworld.be/en/expo/permanent-exhibition/) and [additional source](https://www.brusselsmuseums.be/en/museums/train-world), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Swiss Museum of Transport, Lucerne (CH)](../../../countries/CH/sights/swiss-museum-of-transport.yaml) — 8.6 / 8.7 / 8.8 / 9.0 / 9.1 (87.75/100). Swiss museum broader transport scope; Train World more concentrated railway interpretation.
+  - [Deutsches Museum, Munich (DE)](../../../countries/DE/sights/deutsches-museum.yaml) — 9.0 / 9.0 / 9.2 / 9.3 / 9.5 (91.35/100). Deutsches Museum broader science and engineering.
+  - [Henry Ford Museum of American Innovation and Greenfield Village (US)](../../../countries/US/sights/henry-ford-museum.yaml) — 9.2 / 9.3 / 9.3 / 9.2 / 9.4 (92.65/100). Henry Ford broader industrial innovation and larger visitor complex.
+  - [Miniatur Wunderland (DE)](../../../countries/DE/sights/hamburg-miniatur.yaml) — 9.1 / 9.4 / 8.5 / 9.3 / 9.1 (90.85/100). Miniatur Wunderland is model-based rather than original railway collection.
+- Impact 8.9: Substantial original locomotives and railway architecture.
+- Uniqueness 9.1: Rare early locomotives and distinctive immersive scenography.
+- Significance 8.8: Important Belgian and European railway heritage.
+- Experience 9.1: Interactive displays and visitable historic carriages.
+- Depth 8.9: Several eras and vehicle types within focused railway museum.
+- Categories: history:9.2, culture:9.1, family:9.3. Culture reflects living ritual, history historical continuity, photography visual composition.
+- Computed overall: 89.60/100.
+- High-score challenge: Below 90; original historic exhibits distinguished from interactive reproductions.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
+
+## sight-be-autoworld-brussels — Autoworld Brussels National Automobile Museum — 2026-11-29
+
+- [YAML](../../../countries/BE/sights/autoworld-brussels.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Cinquantenaire museum's permanent collection of over 300 cars, trucks and motorcycles and Belgian automotive history; no temporary exhibition or unrelated park attraction credited. OSM point https://mapcarta.com/N251316200. 50.83946, 4.39355.
+- Evidence: [primary source](https://www.autoworld.be/en/plan-your-visit/activities) and [additional source](https://www.brusselsmuseums.be/en/museums/autoworld-brussels), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Musée National de l’Automobile Mulhouse Schlumpf Collection (FR)](../../../countries/FR/sights/mulhouse-automobile.yaml) — 9.4 / 9.4 / 9.3 / 9.4 / 9.4 (93.80/100). Mulhouse stronger rare collection and interpretive depth.
+  - [Petersen Automotive Museum and Vault Los Angeles (US)](../../../countries/US/sights/petersen-automotive.yaml) — 9.2 / 9.3 / 9.2 / 9.3 / 9.3 (92.50/100). Petersen stronger global specialist coverage.
+  - [National Automobile Museum Turin (IT)](../../../countries/IT/sights/turin-automobile-museum.yaml) — 8.7 / 8.9 / 8.8 / 9.0 / 8.9 (88.35/100). Comparable multi-brand scope; Autoworld has substantial vehicle variety.
+  - [Mercedes-Benz Museum Stuttgart Automotive History (DE)](../../../countries/DE/sights/mercedes-benz-museum.yaml) — 9.3 / 9.3 / 9.3 / 9.3 / 9.3 (93.00/100). Mercedes museum stronger architectural and chronological coherence.
+- Impact 8.9: Large historic hall and varied vehicles.
+- Uniqueness 8.9: Multi-brand collection with Belgian industrial focus.
+- Significance 8.8: Regional and international automotive development.
+- Experience 9: Coherent themed displays and interpretation.
+- Depth 9: Extensive multi-era and multi-type vehicle collection.
+- Categories: history:9.2, culture:9.2, family:9.1. Culture reflects living ritual, history historical continuity, photography visual composition.
+- Computed overall: 89.05/100.
+- High-score challenge: Below 90; count supports breadth, not automatic high score.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).

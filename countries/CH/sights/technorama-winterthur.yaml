@@ -1,0 +1,15 @@
+id: sight-ch-technorama-winterthur
+name: Swiss Science Center Technorama Winterthur
+location:
+  country_code: CH
+  latitude: 47.51401
+  longitude: 8.76458
+scores:
+  impact: 8.9
+  uniqueness: 9
+  significance: 8.4
+  experience: 9.3
+  depth: 9.3
+  categories:
+    family: 9.4
+    culture: 8.8

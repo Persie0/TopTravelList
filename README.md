@@ -110,7 +110,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Bangladesh](countries/BD/) (`BD`) | [15](countries/BD/cities.md) | [43](countries/BD/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bangladesh) |
 | [Barbados](countries/BB/) (`BB`) | [10](countries/BB/cities.md) | [74](countries/BB/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Barbados) |
 | [Belarus](countries/BY/) (`BY`) | [14](countries/BY/cities.md) | [37](countries/BY/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Belarus) |
-| [Belgium](countries/BE/) (`BE`) | [18](countries/BE/cities.md) | [66](countries/BE/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Belgium) |
+| [Belgium](countries/BE/) (`BE`) | [18](countries/BE/cities.md) | [69](countries/BE/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Belgium) |
 | [Belize](countries/BZ/) (`BZ`) | [18](countries/BZ/cities.md) | [145](countries/BZ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Belize) |
 | [Benin](countries/BJ/) (`BJ`) | [18](countries/BJ/cities.md) | [53](countries/BJ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Benin) |
 | [Bermuda](countries/BM/) (`BM`) | [3](countries/BM/cities.md) | [15](countries/BM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bermuda) |
@@ -303,8 +303,8 @@ Every registered country has a linked folder below. The status is determined fro
 | [Sudan](countries/SD/) (`SD`) | [9](countries/SD/cities.md) | [40](countries/SD/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Sudan) |
 | [Suriname](countries/SR/) (`SR`) | [20](countries/SR/cities.md) | [77](countries/SR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Suriname) |
 | [Svalbard and Jan Mayen](countries/SJ/) (`SJ`) | [2](countries/SJ/cities.md) | [16](countries/SJ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Svalbard%20and%20Jan%20Mayen) |
-| [Sweden](countries/SE/) (`SE`) | [23](countries/SE/cities.md) | [67](countries/SE/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Sweden) |
-| [Switzerland](countries/CH/) (`CH`) | [20](countries/CH/cities.md) | [47](countries/CH/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Switzerland) |
+| [Sweden](countries/SE/) (`SE`) | [23](countries/SE/cities.md) | [68](countries/SE/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Sweden) |
+| [Switzerland](countries/CH/) (`CH`) | [20](countries/CH/cities.md) | [48](countries/CH/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Switzerland) |
 | [Syria](countries/SY/) (`SY`) | [10](countries/SY/cities.md) | [32](countries/SY/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Syria) |
 | [Taiwan](countries/TW/) (`TW`) | [64](countries/TW/cities.md) | [182](countries/TW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Taiwan) |
 | [Tajikistan](countries/TJ/) (`TJ`) | [14](countries/TJ/cities.md) | [48](countries/TJ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Tajikistan) |

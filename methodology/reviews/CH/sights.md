@@ -1624,3 +1624,24 @@
 ## Pass 1074 additions
 
 - [Individual decisions](sights-pass-1074.md)
+
+## sight-ch-technorama-winterthur — Swiss Science Center Technorama Winterthur — 2026-11-29
+
+- [YAML](../../../countries/CH/sights/technorama-winterthur.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Hands-on science centre with more than 500 experiment stations across three floors. Not a historical museum collection. Representative OSM point https://mapcarta.com/36357158. 47.51401, 8.76458.
+- Evidence: [primary source](https://www.technorama.ch/en/explore/exhibitions) and [additional source](https://aroundus.com/p/10855474-swiss-science-center-technorama), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Deutsches Museum, Munich (DE)](../../../countries/DE/sights/deutsches-museum.yaml) — 9.0 / 9.0 / 9.2 / 9.3 / 9.5 (91.35/100). Deutsches Museum has deeper historical objects and significance.
+  - [Swiss Museum of Transport, Lucerne (CH)](../../../countries/CH/sights/swiss-museum-of-transport.yaml) — 8.6 / 8.7 / 8.8 / 9.0 / 9.1 (87.75/100). Transport museum broader vehicle collections, Technorama stronger direct experimentation.
+  - [Miniatur Wunderland (DE)](../../../countries/DE/sights/hamburg-miniatur.yaml) — 9.1 / 9.4 / 8.5 / 9.3 / 9.1 (90.85/100). Miniatur Wunderland visual model experience rather than participatory science.
+  - [Henry Ford Museum of American Innovation and Greenfield Village (US)](../../../countries/US/sights/henry-ford-museum.yaml) — 9.2 / 9.3 / 9.3 / 9.2 / 9.4 (92.65/100). Henry Ford stronger historic industrial heritage.
+- Impact 8.9: Numerous physical experiments and engaging visual phenomena.
+- Uniqueness 9: Unusually broad hands-on experimentation within a dedicated centre.
+- Significance 8.4: Scientific education importance rather than rare historic objects.
+- Experience 9.3: High level of active visitor participation.
+- Depth 9.3: Large range of physical experiments supports extended exploration.
+- Categories: family:9.4, culture:8.8. Culture reflects living ritual, history historical continuity, photography visual composition.
+- Computed overall: 89.25/100.
+- High-score challenge: Below 90; no high heritage score inferred from exhibit count.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
