@@ -1,0 +1,15 @@
+id: sight-cm-limbe-botanic-garden
+name: "Limbe Botanic Garden"
+location:
+  country_code: CM
+  latitude: 4.016
+  longitude: 9.205
+scores:
+  impact: 7.6
+  uniqueness: 8.0
+  significance: 8.5
+  experience: 8.0
+  depth: 7.8
+  categories:
+    nature: 8.8
+    history: 8.4

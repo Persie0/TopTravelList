@@ -1,0 +1,15 @@
+id: sight-cm-lake-ossa
+name: "Lake Ossa Wildlife Reserve"
+location:
+  country_code: CM
+  latitude: 3.79
+  longitude: 10.02
+scores:
+  impact: 8.2
+  uniqueness: 8.6
+  significance: 8.8
+  experience: 8.0
+  depth: 8.2
+  categories:
+    nature: 9.2
+    wildlife: 9.2

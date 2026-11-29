@@ -1,0 +1,15 @@
+id: sight-cm-benoue-national-park
+name: "Bénoué National Park"
+location:
+  country_code: CM
+  latitude: 8.3
+  longitude: 13.9
+scores:
+  impact: 8.5
+  uniqueness: 8.6
+  significance: 9.0
+  experience: 8.0
+  depth: 8.6
+  categories:
+    wildlife: 9.2
+    nature: 9.1
