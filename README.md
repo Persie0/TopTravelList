@@ -193,7 +193,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Iceland](countries/IS/) (`IS`) | [15](countries/IS/cities.md) | [67](countries/IS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Iceland) |
 | [India](countries/IN/) (`IN`) | [97](countries/IN/cities.md) | [341](countries/IN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=India) |
 | [Indonesia](countries/ID/) (`ID`) | [79](countries/ID/cities.md) | [346](countries/ID/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Indonesia) |
-| [Iran](countries/IR/) (`IR`) | [15](countries/IR/cities.md) | [55](countries/IR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Iran) |
+| [Iran](countries/IR/) (`IR`) | [15](countries/IR/cities.md) | [56](countries/IR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Iran) |
 | [Iraq](countries/IQ/) (`IQ`) | [14](countries/IQ/cities.md) | [39](countries/IQ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Iraq) |
 | [Ireland](countries/IE/) (`IE`) | [20](countries/IE/cities.md) | [48](countries/IE/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Ireland) |
 | [Isle of Man](countries/IM/) (`IM`) | [7](countries/IM/cities.md) | [25](countries/IM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Isle%20of%20Man) |
@@ -207,7 +207,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Kenya](countries/KE/) (`KE`) | [6](countries/KE/cities.md) | [98](countries/KE/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Kenya) |
 | [Kiribati](countries/KI/) (`KI`) | [12](countries/KI/cities.md) | [17](countries/KI/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Kiribati) |
 | [Kosovo](countries/XK/) (`XK`) | [20](countries/XK/cities.md) | [40](countries/XK/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Kosovo) |
-| [Kuwait](countries/KW/) (`KW`) | [12](countries/KW/cities.md) | [50](countries/KW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Kuwait) |
+| [Kuwait](countries/KW/) (`KW`) | [12](countries/KW/cities.md) | [51](countries/KW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Kuwait) |
 | [Kyrgyzstan](countries/KG/) (`KG`) | [18](countries/KG/cities.md) | [49](countries/KG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Kyrgyzstan) |
 | [Laos](countries/LA/) (`LA`) | [42](countries/LA/cities.md) | [145](countries/LA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Laos) |
 | [Latvia](countries/LV/) (`LV`) | [18](countries/LV/cities.md) | [39](countries/LV/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Latvia) |
@@ -276,7 +276,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Saint Barthélemy](countries/BL/) (`BL`) | [2](countries/BL/cities.md) | [34](countries/BL/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Saint%20Barth%C3%A9lemy) |
 | [Saint Helena, Ascension and Tristan da Cunha](countries/SH/) (`SH`) | [4](countries/SH/cities.md) | [16](countries/SH/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Saint%20Helena%2C%20Ascension%20and%20Tristan%20da%20Cunha) |
 | [Saint Kitts and Nevis](countries/KN/) (`KN`) | [11](countries/KN/cities.md) | [61](countries/KN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Saint%20Kitts%20and%20Nevis) |
-| [Saint Lucia](countries/LC/) (`LC`) | [12](countries/LC/cities.md) | [58](countries/LC/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Saint%20Lucia) |
+| [Saint Lucia](countries/LC/) (`LC`) | [12](countries/LC/cities.md) | [60](countries/LC/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Saint%20Lucia) |
 | [Saint Martin (French part)](countries/MF/) (`MF`) | [2](countries/MF/cities.md) | [34](countries/MF/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Saint%20Martin%20%28French%20part%29) |
 | [Saint Pierre and Miquelon](countries/PM/) (`PM`) | [2](countries/PM/cities.md) | [16](countries/PM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Saint%20Pierre%20and%20Miquelon) |
 | [Saint Vincent and the Grenadines](countries/VC/) (`VC`) | [13](countries/VC/cities.md) | [79](countries/VC/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Saint%20Vincent%20and%20the%20Grenadines) |

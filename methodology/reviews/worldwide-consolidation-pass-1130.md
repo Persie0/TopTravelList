@@ -1,0 +1,3 @@
+# Consolidation pass 1130
+
+Final four tracked priority records: LC 2, IR 1, KW 1. All four scores editorial, source-linked independent scopes and four existing international peers each. Below Saint Lucia includes installed phase one only, no speculative future phases. Coordinates representative bay or festival locations, not navigation points. No existing scores changed; no accessibility or safety deductions. All 59 tracked priorities submitted after this pass; publication of passes 1129 and 1130 requires independent confirmation. Historical drafts and canonical screening register remain open. Required validation and ranking checks precede publication.

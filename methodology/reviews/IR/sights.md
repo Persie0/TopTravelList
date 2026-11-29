@@ -1746,3 +1746,24 @@ The [UNESCO country register](https://whc.unesco.org/en/statesparties/ir/) was c
 - Overall: unranked. No approved 10. Verify ordinary permitted scope and condition before complete assessment.
 
 Three previously deferred nominations added, 14/57 tentative nominations represented, 43 remain deferred. Karaftoo's nomination publishes transposed coordinate labels (N46 51 39 E36 16 31 inconsistent with its Kurdistan location); not added pending independent coordinate verification. Existing 30 inscribed properties represented. 70 records, 20 ranked and 50 unassessed. Existing source links are not uniformly item-specific; independent factual and GPS verification incomplete.
+
+## sight-ir-qamsar-kashan-rosewater-festival — Qamsar and Kashan Rose Harvest and Rosewater Distillation Festival — 2026-11-29
+
+- [YAML](../../../countries/IR/sights/qamsar-kashan-rosewater-festival.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Seasonal rose harvest and traditional distillation experience across Kashan-area towns, with Qamsar as representative centre https://mapcarta.com/12364236; not Fin Garden or an individual commercial shop. 33.75372, 51.43258.
+- Evidence: [primary source](https://www.tasnimnews.ir/en/news/2017/11/03/1560976/qamsar-an-iranian-town-famous-for-its-roses-rosewater-rose-perfume) and [additional source](https://en.philenews.com/international/rosewater-produced-traditionally-for-more-than-800-years-in-irans-qamsar/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Mompox Traditional Filigree Goldsmith Artisan Workshops (CO)](../../../countries/CO/sights/mompox-filigree.yaml) — 8.6 / 9.1 / 9.0 / 8.8 / 8.8 (88.55/100). Comparable traditional artisan craft interpretation.
+  - [Howelton Estate Traditional Batik Workshops and Creole Heritage (LC)](../../../countries/LC/sights/howelton-estate.yaml) — 8.3 / 8.7 / 8.7 / 8.8 / 8.6 (85.85/100). Comparable focused textile craft and heritage experience.
+  - [Choiseul Arts and Crafts Centre Traditional Indigenous-Derived Pottery and Basket Weaving (LC)](../../../countries/LC/sights/choiseul-arts-and-crafts-centre.yaml) — 8.1 / 9.0 / 9.2 / 8.6 / 8.6 (86.70/100). Comparable living craft tradition with different cultural significance.
+  - [Sainte-Anne Festival de Gwoka Traditional Music Dance and Workshops (GP)](../../../countries/GP/sights/gwoka-festival.yaml) — 9.0 / 9.4 / 9.5 / 9.1 / 9.2 (92.35/100). Broader structured performing arts and workshop programme.
+- Impact 8.7: Flower fields and sensory craft demonstrations provide memorable impact.
+- Uniqueness 9: Distinct combination of seasonal rose harvest and living distillation craft.
+- Significance 8.8: Longstanding regional production and cultural traditions.
+- Experience 9: Observation of harvest and distillation creates rewarding experiential engagement.
+- Depth 8.6: Multiple producing villages and stages of craft offer meaningful depth.
+- Categories: culture:9.3, photography:9.1, history:8.9, food:8.8. Culture and history reflect living craft heritage; photography flowers and production; food reflects documented edible rosewater and plant essences.
+- Computed overall: 88.30/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Independent named scope; no parent score inherited.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1115](../worldwide-major-omission-pass-1115.md).

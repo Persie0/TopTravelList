@@ -1102,3 +1102,24 @@ Peer links and dimensions matched to current ranking rows; individual YAML check
 - Approved 10 registry: none.
 - Final decision: provisional independent-scope V2 editorial assessment; earlier decision: none.
 - Verification still needed: independent corroboration and current access.
+
+## sight-kw-hala-february-festival — Kuwait Hala February National Celebrations and Festival — 2026-11-29
+
+- [YAML](../../../countries/KW/sights/hala-february-festival.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Recurring national celebrations and associated festival programme of parades and performances, distinct from an individual shopping promotion and Kuwait Towers. Existing Kuwait Towers point represents Gulf Road celebration area, not the entire multi-venue route. 29.39, 48.003056.
+- Evidence: [primary source](https://e.gov.kw/sites/kgoEnglish/Pages/Visitors/TourismInKuwait/PlanningYouTripFestivals.aspx) and [additional source](https://kuwaitlocal.com/news/hala-february-kicks-off-with-a-bang-on-gulf-road), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Panama City Fiestas Patrias National Celebrations (PA)](../../../countries/PA/sights/panama-city-fiestas-patrias.yaml) — 8.5 / 8.5 / 8.9 / 8.8 / 8.3 (86.05/100). Comparable civic celebration with greater historic programme distinction.
+  - [Dublin St Patrick's Festival Parade and Cultural Celebrations (IE)](../../../countries/IE/sights/dublin-st-patricks-festival.yaml) — 9.2 / 9.1 / 9.3 / 9.2 / 8.9 (91.65/100). More internationally recognized national celebration.
+  - [Khareef Dhofar Tourism Festival and Cultural Programme (OM)](../../../countries/OM/sights/khareef-dhofar-tourism-festival.yaml) — 9 / 8.9 / 8.5 / 9.1 / 8.9 (88.80/100). More distinctive regional heritage and seasonal setting.
+  - [Global Village (Dubai) (AE)](../../../countries/AE/sights/global-village-dubai.yaml) — 8.5 / 8.6 / 7.1 / 9.0 / 9.0 (83.70/100). Broader permanent themed entertainment, lower civic significance.
+- Impact 8.4: Parades and public festivities produce memorable civic spectacle.
+- Uniqueness 8.3: National festival format is comparable to other civic celebrations.
+- Significance 8.7: Important Kuwaiti national and liberation commemorations.
+- Experience 8.8: Public festivities and varied entertainment create rewarding experience.
+- Depth 8.6: Month-long programme provides multiple activities without assuming identical annual schedules.
+- Categories: culture:9.1, history:8.8, nightlife:8.7, family:8.8. Culture and history reflect national commemorations; nightlife and family reflect documented public entertainment.
+- Computed overall: 85.15/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Independent named scope; no parent score inherited.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1113](../worldwide-major-omission-pass-1113.md).

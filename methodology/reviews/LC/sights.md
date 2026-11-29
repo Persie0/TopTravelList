@@ -514,3 +514,45 @@
 - High-score challenge: Not applicable. No approved 10.
 - Evidence: [Source context](https://stlucia.org/en/things-to-do/top-10-gems-on-the-island/) (search or page reviewed 2026-11-25); identity or regional context only, not full independent factual verification.
 - Remaining gaps: Independent site-specific access, GPS where unchecked, category and peer verification.
+
+## sight-lc-below-saint-lucia-underwater-sculpture-park — Below Saint Lucia Underwater Sculpture Park at Anse La Verdure — 2026-11-29
+
+- [YAML](../../../countries/LC/sights/below-saint-lucia-underwater-sculpture-park.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: First installed phase only, underwater sculptures interpreting Saint Lucian history; September 2026 installation documented. No credit for future sites or assumed established marine biodiversity. GeoNames mapped Anse La Verdure bay point https://www.geonames.org/search.html?country=LC&q=&startRow=1100; not exact sculpture position. 13.920129, -61.060768.
+- Evidence: [primary source](https://stlucia.org/en_uk/press/below-saint-lucia-new-underwater-sculpture-park-to-open-this-winter-uk/) and [additional source](https://caribbeanpulse.org/2026/09/22/first-phase-of-below-saint-lucia-underwater-sculpture-park-revealed/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Molinere Underwater Sculpture Park and Coral Carnival Art Snorkeling and Diving (GD)](../../../countries/GD/sights/molinere-underwater-sculpture-park.yaml) — 9.2 / 9.6 / 9.0 / 9.2 / 8.8 (92.20/100). Pioneering established underwater art experience.
+  - [A World Adrift Underwater Sculpture Park Carriacou Climate and Maritime Art (GD)](../../../countries/GD/sights/a-world-adrift-underwater-sculpture-park.yaml) — 9.0 / 9.3 / 8.8 / 9.1 / 8.5 (90.00/100). Distinctive climate-themed underwater art.
+  - [Under SXM Underwater Sculpture Park and Artificial Reef (SX)](../../../countries/SX/sights/under-sxm.yaml) — 9.3 / 9.4 / 8.8 / 9.3 / 8.9 (91.85/100). Broader installed sculpture park.
+  - [Tintamarre Le Remorqueur Wreck and Aviateurs Reef Diving (MF)](../../../countries/MF/sights/tintamarre-wreck-reef.yaml) — 8.6 / 8.5 / 8.2 / 9.0 / 8.5 (85.45/100). Conventional wreck and reef experience rather than artistic historical narrative.
+- Impact 9: Immersive submerged sculptures and marine setting provide strong visual impact.
+- Uniqueness 9.1: Distinct underwater narrative of local history, with regional sculpture park analogues.
+- Significance 8.5: Cultural representation and habitat-oriented design, without assuming measured conservation outcomes.
+- Experience 9: Documented designed dive course offers meaningful artistic and marine experience under normal operating conditions.
+- Depth 8.4: Focused first installation has less depth than an extensive established multi-site park.
+- Categories: adventure:9.2, culture:9.1, photography:9.1. Adventure reflects dive experience; culture historical narratives; photography sculpture composition. No wildlife score inferred from projected reef growth.
+- Computed overall: 88.65/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Independent named scope; no parent score inherited.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1106](../worldwide-major-omission-pass-1106.md).
+
+## sight-lc-anse-cochon-lesleen-m-wreck-diving — Anse Cochon and Lesleen M Wreck Diving — 2026-11-29
+
+- [YAML](../../../countries/LC/sights/anse-cochon-lesleen-m-wreck-diving.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Named wreck of a freighter deliberately sunk in 1986 as artificial reef and adjacent bay diving; distinct from existing Soufriere volcanic wall scope. Representative mapped Anse Cochon bay https://mapcarta.com/19499254; not navigation coordinates. 13.92727, -61.05896.
+- Evidence: [primary source](https://smmainc.com/dive-sites/) and [additional source](https://stlucia.org/en/things-to-do/diving/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [SS Stavronikita Deep Shipwreck Scuba Diving (BB)](../../../countries/BB/sights/stavronikita-wreck.yaml) — 8.9 / 8.8 / 8.6 / 9.1 / 8.7 (88.25/100). Larger deeper wreck with stronger underwater spectacle.
+  - [Superior Producer Cargo Shipwreck Advanced Scuba Diving (CW)](../../../countries/CW/sights/superior-producer-wreck.yaml) — 8.7 / 8.7 / 8.2 / 9.0 / 8.5 (86.25/100). Comparable cargo shipwreck with greater visual and adventure distinction.
+  - [Tintamarre Le Remorqueur Wreck and Aviateurs Reef Diving (MF)](../../../countries/MF/sights/tintamarre-wreck-reef.yaml) — 8.6 / 8.5 / 8.2 / 9.0 / 8.5 (85.45/100). Comparable wreck and adjacent reef scope.
+  - [Soufrière Marine Reserve Superman's Flight and Offshore Volcanic Wall Diving (LC)](../../../countries/LC/sights/soufriere-wall-diving.yaml) — 9.2 / 9.2 / 8.8 / 9.4 / 9.0 (91.30/100). More dramatic volcanic wall setting and broader reef experience.
+- Impact 8.6: Wreck structure and reef marine life provide strong visual impact.
+- Uniqueness 8.5: Distinct local artificial reef wreck experience with international analogues.
+- Significance 8.2: Documented fisheries department reef project and marine habitat.
+- Experience 8.9: Combined shipwreck and bay reef exploration offers rewarding dive experience.
+- Depth 8.3: Individual wreck and adjacent reef provide substantive but bounded depth.
+- Categories: adventure:9.2, wildlife:8.9, nature:8.7, photography:9. Adventure reflects wreck diving; wildlife and nature reef habitat; photography submerged ship and reef scenery.
+- Computed overall: 85.10/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Independent named scope; no parent score inherited.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1106](../worldwide-major-omission-pass-1106.md).
