@@ -1,0 +1,14 @@
+# Northern Caribbean major-omission screening — pass 1107 (preliminary)
+
+2026-11-29. Current main inventory counts exclude .gitkeep: TT 78, VG 45, VI 45, PR 105 (273 total). [UNESCO Trinidad and Tobago](https://whc.unesco.org/en/statesparties/tt), [Puerto Rico property](https://whc.unesco.org/en/list/266/). Puerto Rico's single inscribed property is represented by La Fortaleza and San Juan National Historic Site component records. No other inscribed property in this group. Tentative serial boundaries not exhaustively reconciled.
+
+## Screening findings
+
+- TT: [Tobago diving guide](https://visittobago.gov.tt/tobago-dive-guide), [Kelleston Drain](https://visittobago.gov.tt/node/1001). Existing Speyside Kelleston Drain explicitly includes giant brain coral and drift diving. Main Ridge, Pitch Lake, major Carnival and steelband traditions, turtle beaches and bioluminescence represented. No major omission identified.
+- VG: [official national parks](https://www.bvitourism.com/about/national-parks?updatelang=yes), [Anegada](https://www.bvitourism.com/the-islands/anegada?updatelang=yes). The Baths, Horseshoe Reef, Anegada conch mounds, RMS Rhone and sailing represented. No major omission identified.
+- VI: [national park highlights](https://www.visitusvi.com/explore/explore-our-parks/), [official must-dos](https://www.visitusvi.com/experience/10-usvi-must-dos/). Trunk Bay explicitly includes underwater snorkeling trail; Buck Island Reef, Salt River bioluminescence, Annaly Bay and Maho Bay already present. No major omission identified.
+- PR: [official activity overview](https://www.discoverpuertorico.com/things-to-do/), [Tres Palmas](https://www.discoverpuertorico.com/profile/tres-palmas-marine-reserve/12117). Tres Palmas explicitly included in current Rincón Surfing Circuit record. Three bio bays, El Yunque, major caves, Flamenco Beach and San Juan heritage present. Two lower-priority discoveries: [La Playuela/Playa Sucia](https://www.discoverpuertorico.com/profile/la-playuela-playa-sucia/8976), distinct beach beside the existing Los Morrillos Lighthouse and cliffs; [Cayo Aurora/Gilligan's Island](https://www.discoverpuertorico.com/article/things-to-do-guanica), distinct shallow mangrove island near Guánica. Retain these as optional candidates for later individual assessment; avoid duplicating lighthouse and dry forest scopes. No mandatory recovered draft identified by this filename screen.
+
+## Status
+
+No prioritized new addition this pass. Fourteen prioritized candidates from previous passes remain pending. No scores assigned or changed; no ranking generation or full Python validation performed; no Actions invoked. No current accessibility or safety penalty. Historical draft reconciliation remains incomplete. Completed register remains 180/250; 35 additional territories preliminarily screened (215 total).
