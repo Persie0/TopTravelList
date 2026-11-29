@@ -1,0 +1,3 @@
+# Republic of Congo — Bacongo reassessment, pass 1045
+
+Existing record already referred to Sape-associated culture. Preserve ID; clarify title rather than duplicating. Sources: https://kambaafrica.com/experiences/brazzaville/ ; https://www.unhcr.org/spotlight/2022/06/refugee-sapeur-congo-brazzaville/ ; https://e-journal.info/2020/07/balade-de-sapeurs-a-bacongo/ ; https://mapcarta.com/16868018 . Representative public neighborhood point. Compare Kinshasa La Sape 87.25 (CD), Brazzaville Rumba 92.25 (CG), Chatuchak Weekend Market 88.20 (TH), Dorze Cultural Villages 87.25 (ET). Documented cultural experience supports revised scores; consent integral; no guaranteed performance. No access or safety deduction.

@@ -1,0 +1,17 @@
+id: sight-cd-lovo-massif-rock-art
+name: "Lovo Massif Rock Art"
+location:
+  country_code: CD
+  latitude: -5.56
+  longitude: 14.48
+scores:
+  impact: 8.8
+  uniqueness: 9.3
+  significance: 9.4
+  experience: 8.4
+  depth: 9.1
+  categories:
+    history: 9.4
+    culture: 9.3
+    nature: 8.8
+    photography: 8.9
