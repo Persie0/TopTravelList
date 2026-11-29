@@ -122,3 +122,11 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1065 — Atlantic territories
 
 - GL, SH, FK, GS: [four-territory short screening](worldwide-major-omission-pass-1065.md). Six new records including Greenland fjord landscapes, Uunartoq, St Helena whale sharks and waterfall, and Stromness. Port Harriet reserve coordinate and other named candidates remain unresolved. Fresh screened count 63/250 upon publication. Not exhaustive.
+
+## Pass 1066 — Nordic and Arctic
+
+- IS, NO, SJ: [short screening](worldwide-major-omission-pass-1066.md). Seven additions, all inscribed properties represented. Fresh screened count 66/250.
+
+## Pass 1067 — Nordic follow-up
+
+- IS, NO, SJ: [follow-up](worldwide-major-omission-pass-1067.md). Six additional records; fresh screened count unchanged at 66/250. No claim of exhaustive coverage.

@@ -2086,3 +2086,8 @@ Direct [Vatnajökull UNESCO description](https://whc.unesco.org/en/list/1604) an
 - Approved 10 registry: none.
 - Final decision: provisional V2 editorial assessment; earlier decision: none.
 - Verification still needed: independent corroboration and current access.
+
+## Pass 1066 and 1067 additions
+
+- [Pass 1066 individual decisions](sights-pass-1066.md)
+- [Pass 1067 individual decisions](sights-pass-1067.md)

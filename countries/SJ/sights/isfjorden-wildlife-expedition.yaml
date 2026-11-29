@@ -1,0 +1,17 @@
+id: sight-sj-isfjorden-wildlife-expedition
+name: "Isfjorden Arctic Wildlife and Glacier Boat Expedition"
+location:
+  country_code: SJ
+  latitude: 78.223
+  longitude: 15.65
+scores:
+  impact: 9.0
+  uniqueness: 9.1
+  significance: 8.5
+  experience: 9.0
+  depth: 8.6
+  categories:
+    wildlife: 9.2
+    nature: 9.3
+    adventure: 9.0
+    photography: 9.3
