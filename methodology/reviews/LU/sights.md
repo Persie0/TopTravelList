@@ -609,3 +609,7 @@
 - High-score challenge: Not applicable. No approved 10.
 - Evidence: [Identity/context reference](https://luxembourg.public.lu/en/visit/regions/minett-red-rocks.html) — search excerpt inspected 2026-11-25, limited identity and context, not all claims.
 - Remaining gaps: exact GPS except UNESCO reference, claim-level corroboration, current access and dimension-specific comparisons. Shared peer ladders may mix scopes.
+
+## Pass 1075 additions
+
+- [Individual decisions](sights-pass-1075.md)

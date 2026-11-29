@@ -1,0 +1,16 @@
+id: sight-de-phantasialand
+name: "Phantasialand Theme Park"
+location:
+  country_code: DE
+  latitude: 50.8
+  longitude: 6.881
+scores:
+  impact: 8.8
+  uniqueness: 8.6
+  significance: 7.8
+  experience: 9.5
+  depth: 8.8
+  categories:
+    family: 9.5
+    adventure: 9.5
+    architecture: 8.8

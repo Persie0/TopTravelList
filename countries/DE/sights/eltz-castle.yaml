@@ -1,0 +1,16 @@
+id: sight-de-eltz-castle
+name: "Eltz Castle"
+location:
+  country_code: DE
+  latitude: 50.2056
+  longitude: 7.3365
+scores:
+  impact: 9.0
+  uniqueness: 9.0
+  significance: 8.7
+  experience: 8.8
+  depth: 8.6
+  categories:
+    architecture: 9.4
+    history: 9.1
+    photography: 9.5

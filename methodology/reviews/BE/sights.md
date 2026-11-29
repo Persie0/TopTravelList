@@ -2272,3 +2272,7 @@
 - No exceptional field or approved 10. Representative coordinate and categories unchanged.
 
 [Hôtel Tassel tour listing](https://www.explore.brussels/en/visits/24-tassel-hotel/) documents limited group capacity, but recurring ordinary interior availability remains unresolved; retain unranked. The Horta serial property is also unranked, since access is not comparable across all houses. 82 records (18 cities, 64 sights), 70 ranked and 12 unassessed. All records have supporting source links, not all independently checked. Existing fully assessed vectors retained; individual serial components, original exceptional score calibration and GPS verification remain incomplete.
+
+## Pass 1075 additions
+
+- [Individual decisions](sights-pass-1075.md)

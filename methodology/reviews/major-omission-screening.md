@@ -158,3 +158,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1074 — Alpine Europe
 
 - SI, AT, CH, LI: [report](worldwide-major-omission-pass-1074.md). Eleven additions; Austrian heritage ensemble and national park gaps addressed. Fresh screened count 93/250 upon publication. Not exhaustive.
+
+## Pass 1075 — Western Europe
+
+- DE, NL, BE, LU: [report](worldwide-major-omission-pass-1075.md). Eleven additions. Fresh screened count 97/250 upon publication. Not exhaustive.

@@ -1,0 +1,16 @@
+id: sight-de-east-side-gallery
+name: "East Side Gallery, Berlin"
+location:
+  country_code: DE
+  latitude: 52.506
+  longitude: 13.439
+scores:
+  impact: 8.6
+  uniqueness: 8.9
+  significance: 9.0
+  experience: 8.6
+  depth: 8.0
+  categories:
+    history: 9.2
+    culture: 9.2
+    photography: 9.1

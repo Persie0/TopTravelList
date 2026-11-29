@@ -3548,3 +3548,7 @@
 - Approved 10 registry: none.
 - Final decision: provisional independent-scope V2 assessment; earlier decision: none.
 - Verification still needed: full independent corroboration and current access.
+
+## Pass 1075 additions
+
+- [Individual decisions](sights-pass-1075.md)

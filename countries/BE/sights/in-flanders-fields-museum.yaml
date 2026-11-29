@@ -1,0 +1,15 @@
+id: sight-be-in-flanders-fields-museum
+name: "In Flanders Fields Museum, Ypres"
+location:
+  country_code: BE
+  latitude: 50.851
+  longitude: 2.885
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 9.2
+  experience: 8.8
+  depth: 9.0
+  categories:
+    history: 9.4
+    culture: 9.0

@@ -1,0 +1,15 @@
+id: sight-be-magritte-museum
+name: "Magritte Museum, Brussels"
+location:
+  country_code: BE
+  latitude: 50.842
+  longitude: 4.358
+scores:
+  impact: 8.5
+  uniqueness: 9.0
+  significance: 9.0
+  experience: 8.8
+  depth: 8.9
+  categories:
+    culture: 9.4
+    history: 8.9

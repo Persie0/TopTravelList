@@ -1,0 +1,16 @@
+id: sight-lu-upper-sure-lake
+name: "Upper-Sûre Lake and Nature Park"
+location:
+  country_code: LU
+  latitude: 49.909
+  longitude: 5.889
+scores:
+  impact: 8.2
+  uniqueness: 8.1
+  significance: 7.9
+  experience: 8.7
+  depth: 8.3
+  categories:
+    nature: 8.8
+    adventure: 8.7
+    relaxation: 9.0

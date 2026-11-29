@@ -1795,3 +1795,7 @@
 - Final decision: Scope-limited editorial rating: Distinct cross-border sandy habitat mosaic; Dutch section only not entire Belgian-Dutch park.
 - Earlier decision: none.
 - Verification still needed: independent factual corroboration, permitted access, current peer profiles and narrower same-type comparisons.
+
+## Pass 1075 additions
+
+- [Individual decisions](sights-pass-1075.md)

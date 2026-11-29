@@ -1,0 +1,16 @@
+id: sight-de-deutsches-museum
+name: "Deutsches Museum, Munich"
+location:
+  country_code: DE
+  latitude: 48.13
+  longitude: 11.583
+scores:
+  impact: 9.0
+  uniqueness: 9.0
+  significance: 9.2
+  experience: 9.3
+  depth: 9.5
+  categories:
+    history: 9.3
+    culture: 9.2
+    family: 9.4
