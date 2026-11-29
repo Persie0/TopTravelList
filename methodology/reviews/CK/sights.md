@@ -988,3 +988,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 Vaka Eiva festival distinct from ordinary lagoon activities; offshore scuba excludes lagoon and turtle snorkeling. Two existing unassessed retained. Bounded queue closed.
 
 - [Pass 1051 grouped-backlog individual review](sights-pass-1051.md)
+
+## Pass 1092 additions
+
+- [Individual decisions](sights-pass-1092.md)

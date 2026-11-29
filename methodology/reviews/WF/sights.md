@@ -637,3 +637,7 @@ See [pass 219 individual decision](../worldwide-restored-access-pass219-2026-11-
 - Overall: 86.35/100.
 - Decision: Fast editorial assessment below 90; no 9.5+ fields. Temporary access excluded from intrinsic score; rating does not imply access authorization.
 - Verification pending: factual/coordinate checks and full Python validation.
+
+## Pass 1092 additions
+
+- [Individual decisions](sights-pass-1092.md)

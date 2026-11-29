@@ -429,3 +429,7 @@ Keep visitor-related nulls: conservation importance and other islands' authorize
 - Final decision: Partial assessment only.
 - Earlier decision: none.
 - Verification still needed: exact GPS, independent full claims and current access.
+
+## Pass 1092 additions
+
+- [Individual decisions](sights-pass-1092.md)

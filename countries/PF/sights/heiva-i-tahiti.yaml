@@ -1,0 +1,16 @@
+id: sight-pf-heiva-i-tahiti
+name: "Heiva i Tahiti Cultural Festival"
+location:
+  country_code: PF
+  latitude: -17.5337
+  longitude: -149.5697
+scores:
+  impact: 9.2
+  uniqueness: 9.2
+  significance: 9.3
+  experience: 9.3
+  depth: 9.0
+  categories:
+    culture: 9.7
+    history: 9.3
+    photography: 9.4

@@ -1,0 +1,16 @@
+id: sight-pn-bounty-day
+name: "Pitcairn Bounty Day Commemoration"
+location:
+  country_code: PN
+  latitude: -25.065
+  longitude: -130.095
+scores:
+  impact: 7.8
+  uniqueness: 9.0
+  significance: 8.6
+  experience: 8.0
+  depth: 7.6
+  categories:
+    culture: 9.1
+    history: 9.0
+    photography: 8.4

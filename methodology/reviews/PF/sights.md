@@ -1164,3 +1164,6 @@ Ranking rows checked; independent factual, coordinate, peer YAML and internation
 
 Ranking rows checked; independent factual, coordinate, peer YAML and international calibration checks and full Python validation pending.
 
+## Pass 1092 additions
+
+- [Individual decisions](sights-pass-1092.md)

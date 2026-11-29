@@ -226,3 +226,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1091 — Polynesia
 
 - WS, AS, TO, NU fresh short screening: [report](worldwide-major-omission-pass-1091.md). Four additions; no forced additions in Niue. Four tentative Samoa/Tonga property scopes represented. Fresh screened count 152/250.
+
+## Pass 1092 — Eastern Polynesia
+
+- CK, PF, PN, WF fresh short screening: [report](worldwide-major-omission-pass-1092.md). Five additions; duplicate Poi pilgrimage avoided. Three inscribed property scopes represented. Fresh screened count 156/250.
