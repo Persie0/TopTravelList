@@ -1,0 +1,16 @@
+id: sight-cv-mosteiros-coffee-plantations
+name: "Mosteiros Coffee Plantations (Fogo)"
+location:
+  country_code: CV
+  latitude: 15.034
+  longitude: -24.325
+scores:
+  impact: 8
+  uniqueness: 8.5
+  significance: 8.5
+  experience: 8.3
+  depth: 8.1
+  categories:
+    food: 9
+    culture: 8.8
+    nature: 8.3

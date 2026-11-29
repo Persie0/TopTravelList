@@ -1,0 +1,16 @@
+id: sight-cv-cha-wine-heritage
+name: "Chã das Caldeiras Volcanic Wine Heritage"
+location:
+  country_code: CV
+  latitude: 14.96806
+  longitude: -24.36733
+scores:
+  impact: 8.1
+  uniqueness: 8.8
+  significance: 8.6
+  experience: 8.4
+  depth: 8.3
+  categories:
+    food: 9.1
+    culture: 9
+    photography: 8.5

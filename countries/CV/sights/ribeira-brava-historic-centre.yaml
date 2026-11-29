@@ -1,0 +1,16 @@
+id: sight-cv-ribeira-brava-historic-centre
+name: "Ribeira Brava Historic Centre (São Nicolau)"
+location:
+  country_code: CV
+  latitude: 16.61573
+  longitude: -24.29825
+scores:
+  impact: 7.9
+  uniqueness: 8.4
+  significance: 8.7
+  experience: 8.2
+  depth: 8.2
+  categories:
+    architecture: 8.8
+    history: 9
+    culture: 8.8

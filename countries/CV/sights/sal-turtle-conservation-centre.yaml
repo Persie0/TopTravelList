@@ -1,0 +1,16 @@
+id: sight-cv-sal-turtle-conservation-centre
+name: "Sal Sea Turtle Conservation Centre"
+location:
+  country_code: CV
+  latitude: 16.59391
+  longitude: -22.9275
+scores:
+  impact: 8.2
+  uniqueness: 8.5
+  significance: 9
+  experience: 8.4
+  depth: 8.4
+  categories:
+    wildlife: 9.3
+    nature: 8.8
+    family: 8.6
