@@ -1,0 +1,16 @@
+id: sight-sk-sucha-bela-gorge
+name: "Suchá Belá Gorge Hike"
+location:
+  country_code: SK
+  latitude: 48.96521
+  longitude: 20.37655
+scores:
+  impact: 8.9
+  uniqueness: 8.8
+  significance: 8.2
+  experience: 9.1
+  depth: 8.2
+  categories:
+    adventure: 9.3
+    nature: 9.2
+    photography: 9.0

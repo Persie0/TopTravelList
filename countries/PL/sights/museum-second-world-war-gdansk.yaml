@@ -1,0 +1,16 @@
+id: sight-pl-museum-second-world-war-gdansk
+name: "Museum of the Second World War, Gdańsk"
+location:
+  country_code: PL
+  latitude: 54.35668
+  longitude: 18.66092
+scores:
+  impact: 9.0
+  uniqueness: 8.9
+  significance: 9.3
+  experience: 9.1
+  depth: 9.3
+  categories:
+    history: 9.5
+    culture: 9.2
+    architecture: 8.9

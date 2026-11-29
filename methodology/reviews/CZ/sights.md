@@ -1917,3 +1917,7 @@ Worldwide v2; 2026-11-25. Approximate coordinates. Peer vectors read from curren
 - Categories: culture:9.2,architecture:9.1. Overall 86.90/100.
 - High-score challenge: Not applicable.
 - Evidence: No exact-site independent source checked.
+
+## Pass 1070 additions
+
+- [Individual decisions](sights-pass-1070.md)

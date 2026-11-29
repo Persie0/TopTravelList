@@ -1,0 +1,16 @@
+id: sight-by-national-library
+name: "National Library of Belarus and Observation Deck"
+location:
+  country_code: BY
+  latitude: 53.9312186
+  longitude: 27.6461746
+scores:
+  impact: 8.4
+  uniqueness: 9.0
+  significance: 8.4
+  experience: 8.4
+  depth: 7.9
+  categories:
+    architecture: 9.2
+    photography: 9.0
+    culture: 8.4

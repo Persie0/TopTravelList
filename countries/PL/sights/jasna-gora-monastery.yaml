@@ -1,0 +1,16 @@
+id: sight-pl-jasna-gora-monastery
+name: "Jasna Góra Monastery and Pilgrimage Sanctuary"
+location:
+  country_code: PL
+  latitude: 50.8125
+  longitude: 19.09722
+scores:
+  impact: 8.8
+  uniqueness: 9.0
+  significance: 9.4
+  experience: 8.8
+  depth: 8.8
+  categories:
+    history: 9.3
+    culture: 9.4
+    architecture: 9.0

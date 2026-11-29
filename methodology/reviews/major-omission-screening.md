@@ -138,3 +138,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1069 — Baltic and Nordic follow-up
 
 - DK, FI follow-up; AX, EE, LV, LT fresh short screening: [report](worldwide-major-omission-pass-1069.md). Nine additions. Fresh screened count 73/250 upon publication. Not exhaustive.
+
+## Pass 1070 — Central and Eastern Europe
+
+- PL, CZ, SK, BY: [report](worldwide-major-omission-pass-1070.md). Nine additions, 47 inscribed properties represented at property or component level. Fresh screened count 77/250 upon publication. Not exhaustive.

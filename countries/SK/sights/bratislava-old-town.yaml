@@ -1,0 +1,16 @@
+id: sight-sk-bratislava-old-town
+name: "Bratislava Old Town and Historic Squares"
+location:
+  country_code: SK
+  latitude: 48.143
+  longitude: 17.108
+scores:
+  impact: 8.5
+  uniqueness: 8.4
+  significance: 8.9
+  experience: 8.8
+  depth: 8.9
+  categories:
+    history: 9.1
+    architecture: 9.0
+    culture: 9.0

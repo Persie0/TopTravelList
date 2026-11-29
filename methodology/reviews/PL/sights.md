@@ -2681,3 +2681,7 @@
 - Final decision: Unranked pending documented ordinary visitor scope.
 - Earlier decision: none.
 - Verification still needed: independent factual corroboration, permitted access and closer same-type peers.
+
+## Pass 1070 additions
+
+- [Individual decisions](sights-pass-1070.md)

@@ -1,0 +1,16 @@
+id: sight-by-national-art-museum
+name: "National Art Museum of Belarus"
+location:
+  country_code: BY
+  latitude: 53.898
+  longitude: 27.561
+scores:
+  impact: 8.3
+  uniqueness: 8.4
+  significance: 8.8
+  experience: 8.5
+  depth: 8.7
+  categories:
+    culture: 9.1
+    history: 8.8
+    architecture: 8.5
