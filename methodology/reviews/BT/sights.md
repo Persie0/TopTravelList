@@ -1692,3 +1692,24 @@ Worldwide v2 · 2026-11-25. All eight UNESCO tentative properties represented by
 - High-score challenge: 90+ for dramatic standalone mountain viewed from established trails, below Everest's singular global elevation and Fuji's cultural breadth.. No approved 10.
 - Evidence: [Official Bhutan Travel lists named day hikes and trekking routes; not present route/access confirmation](https://bhutan.travel/adventure-experiences), page or excerpt reviewed 2026-11-25; individual factual verification incomplete.
 - Remaining gaps: independent GPS, exact boundaries, permitted visitor routes, individual factual and category checks, specialist peer calibration.
+
+## sight-bt-paro-tshechu — Paro Tshechu Sacred Masked Dance Festival — 2026-11-29
+
+- [YAML](../../../countries/BT/sights/paro-tshechu.yaml) · Action: new · **source-linked-unverified** (property identity and reference coordinates checked for India; other venues inherited; ratings editorial).
+- Scope and location: Annual sacred dances and final-day thongdrel unveiling at Rinpung Dzong, distinct from the architecture of the fortress. Representative venue coordinates inherited from its existing source record. 27.425699, 89.42533.
+- Evidence: [primary source](https://www.btcl.bt/experiences/festival-tour/paro-tshechu/) and [additional source](https://www.travelbhutan.bt/experiences/Attend-Paro-Tsechu-%28Festival%29), source links for named scope and representative location; Indian UNESCO descriptions and maps checked 2026-11-29; other evidence remains limited.
+- Worldwide peers (I/U/S/E/D):
+  - [Rio de Janeiro Carnival Samba School Parades and Street Festivities (BR)](../../../countries/BR/sights/rio-carnival.yaml) — 9.6 / 9.5 / 9.5 / 9.6 / 9.4 (95.35/100). Greater spectacle and breadth; less specifically sacred.
+  - [Barranquilla Carnival Grand Parades Music and Dance (CO)](../../../countries/CO/sights/barranquilla-carnival.yaml) — 9.5 / 9.4 / 9.5 / 9.5 / 9.3 (94.55/100). Large parade programme versus bounded ritual venue.
+  - [Sainte-Anne Festival de Gwoka Traditional Music Dance and Workshops (GP)](../../../countries/GP/sights/gwoka-festival.yaml) — 9.0 / 9.4 / 9.5 / 9.1 / 9.2 (92.35/100). Comparable living dance tradition; different spiritual setting.
+  - [Mompox Holy Week Historic Religious Processions (CO)](../../../countries/CO/sights/mompox-holy-week.yaml) — 9.0 / 9.2 / 9.3 / 9.0 / 8.8 (90.90/100). Sacred processions comparable in religious depth, unlike cham dance.
+- Impact 9.3: Ornate masked dance and ceremonial textile display create strong visual impact.
+- Uniqueness 9.4: Bhutanese cham ritual and giant sacred textile ceremony distinguish it from secular festivals.
+- Significance 9.3: Living Buddhist devotion in a historic dzong setting is internationally important.
+- Experience 9.3: Several days of ritual dances reward sustained observation.
+- Depth 9.1: Programme includes different dances and textile ceremony; not an entire nationwide festival circuit.
+- Categories: culture:9.5, history:9.1, photography:9.3. Culture reflects living ritual, history historical continuity, photography visual composition.
+- Computed overall: 93.05/100.
+- High-score challenge: Culture 9.5 reflects the combination of sacred dance, ceremonial textile and living community devotion. Compared with Rio and Barranquilla, the festival is smaller but more specifically ritual-focused. No 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1116](../worldwide-major-omission-pass-1116.md).

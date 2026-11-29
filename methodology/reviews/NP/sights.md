@@ -2369,3 +2369,24 @@ Worldwide v2 · 2026-11-25. Numerical peer ladders are current ranking-page snap
 - High-score challenge: Not applicable. No approved 10.
 - Evidence: Editorial judgment without exact-site source review.
 - Remaining gaps: independently verify site identity, representative GPS, permitted visitor scope, factual claims, category-specific comparisons and detailed field-by-field peers. Ratings are not route or access advice.
+
+## sight-np-kathmandu-indra-jatra — Kathmandu Indra Jatra Newar Festival — 2026-11-29
+
+- [YAML](../../../countries/NP/sights/kathmandu-indra-jatra.yaml) · Action: new · **source-linked-unverified** (property identity and reference coordinates checked for India; other venues inherited; ratings editorial).
+- Scope and location: Eight-day Newar festival and chariot processions in central Kathmandu, distinct from the permanent Durbar Square monuments. Coordinates represent the existing square venue, not the full route. 27.7041, 85.3076.
+- Evidence: [primary source](https://ntb.gov.np/en/indra-jatra) and [additional source](https://ntb.gov.np/kathmandu-durbar-square), source links for named scope and representative location; Indian UNESCO descriptions and maps checked 2026-11-29; other evidence remains limited.
+- Worldwide peers (I/U/S/E/D):
+  - [Rio de Janeiro Carnival Samba School Parades and Street Festivities (BR)](../../../countries/BR/sights/rio-carnival.yaml) — 9.6 / 9.5 / 9.5 / 9.6 / 9.4 (95.35/100). Greater visual scale and performance breadth.
+  - [Barranquilla Carnival Grand Parades Music and Dance (CO)](../../../countries/CO/sights/barranquilla-carnival.yaml) — 9.5 / 9.4 / 9.5 / 9.5 / 9.3 (94.55/100). Comparable street celebrations, less specifically Newar ritual.
+  - [Sainte-Anne Festival de Gwoka Traditional Music Dance and Workshops (GP)](../../../countries/GP/sights/gwoka-festival.yaml) — 9.0 / 9.4 / 9.5 / 9.1 / 9.2 (92.35/100). Comparable continuity of local dance traditions.
+  - [Mompox Holy Week Historic Religious Processions (CO)](../../../countries/CO/sights/mompox-holy-week.yaml) — 9.0 / 9.2 / 9.3 / 9.0 / 8.8 (90.90/100). Comparable sacred civic procession, different ceremonial repertoire.
+- Impact 9.2: Illuminated palace square, chariots and masked performances are memorable.
+- Uniqueness 9.4: Newar ritual, living goddess tradition and ceremonial pole create distinctive combination.
+- Significance 9.3: Important continuing Kathmandu Valley community and religious tradition.
+- Experience 9.2: Multiple evenings and processions provide varied observation.
+- Depth 9: Eight-day event offers rich but bounded exploration.
+- Categories: culture:9.4, history:9.2, photography:9.2. Culture reflects living ritual, history historical continuity, photography visual composition.
+- Computed overall: 92.50/100.
+- High-score challenge: 90+ overall supported by distinctive Newar ritual and several days of activities, but below Rio's spectacle and breadth. No field reaches 9.5; no 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1116](../worldwide-major-omission-pass-1116.md).

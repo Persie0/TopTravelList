@@ -17,3 +17,5 @@
 The [six subsequent field-specific calibrations](second-calibration-2026.md) **supersede** the original numerical values in their first-review notes. Current YAML scores remain canonical. The initial entries are preserved as dated editorial history, not overwritten.
 
 The 2026 historical audit of the original 1,913 sights is unchanged. Populating India does not imply every potential Indian destination has been discovered. For future additions use the [workflow](../../future-country-workflow.md), [review template](../../review-record-template.md), and [evidence standard](../../evidence-and-quality-standard.md).
+
+- [Five additional heritage reviews (pass 1120)](sights-consolidation-1120.md).

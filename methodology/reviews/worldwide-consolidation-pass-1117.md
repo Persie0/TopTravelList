@@ -1,0 +1,5 @@
+# Consolidation pass 1117
+
+Three source-linked festival identities and programmes plus five fact-checked Indian UNESCO property identities, scopes and official reference coordinates. Ratings remain editorial. Correct five existing Norwegian YAML country-code serialization errors without changing ratings. Representative existing venue coordinates, not independently surveyed routes. Eight new records, zero score changes to existing records. 48 scored and three unscored priorities remain before further overlap review. No access or safety deductions. Canonical screening register not finalized. Kumbh Mela UNESCO URL in pass 1115 has misleading slug but resolves to the correct entry; decision https://ich.unesco.org/en/decisions/12.COM/11.b.12 independently confirms nomination 01258.
+
+Required checks before publication: validate.py, check_city_benchmarks.py, check_sight_benchmarks.py, generate_rankings.py globally (including six stale ranking files FJ MY NF SB TM VU), generate_rankings.py --check, rank.py cities and sights limit 60.
