@@ -1,0 +1,16 @@
+id: sight-gw-bubaque-music-festival
+name: "Bubaque Music Festival (Escadinha)"
+location:
+  country_code: GW
+  latitude: 11.2986
+  longitude: -15.83319
+scores:
+  impact: 8.8
+  uniqueness: 9
+  significance: 8.8
+  experience: 9
+  depth: 8.5
+  categories:
+    culture: 9.4
+    nightlife: 9.2
+    photography: 9

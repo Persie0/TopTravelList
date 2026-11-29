@@ -1,0 +1,16 @@
+id: sight-gw-bolama-historic-town
+name: "Bolama Historic Town"
+location:
+  country_code: GW
+  latitude: 11.57667
+  longitude: -15.48278
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 9
+  experience: 8
+  depth: 8.3
+  categories:
+    history: 9.3
+    architecture: 9
+    photography: 9
