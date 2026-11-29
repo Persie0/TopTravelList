@@ -921,3 +921,39 @@
 - GPS 15.64, 32.489: representative point.
 - Worldwide ranking-row peers: [freedom-park (ZA)](../../../countries/ZA/sights/freedom-park.yaml); [castle-of-good-hope (ZA)](../../../countries/ZA/sights/castle-of-good-hope.yaml); [anglo-boer-war-museum (ZA)](../../../countries/ZA/sights/anglo-boer-war-museum.yaml); [harar-jugol (ET)](../../../countries/ET/sights/harar-jugol.yaml). Below Freedom Park, Castle of Good Hope and Anglo-Boer War Museum in historical visitor interpretation breadth; smaller historical urban scope than Harar. Independent peer YAML verification pending.
 - I/U/S/E/D: 8.2 / 8.8 / 9.3 / 7.8 / 8.6; overall 85.50/100. Categories provisional. [Australian advisory](https://www.smartraveller.gov.au/destinations/africa/sudan) and [Canada](https://travel.gc.ca/destinations/sudan) advise against all travel; no current visitor experience assessed.
+
+
+## sight-sd-hamed-al-nil-sufi-dhikr — Hamed al-Nil Sufi Dhikr Ceremony (Historical Visitor Experience) — 2026-11-29 (pass 889)
+
+- [YAML](../../../countries/SD/sights/hamed-al-nil-sufi-dhikr.yaml) · Action: new · provisional historical/intrinsic assessment.
+- Scope and sources: Public religious gathering historically documented by [Sudanese heritage museum](https://www.sslh.online/en/posts/memorialization-within-the-deathscapes-of-khartoum), [Sudanese embassy](https://www.sudanembassy.org.uk/cities-of-sudan/) and [TRT](https://www.trtworld.com/article/13113596?_rt=1). [Cemetery proxy](https://sd.geoview.info/mqabr_hmd_alnyl%2C175962045w), not shrine entrance. No current gatherings or access claimed; respect worship and consent.
+- GPS 15.62492, 32.46474: representative point, not access instructions.
+- Peer comparisons: [timkat-epiphany-festival (ET)](../../../countries/ET/sights/timkat-epiphany-festival.yaml); [incwala-ceremony (SZ)](../../../countries/SZ/sights/incwala-ceremony.yaml); [shuwalid-festival (ET)](../../../countries/ET/sights/shuwalid-festival.yaml); [harar-jugol (ET)](../../../countries/ET/sights/harar-jugol.yaml). Below Timkat and Incwala for scale, comparable to Shuwalid in devotional significance; focused weekly ceremony rather than broader historic town of Harar. Independent peer YAML calibration pending.
+- I/U/S/E/D: 8.6 / 9 / 9.1 / 8.4 / 8.3; overall 87.40/100. No current access or safety assessed. [Canada advisory](https://travel.gc.ca/destinations/sudan) advises against all travel.
+
+
+## sight-sd-kassala-taka-mountains — Kassala Taka Mountains and Totil Spring — 2026-11-29 (pass 889)
+
+- [YAML](../../../countries/SD/sights/kassala-taka-mountains.yaml) · Action: new · provisional historical/intrinsic assessment.
+- Scope and sources: Granite domes and culturally significant Totil spring, group local hiking landscape. [Sudan Tribune](https://sudantribune.com/article/12550), [prewar visitor account](https://www.quitandgotravel.com/2022/08/30/how-to-visit-kassala-and-hike-the-taka-mountains-2/), [mapped massif](https://mapcarta.com/13091182). No climb, spring water safety or current access implied.
+- GPS 15.4124, 36.425: representative point, not access instructions.
+- Peer comparisons: [wadi-rum-protected-area (JO)](../../../countries/JO/sights/wadi-rum-protected-area.yaml); [sibebe-rock (SZ)](../../../countries/SZ/sights/sibebe-rock.yaml); [thabana-ntlenyana (LS)](../../../countries/LS/sights/thabana-ntlenyana.yaml); [wadi-rum-burdah-rock-bridge (JO)](../../../countries/JO/sights/wadi-rum-burdah-rock-bridge.yaml). Below Wadi Rum in scale, comparable to Sibebe in granite scenery, less summit adventure than Thabana Ntlenyana; greater cultural scope than Burdah rock bridge. Independent peer YAML calibration pending.
+- I/U/S/E/D: 8.8 / 8.6 / 8.2 / 8.3 / 8.1; overall 84.85/100. No current access or safety assessed. [Canada advisory](https://travel.gc.ca/destinations/sudan) advises against all travel.
+
+
+## sight-sd-abri-nubian-village-heritage — Abri Nubian Village Heritage — 2026-11-29 (pass 889)
+
+- [YAML](../../../countries/SD/sights/abri-nubian-village-heritage.yaml) · Action: new · provisional historical/intrinsic assessment.
+- Scope and sources: Traditional domestic architecture and community hospitality, not lodging ranking or individual homes. [Nubian heritage overview](https://visitsudan.org/en/article-nubia), [prewar independent visitor account](https://www.quitandgotravel.com/2022/05/31/sudan-travel-guide-abri-and-kerma/), [GeoNames town](https://www.geonames.org/381046). Town reference point only; respect privacy and consent; no current tourism asserted.
+- GPS 20.80036, 30.35035: representative point, not access instructions.
+- Peer comparisons: [harar-jugol (ET)](../../../countries/ET/sights/harar-jugol.yaml); [as-salt-historic-core (JO)](../../../countries/JO/sights/as-salt-historic-core.yaml); [al-khandaq (SD)](../../../countries/SD/sights/al-khandaq.yaml); [malealea-semonkong-pony-trek (LS)](../../../countries/LS/sights/malealea-semonkong-pony-trek.yaml). Less monumental than Harar and As-Salt, comparable cultural landscape to Al Khandaq; narrower community experience than Malealea pony trek. Independent peer YAML calibration pending.
+- I/U/S/E/D: 7.8 / 8.6 / 8.8 / 8 / 8.4; overall 82.90/100. No current access or safety assessed. [Canada advisory](https://travel.gc.ca/destinations/sudan) advises against all travel.
+
+
+## sight-sd-shaab-rumi-conshelf-ii — Sha'ab Rumi Reef and Conshelf II Diving Heritage (Historical Experience) — 2026-11-29 (pass 889)
+
+- [YAML](../../../countries/SD/sights/shaab-rumi-conshelf-ii.yaml) · Action: new · provisional historical/intrinsic assessment.
+- Scope and sources: Distinct reef and pioneering 1963 underwater habitat heritage. [UNESCO committee decision](https://whc.unesco.org/en/decisions/7895/) identifies intended future extension rather than already-inscribed component; [UNESCO marine report](https://whc.unesco.org/document/169155) documents Conshelf II; [historical dive overview](https://www.dive-the-world.com/diving-sites-sudan.php); reef centroid converted from [CBD regional record](https://www.cbd.int/doc/c/c533/6dcd/0b0221d38ffc4fc8e992587b/cop-13-25-en.pdf). No current access, operational dive guidance or habitat condition claimed; separate from Sanganeb atoll.
+- GPS 19.938333, 37.403333: representative point, not access instructions.
+- Peer comparisons: [sanganeb-marine-national-park (SD)](../../../countries/SD/sights/sanganeb-marine-national-park.yaml); [dungonab-bay-mukkawar (SD)](../../../countries/SD/sights/dungonab-bay-mukkawar.yaml); [aqaba-marine-reserve (JO)](../../../countries/JO/sights/aqaba-marine-reserve.yaml); [seven-brothers-islands-sawabi (DJ)](../../../countries/DJ/sights/seven-brothers-islands-sawabi.yaml). Below Sanganeb and Dungonab in conservation significance and depth; higher underwater historical distinctiveness than Aqaba and Djibouti Seven Brothers, smaller marine landscape. Independent peer YAML calibration pending.
+- I/U/S/E/D: 9 / 9.3 / 9.1 / 8.8 / 8.7; overall 90.35/100. No current access or safety assessed. [Canada advisory](https://travel.gc.ca/destinations/sudan) advises against all travel.
