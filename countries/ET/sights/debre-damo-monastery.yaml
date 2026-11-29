@@ -1,0 +1,16 @@
+id: sight-et-debre-damo-monastery
+name: "Debre Damo Monastery"
+location:
+  country_code: ET
+  latitude: 14.3725
+  longitude: 39.29028
+scores:
+  impact: 8.7
+  uniqueness: 9.3
+  significance: 9.5
+  experience: 6.5
+  depth: 8.6
+  categories:
+    history: 9.5
+    architecture: 9.1
+    culture: 9.2

@@ -1,0 +1,17 @@
+id: sight-et-lake-hayq-istifanos-monastery
+name: "Lake Hayq and Istifanos Monastery"
+location:
+  country_code: ET
+  latitude: 11.33882
+  longitude: 39.69749
+scores:
+  impact: 8.1
+  uniqueness: 8.4
+  significance: 9.0
+  experience: 7.2
+  depth: 8.2
+  categories:
+    history: 9.1
+    culture: 9.0
+    nature: 8.6
+    photography: 8.5
