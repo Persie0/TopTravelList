@@ -1,0 +1,16 @@
+id: sight-st-praia-pesqueira-waterfall
+name: "Praia Pesqueira Waterfall"
+location:
+  country_code: ST
+  latitude: 0.09885
+  longitude: 6.62049
+scores:
+  impact: 8.4
+  uniqueness: 8.1
+  significance: 6.8
+  experience: 7.9
+  depth: 6.8
+  categories:
+    nature: 8.8
+    photography: 9
+    adventure: 8.2
