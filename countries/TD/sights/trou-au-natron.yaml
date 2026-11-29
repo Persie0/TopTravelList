@@ -1,0 +1,16 @@
+id: sight-td-trou-au-natron
+name: "Trou au Natron Volcanic Caldera"
+location:
+  country_code: TD
+  latitude: 20.97134
+  longitude: 16.56716
+scores:
+  impact: 9.4
+  uniqueness: 9.5
+  significance: 8.9
+  experience: 8.4
+  depth: 8.5
+  categories:
+    nature: 9.6
+    photography: 9.6
+    adventure: 9.4
