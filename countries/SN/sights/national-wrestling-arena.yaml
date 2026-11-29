@@ -1,0 +1,15 @@
+id: sight-sn-national-wrestling-arena
+name: "Dakar National Wrestling Arena (Laamb)"
+location:
+  country_code: SN
+  latitude: 14.761167
+  longitude: -17.398611
+scores:
+  impact: 8.8
+  uniqueness: 9.2
+  significance: 9
+  experience: 8.9
+  depth: 8.5
+  categories:
+    culture: 9.5
+    photography: 9.1

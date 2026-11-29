@@ -1,0 +1,16 @@
+id: sight-sn-dak-art-biennale
+name: "Dakar Dak'Art Biennale"
+location:
+  country_code: SN
+  latitude: 14.67745
+  longitude: -17.43507
+scores:
+  impact: 9
+  uniqueness: 9.3
+  significance: 9.5
+  experience: 9.1
+  depth: 9.2
+  categories:
+    culture: 9.8
+    photography: 9.1
+    history: 9

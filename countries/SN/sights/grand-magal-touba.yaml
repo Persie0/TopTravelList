@@ -1,0 +1,16 @@
+id: sight-sn-grand-magal-touba
+name: "Grand Magal of Touba"
+location:
+  country_code: SN
+  latitude: 14.86306
+  longitude: -15.87556
+scores:
+  impact: 9.3
+  uniqueness: 9.7
+  significance: 9.8
+  experience: 8.8
+  depth: 9.1
+  categories:
+    culture: 9.9
+    history: 9.4
+    photography: 9

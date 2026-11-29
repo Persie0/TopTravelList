@@ -1,0 +1,16 @@
+id: sight-sn-saint-louis-jazz-festival
+name: "Saint-Louis International Jazz Festival"
+location:
+  country_code: SN
+  latitude: 16.02778
+  longitude: -16.504
+scores:
+  impact: 9
+  uniqueness: 9.1
+  significance: 9.2
+  experience: 9.2
+  depth: 9
+  categories:
+    culture: 9.6
+    nightlife: 9.4
+    photography: 8.9
