@@ -1,0 +1,16 @@
+id: sight-lr-libassa-wildlife-sanctuary
+name: "Libassa Wildlife Sanctuary"
+location:
+  country_code: LR
+  latitude: 6.181477
+  longitude: -10.482731
+scores:
+  impact: 8.1
+  uniqueness: 8.5
+  significance: 8.6
+  experience: 8.7
+  depth: 8
+  categories:
+    wildlife: 9
+    nature: 8.6
+    family: 8.8

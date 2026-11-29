@@ -1,0 +1,16 @@
+id: sight-lr-robertsport-surf-competition
+name: "Robertsport National Surf Competition"
+location:
+  country_code: LR
+  latitude: 6.75
+  longitude: -11.37
+scores:
+  impact: 8.5
+  uniqueness: 8.7
+  significance: 8.2
+  experience: 9
+  depth: 8.2
+  categories:
+    adventure: 9.4
+    beaches: 9.1
+    culture: 8.5
