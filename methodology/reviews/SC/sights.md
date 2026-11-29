@@ -992,3 +992,4 @@ Worldwide v2 · 2026-11-25. Editorial scoring; source links support limited fact
 | [Azraq Wetland Reserve](../../../countries/JO/sights/azraq-wetland-reserve.yaml) | 7.8 / 8.4 / 8.7 / 8.0 / 7.8 | 81.60/100 | Bounded specialist conservation visit. |
 | [Cockscomb Basin Wildlife Sanctuary](../../../countries/BZ/sights/cockscomb-basin-wildlife-sanctuary.yaml) | 8.7 / 8.8 / 9.1 / 8.8 / 9.0 | 88.50/100 | Larger forest sanctuary with broader trail system. |
 
+- [Pass 1064 individual reviews](sights-pass-1064.md)

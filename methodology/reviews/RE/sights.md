@@ -858,3 +858,4 @@ Ranking rows checked; factual, coordinate, peer YAML and international calibrati
 
 Ranking rows checked; factual, coordinate, peer YAML and international calibration checks and full Python validation pending.
 
+- [Pass 1064 individual reviews](sights-pass-1064.md)

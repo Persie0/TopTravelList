@@ -637,3 +637,5 @@
 - Coelacanth National Park remains unassessed: [UNEP](https://www.unep.org/en/news-and-stories/technical-highlight/comoros-advances-integrated-ocean-governance-through-new) establishes conservation and zoning, not a reliable ordinary visitor itinerary. Deep-water coelacanth encounters are not assumed.
 - Simamboini Mangrove remains unassessed: [UNDP project](https://www.sgp.undp.org/spacial-itemid-projects-landing-page/spacial-itemid-project-search-results/spacial-itemid-project-detailpage.html?id=33483&view=projectdetail) describes planned recreational/ecotourism development rather than evidence of a completed visitor offer.
 - Screened all 14 settlement and 31 sight profiles against worldwide anchors; prior targeted Karthala and Mohéli marine comparisons retained. This is targeted editorial review, not complete independent factual/GPS verification.
+
+- [Pass 1064 individual reviews](sights-pass-1064.md)

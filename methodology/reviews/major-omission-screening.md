@@ -114,3 +114,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1063 — Southern Africa and Indian Ocean
 
 - LS, SZ, MG, MU: [four-country short screening](worldwide-major-omission-pass-1063.md). Seven new records including Madagascar forest and marine ensembles, Lesotho heritage cluster and individual attractions. Eswatini no major identified omission within reviewed sources. Fresh screened count 55/250 upon publication. Not exhaustive.
+
+## Pass 1064 — Indian Ocean
+
+- SC, KM, RE, IO: [four-territory short screening](worldwide-major-omission-pass-1064.md). Five new records, including the six-medina Comorian ensemble and sacred landscape, plus three hikes. IO scope candidates remain open. Fresh screened count 59/250 upon publication. Not exhaustive.
