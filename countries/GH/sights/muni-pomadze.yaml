@@ -1,0 +1,16 @@
+id: sight-gh-muni-pomadze
+name: "Muni-Pomadze Coastal Wetland"
+location:
+  country_code: GH
+  latitude: 5.3167
+  longitude: -0.6667
+scores:
+  impact: 7.9
+  uniqueness: 8.3
+  significance: 8.7
+  experience: 8
+  depth: 8.1
+  categories:
+    nature: 8.8
+    wildlife: 8.8
+    photography: 8.5
