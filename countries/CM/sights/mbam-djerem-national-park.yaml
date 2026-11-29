@@ -1,0 +1,16 @@
+id: sight-cm-mbam-djerem-national-park
+name: "Mbam-Djerem National Park"
+location:
+  country_code: CM
+  latitude: 5.8333
+  longitude: 12.75
+scores:
+  impact: 8.8
+  uniqueness: 9.0
+  significance: 9.3
+  experience: 8.3
+  depth: 8.8
+  categories:
+    nature: 9.5
+    wildlife: 9.4
+    adventure: 8.9

@@ -1,0 +1,16 @@
+id: sight-cm-ebogo-wetland-ecotourism
+name: "Ebogo Nyong River Wetland Canoe and Forest Ecotourism"
+location:
+  country_code: CM
+  latitude: 3.3833
+  longitude: 11.4667
+scores:
+  impact: 8.2
+  uniqueness: 8.5
+  significance: 8.5
+  experience: 8.7
+  depth: 8.4
+  categories:
+    nature: 9.2
+    adventure: 8.9
+    culture: 8.7

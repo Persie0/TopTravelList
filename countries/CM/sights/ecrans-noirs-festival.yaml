@@ -1,0 +1,14 @@
+id: sight-cm-ecrans-noirs-festival
+name: "Yaoundé Écrans Noirs International Film Festival"
+location:
+  country_code: CM
+  latitude: 3.87
+  longitude: 11.52
+scores:
+  impact: 8.3
+  uniqueness: 8.6
+  significance: 9.0
+  experience: 8.8
+  depth: 8.6
+  categories:
+    culture: 9.4

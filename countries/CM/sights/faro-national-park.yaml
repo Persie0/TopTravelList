@@ -1,0 +1,15 @@
+id: sight-cm-faro-national-park
+name: "Faro National Park"
+location:
+  country_code: CM
+  latitude: 8.1667
+  longitude: 12.6667
+scores:
+  impact: 8.3
+  uniqueness: 8.6
+  significance: 8.8
+  experience: 8.0
+  depth: 8.3
+  categories:
+    nature: 9.1
+    wildlife: 9.2
