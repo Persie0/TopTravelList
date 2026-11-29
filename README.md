@@ -103,7 +103,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Armenia](countries/AM/) (`AM`) | [20](countries/AM/cities.md) | [56](countries/AM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Armenia) |
 | [Aruba](countries/AW/) (`AW`) | [2](countries/AW/cities.md) | [40](countries/AW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Aruba) |
 | [Australia](countries/AU/) (`AU`) | [12](countries/AU/cities.md) | [228](countries/AU/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Australia) |
-| [Austria](countries/AT/) (`AT`) | [45](countries/AT/cities.md) | [146](countries/AT/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Austria) |
+| [Austria](countries/AT/) (`AT`) | [45](countries/AT/cities.md) | [149](countries/AT/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Austria) |
 | [Azerbaijan](countries/AZ/) (`AZ`) | [16](countries/AZ/cities.md) | [41](countries/AZ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Azerbaijan) |
 | [Bahamas](countries/BS/) (`BS`) | [12](countries/BS/cities.md) | [86](countries/BS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bahamas) |
 | [Bahrain](countries/BH/) (`BH`) | [15](countries/BH/cities.md) | [47](countries/BH/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bahrain) |
