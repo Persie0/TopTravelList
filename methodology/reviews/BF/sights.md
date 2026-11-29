@@ -1352,3 +1352,5 @@ Follow-up 2026-11-25: [UNESCO country register](https://whc.unesco.org/en/states
 - [YAML](../../../countries/BF/sights/w-national-park-burkina-faso.yaml) · **source-linked-unverified** · wildlife null → 9.1/10. Burkina Faso's own component of WAP supports important savanna fauna; regional totals are not site-specific counts.
 - Comparative context: Serengeti (9.9), Maasai Mara (9.9), Etosha (9.8), Zakouma (9.7): better documented concentrations and breadth. Indexed source reviewed 2026-11-28: https://whc.unesco.org/en/list/749/
 - Core ratings and other fields unchanged; access restrictions not a penalty.
+
+- [Pass 1060 individual reviews](sights-pass-1060.md)

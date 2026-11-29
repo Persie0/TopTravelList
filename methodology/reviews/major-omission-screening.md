@@ -98,3 +98,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1059 — Atlantic West Africa
 
 - GW, SN, GM, CV: [four-country short screening](worldwide-major-omission-pass-1059.md). Eight new records, including six heritage or protected-landscape ensembles, Lompoul and Roots Homecoming Festival. All listed inscribed and tentative properties represented via components or aggregates. Further named scopes remain open. Fresh screened count 39/250 upon publication. Not exhaustive.
+
+## Pass 1060 — Sahel and São Tomé
+
+- ML, BF, NE, ST: [four-country short screening](worldwide-major-omission-pass-1060.md). Six new records; Ounsolo coordinate conflict resolved provisionally with geotagged shoreline evidence. All inscribed properties represented; BF individual mosque components and protected-area aggregate, ST volcanic islands aggregate remain unresolved. Fresh screened count 43/250 upon publication. Not exhaustive.

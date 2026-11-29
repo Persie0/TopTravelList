@@ -1005,3 +1005,5 @@ Initial worldwide V2 inventory. Sources consulted or linked 2026-11-25; not full
 - [YAML](../../../countries/NE/sights/lake-chad-niger-sector.yaml) · **editorial-only** · wildlife null → 8.6/10. Lake and seasonal floodplain fauna potential, limited to Niger's sector and variable hydrology; no basin-wide abundance assumed.
 - Comparative context: Okavango (9.9), Banc d’Arguin (9.7), Bijagós (9.7), Sudd (9.7, this batch): wider or more exceptional wetland fauna. Desk-based editorial estimate; no independent source or population verification.
 - Core ratings and other fields unchanged; access restrictions not a penalty.
+
+- [Pass 1060 individual reviews](sights-pass-1060.md)

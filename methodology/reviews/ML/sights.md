@@ -1274,3 +1274,5 @@ All four inscribed and fifteen tentative UNESCO properties represented. Old Town
 - [YAML](../../../countries/ML/sights/wongo-national-park.yaml) · **editorial-only** · wildlife null → 8.0/10. Savanna and woodland fauna potential, with no verified exceptional animal concentration.
 - Comparative context: Serengeti (9.9), Maasai Mara (9.9), Etosha (9.8), Zakouma (9.7): better documented concentrations and breadth. Desk-based editorial estimate; no independent source or population verification.
 - Core ratings and other fields unchanged; access restrictions not a penalty.
+
+- [Pass 1060 individual reviews](sights-pass-1060.md)
