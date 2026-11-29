@@ -1519,3 +1519,7 @@
 - Verification still needed: independent facts, permitted access and narrower same-type peers.
 
 - [Dated worldwide reassessment pass 58 — 2026-11-26](worldwide-deferred-pass58-2026-11-26.md)
+
+## Pass 1072 additions
+
+- [Individual decisions](sights-pass-1072.md)

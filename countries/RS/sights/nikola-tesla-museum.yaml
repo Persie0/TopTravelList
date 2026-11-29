@@ -1,0 +1,16 @@
+id: sight-rs-nikola-tesla-museum
+name: "Nikola Tesla Museum"
+location:
+  country_code: RS
+  latitude: 44.8051
+  longitude: 20.4707
+scores:
+  impact: 8.5
+  uniqueness: 9.1
+  significance: 9.2
+  experience: 8.8
+  depth: 8.5
+  categories:
+    history: 9.3
+    culture: 9.2
+    family: 8.8

@@ -761,3 +761,7 @@
 - High-score challenge: Not applicable. No approved 10.
 - Evidence: [destinationkosovo.com](https://destinationkosovo.com/attractions/) — page or excerpt inspected 2026-11-25; limited identity/context, not complete claim-level verification.
 - Remaining gaps: exact GPS except UNESCO references, claim-level corroboration, current permitted access and closer field-specific comparisons. Shared ladders mix some scopes.
+
+## Pass 1072 additions
+
+- [Individual decisions](sights-pass-1072.md)

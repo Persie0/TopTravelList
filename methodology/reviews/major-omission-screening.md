@@ -146,3 +146,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1071 — Eastern Europe
 
 - UA, MD, RO, HU: [report](worldwide-major-omission-pass-1071.md). Nine additions, 28 inscribed properties represented at property or component level. Fresh screened count 81/250 upon publication. Not exhaustive.
+
+## Pass 1072 — Balkans
+
+- BG, RS, XK, MK: [report](worldwide-major-omission-pass-1072.md). Eight additions including two missing North Macedonian tentative properties. Fresh screened count 85/250 upon publication. Not exhaustive.

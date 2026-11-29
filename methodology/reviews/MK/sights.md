@@ -628,3 +628,7 @@
 - High-score challenge: Not applicable. No approved 10.
 - Evidence: [Named identity/context source](https://whc.unesco.org/en/list/1133/maps/) — search excerpt or geographic table inspected 2026-11-25; limited scope, not all claims.
 - Remaining gaps: precise GPS except Dlaboka Reka, individual facts and access, field-specific peer comparisons. Shared ladders mix some scopes.
+
+## Pass 1072 additions
+
+- [Individual decisions](sights-pass-1072.md)
