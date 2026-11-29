@@ -1086,3 +1086,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 ### Pass 220 scope decisions
 
 Historic wreck dives grouped and separately scoped; nested Rock Islands parent overlap flagged. Aquarium public educational exhibits separate. Ebiil and other restricted sites remain deferred. River cruise deferred pending contemporary operating evidence.
+
+## Pass 1088 additions
+
+- [Individual decisions](sights-pass-1088.md)

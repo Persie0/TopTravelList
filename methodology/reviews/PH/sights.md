@@ -1618,3 +1618,7 @@
 - Worldwide peers: [Khao Sok (TH)](../../../countries/TH/sights/khao-sok-national-park.yaml) 9.4/9.4/9.1/9.4/9.3, larger scenic variety and established visitor routes; [Black River Gorges (MU)](../../../countries/MU/sights/black-river-gorges-national-park.yaml) 9.0/8.9/8.8/8.9/9.0, more extensive accessible trail system; [Moheli terrestrial landscape (KM)](../../../countries/KM/sights/moheli-terrestrial-ecosystem-and-cultural-landscape.yaml) 8.6/8.6/8.7/8.5/8.4, comparable guided endemic forest experience; [Sary-Chelek (KG)](../../../countries/KG/sights/sary-chelek-biosphere-nature-reserve.yaml) 9.1/9.1/9.3/8.7/8.5, more dramatic lake and mountain scenery. Confirm current permit and seasonal access. GPS/categories unchanged.
 
 All 15 settlement and 50 sight vectors screened. These are targeted provisional ratings, not independent comprehensive fact/GPS verification or current travel guarantees. Remaining serial and restricted scopes stay unassessed.
+
+## Pass 1088 additions
+
+- [Individual decisions](sights-pass-1088.md)

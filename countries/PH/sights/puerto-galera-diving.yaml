@@ -1,0 +1,16 @@
+id: sight-ph-puerto-galera-diving
+name: "Puerto Galera Reef and Wreck Diving"
+location:
+  country_code: PH
+  latitude: 13.5214
+  longitude: 120.97413
+scores:
+  impact: 8.8
+  uniqueness: 8.6
+  significance: 8.5
+  experience: 9.1
+  depth: 8.9
+  categories:
+    wildlife: 9.2
+    nature: 9.1
+    adventure: 9.2

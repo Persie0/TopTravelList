@@ -1091,3 +1091,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 ### Pass 219 scope decisions
 
 Kiriwina show and Rabaul heritage circuit separate from other festivals and volcanic sites. Ambua distinct from Kumul; Hela security concerns verified as of 27 November 2026 (https://www.smartraveller.gov.au/destinations/pacific/papua-new-guinea). Intrinsic scores not travel advice. Six preexisting unassessed retained. Bounded queue closed.
+
+## Pass 1088 additions
+
+- [Individual decisions](sights-pass-1088.md)

@@ -754,3 +754,7 @@
 | [aldabra atoll (SC)](../../../countries/SC/sights/aldabra-atoll.yaml) | 9.5 / 9.8 / 9.8 / 8.0 / 7.6 | 92.20 | Higher natural rarity with more restricted visitor scope. |
 
 - [Dated worldwide reassessment pass 66 — 2026-11-26](worldwide-deferred-pass66-2026-11-26.md)
+
+## Pass 1088 additions
+
+- [Individual decisions](sights-pass-1088.md)

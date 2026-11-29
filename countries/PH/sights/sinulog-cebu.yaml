@@ -1,0 +1,16 @@
+id: sight-ph-sinulog-cebu
+name: "Sinulog Festival (Cebu City)"
+location:
+  country_code: PH
+  latitude: 10.29434
+  longitude: 123.9021
+scores:
+  impact: 9.0
+  uniqueness: 8.9
+  significance: 9.2
+  experience: 9.1
+  depth: 8.5
+  categories:
+    culture: 9.6
+    photography: 9.3
+    history: 9.1

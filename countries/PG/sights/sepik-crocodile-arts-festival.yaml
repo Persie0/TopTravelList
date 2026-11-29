@@ -1,0 +1,16 @@
+id: sight-pg-sepik-crocodile-arts-festival
+name: "Sepik River Crocodile and Arts Festival"
+location:
+  country_code: PG
+  latitude: -4.21717
+  longitude: 142.81832
+scores:
+  impact: 8.8
+  uniqueness: 9.0
+  significance: 9.0
+  experience: 8.9
+  depth: 8.4
+  categories:
+    culture: 9.5
+    photography: 9.2
+    history: 8.9
