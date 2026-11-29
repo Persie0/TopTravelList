@@ -620,3 +620,48 @@ Follow-up 2026-11-25: UNESCO 1/1 inscribed and 1/1 tentative property confirmed.
 - GPS 15.60811, 39.47455: representative point.
 - Worldwide ranking-row peers: [dithubaruba-cultural-festival (BW)](../../../countries/BW/sights/dithubaruba-cultural-festival.yaml); [national-arts-festival (ZA)](../../../countries/ZA/sights/national-arts-festival.yaml); [freedom-park (ZA)](../../../countries/ZA/sights/freedom-park.yaml); [anglo-boer-war-museum (ZA)](../../../countries/ZA/sights/anglo-boer-war-museum.yaml). National historical significance comparable to Dithubaruba, more concentrated event and lower visitor breadth than Makhanda; less extensive permanent interpretive depth than Freedom Park and Anglo-Boer War Museum. Independent peer YAML verification pending.
 - I/U/S/E/D: 7.8 / 8.5 / 9 / 7.8 / 8; overall 82.35/100. Categories provisional.
+
+
+## sight-er-timket-epiphany-celebration — Timket Epiphany Celebration (Asmara) — 2026-11-29 (pass 885)
+
+- [YAML](../../../countries/ER/sights/timket-epiphany-celebration.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Public seasonal religious ceremonies, separate from static cathedral and modernist ensemble. [2026 celebration](https://shabait.com/amp/2026/01/19/epiphany-colorfully-celebrated-nationwide-2/), [ritual explanation](https://shabait.com/2024/01/23/timket-celebration/), [mapped square](https://mapcarta.com/N4532631844). Respect religious practice and local photography rules; no future event attendance guarantee. No transfer of Ethiopia's UNESCO intangible inscription to Eritrea.
+- GPS 15.33652, 38.94536: representative point.
+- Worldwide ranking-row peers: [timkat-epiphany-festival (ET)](../../../countries/ET/sights/timkat-epiphany-festival.yaml); [ganga-talao-grand-bassin (MU)](../../../countries/MU/sights/ganga-talao-grand-bassin.yaml); [thaipoosam-cavadee (MU)](../../../countries/MU/sights/thaipoosam-cavadee.yaml); [incwala-ceremony (SZ)](../../../countries/SZ/sights/incwala-ceremony.yaml). Same wider religious tradition as Ethiopian Timkat, but lower verified visitor scope and international prominence; below Ganga Talao and Cavadee in documented international pilgrimage reach, comparable culturally distinctive public rites to Incwala. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.7 / 9 / 9.2 / 8.3 / 8.7; overall 88.15/100. Categories provisional.
+
+
+## sight-er-meskel-celebration — Meskel Celebration (Asmara) — 2026-11-29 (pass 885)
+
+- [YAML](../../../countries/ER/sights/meskel-celebration.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Distinct September religious festival, not Timket or the July national festival. [2026 ceremony](https://shabait.com/2026/09/27/meskel-celebrated-nationwide-2/), [2026 broadcast](https://www.youtube.com/watch?v=TGu8OwqLH4M), [mapped square](https://mapcarta.com/N4532631844). Official sources confirm occurrence, not independent attendance or future access. No UNESCO inscription claim for Eritrea.
+- GPS 15.33652, 38.94536: representative point.
+- Worldwide ranking-row peers: [meskel-festival (ET)](../../../countries/ET/sights/meskel-festival.yaml); [umhlanga-reed-dance (SZ)](../../../countries/SZ/sights/umhlanga-reed-dance.yaml); [thaipoosam-cavadee (MU)](../../../countries/MU/sights/thaipoosam-cavadee.yaml); [marula-festival (SZ)](../../../countries/SZ/sights/marula-festival.yaml). Below Ethiopian Meskel in verified international recognition and scale, below Umhlanga in distinctive national spectacle and Cavadee in documented visitor scope; greater ceremonial depth than Marula's current assessment. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.6 / 8.9 / 9.1 / 8.3 / 8.5; overall 87.20/100. Categories provisional.
+
+
+## sight-er-dahlak-kebir-archaeological-heritage — Dahlak Kebir Archaeological Heritage — 2026-11-29 (pass 885)
+
+- [YAML](../../../countries/ER/sights/dahlak-kebir-archaeological-heritage.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Village heritage of medieval Islamic necropolis, inscriptions and cisterns, distinct terrestrial cultural scope from marine archipelago record. [Archaeological handbook chapter](https://www.academia.edu/44511802/Insoll_T_2020_Chapter_4_3_The_Islamic_Archaeology_of_Ethiopia_and_the_Horn_of_Africa_In_Walker_B_Insoll_T_and_Fenwick_C_eds_The_Oxford_Handbook_of_Islamic_Archaeology_Oxford_Oxford_University_Press_pp_417_445), [tour operator](https://www.kanaga-at.com/en/trip-info/eritrea-en/the-dahlak-islands-archipelago-in-the-red-sea/), [cistern account](https://shabait.com/2019/10/30/the-dahlak-cisterns/), [mapped village](https://mapcarta.com/29097742). Village proxy, no exact grave locations or sensitive facilities; permits and ordinary access not guaranteed.
+- GPS 15.61613, 40.00381: representative point.
+- Worldwide ranking-row peers: [harar-jugol (ET)](../../../countries/ET/sights/harar-jugol.yaml); [negash-village (ET)](../../../countries/ET/sights/negash-village.yaml); [gadara-archaeological-site-umm-qais (JO)](../../../countries/JO/sights/gadara-archaeological-site-umm-qais.yaml); [pella-archaeological-site (JO)](../../../countries/JO/sights/pella-archaeological-site.yaml). Below Harar in intact urban fabric and established interpretation, similar early Islamic historical significance to Negash, less accessible than Gadara and Pella; conservative experience. Independent peer YAML verification pending.
+- I/U/S/E/D: 8 / 9 / 9.2 / 7.1 / 8.2; overall 83.75/100. Categories provisional.
+
+
+## sight-er-green-island-sheikh-said — Green Island (Sheikh Said) — 2026-11-29 (pass 885)
+
+- [YAML](../../../countries/ER/sights/green-island-sheikh-said.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Nearshore day excursion outside main Dahlak island circuit. [Independent visitor profile](https://www.lonelyplanet.com/points-of-interest/green-island/1041232), [operator itinerary](https://dahlaktours.com/trip/archeological-tour-to-eritrea/), [mapped island](https://mapcarta.com/13002958), [KBA regional account](https://www.keybiodiversityareas.org/en/site/factsheet/6225). No current boat service, safe swimming, wildlife encounter or unrestricted access assumed; avoid disturbance to nesting wildlife.
+- GPS 15.59289, 39.47841: representative point.
+- Worldwide ranking-row peers: [moucha-and-maskali-islands (DJ)](../../../countries/DJ/sights/moucha-and-maskali-islands.yaml); [ile-aux-cocos-rodrigues (MU)](../../../countries/MU/sights/ile-aux-cocos-rodrigues.yaml); [aqaba-south-beach (JO)](../../../countries/JO/sights/aqaba-south-beach.yaml); [khor-ambado-beach (DJ)](../../../countries/DJ/sights/khor-ambado-beach.yaml). Smaller and less diverse reef/island outing than Moucha and Maskali, less distinctive than Ile aux Cocos, comparable beach excursion to Aqaba South Beach and Khor Ambado. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.8 / 7.8 / 7.2 / 8.2 / 7; overall 76.60/100. Categories provisional.
+
+
+## sight-er-asmara-independence-week-carnival — Asmara Independence Week Carnival — 2026-11-29 (pass 885)
+
+- [YAML](../../../countries/ER/sights/asmara-independence-week-carnival.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Public artistic and cultural street events during May Independence Week; distinct from July national festival and Fenkil commemoration. [2026 carnival report](https://mesobjournal.com/post/eritrea-celebrates-independence-week-with-street-carnival), [2026 programme](https://shabait.com/amp/2026/05/16/preparations-for-celebrating-35th-independence-day-anniversary/), [mapped square](https://mapcarta.com/N4532631844). Score public cultural programme only, not military display or political endorsement; venue representative; future access and photography unverified.
+- GPS 15.33652, 38.94536: representative point.
+- Worldwide ranking-row peers: [mtn-bushfire-festival (SZ)](../../../countries/SZ/sights/mtn-bushfire-festival.yaml); [maitisong-festival (BW)](../../../countries/BW/sights/maitisong-festival.yaml); [dithubaruba-cultural-festival (BW)](../../../countries/BW/sights/dithubaruba-cultural-festival.yaml); [marula-festival (SZ)](../../../countries/SZ/sights/marula-festival.yaml). Below Bushfire and Maitisong in documented arts breadth and independent visitor infrastructure, below Dithubaruba in historical interpretation, similar national cultural significance to Marula. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.1 / 8.3 / 8.7 / 8.4 / 8.2; overall 83.25/100. Categories provisional.
