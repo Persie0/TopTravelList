@@ -485,3 +485,24 @@ No numerical score or evidence-status changes made by this pass.
 - Final decision: provisional worldwide V2 editorial assessment of defined visitor scope.
 - Earlier decision: none.
 - Verification still needed: precise GPS, independent claims and current visitor condition checks.
+
+## sight-ky-stingray-city-deep-diving — Stingray City Deep Southern Stingray Scuba Diving — 2026-11-29
+
+- [YAML](../../../countries/KY/sights/stingray-city-deep-diving.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Distinct named shallow scuba dive site in North Sound, not the separately rated wading Sandbar. Representative average of four published wildlife interaction zone corners in Marine Conservation Regulations 2021 (https://legislation.gov.ky/cms/images/LEGISLATION/SUBORDINATE/2021/2021-0020/2021-0020_SL%2020%20of%202021.pdf), not navigation coordinates. Responsible observation only, no feeding or handling credit, no guaranteed sightings. 19.38444, -81.345525.
+- Evidence: [primary source](https://www.visitcaymanislands.com/en-gb/things-to-do/stingray-city) and [additional source](https://doe.ky/marine/stingrays/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Stingray Sandbar (Grand Cayman) (KY)](../../../countries/KY/sights/stingray-sandbar.yaml) — 9.3 / 9.4 / 8.6 / 9.2 / 8.5 (90.90/100). Nearby but independently designated wading site with broader visitor format.
+  - [Stingray City Sandbar and Southern Stingray Observation (AG)](../../../countries/AG/sights/stingray-city.yaml) — 8.7 / 8.5 / 7.7 / 9.1 / 8.0 (84.40/100). Comparable southern stingray observation, distinct geography and submerged dive format.
+  - [Eden Rock and Devil's Grotto Shore Diving (KY)](../../../countries/KY/sights/eden-rock-devils-grotto.yaml) — 8.8 / 8.5 / 8.2 / 9.0 / 8.5 (86.05/100). Different reef and grotto dive experience with less wildlife encounter specialization.
+  - [Grand Cayman East End Coral Walls and Babylon Diving Circuit (KY)](../../../countries/KY/sights/east-end-wall-diving.yaml) — 9.2 / 9.0 / 8.8 / 9.3 / 9.2 (90.85/100). Broader reef wall circuit with greater landscape variety.
+- Impact 9.1: Immersive underwater encounters with southern stingrays.
+- Uniqueness 9: Distinctive shallow scuba encounter, though similar ray experiences exist.
+- Significance 8.5: Long-established regional marine wildlife experience.
+- Experience 9.2: Submerged observation in the reef-protected site provides a distinctive visitor experience.
+- Depth 8.3: Focused single dive site has less depth than extensive marine circuits.
+- Categories: wildlife:9.4, adventure:9.3, photography:9.2, nature:9. Wildlife reflects southern stingrays; adventure and photography reflect submerged observation; nature reflects protected marine habitat.
+- Computed overall: 88.90/100.
+- High-score challenge: Below 90; no 9.5+ or 10. No automatic inheritance of Sandbar rating.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
