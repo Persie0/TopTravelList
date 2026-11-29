@@ -1,0 +1,16 @@
+id: sight-st-ana-ambo-monument
+name: "Ana Ambó Monument of the Discoveries"
+location:
+  country_code: ST
+  latitude: 0.3251
+  longitude: 6.5093
+scores:
+  impact: 6.8
+  uniqueness: 7.7
+  significance: 8.5
+  experience: 7.0
+  depth: 6.4
+  categories:
+    history: 8.8
+    culture: 8.0
+    photography: 7.5
