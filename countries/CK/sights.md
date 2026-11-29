@@ -2,7 +2,7 @@
 
 # Cook Islands (CK) — Sights & attractions ranking
 
-**25 ranked** · **0 unassessed** · **25 total** · Worldwide scoring **v2**
+**26 ranked** · **0 unassessed** · **26 total** · Worldwide scoring **v2**
 
 [Other ranking](cities.md) · [Worldwide scoring rules](../../rules.md) · [Scoring weights](../../methodology/scoring.json) · [Source YAML](sights/)
 
@@ -10,7 +10,7 @@ This is the **complete ranking for this country's available dataset**, using abs
 
 **Core dimensions (out of 10):** I = Impact (30%), U = Uniqueness (25%), S = Significance (20%), E = Experience (15%), D = Depth (10%). Click a destination for its source YAML, its **Google Maps** name-and-country search, or its GPS coordinates for a representative map point. Locations are approximate representative points, not necessarily entrance coordinates.
 
-## Complete ranked list (25)
+## Complete ranked list (26)
 
 | Rank | Destination (click for YAML) | Type | Overall /100 | Categories /10 (best first) | I / U / S / E / D | GPS → Google Maps | Name + country search |
 | ---: | --- | --- | ---: | --- | --- | --- | --- |
@@ -34,11 +34,12 @@ This is the **complete ranking for this country's available dataset**, using abs
 | 18 | [Atiu Traditional Coffee Growing and Roasting Heritage Tour](sights/atiu-coffee.yaml) | Attraction | **84.20** | **Food 9.2**, **Culture 9.1**, **History 8.9** | 8.0 / 8.8 / 8.5 / 8.6 / 8.3 | [-19.99, -158.11](https://www.google.com/maps/search/?api=1&query=-19.99,-158.11) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Atiu%20Traditional%20Coffee%20Growing%20and%20Roasting%20Heritage%20Tour%2C%20Cook%20Islands) |
 | 19 | [Arai-te-Tonga marae and royal court (Rarotonga)](sights/arai-te-tonga.yaml) | Attraction | **83.00** | **Culture 9.0**, **History 9.0** | 7.9 / 8.8 / 9.0 / 7.8 / 7.6 | [-21.215, -159.75](https://www.google.com/maps/search/?api=1&query=-21.215,-159.75) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Arai-te-Tonga%20marae%20and%20royal%20court%20%28Rarotonga%29%2C%20Cook%20Islands) |
 | 20 | [Vai Nauri cave pool (Mitiaro)](sights/vai-nauri.yaml) | Cave | **82.80** | **Nature 8.7**, **Photography 8.6**, **Adventure 8.0** | 8.6 / 8.7 / 7.9 / 8.1 / 7.3 | [-19.87, -157.7](https://www.google.com/maps/search/?api=1&query=-19.87,-157.7) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Vai%20Nauri%20cave%20pool%20%28Mitiaro%29%2C%20Cook%20Islands) |
-| 21 | [Mauke makatea freshwater caves (Moti and authorized cave visits)](sights/mauke-caves.yaml) | Cave | **82.20** | **Nature 8.5**, **Adventure 8.4** | 8.3 / 8.6 / 7.9 / 8.0 / 8.0 | [-20.16, -157.35](https://www.google.com/maps/search/?api=1&query=-20.16,-157.35) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Mauke%20makatea%20freshwater%20caves%20%28Moti%20and%20authorized%20cave%20visits%29%2C%20Cook%20Islands) |
-| 22 | [Te Ara Museum of Cultural Enterprise](sights/te-ara.yaml) | Museum / heritage | **81.40** | **Culture 8.7**, **History 8.5** | 7.7 / 8.4 / 8.5 / 8.2 / 8.0 | [-21.258, -159.735](https://www.google.com/maps/search/?api=1&query=-21.258,-159.735) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Te%20Ara%20Museum%20of%20Cultural%20Enterprise%2C%20Cook%20Islands) |
-| 23 | [Arutanga Cook Islands Christian Church](sights/arutanga-cicc.yaml) | Religious site | **81.30** | **History 8.7**, **Culture 8.6**, **Architecture 8.3** | 7.9 / 8.4 / 8.7 / 8.0 / 7.2 | [-18.863, -159.793](https://www.google.com/maps/search/?api=1&query=-18.863,-159.793) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Arutanga%20Cook%20Islands%20Christian%20Church%2C%20Cook%20Islands) |
-| 24 | [Punanga Nui Market (Avarua)](sights/punanga-nui.yaml) | Market | **80.50** | **Food 8.8**, **Culture 8.7** | 7.7 / 8.0 / 8.2 / 8.8 / 7.8 | [-21.204, -159.785](https://www.google.com/maps/search/?api=1&query=-21.204,-159.785) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Punanga%20Nui%20Market%20%28Avarua%29%2C%20Cook%20Islands) |
-| 25 | [Cook Islands National Museum (Avarua)](sights/national-museum.yaml) | Museum / heritage | **79.60** | **Culture 8.6**, **History 8.6** | 7.5 / 8.1 / 8.6 / 7.9 / 7.8 | [-21.209, -159.77](https://www.google.com/maps/search/?api=1&query=-21.209,-159.77) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Cook%20Islands%20National%20Museum%20%28Avarua%29%2C%20Cook%20Islands) |
+| 21 | [Te Manga Summit Trek](sights/te-manga-summit.yaml) | Trail / walk | **82.55** | **Adventure 8.9**, **Nature 8.7**, **Photography 8.5** | 8.3 / 8.3 / 8.0 / 8.4 / 8.3 | [-21.23561, -159.7636](https://www.google.com/maps/search/?api=1&query=-21.23561,-159.7636) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Te%20Manga%20Summit%20Trek%2C%20Cook%20Islands) |
+| 22 | [Mauke makatea freshwater caves (Moti and authorized cave visits)](sights/mauke-caves.yaml) | Cave | **82.20** | **Nature 8.5**, **Adventure 8.4** | 8.3 / 8.6 / 7.9 / 8.0 / 8.0 | [-20.16, -157.35](https://www.google.com/maps/search/?api=1&query=-20.16,-157.35) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Mauke%20makatea%20freshwater%20caves%20%28Moti%20and%20authorized%20cave%20visits%29%2C%20Cook%20Islands) |
+| 23 | [Te Ara Museum of Cultural Enterprise](sights/te-ara.yaml) | Museum / heritage | **81.40** | **Culture 8.7**, **History 8.5** | 7.7 / 8.4 / 8.5 / 8.2 / 8.0 | [-21.258, -159.735](https://www.google.com/maps/search/?api=1&query=-21.258,-159.735) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Te%20Ara%20Museum%20of%20Cultural%20Enterprise%2C%20Cook%20Islands) |
+| 24 | [Arutanga Cook Islands Christian Church](sights/arutanga-cicc.yaml) | Religious site | **81.30** | **History 8.7**, **Culture 8.6**, **Architecture 8.3** | 7.9 / 8.4 / 8.7 / 8.0 / 7.2 | [-18.863, -159.793](https://www.google.com/maps/search/?api=1&query=-18.863,-159.793) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Arutanga%20Cook%20Islands%20Christian%20Church%2C%20Cook%20Islands) |
+| 25 | [Punanga Nui Market (Avarua)](sights/punanga-nui.yaml) | Market | **80.50** | **Food 8.8**, **Culture 8.7** | 7.7 / 8.0 / 8.2 / 8.8 / 7.8 | [-21.204, -159.785](https://www.google.com/maps/search/?api=1&query=-21.204,-159.785) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Punanga%20Nui%20Market%20%28Avarua%29%2C%20Cook%20Islands) |
+| 26 | [Cook Islands National Museum (Avarua)](sights/national-museum.yaml) | Museum / heritage | **79.60** | **Culture 8.6**, **History 8.6** | 7.5 / 8.1 / 8.6 / 7.9 / 7.8 | [-21.209, -159.77](https://www.google.com/maps/search/?api=1&query=-21.209,-159.77) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Cook%20Islands%20National%20Museum%20%28Avarua%29%2C%20Cook%20Islands) |
 
 ---
 

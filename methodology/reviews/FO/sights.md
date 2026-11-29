@@ -307,3 +307,5 @@ No numerical score or evidence-status changes made by this pass.
 - Final decision: provisional worldwide V2 assessment; Small natural area offers limited distinct exploration.
 - Earlier decision: none
 - Verification still needed: independent coordinate and claim-level review and current permitted visitor scope.
+
+- [Pass 1051 grouped-backlog individual review](sights-pass-1051.md)

@@ -959,3 +959,5 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 ### Pass 218 scope decisions
 
 Waitabu distinct from Rainbow Reef; Des Voeux excludes coastal trails. Sabeto mud bathing separate from garden. Beqa and Great White Wall previous parent deferrals retained. Bounded regional screen closed.
+
+- [Pass 1051 grouped-backlog individual review](sights-pass-1051.md)
