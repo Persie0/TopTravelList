@@ -1,9 +1,9 @@
 id: sight-st-malanza-mangrove-forest
-name: "Malanza Mangrove Forest"
+name: "Malanza Mangrove Forest and Homem da Capa Trail"
 location:
   country_code: ST
-  latitude: 0.0580
-  longitude: 6.5510
+  latitude: 0.058
+  longitude: 6.551
 scores:
   impact: 8.1
   uniqueness: 8.6
