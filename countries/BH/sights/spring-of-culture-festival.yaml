@@ -1,0 +1,16 @@
+id: sight-bh-spring-of-culture-festival
+name: Bahrain Spring of Culture Festival
+location:
+  country_code: BH
+  latitude: 26.243
+  longitude: 50.598
+scores:
+  impact: 8.5
+  uniqueness: 8.5
+  significance: 8.7
+  experience: 9
+  depth: 8.8
+  categories:
+    culture: 9.2
+    nightlife: 9
+    history: 8.5

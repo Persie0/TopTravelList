@@ -989,3 +989,24 @@ Peer links and dimensions matched to current ranking rows; individual YAML check
 - Approved 10 registry: none.
 - Final decision: provisional independent-scope V2 editorial assessment; earlier decision: none.
 - Verification still needed: independent corroboration and current access.
+
+## sight-bh-spring-of-culture-festival — Bahrain Spring of Culture Festival — 2026-11-29
+
+- [YAML](../../../countries/BH/sights/spring-of-culture-festival.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Recurring island-wide arts programme, including theatre, dance, visual art and music, distinct from the physical National Theatre. Representative National Theatre location from existing record and festival contact page. 26.243, 50.598.
+- Evidence: [primary source](https://culture.gov.bh/en/events/AnnualFestivalsandEvents/SpringofCulture/) and [additional source](https://springofculture.org/contact/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Reggae Sumfest Music Festival (JM)](../../../countries/JM/sights/reggae-sumfest.yaml) — 9.3 / 9.3 / 9.4 / 9.4 / 9.1 (93.15/100). Stronger specific musical identity and large-scale performances.
+  - [World Creole Music Festival Roseau (DM)](../../../countries/DM/sights/world-creole-music-festival.yaml) — 9.2 / 9.3 / 9.3 / 9.4 / 9.1 (92.65/100). More concentrated distinctive regional music identity.
+  - [Sainte-Anne Festival de Gwoka Traditional Music Dance and Workshops (GP)](../../../countries/GP/sights/gwoka-festival.yaml) — 9.0 / 9.4 / 9.5 / 9.1 / 9.2 (92.35/100). Stronger specific living heritage tradition.
+  - [Edinburgh Festival Fringe Performing Arts (GB)](../../../countries/GB/sights/edinburgh-festival-fringe.yaml) — 9.3 / 9.4 / 9.2 / 9.5 / 9.4 (93.45/100). Much broader international performing arts programme.
+- Impact 8.5: Live performances and art create varied cultural impact.
+- Uniqueness 8.5: Multidisciplinary programme is distinctive regionally but has international analogues.
+- Significance 8.7: Supports Bahraini heritage and contemporary arts.
+- Experience 9: Wide range of live artistic experiences.
+- Depth 8.8: Multi-venue programme offers meaningful breadth.
+- Categories: culture:9.2, nightlife:9, history:8.5. Culture reflects the arts programme; nightlife evening performances; history heritage-related events.
+- Computed overall: 86.45/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Independent experience scope rather than inherited site score.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1112](../worldwide-major-omission-pass-1112.md).

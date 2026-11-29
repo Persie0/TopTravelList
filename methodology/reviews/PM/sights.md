@@ -632,3 +632,24 @@ No numerical score or evidence-status changes made by this pass.
 - Overall: 81.50/100.
 - Decision: Fast editorial assessment below 90; no 9.5+ fields. Temporary access excluded from intrinsic score; rating does not imply access authorization.
 - Verification pending: factual/coordinate checks and full Python validation.
+
+## sight-pm-saint-pierre-basque-festival — Saint-Pierre Basque Festival — 2026-11-29
+
+- [YAML](../../../countries/PM/sights/saint-pierre-basque-festival.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Annual Basque diaspora festival of pelota, music, dance, food and traditional games; separate from general island town heritage. Representative fronton point https://www.frontons.net/wall/saint-pierre-st-pierre-and-miquelon-135.html. 46.782948, -56.173579.
+- Evidence: [primary source](https://en.spm-tourisme.fr/explore-en/our-exceptional-islands/saint-pierre-the-port-island/) and [additional source](https://en.spm-tourisme.fr/enjoy/the-main-events/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [San José Tope Nacional Equestrian Parade (CR)](../../../countries/CR/sights/san-jose-tope-nacional.yaml) — 8.2 / 8.4 / 8.4 / 8.6 / 8.0 (83.30/100). Comparable traditional sporting-cultural celebration.
+  - [Panama City Fiestas Patrias National Celebrations (PA)](../../../countries/PA/sights/panama-city-fiestas-patrias.yaml) — 8.5 / 8.5 / 8.9 / 8.8 / 8.3 (86.05/100). Broader civic and national celebration.
+  - [Antigua Sailing Week International Regatta (AG)](../../../countries/AG/sights/sailing-week.yaml) — 9.3 / 9.2 / 9.3 / 9.4 / 9.1 (92.70/100). Greater international sporting scope.
+  - [Mompox Holy Week Historic Religious Processions (CO)](../../../countries/CO/sights/mompox-holy-week.yaml) — 9.0 / 9.2 / 9.3 / 9.0 / 8.8 (90.90/100). Greater historic religious significance and procession breadth.
+- Impact 8.4: Public sporting and cultural performances create lively impact.
+- Uniqueness 8.9: Unusual Basque diaspora heritage celebration in a North Atlantic territory.
+- Significance 8.6: Maintains distinct community heritage and sporting traditions.
+- Experience 8.8: Varied sporting, musical and culinary activities support engagement.
+- Depth 8.3: Week-long event has meaningful but regionally bounded breadth.
+- Categories: culture:9.2, food:8.9, photography:8.6, history:8.7. Culture and history reflect diaspora tradition; food and photography reflect documented public festivities.
+- Computed overall: 86.15/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Independent experience scope rather than inherited site score.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1111](../worldwide-major-omission-pass-1111.md).

@@ -1064,3 +1064,24 @@ Core I/U/S/E/D, subject minus peer. Profiles from preceding audited branch snaps
 - Final decision: More extensive than Guernsey south-coast paths; below Pembrokeshire in singular coastal grandeur. Provisional pending verification.
 - Earlier decision: none.
 - Verification still needed: GPS, independent claims, seasonal access and closer specialist peers where possible.
+
+## sight-im-tynwald-day-parliamentary-ceremony — Tynwald Day Open-Air Parliamentary Ceremony — 2026-11-29
+
+- [YAML](../../../countries/IM/sights/tynwald-day-parliamentary-ceremony.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Annual open-air parliamentary ceremony and associated procession and bilingual law proclamations, explicitly excluded from earlier Tynwald Hill precinct review. Reuse mapped hill as representative event location. 54.204, -4.642.
+- Evidence: [primary source](https://www.tynwald.org.im/tynwald-day) and [additional source](https://manxnationalheritage.im/visit-2/about-the-isle-of-man/tynwald/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Tynwald Hill and ceremonial precinct (IM)](../../../countries/IM/sights/tynwald-hill.yaml) — 8.0 / 8.8 / 9.0 / 8.0 / 7.6 (83.60/100). Physical precinct alone excludes annual ceremony.
+  - [Mompox Holy Week Historic Religious Processions (CO)](../../../countries/CO/sights/mompox-holy-week.yaml) — 9.0 / 9.2 / 9.3 / 9.0 / 8.8 (90.90/100). Broader multiday religious processions.
+  - [Panama City Fiestas Patrias National Celebrations (PA)](../../../countries/PA/sights/panama-city-fiestas-patrias.yaml) — 8.5 / 8.5 / 8.9 / 8.8 / 8.3 (86.05/100). Broader civic celebration but less distinctive parliamentary ritual.
+  - [San José Tope Nacional Equestrian Parade (CR)](../../../countries/CR/sights/san-jose-tope-nacional.yaml) — 8.2 / 8.4 / 8.4 / 8.6 / 8.0 (83.30/100). Comparable traditional public parade with narrower constitutional significance.
+- Impact 8.7: Public ceremonial gathering and procession are visually memorable.
+- Uniqueness 9.2: Unusual surviving outdoor parliamentary law-proclamation tradition.
+- Significance 9.4: Historic continuity of Manx parliamentary institutions and bilingual ceremony.
+- Experience 8.8: Live ceremony and surrounding cultural activities create meaningful engagement.
+- Depth 8.5: Focused annual event with less breadth than multiday festivals.
+- Categories: culture:9.4, history:9.4, photography:8.8. Culture and history reflect the parliamentary ritual and continuity; photography reflects procession and ceremonial setting.
+- Computed overall: 89.60/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Independent experience scope rather than inherited site score.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1111](../worldwide-major-omission-pass-1111.md).

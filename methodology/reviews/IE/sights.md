@@ -1656,3 +1656,24 @@
 - High-score challenge: 90+ supported by national cultural significance and broad public programme; below Rio in visual spectacle and uniqueness. No 9.5+ or 10.
 - Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
 - Earlier provisional decision: [pass 1110](../worldwide-major-omission-pass-1110.md).
+
+## sight-ie-doolin-traditional-music-sessions — Doolin Traditional Irish Music Sessions — 2026-11-29
+
+- [YAML](../../../countries/IE/sights/doolin-traditional-music-sessions.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Living traditional music sessions across village pubs and venues, not the entire village, Burren or Cliffs of Moher. Representative village point https://www.latlong.net/place/doolin-co-clare-ireland-24688.html. 53.016029, -9.37742.
+- Evidence: [primary source](https://doolin.ie/traditional-music-sessions/) and [additional source](https://visitclare.ie/places/doolin/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Reggae Sumfest Music Festival (JM)](../../../countries/JM/sights/reggae-sumfest.yaml) — 9.3 / 9.3 / 9.4 / 9.4 / 9.1 (93.15/100). Larger international music festival.
+  - [Sainte-Anne Festival de Gwoka Traditional Music Dance and Workshops (GP)](../../../countries/GP/sights/gwoka-festival.yaml) — 9.0 / 9.4 / 9.5 / 9.1 / 9.2 (92.35/100). Greater structured festival and workshop scope.
+  - [Jazz 'n Creole Music Festival at Fort Shirley (DM)](../../../countries/DM/sights/jazz-n-creole.yaml) — 8.7 / 8.6 / 8.5 / 9.1 / 8.5 (86.75/100). Comparable focused music programme; Doolin has recurring informal sessions.
+  - [Dublin St Patrick's Festival Parade and Cultural Celebrations (IE)](../../../countries/IE/sights/dublin-st-patricks-festival.yaml) — 9.2 / 9.1 / 9.3 / 9.2 / 8.9 (91.65/100). Larger civic celebration and national significance.
+- Impact 8.6: Intimate live acoustic performances create memorable atmosphere.
+- Uniqueness 9: Local tradition of recurring informal Irish music sessions is distinctive.
+- Significance 8.8: Continuing regional music heritage and transmission.
+- Experience 9.1: Direct exposure to live music in small venues supports strong engagement.
+- Depth 8.5: Multiple venues and repertoires allow repeat exploration but narrower than a major arts festival.
+- Categories: culture:9.4, nightlife:9.2, history:8.7. Culture reflects living traditional music; nightlife live evening sessions; history reflects regional musical continuity.
+- Computed overall: 88.05/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Independent experience scope rather than inherited site score.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1110](../worldwide-major-omission-pass-1110.md).

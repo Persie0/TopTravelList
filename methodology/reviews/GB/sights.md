@@ -2869,3 +2869,24 @@ The British Museum's provisional 94.90 is supported by its multi-gallery, multi-
 - High-score challenge: 90+ reflects distinctive setting and performance quality, not inherited castle history; no 9.5+ or 10.
 - Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
 - Earlier provisional decision: [pass 1110](../worldwide-major-omission-pass-1110.md).
+
+## sight-gb-tower-bridge-exhibition — Tower Bridge Exhibition and High-Level Walkways — 2026-11-29
+
+- [YAML](../../../countries/GB/sights/tower-bridge-exhibition.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Victorian bascule bridge, towers, elevated glass-floor walkways and engineering exhibition with engine rooms. Separate from Tower of London. Mapped bridge point https://www.latlong.net/place/tower-bridge-london-30975.html. 51.505554, -0.075278.
+- Evidence: [primary source](https://www.towerbridge.org.uk/explore-inside) and [additional source](https://www.visitlondon.com/things-to-do/place/3901803-tower-bridge), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Forth Bridge viewpoints (GB)](../../../countries/GB/sights/forth-bridge.yaml) — 8.9 / 9.2 / 9.2 / 8.3 / 7.4 (87.95/100). Comparable engineering heritage; narrower visitor scope at Forth viewpoints.
+  - [Palace of Westminster and Westminster Abbey precinct (GB)](../../../countries/GB/sights/westminster.yaml) — 9.5 / 9.4 / 9.7 / 9.2 / 9.1 (94.30/100). Greater national historical significance.
+  - [Edinburgh Castle (GB)](../../../countries/GB/sights/edinburgh-castle.yaml) — 9.2 / 9.1 / 9.3 / 9.0 / 8.8 (91.25/100). Broader historical complex.
+  - [Pontcysyllte Aqueduct and Canal (GB)](../../../countries/GB/sights/pontcysyllte.yaml) — 8.9 / 9.2 / 9.1 / 8.9 / 8.3 (89.55/100). Comparable engineering and transport heritage; canal offers more extended route.
+- Impact 9.1: Iconic towers and river panorama provide strong visual impact.
+- Uniqueness 9: Combined bascule engineering, historic towers and elevated visitor route is distinctive.
+- Significance 8.9: Important Victorian transport engineering and London heritage.
+- Experience 8.9: Walkways and engine-room exhibits combine panorama and interpretation.
+- Depth 8.5: Substantive but bounded architectural and engineering visit.
+- Categories: architecture:9.4, photography:9.3, history:8.9, family:8.8. Architecture and history reflect engineering fabric and interpretation; photography reflects skyline; family reflects interactive displays.
+- Computed overall: 89.45/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Independent experience scope rather than inherited site score.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1110](../worldwide-major-omission-pass-1110.md).
