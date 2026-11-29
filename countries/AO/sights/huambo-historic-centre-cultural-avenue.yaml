@@ -1,0 +1,16 @@
+id: sight-ao-huambo-historic-centre-cultural-avenue
+name: "Huambo Historic Centre and Cultural Avenue"
+location:
+  country_code: AO
+  latitude: -12.77867
+  longitude: 15.73894
+scores:
+  impact: 7.7
+  uniqueness: 8.0
+  significance: 8.5
+  experience: 8.1
+  depth: 8.0
+  categories:
+    culture: 8.9
+    history: 8.7
+    architecture: 8.5

@@ -1,0 +1,16 @@
+id: sight-ao-porto-amboim-waterfront
+name: "Porto Amboim Beaches and Waterfront"
+location:
+  country_code: AO
+  latitude: -10.73251
+  longitude: 13.76844
+scores:
+  impact: 7.5
+  uniqueness: 7.4
+  significance: 7.1
+  experience: 8.0
+  depth: 7.0
+  categories:
+    beaches: 8.5
+    photography: 8.1
+    relaxation: 8.3
