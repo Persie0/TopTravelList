@@ -1495,3 +1495,7 @@ Peer links and dimensions matched to current ranking rows; individual YAML check
 - Approved 10 registry: none.
 - Final decision: provisional independent-scope V2 editorial assessment; earlier decision: none.
 - Verification still needed: independent corroboration and current access.
+
+## Pass 1085 additions
+
+- [Individual decisions](sights-pass-1085.md)

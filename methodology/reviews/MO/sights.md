@@ -529,3 +529,7 @@ No numerical score or evidence-status changes made by this pass.
 - Final decision: provisional worldwide V2 profile; new editorial assessment.
 - Earlier decision: none
 - Verification still needed: full source and independent coordinate checks.
+
+## Pass 1085 additions
+
+- [Individual decisions](sights-pass-1085.md)

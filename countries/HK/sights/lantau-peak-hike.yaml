@@ -1,0 +1,16 @@
+id: sight-hk-lantau-peak-hike
+name: "Lantau Peak Hike"
+location:
+  country_code: HK
+  latitude: 22.24933
+  longitude: 113.92
+scores:
+  impact: 8.4
+  uniqueness: 8.0
+  significance: 7.6
+  experience: 8.7
+  depth: 7.8
+  categories:
+    nature: 8.8
+    adventure: 8.8
+    photography: 9.0

@@ -198,3 +198,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1084 — East Asia and China follow-up
 
 - JP, KR, KP fresh short screening; CN follow-up: [report](worldwide-major-omission-pass-1084.md). Eight additions. Fresh screened count 124/250. Chinese heritage reconciliation remains open.
+
+## Pass 1085 — Taiwan, Hong Kong, Macao and Vietnam
+
+- TW, HK, MO, VN fresh short screening: [report](worldwide-major-omission-pass-1085.md). Seven additions. Fresh screened count 128/250. Vietnam inscribed scopes represented; tentative reconciliation remains open.
