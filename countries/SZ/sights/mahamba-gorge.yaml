@@ -1,16 +1,17 @@
 id: sight-sz-mahamba-gorge
-name: "Mahamba Gorge"
+name: "Mahamba Gorge and Historic Methodist Church"
 location:
   country_code: SZ
-  latitude: -27.0800
-  longitude: 30.8960
+  latitude: -27.08
+  longitude: 30.896
 scores:
   impact: 8.0
   uniqueness: 8.1
-  significance: 7.2
+  significance: 7.8
   experience: 8.1
-  depth: 7.2
+  depth: 7.6
   categories:
     nature: 8.5
     adventure: 8.4
     photography: 8.6
+    history: 8.0

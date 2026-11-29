@@ -1,0 +1,16 @@
+id: sight-sz-gobholo-caves
+name: "Gobholo Caves"
+location:
+  country_code: SZ
+  latitude: -26.35721
+  longitude: 31.16932
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 8.0
+  experience: 8.6
+  depth: 7.7
+  categories:
+    adventure: 9.1
+    nature: 8.8
+    photography: 8.0

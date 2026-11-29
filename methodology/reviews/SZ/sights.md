@@ -641,3 +641,48 @@
 - GPS -26.1055, 31.9217: representative point.
 - Worldwide ranking-row peers: [stuebing-open-air-museum (AT)](../../../countries/AT/sights/stuebing-open-air-museum.yaml); [vietnam-museum-ethnology (VN)](../../../countries/VN/sights/vietnam-museum-ethnology.yaml); [vietnam-womens-museum (VN)](../../../countries/VN/sights/vietnam-womens-museum.yaml); [rhumerie-de-chamarel (MU)](../../../countries/MU/sights/rhumerie-de-chamarel.yaml). Focused agricultural history, less extensive than Stübing, ethnology and Vietnamese Women's Museum; lower experiential scope than Chamarel's production visit but stronger historical emphasis. Individual peer YAML verification pending.
 - I/U/S/E/D: 6.8 / 7.7 / 8 / 7.6 / 7.1; overall 74.15/100. Categories provisional; no 9.5+ fields.
+
+
+## sight-sz-gobholo-caves — Gobholo Caves — 2026-11-29 (pass 880)
+
+- [YAML](../../../countries/SZ/sights/gobholo-caves.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Distinct granite cave adventure, not Lion Cavern mining heritage. [Tourism authority](https://www.thekingdomofeswatini.com/eswatini-experiences/adventure/caving/), [operator profile](https://openafrica.org/participant/swazi-trails/), [mapped viewpoint](https://mapcarta.com/N1861576076); representative cave vicinity, not entrance. No unrestricted access or current departure guaranteed.
+- GPS -26.35721, 31.16932: representative point.
+- Worldwide ranking-row peers: [tu-lan-cave-system (VN)](../../../countries/VN/sights/tu-lan-cave-system.yaml); [oudtshoorn-cango-caves (ZA)](../../../countries/ZA/sights/oudtshoorn-cango-caves.yaml); [sudwala-caves (ZA)](../../../countries/ZA/sights/sudwala-caves.yaml); [caverne-patate (MU)](../../../countries/MU/sights/caverne-patate.yaml). Rare regional geology but less scale and depth than Tu Lan, Cango and Sudwala; stronger adventure and geological uniqueness than Caverne Patate. Individual peer YAML verification pending.
+- I/U/S/E/D: 8.4 / 8.8 / 8 / 8.6 / 7.7; overall 83.80/100. Categories provisional; no 9.5+ fields.
+
+
+## sight-sz-great-usutu-river-rafting — Great Usutu River Whitewater Rafting — 2026-11-29 (pass 880)
+
+- [YAML](../../../countries/SZ/sights/great-usutu-river-rafting.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Bulungapoort commercial river section including waterfall scenery; [tourism authority](https://www.thekingdomofeswatini.com/eswatini-experiences/adventure/white-water-rafting/), [specialist paddling guide](https://cellierskruger.com/usutu-river-commercial-section/), [operator directory](https://www.dirtyboots.co.za/operators/swazi-trails-river-rafting), [Siphofaneni locality](https://geographic.org/geographic_names/name.php?c=swaziland&fid=6717&uni=-1923079) used as downstream proxy, not put-in. No departure, water level, grade or safety guarantee.
+- GPS -26.683333, 31.683333: representative point.
+- Worldwide ranking-row peers: [batoka-gorge-rafting (ZM)](../../../countries/ZM/sights/batoka-gorge-rafting.yaml); [tu-lan-cave-system (VN)](../../../countries/VN/sights/tu-lan-cave-system.yaml); [black-river-gorges-national-park (MU)](../../../countries/MU/sights/black-river-gorges-national-park.yaml); [rax-mountain (AT)](../../../countries/AT/sights/rax-mountain.yaml). Below Batoka Gorge in scale and distinctiveness; lower geological and conservation significance than Tu Lan or Black River Gorges; strong focused adventure compared with Rax. Individual peer YAML verification pending.
+- I/U/S/E/D: 8.2 / 7.9 / 7.3 / 8.8 / 7.8; overall 79.95/100. Categories provisional; no 9.5+ fields.
+
+
+## sight-sz-yebo-contemporary-art-gallery — Yebo Contemporary Art Gallery — 2026-11-29 (pass 880)
+
+- [YAML](../../../countries/SZ/sights/yebo-contemporary-art-gallery.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Main studio and exhibition gallery only, excludes retail outlets at Swazi Candles and Ngwenya Glass. [Gallery contact and venues](https://yeboartgallery.com/contact/), [2026 exhibition](https://yeboartgallery.com/exhibitions/exhibition-69/), [tourism authority](https://www.thekingdomofeswatini.com/arts-craft-artisans-providers/yebo-contemporary-art-gallery/), [Ezulwini locality proxy](https://www.geocountries.com/map/eswatini/hhohho-region). Exact gallery pin not verified.
+- GPS -26.4, 31.1667: representative point.
+- Worldwide ranking-row peers: [zeitz-mocaa (ZA)](../../../countries/ZA/sights/zeitz-mocaa.yaml); [south-african-national-gallery (ZA)](../../../countries/ZA/sights/south-african-national-gallery.yaml); [william-humphreys-art-gallery (ZA)](../../../countries/ZA/sights/william-humphreys-art-gallery.yaml); [lusaka-national-museum (ZM)](../../../countries/ZM/sights/lusaka-national-museum.yaml). Distinct contemporary national art platform, smaller collection and institutional breadth than Zeitz, Iziko, William Humphreys and Lusaka National Museum. Individual peer YAML verification pending.
+- I/U/S/E/D: 6.9 / 7.8 / 8 / 7.8 / 7.3; overall 75.20/100. Categories provisional; no 9.5+ fields.
+
+
+## sight-sz-mahamba-gorge — Mahamba Gorge and Historic Methodist Church — 2026-11-29 (pass 880)
+
+- [YAML](../../../countries/SZ/sights/mahamba-gorge.yaml) · Action: revise · source-linked provisional.
+- Scope and sources: Revise existing ID; include restored 1912 church and mission history as documented in [tourism authority](https://www.thekingdomofeswatini.com/south-west-eswatini/mahamba-gorge/) and [hiking event](https://www.thekingdomofeswatini.com/news-blogs/mahamba-gorge-thrills-thousands-of-hikers/). No separate church score or guaranteed interior access; preserve coordinates.
+- GPS -27.08, 30.896: representative point.
+- Worldwide ranking-row peers: [black-river-gorges-national-park (MU)](../../../countries/MU/sights/black-river-gorges-national-park.yaml); [rax-mountain (AT)](../../../countries/AT/sights/rax-mountain.yaml); [swartberg-pass (ZA)](../../../countries/ZA/sights/swartberg-pass.yaml); [stuebing-open-air-museum (AT)](../../../countries/AT/sights/stuebing-open-air-museum.yaml). Significance +0.6 and depth +0.4 for historic component; less landscape scope than Black River Gorges, Rax and Swartberg; smaller heritage scope than Stübing. Individual peer YAML verification pending.
+- I/U/S/E/D: 8 / 8.1 / 7.8 / 8.1 / 7.6; overall 79.60/100. Categories provisional; no 9.5+ fields.
+
+
+## sight-sz-mlawula-nature-reserve — Mlawula Nature Reserve and Khabane Cave Heritage — 2026-11-29 (pass 880)
+
+- [YAML](../../../countries/SZ/sights/mlawula-nature-reserve.yaml) · Action: revise · source-linked provisional.
+- Scope and sources: Revise existing ID, retain reserve scope; [ENTC 2026 walk](https://entc.org.sz/khabane-cave-explorer-walk-2026/?v=7dabf5c198b0) confirms cave declared national monument 2024, Middle Stone Age occupation evidence and annual guided event; [tourism reserve profile](https://www.thekingdomofeswatini.com/north-east-eswatini/mlawula-nature-reserve/). No precise sensitive cave pin or separate cave score, no independent future access guaranteed.
+- GPS -26.207, 32.014: representative point.
+- Worldwide ranking-row peers: [sterkfontein-caves (ZA)](../../../countries/ZA/sights/sterkfontein-caves.yaml); [kilifi-caves (KE)](../../../countries/KE/sights/kilifi-caves.yaml); [black-river-gorges-national-park (MU)](../../../countries/MU/sights/black-river-gorges-national-park.yaml); [mountain-zebra-national-park (ZA)](../../../countries/ZA/sights/mountain-zebra-national-park.yaml). Uniqueness +0.1, significance +0.4, depth +0.2 for documented heritage. Lower archaeology than Sterkfontein and Kilifi, less wilderness breadth than Black River Gorges and Mountain Zebra. Individual peer YAML verification pending.
+- I/U/S/E/D: 8.2 / 8.3 / 8.4 / 8.2 / 8.3; overall 82.75/100. Categories provisional; no 9.5+ fields.
