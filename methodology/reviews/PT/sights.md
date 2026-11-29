@@ -3339,3 +3339,5 @@ Peer dimensions taken from current ranking rows; individual peer YAML checks pen
 - Approved 10 registry: none.
 - Final decision: provisional independent-scope V2 editorial assessment; earlier decision: pass 84 access deferral superseded.
 - Verification still needed: independent corroboration.
+
+- [Pass 1048 grouped-backlog individual review](sights-pass-1048.md)

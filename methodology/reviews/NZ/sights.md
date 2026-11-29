@@ -3811,3 +3811,5 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 ### Pass 213 scope decisions
 
 Ulva Island deferred because DOC confirms most is within Rakiura National Park (https://www.doc.govt.nz/documents/about-doc/role/policies-and-plans/cms/stewart-island-rakiura-cms-and-rakiura-np-mp-2012.pdf); Blue Pools deferred as Mount Aspiring parent day walk. Hāpūpū tree carvings need condition/access assessment before scoring (https://www.doc.govt.nz/parks-and-recreation/places-to-go/chatham-islands/places/hapupu-jm-barker-historic-reserve/). Kōpinga Marae booked group experience only. Aotea dark sky scope excludes day attractions. Existing remote island unassessed entries and prior scores preserved. Parent overlap questions and generator type bug remain deferred. NZ bounded discovery queue closed; reopen on concrete substantial omission, not exhaustive.
+
+- [Pass 1048 grouped-backlog individual review](sights-pass-1048.md)
