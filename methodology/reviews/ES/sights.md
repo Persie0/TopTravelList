@@ -7033,3 +7033,45 @@ Peer links and dimensions matched to current ranking rows; individual YAML check
 ## Pass 1077 additions
 
 - [Individual decisions](sights-pass-1077.md)
+
+## sight-es-bioparc-valencia — BIOPARC Valencia Immersive African Habitat Zoo — 2026-11-29
+
+- [YAML](../../../countries/ES/sights/bioparc-valencia.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Habitat-themed zoo with African and Madagascar exhibits, not wild safari. Official GPS https://bioparcvalencia.es/en/prepara-tu-visita/informacion-de-interes/como-llegar/. 39.478142, -0.407052.
+- Evidence: [primary source](https://www.bioparcvalencia.es/en/animals-and-habitats/) and [additional source](https://bioparcvalencia.es/en/prepare-your-visit/explore-the-park/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Singapore Zoo (SG)](../../../countries/SG/sights/singapore-zoo.yaml) — 9.0 / 8.9 / 8.1 / 9.2 / 9.2 (88.45/100). Singapore has broader animal collection and greater depth.
+  - [River Wonders (SG)](../../../countries/SG/sights/river-wonders.yaml) — 8.5 / 8.6 / 7.6 / 8.9 / 8.5 (84.05/100). River Wonders narrower river ecosystem focus.
+  - [Oceanogràfic Valencia (ES)](../../../countries/ES/sights/oceanografic-valencia.yaml) — 8.8 / 8.7 / 8.4 / 9.2 / 9.1 (87.85/100). Oceanografic distinct marine habitats.
+  - [Taronga Zoo Sydney (AU)](../../../countries/AU/sights/taronga-zoo.yaml) — 8.8 / 8.7 / 8.7 / 9.1 / 9.0 (88.20/100). Taronga broader geographic range.
+- Impact 8.8: Immersive habitat landscapes and animal observation.
+- Uniqueness 8.8: Distinctive visual immersion approach, comparable to other modern zoos.
+- Significance 8: Conservation education but not wild natural heritage.
+- Experience 9.1: Varied visitor habitats and interpretive programming.
+- Depth 8.8: Multiple ecosystems and species within focused African theme.
+- Categories: wildlife:9.1, family:9.3, nature:8.8, photography:8.9. Culture reflects living ritual, history historical continuity, photography visual composition.
+- Computed overall: 86.85/100.
+- High-score challenge: Below 90; no wild safari or guaranteed sightings credited.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
+
+## sight-es-camp-nou-stadium-museum — Camp Nou Stadium Tour and FC Barcelona Museum — 2026-11-29
+
+- [YAML](../../../countries/ES/sights/camp-nou-stadium-museum.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Normal historical stadium tour and club museum visitor experience; excludes separate match attendance and speculative future facilities. Representative stadium coordinates https://www.aerialviews.org/Camp_Nou_Stadium.htm. 41.380906, 2.12255.
+- Evidence: [primary source](https://www.fcbarcelona.com/en/tickets/camp-nou-experience) and [additional source](https://visitmuseum.gencat.cat/en/museum/camp-nou-experience-tour-museum/information-and-map), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Santiago Bernabéu Stadium Tour (ES)](../../../countries/ES/sights/bernabeu-tour.yaml) — 8.8 / 8.9 / 8.8 / 8.6 / 8.3 (87.45/100). Comparable stadium museum scope; Barcelona's club heritage supports modestly higher significance.
+  - [Buenos Aires River Plate Monumental Stadium Football and Club Heritage (AR)](../../../countries/AR/sights/river-plate-monumental.yaml) — 9.3 / 9.1 / 9.3 / 9.3 / 9.2 (92.40/100). River Plate includes broader spectator experience.
+  - [Buenos Aires La Bombonera Football Spectator and Club Heritage Experience (AR)](../../../countries/AR/sights/la-bombonera-football.yaml) — 9.3 / 9.2 / 9.2 / 9.3 / 9.1 (92.35/100). La Bombonera includes match atmosphere, excluded here.
+  - [National Art Museum of Catalonia (ES)](../../../countries/ES/sights/mnac-barcelona.yaml) — 9.0 / 9.1 / 9.3 / 8.9 / 9.3 (91.00/100). MNAC has deeper art-historical collections.
+- Impact 8.9: Large iconic sporting venue and trophy displays.
+- Uniqueness 9: Distinctive club identity and sporting heritage.
+- Significance 9.1: Internationally significant football club history.
+- Experience 8.9: Stadium and museum interpretation, assessed independently of construction.
+- Depth 8.7: Multiple exhibition themes but narrower than match-plus-heritage experiences.
+- Categories: culture:9.3, history:9.2, architecture:8.9, family:9. Culture reflects living ritual, history historical continuity, photography visual composition.
+- Computed overall: 89.45/100.
+- High-score challenge: No construction or access penalty; normal documented tour only; below 90, no 9.5+.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).

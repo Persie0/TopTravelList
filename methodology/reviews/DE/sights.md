@@ -3640,3 +3640,66 @@
 - High-score challenge: Below 90 or borderline review: municipal and tourism source evidence, coordinate reference, four peers. No 9.5+.
 - Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
 - Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
+
+## sight-de-bmw-museum — BMW Museum Munich Automotive and Engineering Heritage — 2026-11-29
+
+- [YAML](../../../countries/DE/sights/bmw-museum.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Historical museum only, original vehicles, engineering and design chronology, separate from BMW Welt, plant and Group Classic. Representative museum point https://automuseums.info/museum/bmw-museum/. 48.176768, 11.559094.
+- Evidence: [primary source](https://www.bmw-welt.com/en/ausstellungen/ausstellungen-im-bmw-museum/uebersicht.html) and [additional source](https://www.munich.travel/en/pois/arts-culture/bmw-museum), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Musée National de l’Automobile Mulhouse Schlumpf Collection (FR)](../../../countries/FR/sights/mulhouse-automobile.yaml) — 9.4 / 9.4 / 9.3 / 9.4 / 9.4 (93.80/100). Mulhouse broader multi-brand collection.
+  - [Petersen Automotive Museum and Vault Los Angeles (US)](../../../countries/US/sights/petersen-automotive.yaml) — 9.2 / 9.3 / 9.2 / 9.3 / 9.3 (92.50/100). Petersen broader international coverage.
+  - [National Automobile Museum Turin (IT)](../../../countries/IT/sights/turin-automobile-museum.yaml) — 8.7 / 8.9 / 8.8 / 9.0 / 8.9 (88.35/100). Turin broader marques, BMW stronger focused company interpretation.
+  - [Deutsches Museum, Munich (DE)](../../../countries/DE/sights/deutsches-museum.yaml) — 9.0 / 9.0 / 9.2 / 9.3 / 9.5 (91.35/100). Deutsches Museum broader scientific and engineering disciplines.
+- Impact 9: Distinctive museum architecture and original vehicles.
+- Uniqueness 9.1: Focused century-long automotive engineering and design collection.
+- Significance 9: Significant industrial and mobility history, narrower than multi-brand collections.
+- Experience 9.1: Interpreted exhibitions and varied themes.
+- Depth 9.1: Multiple chronological and thematic galleries.
+- Categories: culture:9.3, history:9.3, family:9.1, architecture:9. History and culture reflect industrial collections; family and architecture reflect exhibition design.
+- Computed overall: 90.50/100.
+- High-score challenge: 90+ extended review: official collections and municipal tourism, published coordinates, four existing peers. No 9.5+ score.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
+
+## sight-de-bmw-welt — BMW Welt Munich Architecture and Vehicle Exhibitions — 2026-11-29
+
+- [YAML](../../../countries/DE/sights/bmw-welt.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Modern exhibition and architectural venue, double-cone building, public vehicle displays; excludes separate historical museum. OSM building centroid https://mapcarta.com/W15804929. 48.17736, 11.55655.
+- Evidence: [primary source](https://www.bmw-welt.com/en/ausstellungen/ausstellungen-in-der-bmw-welt/uebersicht.html) and [additional source](https://www.munich.travel/en/topics/urban-districts/munich-sights-at-a-glance), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Deutsches Museum, Munich (DE)](../../../countries/DE/sights/deutsches-museum.yaml) — 9.0 / 9.0 / 9.2 / 9.3 / 9.5 (91.35/100). Science museum deeper collections.
+  - [Petersen Automotive Museum and Vault Los Angeles (US)](../../../countries/US/sights/petersen-automotive.yaml) — 9.2 / 9.3 / 9.2 / 9.3 / 9.3 (92.50/100). Petersen substantially deeper heritage.
+  - [National Automobile Museum Turin (IT)](../../../countries/IT/sights/turin-automobile-museum.yaml) — 8.7 / 8.9 / 8.8 / 9.0 / 8.9 (88.35/100). Turin more comprehensive historical scope.
+  - [Miniatur Wunderland (DE)](../../../countries/DE/sights/hamburg-miniatur.yaml) — 9.1 / 9.4 / 8.5 / 9.3 / 9.1 (90.85/100). Miniatur Wunderland more distinctive immersive display.
+- Impact 8.7: Striking contemporary double-cone architecture and displays.
+- Uniqueness 8.6: Distinctive combination of architecture and modern vehicle presentation.
+- Significance 7.9: Modern design and commercial exhibition, limited historic collections.
+- Experience 8.8: Interactive exhibits and public architectural experience.
+- Depth 8.2: Narrower range than historical automobile museums.
+- Categories: architecture:9.1, photography:8.9, family:8.8, culture:8.5. Culture reflects living ritual, history historical continuity, photography visual composition.
+- Computed overall: 84.80/100.
+- High-score challenge: Below 90; museum scope excluded; no inherited scores.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
+
+## sight-de-checkpoint-charlie-wall-museum — Checkpoint Charlie and Wall Museum Berlin — 2026-11-29
+
+- [YAML](../../../countries/DE/sights/checkpoint-charlie-wall-museum.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Historic crossing location and associated Wall Museum; replica guardhouse not original structure. Excludes Bernauer Strasse memorial. Representative crossing coordinates https://www.latlong.net/place/checkpoint-charlie-berlin-germany-32982.html. 52.507431, 13.390271.
+- Evidence: [primary source](https://www.visitberlin.de/en/checkpoint-charlie) and [additional source](https://www.visitberlin.de/en/mauermuseum-museum-haus-am-checkpoint-charlie-wall-museum), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Berlin Wall Memorial, Bernauer Straße (DE)](../../../countries/DE/sights/berlin-wall-memorial.yaml) — 8.9 / 9.1 / 9.6 / 8.8 / 9.1 (90.95/100). Bernauer Strasse preserves a broader original border landscape.
+  - [Musée de l’Armée and Dôme des Invalides Paris (FR)](../../../countries/FR/sights/invalides-army-museum.yaml) — 9.2 / 9.1 / 9.4 / 9.0 / 9.3 (91.95/100). Invalides much wider military history.
+  - [United States Holocaust Memorial Museum Washington (US)](../../../countries/US/sights/holocaust-memorial-museum.yaml) — 9.1 / 9.3 / 9.4 / 9.0 / 9.4 (92.25/100). Holocaust museum deeper specialist interpretation of different history.
+  - [Topography of Terror Documentation Centre (DE)](../../../countries/DE/sights/topography-of-terror.yaml) — 8.9 / 9.1 / 9.4 / 9.0 / 8.5 (90.25/100). Topography of Terror more extensive documentation.
+- Impact 8.3: Recognizable historic street setting and museum exhibits.
+- Uniqueness 8.8: Symbolic Cold War crossing and associated testimony.
+- Significance 9.2: Important evidence of divided Berlin and Cold War history.
+- Experience 8.4: Museum interpretation adds context to small outdoor site.
+- Depth 8.2: Focused crossing and exhibits, narrower than extensive preserved border landscape.
+- Categories: history:9.4, culture:9.1, photography:8.4. Culture reflects living ritual, history historical continuity, photography visual composition.
+- Computed overall: 86.10/100.
+- High-score challenge: Below 90; replica not credited as original.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).

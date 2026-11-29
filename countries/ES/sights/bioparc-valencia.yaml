@@ -1,0 +1,17 @@
+id: sight-es-bioparc-valencia
+name: BIOPARC Valencia Immersive African Habitat Zoo
+location:
+  country_code: ES
+  latitude: 39.478142
+  longitude: -0.407052
+scores:
+  impact: 8.8
+  uniqueness: 8.8
+  significance: 8
+  experience: 9.1
+  depth: 8.8
+  categories:
+    wildlife: 9.1
+    family: 9.3
+    nature: 8.8
+    photography: 8.9
