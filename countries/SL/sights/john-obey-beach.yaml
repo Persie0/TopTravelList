@@ -1,0 +1,16 @@
+id: sight-sl-john-obey-beach
+name: "John Obey Beach"
+location:
+  country_code: SL
+  latitude: 8.2455
+  longitude: -13.16417
+scores:
+  impact: 8.3
+  uniqueness: 8.1
+  significance: 6.8
+  experience: 8.7
+  depth: 7.5
+  categories:
+    beaches: 9
+    relaxation: 9
+    nature: 8.4

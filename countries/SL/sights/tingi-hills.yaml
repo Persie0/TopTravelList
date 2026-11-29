@@ -1,0 +1,16 @@
+id: sight-sl-tingi-hills
+name: "Tingi Hills Forest Reserve and Sankan Biriwa"
+location:
+  country_code: SL
+  latitude: 8.9167
+  longitude: -10.8
+scores:
+  impact: 8.5
+  uniqueness: 8.7
+  significance: 8.8
+  experience: 7.9
+  depth: 8.4
+  categories:
+    nature: 9.2
+    wildlife: 9
+    adventure: 8.8
