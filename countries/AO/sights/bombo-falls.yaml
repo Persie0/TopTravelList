@@ -1,0 +1,16 @@
+id: sight-ao-bombo-falls
+name: "Bombo Falls (Cuílo River)"
+location:
+  country_code: AO
+  latitude: -7.395833
+  longitude: 15.780472
+scores:
+  impact: 8.0
+  uniqueness: 7.8
+  significance: 6.8
+  experience: 7.0
+  depth: 7.1
+  categories:
+    nature: 8.6
+    photography: 8.5
+    adventure: 8.3

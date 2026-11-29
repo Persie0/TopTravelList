@@ -1,0 +1,16 @@
+id: sight-ao-lagoa-do-feitico
+name: "Lagoa do Feitiço Sacred Lake"
+location:
+  country_code: AO
+  latitude: -8.0121
+  longitude: 14.98677
+scores:
+  impact: 7.1
+  uniqueness: 8.2
+  significance: 8.4
+  experience: 6.8
+  depth: 7.5
+  categories:
+    culture: 9.0
+    nature: 8.0
+    photography: 7.8
