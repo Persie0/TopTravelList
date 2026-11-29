@@ -1,0 +1,16 @@
+id: sight-fo-listasavn-foroya
+name: "Listasavn Føroya National Gallery"
+location:
+  country_code: FO
+  latitude: 62.01774
+  longitude: -6.78054
+scores:
+  impact: 8.3
+  uniqueness: 8.7
+  significance: 8.9
+  experience: 8.5
+  depth: 8.5
+  categories:
+    culture: 9.2
+    history: 8.8
+    photography: 8.4

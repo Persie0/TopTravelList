@@ -1,0 +1,16 @@
+id: sight-fo-vatnsdalsvatn-vagar
+name: "Vatnsdalsvatn Lake Hike, Vágar"
+location:
+  country_code: FO
+  latitude: 62.0922
+  longitude: -7.3416
+scores:
+  impact: 8.4
+  uniqueness: 8.3
+  significance: 7.9
+  experience: 8.5
+  depth: 8.2
+  categories:
+    nature: 8.8
+    photography: 8.9
+    adventure: 8.7
