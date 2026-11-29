@@ -1,0 +1,16 @@
+id: sight-ck-te-manga-summit
+name: "Te Manga Summit Trek"
+location:
+  country_code: CK
+  latitude: -21.23561
+  longitude: -159.7636
+scores:
+  impact: 8.3
+  uniqueness: 8.3
+  significance: 8.0
+  experience: 8.4
+  depth: 8.3
+  categories:
+    nature: 8.7
+    adventure: 8.9
+    photography: 8.5

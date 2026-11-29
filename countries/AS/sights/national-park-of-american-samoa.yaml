@@ -1,0 +1,18 @@
+id: sight-as-national-park-of-american-samoa
+name: "National Park of American Samoa — Rainforest, Reefs and Cultural Landscape"
+location:
+  country_code: AS
+  latitude: -14.25833
+  longitude: -170.68333
+scores:
+  impact: 9.0
+  uniqueness: 9.0
+  significance: 9.1
+  experience: 8.9
+  depth: 9.1
+  categories:
+    nature: 9.3
+    wildlife: 9.1
+    culture: 8.9
+    adventure: 9.1
+    photography: 9.2

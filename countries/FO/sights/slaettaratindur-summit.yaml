@@ -1,0 +1,16 @@
+id: sight-fo-slaettaratindur-summit
+name: "Slættaratindur Summit Hike"
+location:
+  country_code: FO
+  latitude: 62.29672
+  longitude: -7.0132
+scores:
+  impact: 8.9
+  uniqueness: 8.7
+  significance: 8.1
+  experience: 8.8
+  depth: 8.3
+  categories:
+    nature: 9.1
+    photography: 9.3
+    adventure: 9.0
