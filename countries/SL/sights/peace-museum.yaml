@@ -1,0 +1,15 @@
+id: sight-sl-peace-museum
+name: "Sierra Leone Peace Museum"
+location:
+  country_code: SL
+  latitude: 8.47165
+  longitude: -13.24108
+scores:
+  impact: 8.2
+  uniqueness: 8.7
+  significance: 9.3
+  experience: 8.2
+  depth: 8.8
+  categories:
+    history: 9.5
+    culture: 9.1
