@@ -1,0 +1,16 @@
+id: sight-ao-pambala-beach
+name: "Pambala Beach"
+location:
+  country_code: AO
+  latitude: -8.36162
+  longitude: 13.38922
+scores:
+  impact: 7.9
+  uniqueness: 7.4
+  significance: 6.6
+  experience: 7.8
+  depth: 7.1
+  categories:
+    beaches: 8.7
+    relaxation: 8.5
+    photography: 8.3
