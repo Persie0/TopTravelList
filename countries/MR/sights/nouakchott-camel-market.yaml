@@ -1,0 +1,15 @@
+id: sight-mr-nouakchott-camel-market
+name: "Nouakchott Camel Market"
+location:
+  country_code: MR
+  latitude: 18.05681
+  longitude: -15.850905
+scores:
+  impact: 8.4
+  uniqueness: 8.6
+  significance: 8.2
+  experience: 8
+  depth: 7.5
+  categories:
+    culture: 9.1
+    photography: 8.9
