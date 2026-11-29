@@ -1,0 +1,16 @@
+id: sight-st-monte-carmo-birdwatching
+name: "Monte Carmo and Ribeira Peixe Birdwatching"
+location:
+  country_code: ST
+  latitude: 0.09038
+  longitude: 6.61557
+scores:
+  impact: 8.6
+  uniqueness: 9.2
+  significance: 9.3
+  experience: 8.4
+  depth: 8.8
+  categories:
+    wildlife: 9.6
+    nature: 9.3
+    adventure: 8.7
