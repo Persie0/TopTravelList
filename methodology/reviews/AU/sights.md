@@ -6184,3 +6184,45 @@ Rowley Shoals deferred: AIMS reports 61–90% coral mortality across monitored s
 ## Pass 1095 additions
 
 - [Individual decisions](sights-pass-1095.md)
+
+## sight-au-port-arthur-historic-site — Port Arthur Historic Site Convict Settlement and Harbour — 2026-11-29
+
+- [YAML](../../../countries/AU/sights/port-arthur-historic-site.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Individual UNESCO component 1306-008, historic buildings, penitentiary, separate prison, church, house museums and harbour interpretation. Published UNESCO coordinates https://whc.unesco.org/en/list/1306/maps/ S43 8 52.8 E147 51 0; rounded decimal. Not all Australian Convict Sites or unrelated coastal cruise. -43.148, 147.85.
+- Evidence: [primary source](https://portarthur.org.au/what-to-do/) and [additional source](https://www.discovertasmania.com.au/things-to-do/heritage-and-history/portarthurhistoricsite/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Australian Convict Sites (AU)](../../../countries/AU/sights/australian-convict-sites.yaml) — 8.3 / 8.8 / 9.3 / 8.8 / 9.2 (87.90/100). Serial aggregate has dispersed components and lower impact/experience; this rating evaluates one unusually rich visit only.
+  - [Eastern State Penitentiary Historic Site Philadelphia (US)](../../../countries/US/sights/eastern-state.yaml) — 9.0 / 9.3 / 9.2 / 9.0 / 9.0 (91.15/100). Eastern State is a concentrated institution with distinctive radial architecture; Port Arthur is broader settlement, stronger significance and depth, slightly lower uniqueness.
+  - [Alcatraz Island (US)](../../../countries/US/sights/alcatraz-island.yaml) — 8.6 / 9.0 / 9.0 / 9.1 / 8.4 (88.35/100). Alcatraz has iconic island context but less extensive surviving settlement and interpretive breadth.
+  - [Tower of London (GB)](../../../countries/GB/sights/tower-of-london.yaml) — 9.3 / 9.4 / 9.6 / 9.3 / 9.2 (93.75/100). Tower of London has broader globally consequential royal and military history, stronger monumental architecture, higher overall.
+- Impact 9.1: Coherent large-scale ruins, surviving buildings and striking harbour setting.
+- Uniqueness 9.2: Exceptionally intact convict settlement with distinct penal institutions in a single landscape.
+- Significance 9.4: Internationally significant evidence of transportation, forced labour and colonial penal systems; one component, not entire serial property's significance.
+- Experience 9.1: Independent official and destination tourism descriptions establish extensive interpretation, museums, guided tours and harbour excursion.
+- Depth 9.3: More than 30 buildings and ruins across a large interpreted site support substantial depth.
+- Categories: history:9.4, culture:9.3, architecture:9.1, photography:9.1. History and culture reflect penal and colonial interpretation; architecture and photography reflect surviving buildings and harbour landscape.
+- Computed overall: 92.05/100.
+- High-score challenge: 90+ review: UNESCO component-specific geography and international significance, official operating institution plus state tourism corroboration, four actual global scores. No dimension or category 9.5+ or 10. Aggregate not inherited. Respectful treatment of coercion and suffering.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
+
+## sight-au-fremantle-prison — Fremantle Prison Convict Heritage and Guided Tours — 2026-11-29
+
+- [YAML](../../../countries/AU/sights/fremantle-prison.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Individual UNESCO component 1306-011, preserved convict-built prison buildings and guided interpretation of convict and later prison history, including tunnel tour as component. UNESCO map https://whc.unesco.org/en/list/1306/maps/ S32 3 18 E115 45 13. Tourism Australia https://www.australia.com/en/things-to-do/nature-and-national-parks/unesco-world-heritage-sites.html independently corroborates visitation. No claims of unrestricted entry. -32.055, 115.753611.
+- Evidence: [primary source](https://fremantleprison.com.au/about/) and [additional source](https://fremantleprison.com.au/tours/tunnels-tour/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Australian Convict Sites (AU)](../../../countries/AU/sights/australian-convict-sites.yaml) — 8.3 / 8.8 / 9.3 / 8.8 / 9.2 (87.90/100). Serial aggregate documents multiple dispersed components but Fremantle offers focused intensive tours.
+  - [Eastern State Penitentiary Historic Site Philadelphia (US)](../../../countries/US/sights/eastern-state.yaml) — 9.0 / 9.3 / 9.2 / 9.0 / 9.0 (91.15/100). Eastern State has stronger architectural distinctiveness and slightly higher uniqueness; Fremantle has broader chronological operation and tour variety.
+  - [Alcatraz Island (US)](../../../countries/US/sights/alcatraz-island.yaml) — 8.6 / 9.0 / 9.0 / 9.1 / 8.4 (88.35/100). Alcatraz has distinctive island setting, but Fremantle has stronger heritage continuity and more guided formats.
+  - [Fort Téremba Historic Fort and Penal Heritage Museum (NC)](../../../countries/NC/sights/fort-teremba.yaml) — 8.6 / 8.8 / 9.0 / 8.8 / 8.8 (87.80/100). Fort Teremba has important colonial penal heritage but more limited surviving prison infrastructure and tour breadth.
+- Impact 8.9: Substantial historic prison buildings and interiors; less panoramic than island or settlement landscape.
+- Uniqueness 9.1: Convict-built structures, long incarceration history and interpreted subterranean tunnels distinguish the institution.
+- Significance 9.3: Material evidence of penal transportation and later Western Australian incarceration; one World Heritage component.
+- Experience 9.2: Multiple documented thematic tours and guided interpretation provide strong visitor engagement.
+- Depth 9.1: Prison buildings, exhibitions, multiple historical periods and underground engineering support broad interpretation within one institution.
+- Categories: history:9.4, culture:9.2, architecture:9.1, adventure:9. History and culture reflect documented penal heritage; architecture reflects prison structures; adventure limited to established guided underground experience.
+- Computed overall: 90.95/100.
+- High-score challenge: 90+ review: UNESCO maps and property documentation plus operator and national tourism sources, four actual worldwide benchmarks. No 9.5+ or 10. No access or safety deductions.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).

@@ -14141,3 +14141,24 @@ NPS 64 designated national parks inventory (https://www.nps.gov/aboutus/national
 ## Pass 1096 additions
 
 - [Individual decisions](sights-pass-1096.md)
+
+## sight-us-napa-valley-wine-train — Napa Valley Wine Train Historic Railway and Dining Journey — 2026-11-29
+
+- [YAML](../../../countries/US/sights/napa-valley-wine-train.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Defined historic excursion railway, restored railcars, vineyard scenery and culinary experience; not entire wine region or all wineries. Representative station/attraction point https://mapcarta.com/26243486; official address https://www.winetrain.com/contact/. 38.3024, -122.28362.
+- Evidence: [primary source](https://www.winetrain.com/about-the-wine-train/) and [additional source](https://www.visitnapavalley.com/blog/post/unique-wine-tours-napa-valley/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Cape Winelands (Stellenbosch and Franschhoek visitor region) (ZA)](../../../countries/ZA/sights/cape-winelands.yaml) — 9.0 / 8.7 / 8.7 / 9.3 / 9.1 (89.20/100). Cape Winelands offers wider regional experience and greater depth.
+  - [Alto Douro Wine Region (PT)](../../../countries/PT/sights/douro-valley.yaml) — 9.3 / 9.3 / 9.2 / 9.2 / 9.4 (92.75/100). Douro internationally significant terraced cultural landscape, much larger scope.
+  - [Cité du Vin Bordeaux Wine Culture Museum (FR)](../../../countries/FR/sights/cite-du-vin-bordeaux.yaml) — 9.0 / 9.1 / 8.7 / 9.1 / 9.1 (89.90/100). Cité du Vin offers deeper wine heritage museum interpretation.
+  - [Hameau Dubœuf Beaujolais Wine Heritage Museum (FR)](../../../countries/FR/sights/hameau-duboeuf.yaml) — 8.5 / 8.9 / 8.6 / 8.9 / 8.7 (87.00/100). Comparable focused wine heritage experience, different delivery format.
+- Impact 8.7: Vineyard scenery and historic railcar interiors.
+- Uniqueness 8.9: Combination of restored railway and dining experience.
+- Significance 8.4: Regional railroad and winemaking heritage, below internationally significant wine landscapes.
+- Experience 9.1: Sustained rail journey, scenery and culinary interpretation.
+- Depth 8.6: Multi-hour journey but focused route, not whole region.
+- Categories: food:9.3, relaxation:9.1, photography:9, culture:8.8. Food reflects culinary component, relaxation and photography reflect scenic ride, culture reflects wine and rail history.
+- Computed overall: 87.40/100.
+- High-score challenge: Below 90; no 9.5+ or 10; no inherited rating from generic valley.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
