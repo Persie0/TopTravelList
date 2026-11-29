@@ -3,14 +3,15 @@ name: "Cantanhez National Park"
 location:
   country_code: GW
   latitude: 11.15
-  longitude: -15.0
+  longitude: -15
 scores:
-  impact: 8.5
-  uniqueness: 8.8
-  significance: 9.1
-  experience: 8.3
-  depth: 8.4
+  impact: 8.7
+  uniqueness: 9
+  significance: 9.3
+  experience: 8.7
+  depth: 8.8
   categories:
-    nature: 9.2
     wildlife: 9.4
-    adventure: 8.6
+    nature: 9.3
+    adventure: 8.8
+    culture: 8.7

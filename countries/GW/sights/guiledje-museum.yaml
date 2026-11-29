@@ -1,0 +1,15 @@
+id: sight-gw-guiledje-museum
+name: "Guiledje Liberation Heritage Museum"
+location:
+  country_code: GW
+  latitude: 11.3298
+  longitude: -14.8665
+scores:
+  impact: 7.7
+  uniqueness: 8.6
+  significance: 9.1
+  experience: 7.6
+  depth: 8
+  categories:
+    history: 9.3
+    culture: 8.8

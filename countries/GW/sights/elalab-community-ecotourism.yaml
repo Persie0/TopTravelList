@@ -1,0 +1,16 @@
+id: sight-gw-elalab-community-ecotourism
+name: "Elalab Village Community Ecotourism"
+location:
+  country_code: GW
+  latitude: 12.246806
+  longitude: -16.44175
+scores:
+  impact: 7.9
+  uniqueness: 8.8
+  significance: 8.5
+  experience: 8.3
+  depth: 8.4
+  categories:
+    culture: 9.2
+    nature: 8.7
+    photography: 8.5
