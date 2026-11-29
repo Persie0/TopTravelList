@@ -632,3 +632,5 @@
 - Ruins of San Domingo: UNESCO and NCAC establish identity and surviving remains, but available visit reports did not clearly document the specific ruins as a normal permitted visitor stop; retain null visitor fields.
 - Wassu Stone Circles Quarry: [UNESCO tentative submission](https://whc.unesco.org/en/tentativelists/6063/) establishes the quarry separately from the inscribed stone circles. No adequately documented current ordinary quarry visit; retain null visitor fields.
 - Screened all 16 settlement and 31 sight profiles, retaining earlier focused Kunta Kinteh Island, Wassu circles and River Gambia park decisions. These are targeted editorial checks, not comprehensive independent fact or GPS verification.
+
+- [Pass 1059 individual reviews](sights-pass-1059.md)

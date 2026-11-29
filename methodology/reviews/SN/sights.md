@@ -741,3 +741,4 @@
 
 [UNESCO inventory](https://whc.unesco.org/en/statesparties/sn/) lists seven inscribed and eight tentative properties, all represented. Three Bassari and two Senegalese stone-circle components individually assessed, no umbrella duplicate score. Individual Aéropostale and river trading-post components remain backlog, as do Fadiouth shell island as a standalone sight, Bandia, Langue de Barbarie, Guembeul, museums, additional coastal and inland settlements. No exhaustive inventory claimed.
 
+- [Pass 1059 individual reviews](sights-pass-1059.md)

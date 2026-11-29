@@ -961,3 +961,5 @@
 
 - Screened all 24 city and 47 sight core vectors and high-field thresholds against worldwide v2. The village cluster at Chã das Caldeiras (82.95) is below Hoi An and Salzburg and remains distinct from the wider park; Fontainhas (79.80) has strong cliff-village impact but depth 6.0. Ordinary Espargos (62.10), Sucupira Market (73.60) and Quebra Canela Beach (70.30) remain below more distinctive global peers. Santa Monica beach 9.5 remains below Railay 9.6 and Anse Lazio 9.6 in the beach category; its total 84.50 remains below both. Fogo park 91.75 remains a distinct broader landscape; existing exceptional-score comparison retained. No country multiplier or new perfect ten.
 - This is editorial screening and targeted reassessment, not independent fact verification of all 71 records or GPS.
+
+- [Pass 1059 individual reviews](sights-pass-1059.md)

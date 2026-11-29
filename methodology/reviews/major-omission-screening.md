@@ -94,3 +94,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1058 — West Africa
 
 - CI, LR, SL, GN: [four-country short screening](worldwide-major-omission-pass-1058.md). Four new sights; all inscribed UNESCO properties represented, including eight-mosque serial ensemble. Named local follow-up candidates remain open. Fresh screened count 35/250 upon publication. Not exhaustive.
+
+## Pass 1059 — Atlantic West Africa
+
+- GW, SN, GM, CV: [four-country short screening](worldwide-major-omission-pass-1059.md). Eight new records, including six heritage or protected-landscape ensembles, Lompoul and Roots Homecoming Festival. All listed inscribed and tentative properties represented via components or aggregates. Further named scopes remain open. Fresh screened count 39/250 upon publication. Not exhaustive.
