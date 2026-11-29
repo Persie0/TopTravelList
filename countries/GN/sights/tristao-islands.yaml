@@ -1,0 +1,16 @@
+id: sight-gn-tristao-islands
+name: "Tristao Islands Marine Conservation Area"
+location:
+  country_code: GN
+  latitude: 10.916667
+  longitude: -15
+scores:
+  impact: 8.5
+  uniqueness: 8.8
+  significance: 9
+  experience: 8
+  depth: 8.5
+  categories:
+    nature: 9.2
+    wildlife: 9.2
+    culture: 8.6

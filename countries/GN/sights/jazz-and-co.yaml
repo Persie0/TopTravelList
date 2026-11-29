@@ -1,0 +1,15 @@
+id: sight-gn-jazz-and-co
+name: "Conakry Jazz and Co Festival"
+location:
+  country_code: GN
+  latitude: 9.51
+  longitude: -13.72
+scores:
+  impact: 8.4
+  uniqueness: 8.5
+  significance: 8.7
+  experience: 8.8
+  depth: 8.5
+  categories:
+    culture: 9.3
+    nightlife: 9

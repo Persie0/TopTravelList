@@ -182,7 +182,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Guam](countries/GU/) (`GU`) | [5](countries/GU/cities.md) | [17](countries/GU/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guam) |
 | [Guatemala](countries/GT/) (`GT`) | [12](countries/GT/cities.md) | [142](countries/GT/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guatemala) |
 | [Guernsey](countries/GG/) (`GG`) | [4](countries/GG/cities.md) | [22](countries/GG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guernsey) |
-| [Guinea](countries/GN/) (`GN`) | [14](countries/GN/cities.md) | [42](countries/GN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guinea) |
+| [Guinea](countries/GN/) (`GN`) | [14](countries/GN/cities.md) | [48](countries/GN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guinea) |
 | [Guinea-Bissau](countries/GW/) (`GW`) | [13](countries/GW/cities.md) | [25](countries/GW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guinea-Bissau) |
 | [Guyana](countries/GY/) (`GY`) | [18](countries/GY/cities.md) | [85](countries/GY/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guyana) |
 | [Haiti](countries/HT/) (`HT`) | [12](countries/HT/cities.md) | [74](countries/HT/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Haiti) |

@@ -1,0 +1,16 @@
+id: sight-gn-konkoure-estuary
+name: "Konkouré Estuary Wetlands"
+location:
+  country_code: GN
+  latitude: 9.7833
+  longitude: -13.6833
+scores:
+  impact: 8.1
+  uniqueness: 8.4
+  significance: 8.7
+  experience: 7.8
+  depth: 8.1
+  categories:
+    nature: 9
+    wildlife: 9
+    photography: 8.5
