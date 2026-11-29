@@ -118,3 +118,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1064 — Indian Ocean
 
 - SC, KM, RE, IO: [four-territory short screening](worldwide-major-omission-pass-1064.md). Five new records, including the six-medina Comorian ensemble and sacred landscape, plus three hikes. IO scope candidates remain open. Fresh screened count 59/250 upon publication. Not exhaustive.
+
+## Pass 1065 — Atlantic territories
+
+- GL, SH, FK, GS: [four-territory short screening](worldwide-major-omission-pass-1065.md). Six new records including Greenland fjord landscapes, Uunartoq, St Helena whale sharks and waterfall, and Stromness. Port Harriet reserve coordinate and other named candidates remain unresolved. Fresh screened count 63/250 upon publication. Not exhaustive.

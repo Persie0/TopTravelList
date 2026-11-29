@@ -2,7 +2,7 @@
 
 # South Georgia and the South Sandwich Islands (GS) — Sights & attractions ranking
 
-**23 ranked** · **0 unassessed** · **23 total** · Worldwide scoring **v2**
+**24 ranked** · **0 unassessed** · **24 total** · Worldwide scoring **v2**
 
 [Other ranking](cities.md) · [Worldwide scoring rules](../../rules.md) · [Scoring weights](../../methodology/scoring.json) · [Source YAML](sights/)
 
@@ -10,7 +10,7 @@ This is the **complete ranking for this country's available dataset**, using abs
 
 **Core dimensions (out of 10):** I = Impact (30%), U = Uniqueness (25%), S = Significance (20%), E = Experience (15%), D = Depth (10%). Click a destination for its source YAML, its **Google Maps** name-and-country search, or its GPS coordinates for a representative map point. Locations are approximate representative points, not necessarily entrance coordinates.
 
-## Complete ranked list (23)
+## Complete ranked list (24)
 
 | Rank | Destination (click for YAML) | Type | Overall /100 | Categories /10 (best first) | I / U / S / E / D | GPS → Google Maps | Name + country search |
 | ---: | --- | --- | ---: | --- | --- | --- | --- |
@@ -35,8 +35,9 @@ This is the **complete ranking for this country's available dataset**, using abs
 | 18 | [Maiviken Walk Bore Valley and Gentoo Penguin Wildlife](sights/maiviken-walk.yaml) | Valley / canyon | **88.20** | **Nature 9.3**, **Wildlife 9.3**, **Adventure 9.2**, Photography 9.2 | 8.8 / 8.8 / 8.7 / 9.0 / 8.9 | [-54.255, -36.503](https://www.google.com/maps/search/?api=1&query=-54.255,-36.503) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Maiviken%20Walk%20Bore%20Valley%20and%20Gentoo%20Penguin%20Wildlife%2C%20South%20Georgia%20and%20the%20South%20Sandwich%20Islands) |
 | 20 | [Godthul and authorized ridge walks](sights/godthul.yaml) | Attraction | **87.80** | **Nature 9.0**, **Wildlife 9.0**, **Adventure 8.9** | 8.9 / 8.8 / 8.6 / 8.8 / 8.7 | [-54.28, -36.3](https://www.google.com/maps/search/?api=1&query=-54.28,-36.3) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Godthul%20and%20authorized%20ridge%20walks%2C%20South%20Georgia%20and%20the%20South%20Sandwich%20Islands) |
 | 21 | [Ocean Harbour and authorized walk](sights/ocean-harbour.yaml) | Coast | **87.30** | **History 9.0**, **Nature 8.9**, **Photography 8.9** | 8.7 / 8.8 / 8.9 / 8.6 / 8.5 | [-54.337, -36.269](https://www.google.com/maps/search/?api=1&query=-54.337,-36.269) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ocean%20Harbour%20and%20authorized%20walk%2C%20South%20Georgia%20and%20the%20South%20Sandwich%20Islands) |
-| 22 | [Jason Harbour Coastal Wildlife and Historic Sealing Landscape](sights/jason-harbour.yaml) | Coast | **86.05** | **Wildlife 9.3**, **Nature 9.2**, **Photography 9.1**, History 8.6 | 8.6 / 8.7 / 8.6 / 8.6 / 8.4 | [-54.19, -36.58](https://www.google.com/maps/search/?api=1&query=-54.19,-36.58) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Jason%20Harbour%20Coastal%20Wildlife%20and%20Historic%20Sealing%20Landscape%2C%20South%20Georgia%20and%20the%20South%20Sandwich%20Islands) |
-| 23 | [South Sandwich Islands (closed protected island group)](sights/south-sandwich-islands.yaml) | Island | **85.30** | **Nature 9.4** | 8.7 / 9.4 / 9.4 / 6.6 / 7.0 | [-57.8, -26.5](https://www.google.com/maps/search/?api=1&query=-57.8,-26.5) | [Google Maps](https://www.google.com/maps/search/?api=1&query=South%20Sandwich%20Islands%20%28closed%20protected%20island%20group%29%2C%20South%20Georgia%20and%20the%20South%20Sandwich%20Islands) |
+| 22 | [Stromness Whaling Station and Shackleton Heritage Landscape](sights/stromness-whaling-station-heritage.yaml) | Coast | **87.25** | **History 9.4**, **Culture 9.0**, **Photography 8.9** | 8.5 / 8.9 / 9.3 / 8.2 / 8.6 | [-54.15992, -36.71207](https://www.google.com/maps/search/?api=1&query=-54.15992,-36.71207) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Stromness%20Whaling%20Station%20and%20Shackleton%20Heritage%20Landscape%2C%20South%20Georgia%20and%20the%20South%20Sandwich%20Islands) |
+| 23 | [Jason Harbour Coastal Wildlife and Historic Sealing Landscape](sights/jason-harbour.yaml) | Coast | **86.05** | **Wildlife 9.3**, **Nature 9.2**, **Photography 9.1**, History 8.6 | 8.6 / 8.7 / 8.6 / 8.6 / 8.4 | [-54.19, -36.58](https://www.google.com/maps/search/?api=1&query=-54.19,-36.58) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Jason%20Harbour%20Coastal%20Wildlife%20and%20Historic%20Sealing%20Landscape%2C%20South%20Georgia%20and%20the%20South%20Sandwich%20Islands) |
+| 24 | [South Sandwich Islands (closed protected island group)](sights/south-sandwich-islands.yaml) | Island | **85.30** | **Nature 9.4** | 8.7 / 9.4 / 9.4 / 6.6 / 7.0 | [-57.8, -26.5](https://www.google.com/maps/search/?api=1&query=-57.8,-26.5) | [Google Maps](https://www.google.com/maps/search/?api=1&query=South%20Sandwich%20Islands%20%28closed%20protected%20island%20group%29%2C%20South%20Georgia%20and%20the%20South%20Sandwich%20Islands) |
 
 ---
 

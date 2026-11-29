@@ -229,3 +229,5 @@
 - High-score challenge: photography 9.5: mountain fjord with numerous icebergs; compare glacial or landscape references above. 90+ overall reflects multiple dimensions, not designation alone. No approved 10.
 - Evidence: [named source](https://visitgreenland.com/activities/icebergs/) (2026-11-25; identity and heritage/visitor context; not all individual claims independently verified).
 - Remaining gaps: precise GPS, claims and access, specialist/category peer calibration.
+
+- [Pass 1065 individual reviews](sights-pass-1065.md)

@@ -621,3 +621,5 @@ No numerical score or evidence-status changes made by this pass.
 - Final decision: Partial assessment only; retain null fields.
 - Earlier decision: none.
 - Verification still needed: exact GPS, independent material claims and current permitted access/condition.
+
+- [Pass 1065 individual reviews](sights-pass-1065.md)

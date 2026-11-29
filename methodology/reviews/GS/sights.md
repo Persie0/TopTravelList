@@ -457,3 +457,5 @@ No numerical score or evidence-status changes made by this pass.
 - Final decision: Unranked: government confirms closure to ordinary visitors.
 - Earlier decision: none.
 - Verification still needed: precise GPS, complete claims and current access/condition.
+
+- [Pass 1065 individual reviews](sights-pass-1065.md)
