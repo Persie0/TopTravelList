@@ -813,3 +813,24 @@
 - Current international peers: [Angkor park (KH)](../../../countries/KH/sights/angkor-archaeological-park.yaml) 10/10/10/9.8/10, far greater standing architecture and world-defining visitor breadth; [Umm Al-Jimal (JO)](../../../countries/JO/sights/umm-al-jimal-archaeological-site.yaml) 8.4/8.9/9.0/8.3/8.5, comparable extended interpreted heritage; [Bat, Al-Khutm and Al-Ayn (OM)](../../../countries/OM/sights/bat-al-khutm-and-al-ayn-archaeological-sites.yaml) 8.0/9.2/9.4/7.8/8.4, more distinctive prehistoric heritage but less coherent interpreted visitor experience; [Kara Tepe (UZ)](../../../countries/UZ/sights/kara-tepe-buddhist-monastery.yaml) 8.1/8.8/9.1/8.0/7.8, comparable Buddhist remains but smaller visit. Separately scored Shalban Vihara and museum remains at 82.55. Categories and GPS unchanged.
 - Keep Tanguar Haor unranked pending a documented representative permitted itinerary: [Dhaka Tribune, 3 August 2026](https://www.dhakatribune.com/amp/bangladesh/nation/416653/houseboat-tourist-vessels-banned-in-tanguar) reports tourist vessel restrictions within the ecologically critical area until further notice; [Prothom Alo, 26 August 2026](https://en.prothomalo.com/amp/story/lifestyle/travel/sn8g0d0l5f) distinguishes permitted vessel operation outside that area. No claim of blanket regional tourism closure. Temporary closure is not an intrinsic quality penalty.
 - All 15 city and 42 sight core profiles screened; further exceptional-score and individual source checks remain outstanding.
+
+## sight-bd-dhaka-mangal-shobhajatra — Dhaka Mangal Shobhajatra Bengali New Year Procession — 2026-11-29
+
+- [YAML](../../../countries/BD/sights/dhaka-mangal-shobhajatra.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Faculty of Fine Arts-led Bengali New Year procession and preparations in Dhaka, not all New Year events. UNESCO-listed historical name; alternative local names refer to same event. Approximate faculty pin https://bd.geoview.info/faculty_of_fine_arts_dhaka_university%2C354464056n. 23.73572, 90.39525.
+- Evidence: [primary source](https://ich.unesco.org/en/RL/mangal-shobhajatra-on-pahela-baishakh-01091) and [additional source](https://ich.unesco.org/en/individual-case-study-00988?id=00033), source links for named scope and representative location; UNESCO, UN historical documentation, national tourism and peer-reviewed marine research linked; representative location points.
+- Worldwide peers (I/U/S/E/D):
+  - [Rio de Janeiro Carnival Samba School Parades and Street Festivities (BR)](../../../countries/BR/sights/rio-carnival.yaml) — 9.6 / 9.5 / 9.5 / 9.6 / 9.4 (95.35/100). Greater mass spectacle and programme breadth.
+  - [Barranquilla Carnival Grand Parades Music and Dance (CO)](../../../countries/CO/sights/barranquilla-carnival.yaml) — 9.5 / 9.4 / 9.5 / 9.5 / 9.3 (94.55/100). Comparable costume parade, different community ritual.
+  - [Kolkata Durga Puja Pandal Art and Religious Festival (IN)](../../../countries/IN/sights/kolkata-durga-puja.yaml) — 9.5 / 9.5 / 9.5 / 9.5 / 9.3 (94.80/100). Comparable Bengal temporary artistic production, broader multi-venue scope.
+  - [Sainte-Anne Festival de Gwoka Traditional Music Dance and Workshops (GP)](../../../countries/GP/sights/gwoka-festival.yaml) — 9.0 / 9.4 / 9.5 / 9.1 / 9.2 (92.35/100). Comparable living cultural and artistic tradition.
+- Impact 8.9: Large handcrafted masks and colourful procession offer strong visual impact.
+- Uniqueness 9.1: Collective artistic preparation and public New Year symbolism differentiate it.
+- Significance 9.2: UNESCO-listed living tradition reflects Bengali cultural identity.
+- Experience 9: Public parade and artistic festivities offer rewarding engagement.
+- Depth 8.7: Craft preparation and procession give substantive but bounded depth.
+- Categories: culture:9.4, history:9, photography:9.2. Culture reflects public New Year identity; history tradition and origins; photography masks and artworks.
+- Computed overall: 90.05/100.
+- High-score challenge: 90+ reflects documented cultural identity and distinctive participatory art; below flagship carnivals in breadth and spectacle. No 9.5+ or 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1116](../worldwide-major-omission-pass-1116.md).

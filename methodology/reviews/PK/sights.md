@@ -1915,3 +1915,28 @@
 - High-score challenge: Significance 9.7 and culture/history 9.5 reflect the founder's birthplace and continuing worship; below Golden Temple in visual and experiential breadth. No 10.
 - Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
 - Earlier provisional decision: [pass 1115](../worldwide-major-omission-pass-1115.md).
+
+## sight-pk-shandur-polo-festival — Shandur Polo Festival and Mountain Cultural Celebrations — 2026-11-29
+
+- [YAML](../../../countries/PK/sights/shandur-polo-festival.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Traditional freestyle polo matches and festival music, dance and camping in high mountain setting; not ordinary pass scenery. Official pass reference point, not exact field. Existing pass review mentioned event; clarify parent scope without automatic rescore. 36.0760377, 72.51822684.
+- Evidence: [primary source](https://tourism.gov.pk/pakistan.html) and [additional source](https://e-tourism.visitgilgitbaltistan.gov.pk/tourist-destinations/shandur-pass), source links for named scope and representative location; UNESCO, UN historical documentation, national tourism and peer-reviewed marine research linked; representative location points.
+- Worldwide peers (I/U/S/E/D):
+  - [Antigua Sailing Week International Regatta (AG)](../../../countries/AG/sights/sailing-week.yaml) — 9.3 / 9.2 / 9.3 / 9.4 / 9.1 (92.70/100). Comparable sport-centred visitor event, different maritime setting.
+  - [San José Tope Nacional Equestrian Parade (CR)](../../../countries/CR/sights/san-jose-tope-nacional.yaml) — 8.2 / 8.4 / 8.4 / 8.6 / 8.0 (83.30/100). Comparable regional equestrian celebration.
+  - [Festa do Peão de Barretos Rodeo Music and Rural Cultural Festival (BR)](../../../countries/BR/sights/barretos-festa-do-peao.yaml) — 9.0 / 8.9 / 9.2 / 9.3 / 9.0 (90.60/100). Larger equestrian festival and programme, different sporting style.
+  - [Shandur Pass (PK)](../../../countries/PK/sights/shandur-pass.yaml) — 8.5 / 8.4 / 7.8 / 8.0 / 7.5 (81.60/100). Same setting, but pass landscape is independent of event.
+- Impact 9: High mountain polo field and traditional matches offer striking spectacle.
+- Uniqueness 9.4: Rare combination of freestyle polo, high-altitude setting and regional traditions.
+- Significance 8.9: Important regional sporting and cultural heritage.
+- Experience 9.1: Matches and associated performances offer varied immersive experience.
+- Depth 8.7: Multi-day programme extends beyond the sport alone.
+- Categories: culture:9.3, adventure:9.1, photography:9.2. Culture reflects regional sport and performance; adventure highland event setting; photography matches and scenery.
+- Computed overall: 90.65/100.
+- High-score challenge: 90+ reflects distinct sport and cultural setting, not a claim of global sporting prestige. No 9.5+ or 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1115](../worldwide-major-omission-pass-1115.md).
+
+### Scope clarification — Shandur Pass — 2026-11-29
+
+The pass remains a scenic mountain-landscape record; the new Shandur Polo Festival record covers the annual sporting and cultural programme. Existing numerical scores are preserved pending a dedicated landscape-only reassessment; the prior seasonal event reference does not establish a second festival score. See [tourism authority](https://e-tourism.visitgilgitbaltistan.gov.pk/tourist-destinations/shandur-pass).

@@ -1,0 +1,3 @@
+# Consolidation pass 1125
+
+Five added records: MV, BT, AF, PK, BD. Source-linked identity and scope, official cultural documentation and peer-reviewed marine research; representative coordinates; editorial ratings. No existing scores changed. Clarified Shandur scope and distinguished Tiger Harbour from broader biosphere reserve. Historical Afghan festival programme only. Existing Blue Mosque review explicitly reduced experience for gender-dependent access; flag for neutral-rule reassessment, not silently change its score here. No accessibility or safety deductions in new scores. 30 previously published plus these five leave 24 of 59 priorities pending. Historical drafts and canonical register remain open. Required validation and ranking checks precede publication.

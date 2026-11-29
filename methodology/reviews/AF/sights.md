@@ -747,3 +747,24 @@
 ### Remaining gaps
 
 All 10 cities and 23 sights screened. [UK Afghanistan advice](https://www.gov.uk/foreign-travel-advice/afghanistan/safety-and-security) advises against all travel; [2026 UK country guidance](https://www.gov.uk/government/publications/afghanistan-country-policy-and-information-notes/country-policy-and-information-note-fear-of-the-taliban-afghanistan-february-2026-accessible) documents severe restrictions on women and girls. [Pajhwok](https://pajhwok.com/2025/05/06/a-royal-resting-place-rich-cultural-heritage/) confirms Babur Garden's exclusion of women; leave it unassessed rather than assuming generally permitted garden visits. [UNESCO conservation decision](https://whc.unesco.org/en/decisions/9014/) and [November 2026 conservation tender](https://www.ungm.org/Public/Notice/321697) establish continuing Bamiyan works, not completed ordinary visitor circuits. Full valley, Gholghola and Zohak remain unassessed. No change to country warnings, weights or perfect scores. Sources inspected 2026-11-25. Targeted editorial review, not independent comprehensive factual or GPS verification.
+
+## sight-af-mazar-i-sharif-nowruz-gul-e-surkh — Mazar-i-Sharif Nowruz and Gul-e-Surkh Festival — 2026-11-29
+
+- [YAML](../../../countries/AF/sights/mazar-i-sharif-nowruz-gul-e-surkh.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Historically documented spring New Year celebrations and Red Rose festival around the Blue Mosque. Inherited shrine reference coordinates. No claim of current occurrence or unchanged historical programme. 36.708, 67.111.
+- Evidence: [primary source](https://unama.unmissions.org/en/news/thousands-celebrate-nowruz-in-mazar-i-sharif) and [additional source](https://etheses.whiterose.ac.uk/id/eprint/549/), source links for named scope and representative location; UNESCO, UN historical documentation, national tourism and peer-reviewed marine research linked; representative location points.
+- Worldwide peers (I/U/S/E/D):
+  - [Mompox Holy Week Historic Religious Processions (CO)](../../../countries/CO/sights/mompox-holy-week.yaml) — 9.0 / 9.2 / 9.3 / 9.0 / 8.8 (90.90/100). Comparable sacred community ceremony.
+  - [Higüey Basilica of La Altagracia and National Pilgrimage (DO)](../../../countries/DO/sights/higuey-altagracia-pilgrimage.yaml) — 9.1 / 9.2 / 9.5 / 9.1 / 9.0 (91.95/100). Comparable shrine-centred pilgrimage.
+  - [Kathmandu Indra Jatra Newar Festival (NP)](../../../countries/NP/sights/kathmandu-indra-jatra.yaml) — 9.2 / 9.4 / 9.3 / 9.2 / 9 (92.50/100). Comparable religious and civic festival.
+  - [Braj Holi Traditional Celebrations (Mathura Vrindavan Barsana) (IN)](../../../countries/IN/sights/braj-holi-festival.yaml) — 9.5 / 9.4 / 9.2 / 9.5 / 9.1 (93.75/100). Stronger multi-town colour spectacle; different spring tradition.
+- Impact 9: Spring gathering and ceremonial activity create strong visual and cultural impact.
+- Uniqueness 9.2: Distinct local shrine-centred New Year and red-flower traditions.
+- Significance 9.3: Longstanding Afghan and wider regional New Year heritage.
+- Experience 9: Historical public festivities and hospitality provide varied cultural engagement.
+- Depth 8.7: Extended seasonal observances offer depth beyond a single ceremony.
+- Categories: culture:9.4, history:9.2, photography:9.1. Culture reflects New Year traditions; history local ritual continuity; photography historic festive setting.
+- Computed overall: 90.80/100.
+- High-score challenge: 90+ reflects local ceremonial distinctiveness and historic programme; no access or safety deductions and no claim of present occurrence. No 9.5+ or 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1115](../worldwide-major-omission-pass-1115.md).

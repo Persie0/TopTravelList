@@ -829,3 +829,23 @@
 | [Aqaba Marine Reserve](../../../countries/JO/sights/aqaba-marine-reserve.yaml) | 8.9 / 9.2 / 9.4 / 9.1 / 8.8 | 90.95 | More bounded marine protected visitor area. |
 | [Aldabra Atoll](../../../countries/SC/sights/aldabra-atoll.yaml) | 9.5 / 9.8 / 9.8 / 8.0 / 7.6 | 92.20 | More restricted authorized visitor routes. |
 
+## sight-mv-fuvahmulah-tiger-harbour-shark-diving — Fuvahmulah Tiger Harbour Tiger Shark Diving — 2026-11-29
+
+- [YAML](../../../countries/MV/sights/fuvahmulah-tiger-harbour-shark-diving.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Named Tiger Harbour dive site and tiger shark encounter, not the whole biosphere reserve or other reef sites. Operator reference coordinates https://www.liquidsharkdivers-fvm.com/tiger-shark-diving-maldives; approximate, no sighting guarantee. Research documents attraction to fish waste; not represented as wholly undisturbed wildlife. -0.30658, 73.4414.
+- Evidence: [primary source](https://www.nature.com/articles/s41598-024-73079-3) and [additional source](https://www.jncc.defra.gov.uk/news/blog-2025-supporting-sustainable-shark-tourism-in-the-maldives/), source links for named scope and representative location; UNESCO, UN historical documentation, national tourism and peer-reviewed marine research linked; representative location points.
+- Worldwide peers (I/U/S/E/D):
+  - [Tiger Beach Tiger Shark Diving (BS)](../../../countries/BS/sights/tiger-beach-shark-diving.yaml) — 9.6 / 9.6 / 9.0 / 9.3 / 9.0 (93.75/100). Closest same-species peer, broadly comparable rarity.
+  - [South Bimini Great Hammerhead Shark Diving (BS)](../../../countries/BS/sights/bimini-hammerhead-diving.yaml) — 9.5 / 9.6 / 9.2 / 9.2 / 8.8 (93.50/100). Comparable large shark encounter, different species.
+  - [Darwin and Wolf Islands Liveaboard Diving Circuit (EC)](../../../countries/EC/sights/darwin-wolf-liveaboard-diving.yaml) — 9.6 / 9.7 / 9.3 / 8.9 / 9.1 (94.10/100). Broader oceanic wildlife circuit and species diversity.
+  - [Hanifaru Bay Marine Protected Area (MV)](../../../countries/MV/sights/hanifaru-bay-marine-protected-area.yaml) — 9.6 / 9.7 / 9.4 / 9.5 / 7.2 (93.30/100). Comparable concentrated megafauna observation, different species and mode.
+- Impact 9.5: Close observation of large tiger sharks creates elite visual impact.
+- Uniqueness 9.5: Published research documents the largest recorded aggregation of the species, supporting rare encounter scope.
+- Significance 9.1: Important research and conservation context, without implying an undisturbed habitat.
+- Experience 9.3: Focused underwater wildlife encounter offers strong experiential quality.
+- Depth 9: Repeated individual and behavioural observations offer substantial but bounded depth.
+- Categories: wildlife:9.6, adventure:9.4, nature:9.3, photography:9.3. Wildlife reflects documented aggregation; adventure reflects dive experience; nature the marine habitat; photography direct observation.
+- Computed overall: 93.40/100.
+- High-score challenge: Impact and uniqueness 9.5 and wildlife 9.6 reflect the exceptionally documented aggregation and direct observation. Tiger Beach and Bimini provide direct alternatives; no 10. Feeding-associated aggregation explicitly disclosed.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1116](../worldwide-major-omission-pass-1116.md).

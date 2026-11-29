@@ -1713,3 +1713,24 @@ Worldwide v2 · 2026-11-25. All eight UNESCO tentative properties represented by
 - High-score challenge: Culture 9.5 reflects the combination of sacred dance, ceremonial textile and living community devotion. Compared with Rio and Barranquilla, the festival is smaller but more specifically ritual-focused. No 10.
 - Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
 - Earlier provisional decision: [pass 1116](../worldwide-major-omission-pass-1116.md).
+
+## sight-bt-thimphu-tshechu — Thimphu Tshechu Sacred Dance Festival — 2026-11-29
+
+- [YAML](../../../countries/BT/sights/thimphu-tshechu.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Thimphu annual sacred dance and communal festival, not Paro Tshechu or permanent Tashichho Dzong. Existing dzong reference point is approximate for adjacent festival venue; not exact courtyard coordinates. 27.486346, 89.634537.
+- Evidence: [primary source](https://www.btcl.bt/experiences/festival-tour/thimphu-tshechu/) and [additional source](https://www.visitbhutan.com/festival-detail.php?id=1), source links for named scope and representative location; UNESCO, UN historical documentation, national tourism and peer-reviewed marine research linked; representative location points.
+- Worldwide peers (I/U/S/E/D):
+  - [Paro Tshechu Sacred Masked Dance Festival (BT)](../../../countries/BT/sights/paro-tshechu.yaml) — 9.3 / 9.4 / 9.3 / 9.3 / 9.1 (93.05/100). Closest same-tradition benchmark; separate local programme.
+  - [Kandy Esala Perahera Sacred Processions (LK)](../../../countries/LK/sights/kandy-esala-perahera.yaml) — 9.5 / 9.4 / 9.5 / 9.3 / 9.1 (94.05/100). Broader processional spectacle and relic ritual.
+  - [Kathmandu Indra Jatra Newar Festival (NP)](../../../countries/NP/sights/kathmandu-indra-jatra.yaml) — 9.2 / 9.4 / 9.3 / 9.2 / 9 (92.50/100). Comparable living religious festival with street processions.
+  - [Sainte-Anne Festival de Gwoka Traditional Music Dance and Workshops (GP)](../../../countries/GP/sights/gwoka-festival.yaml) — 9.0 / 9.4 / 9.5 / 9.1 / 9.2 (92.35/100). Comparable dance and musical heritage, different context.
+- Impact 9.1: Colourful sacred masked performances create memorable spectacle.
+- Uniqueness 9.2: Distinct Bhutanese cham tradition with capital-city communal setting.
+- Significance 9.2: Continuing religious and community heritage of national importance.
+- Experience 9.2: Several days of performances and rituals offer rewarding observation.
+- Depth 8.9: Varied dances but bounded festival venue and programme.
+- Categories: culture:9.4, history:9.1, photography:9.2. Culture reflects sacred dance; history ritual continuity; photography costumes and performance.
+- Computed overall: 91.40/100.
+- High-score challenge: 90+ reflects the combined living tradition and immersive performance, not inherited dzong architecture. Below Paro's provisional distinctiveness and breadth. No 9.5+ or 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1116](../worldwide-major-omission-pass-1116.md).
