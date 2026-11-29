@@ -889,3 +889,5 @@
 - [YAML](../../../countries/CM/sights/takamanda-national-park.yaml) · **source-linked-unverified** · wildlife null → 9.2/10. Cross River gorilla habitat is exceptional, but the larger landscape population and rare encounters are not attributed to the individual park.
 - Comparative context: Bwindi (9.8), Volcanoes (9.9), Lopé (9.3), Loango (9.7): compare animal diversity and documented observation potential. Indexed source reviewed 2026-11-28: https://cameroon.wcs.org/Wild-Places/Takamanda-Mone-Landscape.aspx
 - Core ratings and other fields unchanged; access restrictions not a penalty.
+
+- [Pass 1056 individual reviews](sights-pass-1056.md)

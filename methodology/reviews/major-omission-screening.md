@@ -82,3 +82,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1055 — Faroe Islands
 
 - FO: [official sightseeing overview](https://visitfaroeislands.com/en/see-do/activities/sights-attractions/sightseeing-in-the-faroe-islands), [capital guide](https://visitfaroeislands.com/en/see-do/inspiration-guides/popular-guides/24-hour-guide) and [national festival](https://www.faroeislands.fo/the-big-picture/national-symbols/national-day/) checked against 26 previous published sight rows and six additions. Official must-see landmarks represented. No remaining identified 90+ omission in this short screen. Remaining lower-priority and aggregate scope decisions documented in [pass 1055](worldwide-grouped-backlog-1055.md). Fresh screened count 23/250 upon publication. Not an exhaustive inventory.
+
+## Pass 1056 — Central Africa
+
+- CM, TD, GQ, GA: [four-country short screening](worldwide-major-omission-pass-1056.md). Three new Cameroon sights; other reviewed countries had no major identified omissions in the limited sources. Cameroon two tentative aggregate scopes remain open; represented components are not exact aggregate matches. Fresh screened count 27/250 upon publication. Not exhaustive.
