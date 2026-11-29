@@ -1,0 +1,17 @@
+id: sight-dz-collo-peninsula-coastal-bays
+name: "Collo Peninsula and Coastal Bays"
+location:
+  country_code: DZ
+  latitude: 37.00191
+  longitude: 6.56755
+scores:
+  impact: 8.5
+  uniqueness: 8.3
+  significance: 7.9
+  experience: 8.4
+  depth: 8.1
+  categories:
+    nature: 8.8
+    beaches: 8.9
+    photography: 8.9
+    relaxation: 8.7

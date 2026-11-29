@@ -1,0 +1,17 @@
+id: sight-dz-mila-historic-centre
+name: "Mila Historic Centre and Sidi Ghanem Mosque"
+location:
+  country_code: DZ
+  latitude: 36.45053
+  longitude: 6.27151
+scores:
+  impact: 8.5
+  uniqueness: 8.8
+  significance: 9.1
+  experience: 7.9
+  depth: 8.4
+  categories:
+    history: 9.3
+    architecture: 9.0
+    culture: 8.9
+    photography: 8.5

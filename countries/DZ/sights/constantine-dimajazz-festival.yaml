@@ -1,0 +1,15 @@
+id: sight-dz-constantine-dimajazz-festival
+name: "Constantine DimaJazz International Jazz Festival"
+location:
+  country_code: DZ
+  latitude: 36.3642
+  longitude: 6.6084
+scores:
+  impact: 8.4
+  uniqueness: 8.3
+  significance: 8.5
+  experience: 8.7
+  depth: 8.3
+  categories:
+    culture: 9.0
+    nightlife: 8.8

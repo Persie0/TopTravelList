@@ -1,0 +1,15 @@
+id: sight-dz-timgad-international-cultural-festival
+name: "Timgad International Cultural Festival"
+location:
+  country_code: DZ
+  latitude: 35.49386
+  longitude: 6.47057
+scores:
+  impact: 8.7
+  uniqueness: 8.4
+  significance: 8.8
+  experience: 8.6
+  depth: 8.1
+  categories:
+    culture: 9.1
+    nightlife: 8.7

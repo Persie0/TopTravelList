@@ -1,0 +1,16 @@
+id: sight-dz-oran-museum-modern-art
+name: "Oran Museum of Modern and Contemporary Art (MAMO)"
+location:
+  country_code: DZ
+  latitude: 35.70169
+  longitude: -0.64588
+scores:
+  impact: 8.1
+  uniqueness: 8.2
+  significance: 8.3
+  experience: 8.3
+  depth: 8.2
+  categories:
+    culture: 8.9
+    architecture: 8.6
+    photography: 8.3

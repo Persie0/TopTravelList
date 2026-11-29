@@ -1,0 +1,15 @@
+id: sight-dz-tlemcen-hawzi-music-festival
+name: "Tlemcen National Hawzi Music Festival"
+location:
+  country_code: DZ
+  latitude: 34.88042
+  longitude: -1.31683
+scores:
+  impact: 8.3
+  uniqueness: 8.6
+  significance: 8.7
+  experience: 8.5
+  depth: 8.2
+  categories:
+    culture: 9.2
+    nightlife: 8.2

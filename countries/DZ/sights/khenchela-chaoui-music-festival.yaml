@@ -1,0 +1,15 @@
+id: sight-dz-khenchela-chaoui-music-festival
+name: "Khenchela National Chaoui Music Festival"
+location:
+  country_code: DZ
+  latitude: 35.42968
+  longitude: 7.14917
+scores:
+  impact: 8.0
+  uniqueness: 8.4
+  significance: 8.4
+  experience: 8.3
+  depth: 7.8
+  categories:
+    culture: 9.0
+    nightlife: 8.0

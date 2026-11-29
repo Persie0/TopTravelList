@@ -1,0 +1,16 @@
+id: sight-dz-erg-admer-dunes
+name: "Erg Admer Dunes"
+location:
+  country_code: DZ
+  latitude: 24.38718
+  longitude: 9.24259
+scores:
+  impact: 9.1
+  uniqueness: 8.8
+  significance: 7.9
+  experience: 8.8
+  depth: 8.5
+  categories:
+    nature: 9.2
+    adventure: 9.1
+    photography: 9.3

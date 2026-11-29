@@ -1,0 +1,17 @@
+id: sight-dz-iherir-valley-oasis
+name: "Iherir Valley and Oasis"
+location:
+  country_code: DZ
+  latitude: 25.50079
+  longitude: 9.18712
+scores:
+  impact: 8.9
+  uniqueness: 9.1
+  significance: 9.1
+  experience: 8.4
+  depth: 8.8
+  categories:
+    nature: 9.3
+    wildlife: 8.6
+    culture: 8.8
+    photography: 9.1

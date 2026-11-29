@@ -1,0 +1,16 @@
+id: sight-dz-chott-el-hodna
+name: "Chott El Hodna"
+location:
+  country_code: DZ
+  latitude: 35.442812
+  longitude: 4.79768
+scores:
+  impact: 8.1
+  uniqueness: 8.4
+  significance: 8.8
+  experience: 7.0
+  depth: 7.8
+  categories:
+    nature: 8.8
+    wildlife: 8.7
+    photography: 8.5

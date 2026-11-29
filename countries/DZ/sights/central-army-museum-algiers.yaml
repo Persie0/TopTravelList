@@ -1,0 +1,16 @@
+id: sight-dz-central-army-museum-algiers
+name: "Central Army Museum, Algiers"
+location:
+  country_code: DZ
+  latitude: 36.74185
+  longitude: 3.07025
+scores:
+  impact: 8.1
+  uniqueness: 8.3
+  significance: 8.8
+  experience: 8.0
+  depth: 8.5
+  categories:
+    history: 9.1
+    culture: 8.3
+    photography: 7.5

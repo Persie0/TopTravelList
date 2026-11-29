@@ -1,0 +1,17 @@
+id: sight-dz-rachgoun-island
+name: "Rachgoun Island (Coastal and Marine Landscape)"
+location:
+  country_code: DZ
+  latitude: 35.32167
+  longitude: -1.48
+scores:
+  impact: 8.3
+  uniqueness: 8.5
+  significance: 8.6
+  experience: 6.8
+  depth: 7.4
+  categories:
+    nature: 8.8
+    wildlife: 8.9
+    photography: 8.5
+    history: 8.0

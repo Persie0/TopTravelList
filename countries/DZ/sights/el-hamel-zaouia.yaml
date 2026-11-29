@@ -1,0 +1,16 @@
+id: sight-dz-el-hamel-zaouia
+name: "El Hamel Zaouia"
+location:
+  country_code: DZ
+  latitude: 35.1324
+  longitude: 4.08389
+scores:
+  impact: 8.3
+  uniqueness: 8.6
+  significance: 8.8
+  experience: 7.7
+  depth: 8.0
+  categories:
+    architecture: 9.0
+    culture: 9.0
+    history: 8.9

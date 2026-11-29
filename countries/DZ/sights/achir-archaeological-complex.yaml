@@ -1,0 +1,17 @@
+id: sight-dz-achir-archaeological-complex
+name: "Achir Archaeological Complex"
+location:
+  country_code: DZ
+  latitude: 35.94504
+  longitude: 3.28481
+scores:
+  impact: 8.2
+  uniqueness: 8.8
+  significance: 9.3
+  experience: 6.6
+  depth: 8.4
+  categories:
+    history: 9.5
+    architecture: 8.7
+    culture: 8.9
+    photography: 8.3

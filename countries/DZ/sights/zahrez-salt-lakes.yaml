@@ -1,0 +1,16 @@
+id: sight-dz-zahrez-salt-lakes
+name: "Zahrez Gharbi and Chergui Salt Lakes"
+location:
+  country_code: DZ
+  latitude: 34.966667
+  longitude: 2.733333
+scores:
+  impact: 8.0
+  uniqueness: 8.3
+  significance: 8.7
+  experience: 6.7
+  depth: 7.6
+  categories:
+    nature: 8.7
+    wildlife: 8.4
+    photography: 8.3

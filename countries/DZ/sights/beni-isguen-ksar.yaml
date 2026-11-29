@@ -1,0 +1,17 @@
+id: sight-dz-beni-isguen-ksar
+name: "Beni Isguen Historic Ksar"
+location:
+  country_code: DZ
+  latitude: 32.47525
+  longitude: 3.696206
+scores:
+  impact: 8.8
+  uniqueness: 9.0
+  significance: 8.9
+  experience: 8.4
+  depth: 8.5
+  categories:
+    architecture: 9.2
+    culture: 9.2
+    history: 8.8
+    photography: 8.8

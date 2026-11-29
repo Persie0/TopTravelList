@@ -1,0 +1,16 @@
+id: sight-dz-medea-museum-popular-arts
+name: "Médéa Museum of Popular Arts and Traditions"
+location:
+  country_code: DZ
+  latitude: 36.261651
+  longitude: 2.7514172
+scores:
+  impact: 8.0
+  uniqueness: 8.4
+  significance: 8.4
+  experience: 8.0
+  depth: 8.1
+  categories:
+    culture: 8.9
+    history: 8.6
+    architecture: 8.5

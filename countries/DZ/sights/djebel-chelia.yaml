@@ -1,0 +1,16 @@
+id: sight-dz-djebel-chelia
+name: "Djebel Chélia Mountain and Cedar Forest"
+location:
+  country_code: DZ
+  latitude: 35.31833
+  longitude: 6.6375
+scores:
+  impact: 8.7
+  uniqueness: 8.6
+  significance: 8.5
+  experience: 8.3
+  depth: 8.5
+  categories:
+    nature: 9.1
+    adventure: 8.9
+    photography: 9.0

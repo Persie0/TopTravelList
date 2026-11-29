@@ -1,0 +1,15 @@
+id: sight-dz-chlef-national-museum
+name: "Abdelmadjid Meziane National Public Museum, Chlef"
+location:
+  country_code: DZ
+  latitude: 36.16
+  longitude: 1.33972
+scores:
+  impact: 7.7
+  uniqueness: 8.0
+  significance: 8.2
+  experience: 7.8
+  depth: 8.0
+  categories:
+    history: 8.5
+    culture: 8.3

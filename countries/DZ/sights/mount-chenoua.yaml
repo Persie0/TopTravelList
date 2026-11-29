@@ -1,0 +1,16 @@
+id: sight-dz-mount-chenoua
+name: "Mount Chenoua Coastal Mountain"
+location:
+  country_code: DZ
+  latitude: 36.6066
+  longitude: 2.3725
+scores:
+  impact: 8.4
+  uniqueness: 8.0
+  significance: 7.7
+  experience: 8.3
+  depth: 8.0
+  categories:
+    nature: 8.7
+    photography: 8.9
+    adventure: 8.5

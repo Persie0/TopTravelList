@@ -1,0 +1,16 @@
+id: sight-dz-tlemcen-national-museum-art-history
+name: "Tlemcen National Museum of Art and History"
+location:
+  country_code: DZ
+  latitude: 34.88293
+  longitude: -1.30996
+scores:
+  impact: 7.9
+  uniqueness: 8.0
+  significance: 8.4
+  experience: 7.6
+  depth: 7.8
+  categories:
+    history: 8.7
+    culture: 8.8
+    architecture: 8.2

@@ -1,0 +1,16 @@
+id: sight-dz-mount-tahat
+name: "Mount Tahat Summit"
+location:
+  country_code: DZ
+  latitude: 23.28889
+  longitude: 5.53361
+scores:
+  impact: 8.8
+  uniqueness: 8.5
+  significance: 8.3
+  experience: 8.4
+  depth: 8.1
+  categories:
+    nature: 9.0
+    adventure: 9.0
+    photography: 9.0

@@ -1,0 +1,15 @@
+id: sight-dz-setif-national-archaeology-museum
+name: "Sétif National Archaeology Museum"
+location:
+  country_code: DZ
+  latitude: 36.1919
+  longitude: 5.40993
+scores:
+  impact: 8.3
+  uniqueness: 8.6
+  significance: 9.0
+  experience: 8.3
+  depth: 8.6
+  categories:
+    history: 9.2
+    culture: 8.9

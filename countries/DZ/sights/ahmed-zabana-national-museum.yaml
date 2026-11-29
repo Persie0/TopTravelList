@@ -1,0 +1,15 @@
+id: sight-dz-ahmed-zabana-national-museum
+name: "Ahmed Zabana National Museum, Oran"
+location:
+  country_code: DZ
+  latitude: 35.69581
+  longitude: -0.645
+scores:
+  impact: 8.1
+  uniqueness: 8.4
+  significance: 8.7
+  experience: 8.2
+  depth: 8.4
+  categories:
+    history: 8.9
+    culture: 8.8
