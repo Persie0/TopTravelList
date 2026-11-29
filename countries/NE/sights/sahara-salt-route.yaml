@@ -5,10 +5,13 @@ location:
   latitude: 19
   longitude: 13.166667
 scores:
-  impact: 8.7
-  uniqueness: 9.1
-  significance: 9.3
+  impact: 8.8
+  uniqueness: 9.3
+  significance: 9.5
   experience: 8.7
   depth: 9
   categories:
-    history: 9.3
+    history: 9.5
+    culture: 9.3
+    adventure: 9.2
+    photography: 9
