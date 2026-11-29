@@ -238,7 +238,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Montenegro](countries/ME/) (`ME`) | [33](countries/ME/cities.md) | [94](countries/ME/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Montenegro) |
 | [Montserrat](countries/MS/) (`MS`) | [2](countries/MS/cities.md) | [30](countries/MS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Montserrat) |
 | [Morocco](countries/MA/) (`MA`) | [12](countries/MA/cities.md) | [119](countries/MA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Morocco) |
-| [Mozambique](countries/MZ/) (`MZ`) | [7](countries/MZ/cities.md) | [45](countries/MZ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mozambique) |
+| [Mozambique](countries/MZ/) (`MZ`) | [7](countries/MZ/cities.md) | [46](countries/MZ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mozambique) |
 | [Myanmar](countries/MM/) (`MM`) | [12](countries/MM/cities.md) | [39](countries/MM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Myanmar) |
 | [Namibia](countries/NA/) (`NA`) | [7](countries/NA/cities.md) | [67](countries/NA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Namibia) |
 | [Nauru](countries/NR/) (`NR`) | [6](countries/NR/cities.md) | [6](countries/NR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Nauru) |
@@ -294,7 +294,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Slovenia](countries/SI/) (`SI`) | [18](countries/SI/cities.md) | [45](countries/SI/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Slovenia) |
 | [Solomon Islands](countries/SB/) (`SB`) | [9](countries/SB/cities.md) | [20](countries/SB/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Solomon%20Islands) |
 | [Somalia](countries/SO/) (`SO`) | [10](countries/SO/cities.md) | [24](countries/SO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Somalia) |
-| [South Africa](countries/ZA/) (`ZA`) | [12](countries/ZA/cities.md) | [126](countries/ZA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=South%20Africa) |
+| [South Africa](countries/ZA/) (`ZA`) | [12](countries/ZA/cities.md) | [131](countries/ZA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=South%20Africa) |
 | [South Georgia and the South Sandwich Islands](countries/GS/) (`GS`) | [0](countries/GS/cities.md) | [23](countries/GS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=South%20Georgia%20and%20the%20South%20Sandwich%20Islands) |
 | [South Korea](countries/KR/) (`KR`) | [82](countries/KR/cities.md) | [285](countries/KR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=South%20Korea) |
 | [South Sudan](countries/SS/) (`SS`) | [10](countries/SS/cities.md) | [30](countries/SS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=South%20Sudan) |
@@ -337,7 +337,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Wallis and Futuna](countries/WF/) (`WF`) | [4](countries/WF/cities.md) | [15](countries/WF/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Wallis%20and%20Futuna) |
 | [Western Sahara](countries/EH/) (`EH`) | [4](countries/EH/cities.md) | [5](countries/EH/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Western%20Sahara) |
 | [Yemen](countries/YE/) (`YE`) | [10](countries/YE/cities.md) | [34](countries/YE/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Yemen) |
-| [Zambia](countries/ZM/) (`ZM`) | [5](countries/ZM/cities.md) | [55](countries/ZM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Zambia) |
+| [Zambia](countries/ZM/) (`ZM`) | [5](countries/ZM/cities.md) | [57](countries/ZM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Zambia) |
 | [Zimbabwe](countries/ZW/) (`ZW`) | [6](countries/ZW/cities.md) | [55](countries/ZW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Zimbabwe) |
 | [Åland Islands](countries/AX/) (`AX`) | [3](countries/AX/cities.md) | [10](countries/AX/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=%C3%85land%20Islands) |
 

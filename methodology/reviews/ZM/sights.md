@@ -661,3 +661,5 @@
 - Desk-based provisional judgment, no independent factual verification.
 - Qualitative comparison leads for the primary category (not individually recalibrated): Galapagos (Ecuador), Namib Sand Sea (Namibia), Plitvice (Croatia), Cocos Island (Costa Rica).
 - Core overall 84.65/100 retained; all other fields unchanged. Unselected categories are not asserted applicable. No current access or encounter guarantee.
+
+- [Pass 1062 individual reviews](sights-pass-1062.md)

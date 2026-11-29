@@ -540,3 +540,5 @@
 - [YAML](../../../countries/MZ/sights/quirimbas-archipelago.yaml) · **source-linked-unverified** · wildlife null → 9.3/10. ANAC identifies reef fish, turtles, dolphins, dugongs and rays in the park's island subset. The archipelago rating excludes mainland wildlife from the broader biosphere reserve; no guaranteed encounters.
 - Comparative context: Aldabra (9.8), Galápagos (9.9), Belize Barrier Reef (9.5), Banc d’Arguin (9.7): compare concentrated wildlife with breadth of habitats. Indexed source reviewed 2026-11-28: https://www.anac.gov.mz/en/parques/quirimbas/
 - Core ratings and other fields unchanged; access restrictions not a penalty.
+
+- [Pass 1062 individual reviews](sights-pass-1062.md)

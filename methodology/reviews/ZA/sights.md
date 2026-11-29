@@ -2705,3 +2705,5 @@ Independent coordinates, peer YAML, global calibration and full Python validatio
 - [Pass 1049 grouped-backlog individual review](sights-pass-1049.md)
 
 - [Pass 1050 grouped-backlog individual review](sights-pass-1050.md)
+
+- [Pass 1062 individual reviews](sights-pass-1062.md)

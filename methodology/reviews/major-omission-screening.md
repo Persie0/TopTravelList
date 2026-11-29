@@ -106,3 +106,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1061 — Southern Africa
 
 - AO, NA, BW, ZW: [four-country short screening](worldwide-major-omission-pass-1061.md). Seven new records including four Angolan parks, Namibian tentative Okavango aggregate and Daan Viljoen, and Zimbabwe Mana Pools–Sapi–Chewore ensemble. Further tentative and local scopes remain open. Fresh screened count 47/250 upon publication. Not exhaustive.
+
+## Pass 1062 — Southern Africa
+
+- ZM, MW, MZ, ZA: [four-country short screening](worldwide-major-omission-pass-1062.md). Eight additions including Zambian parks, Quirimbas National Park and five South African individual sights. Malawi no major identified omission within reviewed sources. Fresh screened count 51/250 upon publication. Not exhaustive.
