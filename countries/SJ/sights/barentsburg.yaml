@@ -1,0 +1,16 @@
+id: sight-sj-barentsburg
+name: "Barentsburg Historic Mining Settlement"
+location:
+  country_code: SJ
+  latitude: 78.06202
+  longitude: 14.214368
+scores:
+  impact: 8.3
+  uniqueness: 8.7
+  significance: 8.8
+  experience: 8.3
+  depth: 8.4
+  categories:
+    history: 9.0
+    culture: 8.9
+    architecture: 8.5

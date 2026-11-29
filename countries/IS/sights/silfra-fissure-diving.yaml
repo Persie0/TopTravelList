@@ -1,0 +1,16 @@
+id: sight-is-silfra-fissure-diving
+name: "Silfra Fissure Snorkelling and Scuba Diving"
+location:
+  country_code: IS
+  latitude: 64.25498
+  longitude: -21.12442
+scores:
+  impact: 9.3
+  uniqueness: 9.6
+  significance: 9.0
+  experience: 9.3
+  depth: 8.5
+  categories:
+    nature: 9.4
+    adventure: 9.4
+    photography: 9.4
