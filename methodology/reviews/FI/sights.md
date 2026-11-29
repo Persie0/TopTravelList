@@ -1105,3 +1105,7 @@ All 20 city and 55 sight vectors screened; the 28 missing national parks remain 
 - [sunila](../../../countries/FI/sights/sunila.yaml): 7.8/8.6/8.8/8.0/7.8 = **82.30**. Guided residential-area architecture and interpreted Kantola visit; factory and main office explicitly inaccessible. [Source](https://visit.alvaraalto.fi/en/destinations/sunila-pulp-mill-and-residential-area/).
 
 Compare each against current [Villa Tugendhat (CZ)](../../../countries/CZ/sights/villa-tugendhat.yaml) 8.8/9.3/9.4/8.7/7.8 (exceptional individual modernist house), [Hundertwasserhaus (AT)](../../../countries/AT/sights/hundertwasserhaus.yaml) 8.1/9.0/8.4/7.6/5.8 (bounded exterior housing architecture), [Modernist Kaunas (LT)](../../../countries/LT/sights/modernist-kaunas.yaml) 8.8/9.2/9.3/8.8/9.0 (broader urban ensemble), and [Tartu Observatory (EE)](../../../countries/EE/sights/tartu-observatory.yaml) 7.7/8.7/9.1/8.0/7.7 (interpreted public building). The multi-building civic centre and campus have broader architecture exploration than individual venues; Sunila receives no factory access credit. No score of 9.5+ added. Kela tours are explicitly [suspended](https://visit.alvaraalto.fi/en/destinations/national-pensions-institute-head-office/); leave it unassessed rather than treating a working customer-service hall as a tourist route. Church of Three Crosses remains unassessed pending access evidence, as does tentative Saimaa. Remaining national park inventory gap unchanged.
+
+## Pass 1068 additions
+
+- [Individual decisions](sights-pass-1068.md)

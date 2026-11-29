@@ -1,0 +1,16 @@
+id: sight-sj-beerenberg
+name: "Beerenberg Volcano"
+location:
+  country_code: SJ
+  latitude: 71.082
+  longitude: -8.155
+scores:
+  impact: 9.1
+  uniqueness: 9.2
+  significance: 9.0
+  experience: 8.6
+  depth: 8.1
+  categories:
+    nature: 9.4
+    photography: 9.2
+    adventure: 9.1

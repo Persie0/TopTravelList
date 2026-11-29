@@ -2091,3 +2091,7 @@ Direct [Vatnajökull UNESCO description](https://whc.unesco.org/en/list/1604) an
 
 - [Pass 1066 individual decisions](sights-pass-1066.md)
 - [Pass 1067 individual decisions](sights-pass-1067.md)
+
+## Pass 1068 additions
+
+- [Individual decisions](sights-pass-1068.md)

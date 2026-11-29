@@ -1374,3 +1374,7 @@ The [Rise of Systematic Biology nomination](https://whc.unesco.org/en/tentativel
 - Approved 10 registry: none.
 - Final decision: provisional V2 editorial assessment; earlier decision: none.
 - Verification still needed: independent corroboration and current access.
+
+## Pass 1068 additions
+
+- [Individual decisions](sights-pass-1068.md)

@@ -1,0 +1,16 @@
+id: sight-is-kerlingarfjoll
+name: "Kerlingarfjöll Mountains and Hveradalir Geothermal Area"
+location:
+  country_code: IS
+  latitude: 64.6465
+  longitude: -19.2791
+scores:
+  impact: 9.2
+  uniqueness: 9.0
+  significance: 8.6
+  experience: 9.0
+  depth: 8.6
+  categories:
+    nature: 9.3
+    photography: 9.5
+    adventure: 9.2

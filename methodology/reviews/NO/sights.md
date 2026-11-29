@@ -1101,3 +1101,7 @@ Inventory scope: all eight inscribed and six tentative UNESCO properties represe
 
 - [Pass 1066 individual decisions](sights-pass-1066.md)
 - [Pass 1067 individual decisions](sights-pass-1067.md)
+
+## Pass 1068 additions
+
+- [Individual decisions](sights-pass-1068.md)

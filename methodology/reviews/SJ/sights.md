@@ -509,3 +509,7 @@ No numerical score or evidence-status changes made by this pass.
 
 - [Pass 1066 individual decisions](sights-pass-1066.md)
 - [Pass 1067 individual decisions](sights-pass-1067.md)
+
+## Pass 1068 additions
+
+- [Individual decisions](sights-pass-1068.md)

@@ -1,0 +1,16 @@
+id: sight-dk-lego-house
+name: "LEGO House Museum and Creative Experience"
+location:
+  country_code: DK
+  latitude: 55.731943
+  longitude: 9.114363
+scores:
+  impact: 8.4
+  uniqueness: 9.0
+  significance: 8.6
+  experience: 9.2
+  depth: 8.6
+  categories:
+    family: 9.5
+    culture: 8.8
+    architecture: 8.9

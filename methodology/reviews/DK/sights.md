@@ -879,3 +879,7 @@
 - Verification still needed: independent GPS and current exhibition scope.
 
 All ten Danish mainland inscribed properties and four tentative nominations represented at property level per [UNESCO](https://whc.unesco.org/en/statesparties/DK/). Greenland and the Faroes remain separate geographic gaps. All 61 records have supporting sources; no claim that every material fact, location or numeric judgment is independently verified. The inventory is selective, not exhaustive. No previously fully assessed core vector or global scoring weight changed.
+
+## Pass 1068 additions
+
+- [Individual decisions](sights-pass-1068.md)
