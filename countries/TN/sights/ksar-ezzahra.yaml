@@ -1,0 +1,17 @@
+id: sight-tn-ksar-ezzahra
+name: Ksar Ezzahra
+location:
+  country_code: TN
+  latitude: 32.81685
+  longitude: 10.56741
+scores:
+  impact: 8.3
+  uniqueness: 8.8
+  significance: 8.4
+  experience: 8.0
+  depth: 7.8
+  categories:
+    architecture: 9.0
+    history: 8.6
+    culture: 8.8
+    photography: 8.9

@@ -1787,3 +1787,23 @@ Peer links and dimensions matched to current ranking rows; individual YAML check
 - Desk-based provisional judgment, no independent factual verification.
 - Qualitative comparison leads for the primary category (not individually recalibrated): Pompeii (Italy), Angkor (Cambodia), Giza (Egypt), Tikal (Guatemala).
 - Core overall 89.15/100 retained; all other fields unchanged. Unselected categories are not asserted applicable. No current access or encounter guarantee.
+
+
+## Tunisia supplemental audits — passes 945–960 (2026-11-29)
+
+- [Pass 945 — individual reviews and reconciliation](sights-pass945.md)
+- [Pass 946 — individual reviews and reconciliation](sights-pass946.md)
+- [Pass 947 — individual reviews and reconciliation](sights-pass947.md)
+- [Pass 948 — individual reviews and reconciliation](sights-pass948.md)
+- [Pass 949 — individual reviews and reconciliation](sights-pass949.md)
+- [Pass 950 — individual reviews and reconciliation](sights-pass950.md)
+- [Pass 951 — individual reviews and reconciliation](sights-pass951.md)
+- [Pass 952 — individual reviews and reconciliation](sights-pass952.md)
+- [Pass 953 — individual reviews and reconciliation](sights-pass953.md)
+- [Pass 954 — individual reviews and reconciliation](sights-pass954.md)
+- [Pass 955 — individual reviews and reconciliation](sights-pass955.md)
+- [Pass 956 — individual reviews and reconciliation](sights-pass956.md)
+- [Pass 957 — individual reviews and reconciliation](sights-pass957.md)
+- [Pass 958 — individual reviews and reconciliation](sights-pass958.md)
+- [Pass 959 — individual reviews and reconciliation](sights-pass959.md)
+- [Pass 960 — individual reviews and reconciliation](sights-pass960.md)

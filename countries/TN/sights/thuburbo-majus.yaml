@@ -1,0 +1,16 @@
+id: sight-tn-thuburbo-majus
+name: Thuburbo Majus Archaeological Site
+location:
+  country_code: TN
+  latitude: 36.400833
+  longitude: 9.904444
+scores:
+  impact: 8.7
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 8.5
+  depth: 8.7
+  categories:
+    architecture: 9.1
+    history: 9.2
+    photography: 8.8

@@ -1,0 +1,17 @@
+id: sight-tn-sidi-toui-national-park
+name: Sidi Toui National Park
+location:
+  country_code: TN
+  latitude: 32.69444
+  longitude: 11.24472
+scores:
+  impact: 7.8
+  uniqueness: 8.5
+  significance: 8.9
+  experience: 7.7
+  depth: 8.1
+  categories:
+    nature: 8.4
+    wildlife: 9.0
+    culture: 8.1
+    photography: 8.1

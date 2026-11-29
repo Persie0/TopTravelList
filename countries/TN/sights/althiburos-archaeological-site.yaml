@@ -1,0 +1,16 @@
+id: sight-tn-althiburos-archaeological-site
+name: Althiburos Archaeological Site
+location:
+  country_code: TN
+  latitude: 35.87387
+  longitude: 8.78543
+scores:
+  impact: 8.2
+  uniqueness: 8.6
+  significance: 9.0
+  experience: 8.0
+  depth: 8.6
+  categories:
+    history: 9.2
+    architecture: 8.7
+    photography: 8.4

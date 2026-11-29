@@ -1,0 +1,16 @@
+id: sight-tn-meninx-archaeological-site
+name: Meninx Archaeological Site
+location:
+  country_code: TN
+  latitude: 33.68713
+  longitude: 10.92313
+scores:
+  impact: 8.0
+  uniqueness: 8.6
+  significance: 9.0
+  experience: 7.7
+  depth: 8.5
+  categories:
+    history: 9.2
+    architecture: 8.3
+    culture: 8.5

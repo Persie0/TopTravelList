@@ -1,0 +1,16 @@
+id: sight-tn-douz-sahara-museum
+name: Douz Sahara Museum
+location:
+  country_code: TN
+  latitude: 33.45219
+  longitude: 9.01837
+scores:
+  impact: 7.9
+  uniqueness: 8.5
+  significance: 8.7
+  experience: 8.2
+  depth: 8.4
+  categories:
+    culture: 9.0
+    history: 8.7
+    family: 8.2

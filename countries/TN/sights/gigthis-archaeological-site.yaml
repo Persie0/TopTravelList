@@ -1,0 +1,16 @@
+id: sight-tn-gigthis-archaeological-site
+name: Gigthis Archaeological Site
+location:
+  country_code: TN
+  latitude: 33.5324
+  longitude: 10.67719
+scores:
+  impact: 8.0
+  uniqueness: 8.4
+  significance: 8.8
+  experience: 7.9
+  depth: 8.3
+  categories:
+    history: 9.1
+    architecture: 8.6
+    photography: 8.2

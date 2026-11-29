@@ -1,0 +1,17 @@
+id: sight-tn-ksar-jouamaa
+name: Ksar Jouamaa
+location:
+  country_code: TN
+  latitude: 33.25119
+  longitude: 10.25841
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 8.6
+  experience: 8.5
+  depth: 8.0
+  categories:
+    architecture: 9.0
+    history: 8.8
+    culture: 8.9
+    photography: 9.0

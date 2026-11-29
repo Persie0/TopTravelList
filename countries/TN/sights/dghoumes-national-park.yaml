@@ -1,0 +1,16 @@
+id: sight-tn-dghoumes-national-park
+name: Dghoumes National Park
+location:
+  country_code: TN
+  latitude: 34.05833
+  longitude: 8.55833
+scores:
+  impact: 8.1
+  uniqueness: 8.5
+  significance: 8.8
+  experience: 8.2
+  depth: 8.3
+  categories:
+    nature: 8.8
+    wildlife: 9.0
+    photography: 8.5

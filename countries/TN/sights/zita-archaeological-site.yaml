@@ -1,0 +1,15 @@
+id: sight-tn-zita-archaeological-site
+name: Zita (Henchir Zian) Archaeological Site
+location:
+  country_code: TN
+  latitude: 33.503895
+  longitude: 11.112905
+scores:
+  impact: 7.3
+  uniqueness: 8.4
+  significance: 8.7
+  experience: 7.2
+  depth: 8.1
+  categories:
+    history: 9.0
+    architecture: 7.8

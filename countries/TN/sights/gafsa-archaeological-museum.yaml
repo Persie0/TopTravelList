@@ -1,0 +1,15 @@
+id: sight-tn-gafsa-archaeological-museum
+name: Gafsa Archaeological Museum
+location:
+  country_code: TN
+  latitude: 34.41598
+  longitude: 8.78717
+scores:
+  impact: 8.0
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 8.2
+  depth: 8.7
+  categories:
+    history: 9.2
+    culture: 8.9

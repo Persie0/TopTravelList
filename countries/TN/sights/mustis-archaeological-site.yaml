@@ -1,0 +1,15 @@
+id: sight-tn-mustis-archaeological-site
+name: Mustis Archaeological Site
+location:
+  country_code: TN
+  latitude: 36.33594
+  longitude: 9.14284
+scores:
+  impact: 7.7
+  uniqueness: 8.4
+  significance: 8.8
+  experience: 7.6
+  depth: 8.3
+  categories:
+    history: 9.0
+    architecture: 8.2

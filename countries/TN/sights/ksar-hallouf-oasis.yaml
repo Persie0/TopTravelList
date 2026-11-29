@@ -1,0 +1,18 @@
+id: sight-tn-ksar-hallouf-oasis
+name: Ksar Hallouf and Oasis
+location:
+  country_code: TN
+  latitude: 33.29125
+  longitude: 10.15869
+scores:
+  impact: 8.6
+  uniqueness: 8.9
+  significance: 8.7
+  experience: 8.2
+  depth: 8.3
+  categories:
+    architecture: 9.1
+    culture: 8.9
+    history: 8.8
+    nature: 8.5
+    photography: 9.1

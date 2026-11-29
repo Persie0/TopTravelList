@@ -1,0 +1,17 @@
+id: sight-tn-boukornine-national-park
+name: Boukornine National Park
+location:
+  country_code: TN
+  latitude: 36.6879669
+  longitude: 10.38824307
+scores:
+  impact: 8.1
+  uniqueness: 8.0
+  significance: 8.5
+  experience: 8.3
+  depth: 8.2
+  categories:
+    nature: 8.7
+    wildlife: 8.3
+    adventure: 8.1
+    photography: 8.4

@@ -1,0 +1,15 @@
+id: sight-tn-salakta-archaeological-museum
+name: Salakta Archaeological Museum
+location:
+  country_code: TN
+  latitude: 35.3925
+  longitude: 11.048889
+scores:
+  impact: 7.8
+  uniqueness: 8.4
+  significance: 8.7
+  experience: 8.0
+  depth: 8.1
+  categories:
+    history: 9.0
+    culture: 8.7

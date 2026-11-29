@@ -1,0 +1,18 @@
+id: sight-tn-la-galite-archipelago
+name: La Galite Archipelago and Marine Protected Area
+location:
+  country_code: TN
+  latitude: 37.5333
+  longitude: 8.9333
+scores:
+  impact: 8.6
+  uniqueness: 8.7
+  significance: 8.8
+  experience: 8.0
+  depth: 8.2
+  categories:
+    nature: 9.0
+    wildlife: 8.7
+    adventure: 8.5
+    photography: 8.9
+    history: 8.2

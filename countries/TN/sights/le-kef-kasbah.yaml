@@ -1,0 +1,16 @@
+id: sight-tn-le-kef-kasbah
+name: Le Kef Kasbah
+location:
+  country_code: TN
+  latitude: 36.181957
+  longitude: 8.712694
+scores:
+  impact: 8.6
+  uniqueness: 8.3
+  significance: 8.6
+  experience: 8.4
+  depth: 8.1
+  categories:
+    architecture: 8.9
+    history: 8.9
+    photography: 8.9

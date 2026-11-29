@@ -1,0 +1,15 @@
+id: sight-tn-sfax-archaeological-museum
+name: Sfax Archaeological Museum
+location:
+  country_code: TN
+  latitude: 34.732222
+  longitude: 10.763889
+scores:
+  impact: 8.1
+  uniqueness: 8.3
+  significance: 8.6
+  experience: 8.4
+  depth: 8.5
+  categories:
+    history: 8.9
+    culture: 8.7

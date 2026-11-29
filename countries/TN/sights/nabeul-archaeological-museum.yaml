@@ -1,0 +1,15 @@
+id: sight-tn-nabeul-archaeological-museum
+name: Nabeul Archaeological Museum
+location:
+  country_code: TN
+  latitude: 36.450833
+  longitude: 10.736389
+scores:
+  impact: 8.5
+  uniqueness: 8.8
+  significance: 8.8
+  experience: 8.4
+  depth: 8.7
+  categories:
+    history: 9.1
+    culture: 9.0
