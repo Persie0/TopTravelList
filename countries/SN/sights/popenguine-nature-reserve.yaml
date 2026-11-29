@@ -1,0 +1,16 @@
+id: sight-sn-popenguine-nature-reserve
+name: "Popenguine Nature Reserve"
+location:
+  country_code: SN
+  latitude: 14.54141
+  longitude: -17.10465
+scores:
+  impact: 8.2
+  uniqueness: 8.2
+  significance: 8.4
+  experience: 8.5
+  depth: 8
+  categories:
+    nature: 8.8
+    wildlife: 8.5
+    adventure: 8.4

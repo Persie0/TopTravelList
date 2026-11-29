@@ -1,0 +1,16 @@
+id: sight-sn-ndiael-wildlife-reserve
+name: "Ndiaël Wildlife Reserve"
+location:
+  country_code: SN
+  latitude: 16.25
+  longitude: -16
+scores:
+  impact: 8.3
+  uniqueness: 8.6
+  significance: 8.9
+  experience: 8.2
+  depth: 8.4
+  categories:
+    wildlife: 9.2
+    nature: 9
+    photography: 8.7
