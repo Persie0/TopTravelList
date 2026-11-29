@@ -6176,3 +6176,5 @@ Rowley Shoals deferred: AIMS reports 61–90% coral mortality across monitored s
 - Indexed source excerpts reviewed 2026-11-28: https://whc.unesco.org/en/tentativelists/6698/
 - Qualitative comparison leads for the primary category (not individually recalibrated): Pompeii (Italy), Angkor (Cambodia), Giza (Egypt), Tikal (Guatemala).
 - Core overall 83.55/100 retained; all other fields unchanged. Unselected categories are not asserted applicable. No current access or encounter guarantee.
+
+- [Pass 1047 grouped-backlog individual review](sights-pass-1047.md)

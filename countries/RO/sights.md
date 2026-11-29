@@ -2,7 +2,7 @@
 
 # Romania (RO) — Sights & attractions ranking
 
-**59 ranked** · **0 unassessed** · **59 total** · Worldwide scoring **v2**
+**60 ranked** · **0 unassessed** · **60 total** · Worldwide scoring **v2**
 
 [Other ranking](cities.md) · [Worldwide scoring rules](../../rules.md) · [Scoring weights](../../methodology/scoring.json) · [Source YAML](sights/)
 
@@ -10,7 +10,7 @@ This is the **complete ranking for this country's available dataset**, using abs
 
 **Core dimensions (out of 10):** I = Impact (30%), U = Uniqueness (25%), S = Significance (20%), E = Experience (15%), D = Depth (10%). Click a destination for its source YAML, its **Google Maps** name-and-country search, or its GPS coordinates for a representative map point. Locations are approximate representative points, not necessarily entrance coordinates.
 
-## Complete ranked list (59)
+## Complete ranked list (60)
 
 | Rank | Destination (click for YAML) | Type | Overall /100 | Categories /10 (best first) | I / U / S / E / D | GPS → Google Maps | Name + country search |
 | ---: | --- | --- | ---: | --- | --- | --- | --- |
@@ -67,12 +67,13 @@ This is the **complete ranking for this country's available dataset**, using abs
 | 51 | [Densuș Church](sights/densus.yaml) | Religious site | **85.55** | **Architecture 9.2**, **History 9.2** | 8.4 / 9.0 / 9.0 / 8.3 / 7.4 | [45.583, 22.804](https://www.google.com/maps/search/?api=1&query=45.583,22.804) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Densu%C8%99%20Church%2C%20Romania) |
 | 51 | [Măcin Mountains National Park](sights/macin.yaml) | Park / reserve | **85.55** | **Nature 9.1**, **Photography 8.8**, **Wildlife 8.8** | 8.4 / 8.7 / 8.6 / 8.6 / 8.5 | [45.18, 28.25](https://www.google.com/maps/search/?api=1&query=45.18,28.25) | [Google Maps](https://www.google.com/maps/search/?api=1&query=M%C4%83cin%20Mountains%20National%20Park%2C%20Romania) |
 | 53 | [Jiu Gorge National Park](sights/jiu-gorge.yaml) | Park / reserve | **85.15** | **Nature 9.0**, **Photography 8.9**, **Adventure 8.8** | 8.5 / 8.5 / 8.5 / 8.6 / 8.5 | [45.29, 23.37](https://www.google.com/maps/search/?api=1&query=45.29,23.37) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Jiu%20Gorge%20National%20Park%2C%20Romania) |
-| 54 | [Cucuteni–Trypillia Civilization (Romanian tentative components)](sights/cucuteni-trypillia.yaml) | Attraction | **84.75** | **History 9.4** | 7.8 / 9.0 / 9.3 / 7.9 / 8.4 | [47.25, 26.93](https://www.google.com/maps/search/?api=1&query=47.25,26.93) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Cucuteni%E2%80%93Trypillia%20Civilization%20%28Romanian%20tentative%20components%29%2C%20Romania) |
-| 55 | [Danube Limes (Romanian tentative components)](sights/danube-limes.yaml) | Attraction | **84.30** | **History 9.3** | 8.0 / 8.7 / 9.2 / 8.1 / 8.0 | [44.9, 28.1](https://www.google.com/maps/search/?api=1&query=44.9,28.1) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Danube%20Limes%20%28Romanian%20tentative%20components%29%2C%20Romania) |
-| 56 | [Oltenian fortified manor houses (tentative serial property)](sights/cules.yaml) | Attraction | **83.85** | **Architecture 9.0**, **History 8.9** | 8.0 / 8.6 / 8.7 / 8.3 / 8.5 | [44.9, 24.0](https://www.google.com/maps/search/?api=1&query=44.9,24.0) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Oltenian%20fortified%20manor%20houses%20%28tentative%20serial%20property%29%2C%20Romania) |
-| 57 | [Basarabi-Murfatlar rock-cut ensemble](sights/basarabi.yaml) | Attraction | **82.45** | **History 9.2** | 7.8 / 8.9 / 9.0 / 7.4 / 7.7 | [44.17, 28.4](https://www.google.com/maps/search/?api=1&query=44.17,28.4) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Basarabi-Murfatlar%20rock-cut%20ensemble%2C%20Romania) |
-| 58 | [Sânpetru paleontological site](sights/sanpetru-fossils.yaml) | Attraction | **82.25** | **History 8.9**, **Nature 8.8** | 7.4 / 8.8 / 9.0 / 7.7 / 8.5 | [45.62, 22.96](https://www.google.com/maps/search/?api=1&query=45.62,22.96) | [Google Maps](https://www.google.com/maps/search/?api=1&query=S%C3%A2npetru%20paleontological%20site%2C%20Romania) |
-| 59 | [Movile Cave](sights/movile-cave.yaml) | Cave | **82.15** | **Nature 9.4** | 7.4 / 9.5 / 9.4 / 6.8 / 7.2 | [43.82, 28.56](https://www.google.com/maps/search/?api=1&query=43.82,28.56) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Movile%20Cave%2C%20Romania) |
+| 54 | [Pelișor Castle](sights/pelisor-castle.yaml) | Palace / castle | **84.85** | **Architecture 8.9**, **Culture 8.7**, **History 8.7**, Photography 8.6 | 8.6 / 8.5 / 8.4 / 8.6 / 8.1 | [45.36046, 25.53908](https://www.google.com/maps/search/?api=1&query=45.36046,25.53908) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Peli%C8%99or%20Castle%2C%20Romania) |
+| 55 | [Cucuteni–Trypillia Civilization (Romanian tentative components)](sights/cucuteni-trypillia.yaml) | Attraction | **84.75** | **History 9.4** | 7.8 / 9.0 / 9.3 / 7.9 / 8.4 | [47.25, 26.93](https://www.google.com/maps/search/?api=1&query=47.25,26.93) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Cucuteni%E2%80%93Trypillia%20Civilization%20%28Romanian%20tentative%20components%29%2C%20Romania) |
+| 56 | [Danube Limes (Romanian tentative components)](sights/danube-limes.yaml) | Attraction | **84.30** | **History 9.3** | 8.0 / 8.7 / 9.2 / 8.1 / 8.0 | [44.9, 28.1](https://www.google.com/maps/search/?api=1&query=44.9,28.1) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Danube%20Limes%20%28Romanian%20tentative%20components%29%2C%20Romania) |
+| 57 | [Oltenian fortified manor houses (tentative serial property)](sights/cules.yaml) | Attraction | **83.85** | **Architecture 9.0**, **History 8.9** | 8.0 / 8.6 / 8.7 / 8.3 / 8.5 | [44.9, 24.0](https://www.google.com/maps/search/?api=1&query=44.9,24.0) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Oltenian%20fortified%20manor%20houses%20%28tentative%20serial%20property%29%2C%20Romania) |
+| 58 | [Basarabi-Murfatlar rock-cut ensemble](sights/basarabi.yaml) | Attraction | **82.45** | **History 9.2** | 7.8 / 8.9 / 9.0 / 7.4 / 7.7 | [44.17, 28.4](https://www.google.com/maps/search/?api=1&query=44.17,28.4) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Basarabi-Murfatlar%20rock-cut%20ensemble%2C%20Romania) |
+| 59 | [Sânpetru paleontological site](sights/sanpetru-fossils.yaml) | Attraction | **82.25** | **History 8.9**, **Nature 8.8** | 7.4 / 8.8 / 9.0 / 7.7 / 8.5 | [45.62, 22.96](https://www.google.com/maps/search/?api=1&query=45.62,22.96) | [Google Maps](https://www.google.com/maps/search/?api=1&query=S%C3%A2npetru%20paleontological%20site%2C%20Romania) |
+| 60 | [Movile Cave](sights/movile-cave.yaml) | Cave | **82.15** | **Nature 9.4** | 7.4 / 9.5 / 9.4 / 6.8 / 7.2 | [43.82, 28.56](https://www.google.com/maps/search/?api=1&query=43.82,28.56) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Movile%20Cave%2C%20Romania) |
 
 ---
 

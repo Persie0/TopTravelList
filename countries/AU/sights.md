@@ -2,7 +2,7 @@
 
 # Australia (AU) — Sights & attractions ranking
 
-**222 ranked** · **0 unassessed** · **222 total** · Worldwide scoring **v2**
+**223 ranked** · **0 unassessed** · **223 total** · Worldwide scoring **v2**
 
 [Other ranking](cities.md) · [Worldwide scoring rules](../../rules.md) · [Scoring weights](../../methodology/scoring.json) · [Source YAML](sights/)
 
@@ -10,7 +10,7 @@ This is the **complete ranking for this country's available dataset**, using abs
 
 **Core dimensions (out of 10):** I = Impact (30%), U = Uniqueness (25%), S = Significance (20%), E = Experience (15%), D = Depth (10%). Click a destination for its source YAML, its **Google Maps** name-and-country search, or its GPS coordinates for a representative map point. Locations are approximate representative points, not necessarily entrance coordinates.
 
-## Complete ranked list (222)
+## Complete ranked list (223)
 
 | Rank | Destination (click for YAML) | Type | Overall /100 | Categories /10 (best first) | I / U / S / E / D | GPS → Google Maps | Name + country search |
 | ---: | --- | --- | ---: | --- | --- | --- | --- |
@@ -234,8 +234,9 @@ This is the **complete ranking for this country's available dataset**, using abs
 | 218 | [Workers’ Assembly Halls (Australia)](sights/workers-assembly-halls.yaml) | Attraction | **83.55** | **History 9.2**, **Culture 8.8**, **Architecture 8.6** | 7.9 / 8.7 / 9.0 / 8.2 / 7.8 | [-37.806, 144.965](https://www.google.com/maps/search/?api=1&query=-37.806,144.965) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Workers%E2%80%99%20Assembly%20Halls%20%28Australia%29%2C%20Australia) |
 | 219 | [Cable Beach (Broome)](sights/cable-beach.yaml) | Beach / bay | **83.30** | **Beaches 9.0**, **Photography 9.0**, **Relaxation 8.8** | 8.7 / 8.2 / 7.8 / 8.8 / 7.9 | [-17.84911, 122.21047](https://www.google.com/maps/search/?api=1&query=-17.84911,122.21047) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Cable%20Beach%20%28Broome%29%2C%20Australia) |
 | 220 | [Blue Lake / Warwar (Mount Gambier)](sights/blue-lake-warwar.yaml) | Lake | **83.25** | **Photography 8.8**, **Nature 8.7** | 8.4 / 8.5 / 8.2 / 8.4 / 7.8 | [-37.84655, 140.7713](https://www.google.com/maps/search/?api=1&query=-37.84655,140.7713) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Blue%20Lake%20%2F%20Warwar%20%28Mount%20Gambier%29%2C%20Australia) |
-| 221 | [Bondi Beach](sights/bondi-beach.yaml) | Beach / bay | **81.95** | **Beaches 9.0**, **Photography 8.7**, **Relaxation 8.7** | 8.5 / 8.0 / 7.6 / 8.9 / 7.9 | [-33.8915, 151.2767](https://www.google.com/maps/search/?api=1&query=-33.8915,151.2767) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Bondi%20Beach%2C%20Australia) |
-| 222 | [Parramatta Female Factory and Institutions Precinct](sights/parramatta-female-factory.yaml) | Attraction | **80.50** | **History 9.1**, **Architecture 8.2** | 7.5 / 8.5 / 8.9 / 7.7 / 7.4 | [-33.802814, 150.999944](https://www.google.com/maps/search/?api=1&query=-33.802814,150.999944) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Parramatta%20Female%20Factory%20and%20Institutions%20Precinct%2C%20Australia) |
+| 221 | [Umpherston Sinkhole / Balumbul](sights/umpherston-sinkhole-balumbul.yaml) | Attraction | **82.10** | **Photography 9.0**, **Nature 8.5**, **Relaxation 8.2** | 8.5 / 8.6 / 7.6 / 8.4 / 7.3 | [-37.8388, 140.80852](https://www.google.com/maps/search/?api=1&query=-37.8388,140.80852) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Umpherston%20Sinkhole%20%2F%20Balumbul%2C%20Australia) |
+| 222 | [Bondi Beach](sights/bondi-beach.yaml) | Beach / bay | **81.95** | **Beaches 9.0**, **Photography 8.7**, **Relaxation 8.7** | 8.5 / 8.0 / 7.6 / 8.9 / 7.9 | [-33.8915, 151.2767](https://www.google.com/maps/search/?api=1&query=-33.8915,151.2767) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Bondi%20Beach%2C%20Australia) |
+| 223 | [Parramatta Female Factory and Institutions Precinct](sights/parramatta-female-factory.yaml) | Attraction | **80.50** | **History 9.1**, **Architecture 8.2** | 7.5 / 8.5 / 8.9 / 7.7 / 7.4 | [-33.802814, 150.999944](https://www.google.com/maps/search/?api=1&query=-33.802814,150.999944) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Parramatta%20Female%20Factory%20and%20Institutions%20Precinct%2C%20Australia) |
 
 ---
 

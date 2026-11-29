@@ -2191,3 +2191,5 @@ Impact, Uniqueness, Significance, Experience, Depth (worldwide v2 core fields).
 - Approved 10 registry: none.
 - Final decision: provisional V2 editorial assessment; earlier decision: none.
 - Verification still needed: independent corroboration and current access.
+
+- [Pass 1047 grouped-backlog individual review](sights-pass-1047.md)
