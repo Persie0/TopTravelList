@@ -1,0 +1,16 @@
+id: sight-cm-ebodje-turtle-ecotourism
+name: "Ebodjé Community Marine Turtle Conservation and Ecotourism"
+location:
+  country_code: CM
+  latitude: 2.57
+  longitude: 9.83
+scores:
+  impact: 8.5
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 8.6
+  depth: 8.2
+  categories:
+    wildlife: 9.4
+    nature: 9.2
+    culture: 8.8

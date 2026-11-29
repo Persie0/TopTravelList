@@ -128,7 +128,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Burundi](countries/BI/) (`BI`) | [12](countries/BI/cities.md) | [36](countries/BI/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Burundi) |
 | [Cabo Verde](countries/CV/) (`CV`) | [24](countries/CV/cities.md) | [47](countries/CV/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Cabo%20Verde) |
 | [Cambodia](countries/KH/) (`KH`) | [72](countries/KH/cities.md) | [260](countries/KH/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Cambodia) |
-| [Cameroon](countries/CM/) (`CM`) | [10](countries/CM/cities.md) | [41](countries/CM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Cameroon) |
+| [Cameroon](countries/CM/) (`CM`) | [10](countries/CM/cities.md) | [50](countries/CM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Cameroon) |
 | [Canada](countries/CA/) (`CA`) | [16](countries/CA/cities.md) | [384](countries/CA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Canada) |
 | [Cayman Islands](countries/KY/) (`KY`) | [2](countries/KY/cities.md) | [36](countries/KY/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Cayman%20Islands) |
 | [Central African Republic](countries/CF/) (`CF`) | [10](countries/CF/cities.md) | [25](countries/CF/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Central%20African%20Republic) |
