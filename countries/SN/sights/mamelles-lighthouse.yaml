@@ -1,0 +1,16 @@
+id: sight-sn-mamelles-lighthouse
+name: "Mamelles Lighthouse"
+location:
+  country_code: SN
+  latitude: 14.723806
+  longitude: -17.501833
+scores:
+  impact: 8.3
+  uniqueness: 8
+  significance: 8
+  experience: 8.5
+  depth: 7.2
+  categories:
+    photography: 9.1
+    history: 8.5
+    architecture: 8.1

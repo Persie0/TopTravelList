@@ -1,0 +1,16 @@
+id: sight-sn-mupho-photography-museum
+name: "Saint-Louis MuPho Photography Museum"
+location:
+  country_code: SN
+  latitude: 16.02778
+  longitude: -16.504
+scores:
+  impact: 8
+  uniqueness: 8.6
+  significance: 8.8
+  experience: 8.3
+  depth: 8.4
+  categories:
+    culture: 9.1
+    history: 9
+    photography: 9.3
