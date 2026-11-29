@@ -1,0 +1,16 @@
+id: sight-ao-chiloango-estuary-mangroves
+name: "Chiloango Estuary and Mangroves"
+location:
+  country_code: AO
+  latitude: -5.2
+  longitude: 12.13333
+scores:
+  impact: 8.0
+  uniqueness: 8.5
+  significance: 9.0
+  experience: 6.7
+  depth: 8.0
+  categories:
+    nature: 9.2
+    wildlife: 8.8
+    photography: 8.5
