@@ -1,0 +1,18 @@
+id: sight-ma-al-hoceima-national-park
+name: "Al Hoceima National Park"
+location:
+  country_code: MA
+  latitude: 35.16609
+  longitude: -4.13082
+scores:
+  impact: 8.8
+  uniqueness: 8.6
+  significance: 8.8
+  experience: 8.6
+  depth: 8.7
+  categories:
+    nature: 9.2
+    photography: 9.0
+    wildlife: 8.8
+    adventure: 8.6
+    beaches: 8.6
