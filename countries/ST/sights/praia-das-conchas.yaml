@@ -1,0 +1,17 @@
+id: sight-st-praia-das-conchas
+name: "Praia das Conchas Beach"
+location:
+  country_code: ST
+  latitude: 0.40696
+  longitude: 6.62138
+scores:
+  impact: 8.0
+  uniqueness: 7.9
+  significance: 7.0
+  experience: 8.2
+  depth: 7.0
+  categories:
+    beaches: 8.6
+    nature: 8.5
+    photography: 8.3
+    relaxation: 8.2
