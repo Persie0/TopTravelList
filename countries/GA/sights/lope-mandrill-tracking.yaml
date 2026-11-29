@@ -1,0 +1,16 @@
+id: sight-ga-lope-mandrill-tracking
+name: "Lopé Authorized Wild Mandrill Tracking"
+location:
+  country_code: GA
+  latitude: -0.1
+  longitude: 11.6
+scores:
+  impact: 9.3
+  uniqueness: 9.7
+  significance: 9.5
+  experience: 9.0
+  depth: 8.8
+  categories:
+    wildlife: 9.8
+    nature: 9.5
+    adventure: 9.2

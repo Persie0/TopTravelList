@@ -1,0 +1,16 @@
+id: sight-ga-gabon-atlantic-whale-watching
+name: "Port-Gentil Atlantic Humpback Whale Watching"
+location:
+  country_code: GA
+  latitude: -0.72
+  longitude: 8.78
+scores:
+  impact: 9.0
+  uniqueness: 8.9
+  significance: 9.3
+  experience: 9.2
+  depth: 8.6
+  categories:
+    wildlife: 9.6
+    nature: 9.4
+    photography: 9.2

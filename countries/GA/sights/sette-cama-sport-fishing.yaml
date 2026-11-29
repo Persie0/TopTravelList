@@ -1,0 +1,15 @@
+id: sight-ga-sette-cama-sport-fishing
+name: "Sette Cama Regulated Coastal and Estuary Sport Fishing"
+location:
+  country_code: GA
+  latitude: -2.53
+  longitude: 9.76
+scores:
+  impact: 9.0
+  uniqueness: 9.3
+  significance: 8.8
+  experience: 9.4
+  depth: 9.0
+  categories:
+    adventure: 9.6
+    nature: 9.3
