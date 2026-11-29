@@ -1,15 +1,16 @@
 id: sight-ao-mount-moco
-name: "Mount Moco"
+name: "Mount Moco and Afromontane Forest Conservation Area"
 location:
   country_code: AO
   latitude: -12.462025
   longitude: 15.176721
 scores:
   impact: 8.6
-  uniqueness: 8.4
-  significance: 8.5
+  uniqueness: 9.0
+  significance: 9.3
   experience: 8.2
-  depth: 8.0
+  depth: 8.7
   categories:
-    nature: 9.1
+    nature: 9.4
+    wildlife: 9.5
     adventure: 8.7

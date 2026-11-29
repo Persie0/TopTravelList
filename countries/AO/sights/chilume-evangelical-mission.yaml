@@ -1,0 +1,16 @@
+id: sight-ao-chilume-evangelical-mission
+name: "Chilume Evangelical Mission"
+location:
+  country_code: AO
+  latitude: -12.21667
+  longitude: 15.86667
+scores:
+  impact: 7.2
+  uniqueness: 8.4
+  significance: 8.8
+  experience: 7.2
+  depth: 7.9
+  categories:
+    history: 9.0
+    culture: 8.8
+    architecture: 7.8
