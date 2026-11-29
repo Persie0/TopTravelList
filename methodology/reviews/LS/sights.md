@@ -768,3 +768,48 @@
 - GPS -30.405128, 27.643236: representative point.
 - Worldwide ranking-row peers: [bulembu-museum (SZ)](../../../countries/SZ/sights/bulembu-museum.yaml); [phuthadikobo-museum (BW)](../../../countries/BW/sights/phuthadikobo-museum.yaml); [national-history-museum-mahebourg (MU)](../../../countries/MU/sights/national-history-museum-mahebourg.yaml); [stuebing-open-air-museum (AT)](../../../countries/AT/sights/stuebing-open-air-museum.yaml). Greater architectural distinctiveness than Bulembu, Phuthadikobo and Mahebourg but smaller collections; below Stübing for historical breadth and interpretation. Individual peer YAML verification pending.
 - I/U/S/E/D: 7.4 / 8.6 / 8.3 / 7.6 / 7.2; overall 78.90/100. Categories provisional; no 9.5+ fields.
+
+
+## sight-ls-quthing-dinosaur-footprints — Quthing Dinosaur Footprints — 2026-11-29 (pass 882)
+
+- [YAML](../../../countries/LS/sights/quthing-dinosaur-footprints.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Dedicated protected trackway near Quthing, distinct from Subeng, Morija and Masitise museum. [Tourism authority](https://www.visitlesotho.org.ls/place-to-visit/quthing-dinosaur-footprint), [independent visitor guide and published GPS](https://www.getaway.co.za/activities/getaway-guide-southern-lesotho-dinosaur-tracks/). Coordinates converted from degrees and decimal minutes. Avoid precise age/species claim pending specialist source; no opening-hour guarantee.
+- GPS -30.3952, 27.693017: representative point.
+- Worldwide ranking-row peers: [karoo-national-park (ZA)](../../../countries/ZA/sights/karoo-national-park.yaml); [origins-centre (ZA)](../../../countries/ZA/sights/origins-centre.yaml); [wildebeest-kuil (ZA)](../../../countries/ZA/sights/wildebeest-kuil.yaml); [nsangwini-rock-art (SZ)](../../../countries/SZ/sights/nsangwini-rock-art.yaml). Smaller fossil interpretation than Karoo National Park and Origins Centre; more narrowly scoped than Wildebeest Kuil, greater fossil distinctiveness than Nsangwini's unrelated rock art. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.5 / 8.5 / 8.4 / 7.7 / 7; overall 79.10/100. Categories provisional.
+
+
+## sight-ls-tsatsane-valley-rock-art — Tsatsane Valley Rock Art — 2026-11-29 (pass 882)
+
+- [YAML](../../../countries/LS/sights/tsatsane-valley-rock-art.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Four prehistoric art sites and associated cultural landscape, group all panels, not a separate vulture colony attraction. [Tourism authority](https://www.visitlesotho.org.ls/place-to-visit/quthing-valley-4x4), [southern route](https://www.visitlesotho.org.ls/place-to-visit/southern-rustic-route), [Mount Moorosi town proxy](https://www.geodatos.net/en/coordinates/lesotho/mount-moorosi). No precise vulnerable rock art locations; guides and current access unverified.
+- GPS -30.2731, 27.87076: representative point.
+- Worldwide ranking-row peers: [tsodilo-hills (BW)](../../../countries/BW/sights/tsodilo-hills.yaml); [wildebeest-kuil (ZA)](../../../countries/ZA/sights/wildebeest-kuil.yaml); [lepokole-hills (BW)](../../../countries/BW/sights/lepokole-hills.yaml); [nsangwini-rock-art (SZ)](../../../countries/SZ/sights/nsangwini-rock-art.yaml). Below Tsodilo in international significance, Wildebeest Kuil in interpretation and Lepokole in verified scope; multi-site breadth slightly exceeds Nsangwini but access is less established. Independent peer YAML verification pending.
+- I/U/S/E/D: 8 / 8.7 / 8.5 / 7.7 / 7.8; overall 82.10/100. Categories provisional.
+
+
+## sight-ls-malealea-semonkong-pony-trek — Malealea–Semonkong Basotho Pony Trek — 2026-11-29 (pass 882)
+
+- [YAML](../../../countries/LS/sights/malealea-semonkong-pony-trek.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Multi-day point-to-point horseback route with village overnights, separate from ordinary Malealea Gorge day hikes and Maletsunyane viewpoint/abseil. [Tourism authority itinerary](https://www.visitlesotho.org.ls/place-to-visit/central-pony-trek-hiking), [trek provider](https://www.malealeatours.com/activities/pony-trekking), [mapped lodge start proxy](https://mapcarta.com/W159396868). Score journey rather than lodging; community consent and animal welfare essential, no specific trip availability.
+- GPS -29.82789, 27.60024: representative point.
+- Worldwide ranking-row peers: [ngwempisi-wilderness (SZ)](../../../countries/SZ/sights/ngwempisi-wilderness.yaml); [moremi-gorge (BW)](../../../countries/BW/sights/moremi-gorge.yaml); [mai-chau-valley (VN)](../../../countries/VN/sights/mai-chau-valley.yaml); [muong-hoa-valley (VN)](../../../countries/VN/sights/muong-hoa-valley.yaml). Greater cultural immersion and route depth than Ngwempisi and Moremi Gorge; comparable landscape immersion to Mai Chau and Muong Hoa, more distinctive horseback travel but lower accessibility. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.6 / 9.1 / 8.6 / 8.9 / 9; overall 88.10/100. Categories provisional.
+
+
+## sight-ls-morija-arts-cultural-festival — Morija Arts and Cultural Festival (Future Dates Unconfirmed) — 2026-11-29 (pass 882)
+
+- [YAML](../../../countries/LS/sights/morija-arts-cultural-festival.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Separate seasonal arts programme, not ordinary museum or Maeder House visit. [Museum history](https://www.morijamuseum.org/museum-history) documents 1999–2013 original era; [national news agency 2024 launch](https://www.lena.gov.ls/a-resurrection-of-hope/), [revival context](https://www.lena.gov.ls/macufe-set-to-return-in-october/), [gazetteer town proxy](https://geographic.org/geographic_names/name.php?c=lesotho&fid=3744&uni=-2018569). 2024 revival documented, no future date or uninterrupted annual operation asserted.
+- GPS -29.633333, 27.516667: representative point.
+- Worldwide ranking-row peers: [national-arts-festival (ZA)](../../../countries/ZA/sights/national-arts-festival.yaml); [kknk-oudtshoorn (ZA)](../../../countries/ZA/sights/kknk-oudtshoorn.yaml); [maitisong-festival (BW)](../../../countries/BW/sights/maitisong-festival.yaml); [mtn-bushfire-festival (SZ)](../../../countries/SZ/sights/mtn-bushfire-festival.yaml). Below Makhanda and KKNK in programme scale and continuity; comparable heritage and arts scope to Maitisong and Bushfire, with more uncertain continuity. Independent peer YAML verification pending.
+- I/U/S/E/D: 8 / 8.6 / 8.9 / 8.3 / 8.5; overall 84.25/100. Categories provisional.
+
+
+## sight-ls-maletsunyane-falls — Maletsunyane Falls and Guided Abseiling — 2026-11-29 (pass 882)
+
+- [YAML](../../../countries/LS/sights/maletsunyane-falls.yaml) · Action: revise · source-linked provisional.
+- Scope and sources: Existing waterfall ID retained, includes separately bookable 204 m commercial abseil alongside the falls. [Tourism authority](https://www.visitlesotho.org.ls/places-to-stay/semonkong-lodge), [operator activity description](https://www.semonkonglodge.com/activities-what-to-do-in-lesotho/), [operator rates](https://www.semonkonglodge.com/semonkong-lodge-accommodation-and-activity-rates/). Operator cites Guinness record; no current availability or safety guarantee; do not duplicate Braai Festival or multi-day trek. GPS unchanged.
+- GPS -29.869, 28.051: representative point.
+- Worldwide ranking-row peers: [tamarind-falls-seven-cascades (MU)](../../../countries/MU/sights/tamarind-falls-seven-cascades.yaml); [batoka-gorge-rafting (ZM)](../../../countries/ZM/sights/batoka-gorge-rafting.yaml); [moremi-gorge (BW)](../../../countries/BW/sights/moremi-gorge.yaml); [liechtensteinklamm (AT)](../../../countries/AT/sights/liechtensteinklamm.yaml). Uniqueness +0.1, experience +0.2, depth +0.3 recognize documented distinctive adventure, category adventure +0.2; less canyoning breadth than Tamarind Falls and Batoka Gorge, greater vertical spectacle than Moremi and Liechtensteinklamm. Adventure 9.5 is exceptional, not world benchmark 10; supported by documented commercial 204 m single-drop scope, below Batoka's 9.9 and Tamarind's 9.7. Independent peer YAML verification pending.
+- I/U/S/E/D: 9.6 / 9.3 / 7.6 / 9.3 / 8; overall 89.20/100. Categories provisional.
