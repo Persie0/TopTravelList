@@ -1209,3 +1209,7 @@
 - Current worldwide peers: [Geghard (AM)](../../../countries/AM/sights/geghard-monastery-and-upper-azat-valley.yaml) 9.3/9.5/9.4/9.2/8.7, much richer rock-cut ensemble; [Dambulla (LK)](../../../countries/LK/sights/dambulla-cave-temple.yaml) 9.2/9.5/9.5/9.1/8.8, exceptional preserved cave art; [Khor Virap (AM)](../../../countries/AM/sights/khor-virap-monastery.yaml) 8.9/8.8/9.1/8.7/7.0, stronger iconic landscape and religious significance but similarly bounded visit; [Kara Tepe (UZ)](../../../countries/UZ/sights/kara-tepe-buddhist-monastery.yaml) 8.1/8.8/9.1/8.0/7.8, more fragmentary archaeology and broader cave/courtyard extent.
 - Keep parent [David Gareji](../../../countries/GE/sights/davit-gareja.yaml) unassessed: no representative visit across the whole tentative serial landscape. No exceptional fields or perfect scores. Current permissions, exact coordinates and individual category comparisons remain provisional.
 - Screened all original 14 city and 37 sight vectors; prior Kvetera exterior assessment and Vardzia intrinsic score retained. Targeted review, not full independent factual/GPS verification.
+
+## Pass 1079 additions
+
+- [Individual decisions](sights-pass-1079.md)

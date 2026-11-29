@@ -1046,3 +1046,7 @@
 - High-score challenge: Not applicable. No approved 10.
 - Evidence: [Source](https://armenia.travel/articles/the-ultimate-2-week-itinerary-for-first-time-visitors/) — Armenia tourism itinerary, named destination and visitor context; page or excerpt inspected 2026-11-25. Individual claims and coordinates not fully verified.
 - Remaining gaps: Independent factual, GPS, category and specialist peer verification.
+
+## Pass 1079 additions
+
+- [Individual decisions](sights-pass-1079.md)

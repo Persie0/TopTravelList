@@ -1217,3 +1217,7 @@ All three inscribed and eleven tentative properties checked against [UNESCO Cypr
 - Verification still needed: specific current services/access, all material claims and independent GPS verification.
 
 No existing assessed score or global weights changed. Seven records remain unranked where site-specific visitor scope is not established; source coverage does not imply independent verification. Broader sightseeing inventory is selective.
+
+## Pass 1079 additions
+
+- [Individual decisions](sights-pass-1079.md)

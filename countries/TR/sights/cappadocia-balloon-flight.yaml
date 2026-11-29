@@ -1,0 +1,16 @@
+id: sight-tr-cappadocia-balloon-flight
+name: "Cappadocia Sunrise Hot Air Balloon Flight"
+location:
+  country_code: TR
+  latitude: 38.643
+  longitude: 34.828
+scores:
+  impact: 9.6
+  uniqueness: 9.5
+  significance: 8.7
+  experience: 9.6
+  depth: 8.5
+  categories:
+    photography: 9.8
+    nature: 9.4
+    adventure: 9.6
