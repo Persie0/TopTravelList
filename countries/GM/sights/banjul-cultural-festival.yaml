@@ -1,0 +1,16 @@
+id: sight-gm-banjul-cultural-festival
+name: "Banjul New Year Cultural Festival"
+location:
+  country_code: GM
+  latitude: 13.458
+  longitude: -16.583
+scores:
+  impact: 8.6
+  uniqueness: 8.8
+  significance: 8.7
+  experience: 8.9
+  depth: 8.4
+  categories:
+    culture: 9.4
+    photography: 9.1
+    history: 8.5

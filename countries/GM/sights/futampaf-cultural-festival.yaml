@@ -1,0 +1,16 @@
+id: sight-gm-futampaf-cultural-festival
+name: "Bwiam Futampaf International Cultural Festival"
+location:
+  country_code: GM
+  latitude: 13.2352778
+  longitude: -16.0863889
+scores:
+  impact: 8.3
+  uniqueness: 8.8
+  significance: 8.7
+  experience: 8.5
+  depth: 8.3
+  categories:
+    culture: 9.3
+    history: 8.7
+    photography: 8.7
