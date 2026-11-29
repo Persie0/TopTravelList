@@ -1,0 +1,16 @@
+id: sight-sz-marula-festival
+name: "Marula Festival (Buganu)"
+location:
+  country_code: SZ
+  latitude: -26.25235
+  longitude: 31.77597
+scores:
+  impact: 8.0
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 8.0
+  depth: 8.3
+  categories:
+    culture: 9.4
+    food: 8.6
+    history: 8.8
