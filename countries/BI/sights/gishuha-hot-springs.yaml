@@ -1,0 +1,15 @@
+id: sight-bi-gishuha-hot-springs
+name: "Gishuha Hot Springs"
+location:
+  country_code: BI
+  latitude: -3.43
+  longitude: 29.93
+scores:
+  impact: 7.1
+  uniqueness: 7.7
+  significance: 7.0
+  experience: 7.6
+  depth: 6.8
+  categories:
+    nature: 8.0
+    relaxation: 8.2
