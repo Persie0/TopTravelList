@@ -2676,3 +2676,5 @@ Peer links and dimensions matched to current ranking rows; individual YAML check
 - Desk-based provisional judgment, no independent factual verification.
 - Qualitative comparison leads for the primary category (not individually recalibrated): Pompeii (Italy), Angkor (Cambodia), Giza (Egypt), Tikal (Guatemala).
 - Core overall 86.95/100 retained; all other fields unchanged. Unselected categories are not asserted applicable. No current access or encounter guarantee.
+
+- [Pass 1050 grouped-backlog individual review](sights-pass-1050.md)
