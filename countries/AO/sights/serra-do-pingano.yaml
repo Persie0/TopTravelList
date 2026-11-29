@@ -1,0 +1,16 @@
+id: sight-ao-serra-do-pingano
+name: "Serra do Pingano Forest Conservation Area"
+location:
+  country_code: AO
+  latitude: -7.65761
+  longitude: 14.87308
+scores:
+  impact: 8.2
+  uniqueness: 8.8
+  significance: 9.1
+  experience: 6.7
+  depth: 8.2
+  categories:
+    nature: 9.3
+    wildlife: 9.0
+    adventure: 8.1

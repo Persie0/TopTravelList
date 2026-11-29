@@ -1,0 +1,15 @@
+id: sight-ao-simulambuco-treaty-monument
+name: "Simulambuco Treaty Monument"
+location:
+  country_code: AO
+  latitude: -5.55836
+  longitude: 12.22293
+scores:
+  impact: 6.9
+  uniqueness: 8.0
+  significance: 8.9
+  experience: 7.2
+  depth: 7.1
+  categories:
+    history: 9.1
+    culture: 8.5

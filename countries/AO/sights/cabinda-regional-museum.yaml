@@ -1,0 +1,15 @@
+id: sight-ao-cabinda-regional-museum
+name: "Cabinda Regional Museum"
+location:
+  country_code: AO
+  latitude: -5.55874
+  longitude: 12.19643
+scores:
+  impact: 7.4
+  uniqueness: 8.3
+  significance: 8.8
+  experience: 7.6
+  depth: 8.3
+  categories:
+    history: 9.0
+    culture: 9.1
