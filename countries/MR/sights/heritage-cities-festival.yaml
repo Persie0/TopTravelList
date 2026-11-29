@@ -1,0 +1,16 @@
+id: sight-mr-heritage-cities-festival
+name: "Festival of Heritage Cities (Festival des Cités du Patrimoine)"
+location:
+  country_code: MR
+  latitude: 20.92889
+  longitude: -11.62361
+scores:
+  impact: 8.9
+  uniqueness: 9.1
+  significance: 9.3
+  experience: 8.8
+  depth: 8.7
+  categories:
+    culture: 9.5
+    history: 9.3
+    photography: 9
