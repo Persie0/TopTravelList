@@ -1183,3 +1183,5 @@
 - Approved 10 registry: none.
 - Final decision: provisional independent-scope V2 editorial assessment; earlier decision: none.
 - Verification still needed: current access and independent corroboration of ecological claims.
+
+- [Pass 1063 individual reviews](sights-pass-1063.md)

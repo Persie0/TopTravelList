@@ -212,14 +212,14 @@ Every registered country has a linked folder below. The status is determined fro
 | [Laos](countries/LA/) (`LA`) | [42](countries/LA/cities.md) | [144](countries/LA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Laos) |
 | [Latvia](countries/LV/) (`LV`) | [18](countries/LV/cities.md) | [38](countries/LV/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Latvia) |
 | [Lebanon](countries/LB/) (`LB`) | [13](countries/LB/cities.md) | [37](countries/LB/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Lebanon) |
-| [Lesotho](countries/LS/) (`LS`) | [16](countries/LS/cities.md) | [51](countries/LS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Lesotho) |
+| [Lesotho](countries/LS/) (`LS`) | [16](countries/LS/cities.md) | [52](countries/LS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Lesotho) |
 | [Liberia](countries/LR/) (`LR`) | [14](countries/LR/cities.md) | [38](countries/LR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Liberia) |
 | [Libya](countries/LY/) (`LY`) | [11](countries/LY/cities.md) | [56](countries/LY/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Libya) |
 | [Liechtenstein](countries/LI/) (`LI`) | [15](countries/LI/cities.md) | [34](countries/LI/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Liechtenstein) |
 | [Lithuania](countries/LT/) (`LT`) | [18](countries/LT/cities.md) | [37](countries/LT/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Lithuania) |
 | [Luxembourg](countries/LU/) (`LU`) | [15](countries/LU/cities.md) | [32](countries/LU/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Luxembourg) |
 | [Macau](countries/MO/) (`MO`) | [1](countries/MO/cities.md) | [12](countries/MO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Macau) |
-| [Madagascar](countries/MG/) (`MG`) | [6](countries/MG/cities.md) | [74](countries/MG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Madagascar) |
+| [Madagascar](countries/MG/) (`MG`) | [6](countries/MG/cities.md) | [79](countries/MG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Madagascar) |
 | [Malawi](countries/MW/) (`MW`) | [18](countries/MW/cities.md) | [54](countries/MW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Malawi) |
 | [Malaysia](countries/MY/) (`MY`) | [65](countries/MY/cities.md) | [213](countries/MY/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Malaysia) |
 | [Maldives](countries/MV/) (`MV`) | [25](countries/MV/cities.md) | [42](countries/MV/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Maldives) |
@@ -228,7 +228,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Marshall Islands](countries/MH/) (`MH`) | [11](countries/MH/cities.md) | [25](countries/MH/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Marshall%20Islands) |
 | [Martinique](countries/MQ/) (`MQ`) | [4](countries/MQ/cities.md) | [73](countries/MQ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Martinique) |
 | [Mauritania](countries/MR/) (`MR`) | [10](countries/MR/cities.md) | [41](countries/MR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mauritania) |
-| [Mauritius](countries/MU/) (`MU`) | [22](countries/MU/cities.md) | [81](countries/MU/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mauritius) |
+| [Mauritius](countries/MU/) (`MU`) | [22](countries/MU/cities.md) | [82](countries/MU/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mauritius) |
 | [Mayotte](countries/YT/) (`YT`) | [2](countries/YT/cities.md) | [21](countries/YT/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mayotte) |
 | [Mexico](countries/MX/) (`MX`) | [36](countries/MX/cities.md) | [514](countries/MX/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mexico) |
 | [Micronesia, Federated States of](countries/FM/) (`FM`) | [6](countries/FM/cities.md) | [20](countries/FM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Micronesia%2C%20Federated%20States%20of) |

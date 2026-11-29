@@ -1198,3 +1198,5 @@
 - High-score challenge: Not applicable. No approved 10.
 - Evidence: No checked per-record source; editorial judgment only.
 - Remaining gaps: Normal permitted visitor scope and route breadth unresolved.
+
+- [Pass 1063 individual reviews](sights-pass-1063.md)

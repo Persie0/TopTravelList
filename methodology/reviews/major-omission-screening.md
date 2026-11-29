@@ -110,3 +110,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1062 — Southern Africa
 
 - ZM, MW, MZ, ZA: [four-country short screening](worldwide-major-omission-pass-1062.md). Eight additions including Zambian parks, Quirimbas National Park and five South African individual sights. Malawi no major identified omission within reviewed sources. Fresh screened count 51/250 upon publication. Not exhaustive.
+
+## Pass 1063 — Southern Africa and Indian Ocean
+
+- LS, SZ, MG, MU: [four-country short screening](worldwide-major-omission-pass-1063.md). Seven new records including Madagascar forest and marine ensembles, Lesotho heritage cluster and individual attractions. Eswatini no major identified omission within reviewed sources. Fresh screened count 55/250 upon publication. Not exhaustive.

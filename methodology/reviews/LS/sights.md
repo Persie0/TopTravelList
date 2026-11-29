@@ -849,3 +849,5 @@
 - GPS -28.91121, 28.01121: representative point.
 - Worldwide ranking-row peers: [quthing-dinosaur-footprints (LS)](../../../countries/LS/sights/quthing-dinosaur-footprints.yaml); [subeng-dinosaur-footprints (LS)](../../../countries/LS/sights/subeng-dinosaur-footprints.yaml); [morija-dinosaur-footprints (LS)](../../../countries/LS/sights/morija-dinosaur-footprints.yaml); [karoo-national-park (ZA)](../../../countries/ZA/sights/karoo-national-park.yaml). Comparable to Quthing and Subeng, greater documented breadth than Morija's current rating but less developed interpretation than Karoo National Park. Independent peer YAML verification pending.
 - I/U/S/E/D: 7.5 / 8.5 / 8.3 / 7.5 / 7.1; overall 78.70/100. Categories provisional.
+
+- [Pass 1063 individual reviews](sights-pass-1063.md)
