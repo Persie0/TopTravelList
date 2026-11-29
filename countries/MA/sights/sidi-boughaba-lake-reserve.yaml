@@ -1,0 +1,17 @@
+id: sight-ma-sidi-boughaba-lake-reserve
+name: "Sidi Boughaba Lake and Biological Reserve"
+location:
+  country_code: MA
+  latitude: 34.25
+  longitude: -6.65
+scores:
+  impact: 8.0
+  uniqueness: 8.1
+  significance: 8.7
+  experience: 8.2
+  depth: 8.0
+  categories:
+    nature: 8.7
+    wildlife: 8.9
+    photography: 8.4
+    relaxation: 8.3

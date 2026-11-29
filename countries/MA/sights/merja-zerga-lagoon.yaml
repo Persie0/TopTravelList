@@ -1,0 +1,16 @@
+id: sight-ma-merja-zerga-lagoon
+name: "Merja Zerga Lagoon"
+location:
+  country_code: MA
+  latitude: 34.849167
+  longitude: -6.275556
+scores:
+  impact: 8.3
+  uniqueness: 8.6
+  significance: 9.0
+  experience: 8.3
+  depth: 8.3
+  categories:
+    nature: 8.9
+    wildlife: 9.2
+    photography: 8.7
