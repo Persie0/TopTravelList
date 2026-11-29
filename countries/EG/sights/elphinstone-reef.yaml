@@ -1,0 +1,17 @@
+id: sight-eg-elphinstone-reef
+name: "Elphinstone Reef"
+location:
+  country_code: EG
+  latitude: 25.30611
+  longitude: 34.86139
+scores:
+  impact: 9.2
+  uniqueness: 8.9
+  significance: 8.8
+  experience: 9.3
+  depth: 8.8
+  categories:
+    nature: 9.3
+    wildlife: 9.4
+    adventure: 9.4
+    photography: 9.2
