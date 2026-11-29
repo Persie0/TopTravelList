@@ -2,7 +2,7 @@
 
 # Tanzania (TZ) — Sights & attractions ranking
 
-**80 ranked** · **0 unassessed** · **80 total** · Worldwide scoring **v2**
+**81 ranked** · **0 unassessed** · **81 total** · Worldwide scoring **v2**
 
 [Other ranking](cities.md) · [Worldwide scoring rules](../../rules.md) · [Scoring weights](../../methodology/scoring.json) · [Source YAML](sights/)
 
@@ -10,7 +10,7 @@ This is the **complete ranking for this country's available dataset**, using abs
 
 **Core dimensions (out of 10):** I = Impact (30%), U = Uniqueness (25%), S = Significance (20%), E = Experience (15%), D = Depth (10%). Click a destination for its source YAML, its **Google Maps** name-and-country search, or its GPS coordinates for a representative map point. Locations are approximate representative points, not necessarily entrance coordinates.
 
-## Complete ranked list (80)
+## Complete ranked list (81)
 
 | Rank | Destination (click for YAML) | Type | Overall /100 | Categories /10 (best first) | I / U / S / E / D | GPS → Google Maps | Name + country search |
 | ---: | --- | --- | ---: | --- | --- | --- | --- |
@@ -91,9 +91,10 @@ This is the **complete ranking for this country's available dataset**, using abs
 | 75 | [Bukoba Geometric Rock Art](sights/bukoba-rock-art.yaml) | Attraction | **82.95** | **History 9.0** | 7.6 / 8.8 / 8.9 / 7.9 / 8.5 | [-1.332453, 31.805319](https://www.google.com/maps/search/?api=1&query=-1.332453,31.805319) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Bukoba%20Geometric%20Rock%20Art%2C%20Tanzania) |
 | 76 | [Kikuletwa Chemka Springs Palm Woodland and Clear-water Pools](sights/kikuletwa-hot-springs.yaml) | Attraction | **82.50** | **Relaxation 9.3**, **Nature 9.0**, **Photography 9.0** | 8.4 / 8.3 / 7.7 / 8.9 / 7.8 | [-3.45, 37.07](https://www.google.com/maps/search/?api=1&query=-3.45,37.07) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Kikuletwa%20Chemka%20Springs%20Palm%20Woodland%20and%20Clear-water%20Pools%2C%20Tanzania) |
 | 77 | [Pugu Kazimzumbwi Nature Forest Reserve Coastal Forest Hiking](sights/pugu-kazimzumbwi.yaml) | Forest | **82.35** | **Nature 9.0**, **Adventure 8.7**, **Photography 8.7** | 8.0 / 8.3 / 8.5 / 8.4 / 8.0 | [-6.92, 39.09](https://www.google.com/maps/search/?api=1&query=-6.92,39.09) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Pugu%20Kazimzumbwi%20Nature%20Forest%20Reserve%20Coastal%20Forest%20Hiking%2C%20Tanzania) |
+| 78 | [Kendwa Beach and Sunset Experiences](sights/kendwa-beach.yaml) | Beach / bay | **82.20** | **Beaches 9.2**, **Relaxation 9.0**, **Photography 8.8**, Nightlife 8.6 | 8.7 / 8.0 / 7.2 / 9.0 / 8.2 | [-5.7538, 39.28674](https://www.google.com/maps/search/?api=1&query=-5.7538,39.28674) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Kendwa%20Beach%20and%20Sunset%20Experiences%2C%20Tanzania) |
 | 78 | [Rumanyika-Karagwe National Park Highland Woodland and Kingdom Heritage](sights/rumanyika-karagwe-national-park.yaml) | Park / reserve | **82.20** | **Nature 9.0**, **Wildlife 8.8**, **Culture 8.7** | 8.0 / 8.5 / 8.6 / 7.7 / 8.2 | [-1.58, 31.05](https://www.google.com/maps/search/?api=1&query=-1.58,31.05) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Rumanyika-Karagwe%20National%20Park%20Highland%20Woodland%20and%20Kingdom%20Heritage%2C%20Tanzania) |
-| 79 | [Ibanda-Kyerwa National Park Kagera River Savannah and Birdwatching](sights/ibanda-kyerwa-national-park.yaml) | Park / reserve | **80.90** | **Wildlife 8.9**, **Nature 8.8**, **Photography 8.6** | 7.9 / 8.3 / 8.4 / 7.7 / 8.1 | [-1.04, 30.83](https://www.google.com/maps/search/?api=1&query=-1.04,30.83) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ibanda-Kyerwa%20National%20Park%20Kagera%20River%20Savannah%20and%20Birdwatching%2C%20Tanzania) |
-| 80 | [Saanane Island National Park Lake Victoria Granite Outcrops and Wildlife Walks](sights/saanane-island-national-park.yaml) | Park / reserve | **80.80** | **Photography 9.0**, **Nature 8.9**, **Wildlife 8.8** | 7.8 / 8.3 / 8.2 / 8.3 / 7.8 | [-2.54, 32.89](https://www.google.com/maps/search/?api=1&query=-2.54,32.89) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Saanane%20Island%20National%20Park%20Lake%20Victoria%20Granite%20Outcrops%20and%20Wildlife%20Walks%2C%20Tanzania) |
+| 80 | [Ibanda-Kyerwa National Park Kagera River Savannah and Birdwatching](sights/ibanda-kyerwa-national-park.yaml) | Park / reserve | **80.90** | **Wildlife 8.9**, **Nature 8.8**, **Photography 8.6** | 7.9 / 8.3 / 8.4 / 7.7 / 8.1 | [-1.04, 30.83](https://www.google.com/maps/search/?api=1&query=-1.04,30.83) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ibanda-Kyerwa%20National%20Park%20Kagera%20River%20Savannah%20and%20Birdwatching%2C%20Tanzania) |
+| 81 | [Saanane Island National Park Lake Victoria Granite Outcrops and Wildlife Walks](sights/saanane-island-national-park.yaml) | Park / reserve | **80.80** | **Photography 9.0**, **Nature 8.9**, **Wildlife 8.8** | 7.8 / 8.3 / 8.2 / 8.3 / 7.8 | [-2.54, 32.89](https://www.google.com/maps/search/?api=1&query=-2.54,32.89) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Saanane%20Island%20National%20Park%20Lake%20Victoria%20Granite%20Outcrops%20and%20Wildlife%20Walks%2C%20Tanzania) |
 
 ---
 

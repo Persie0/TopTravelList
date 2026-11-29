@@ -22,6 +22,13 @@ Started 2026-11-29 (pass 1042). This is a new short-review phase, distinct from 
 | KE Kenya | 98 | 8/8 | No major omission identified | 42 of 98 sights score at least 90; prioritize future peer calibration of specialist experiences, no automatic reduction |
 | UG Uganda | 62 | 3/3 | No major omission identified | 21 of 62 sights score at least 90; prioritize future peer calibration, no automatic reduction |
 
+| TZ Tanzania | 81 | 7/7 | No major omission identified; 1 recovered deferred attraction added | Specialist benchmark calibration flagged; Laetoli interpretation already included in Olduvai |
+| RW Rwanda | 62 | 2/2 | No major omission identified | Four genocide memorial components covered; nested Nyungwe activities should retain distinct scopes |
+| BI Burundi | 36 | 0/0 | No major omission identified | Gishora represents living royal drum heritage; not an inscribed tangible property |
+| CD DR Congo | 47 | 5/5 | 2 significant additions | Lovo regional coordinate; distinct fashion and rumba scopes |
+| CG Republic of the Congo | 38 | 2/2 | No new record; Bacongo reassessed | Existing authorized-route labels flagged; not evidence of penalty by themselves |
+| CF Central African Republic | 30 | 2/2 | No major omission identified | Nested Dzanga-Sangha experiences and specialist calibration flagged |
+
 ## Sources and brief checks
 
 - MA: [UNESCO](https://whc.unesco.org/en/statesparties/ma/), [national tourism nature highlights](https://www.visitmorocco.com/en/see-do/nature), [airline country guide](https://www.royalairmaroc.com/en/morocco-travel-guide). See [individual decisions](MA/major-omission-pass-1042.md). Dakhla Lagoon already represented in EH.
@@ -51,3 +58,15 @@ Open repository PR search before this pass returned zero. Recent library ZIP lis
 - UG: [UNESCO](https://whc.unesco.org/en/statesparties/ug), [tourism association highlights](https://utauganda.org/explore-uganda/). Bwindi, Rwenzori, Kasubi, Murchison, Kibale, Queen Elizabeth, Kidepo, Jinja and Sipi represented. Bwindi 97.40 plausible; unusually many 90+ specialist records deserve future case-by-case comparison, not an automatic reduction.
 
 No open repository PR after prior pass merge (search to be reconfirmed at end); historical offline archives not exhaustively checked. No claim of complete country coverage or independent verification of all records.
+
+## Pass 1045 — East and Central Africa (2026-11-29)
+
+- TZ: [UNESCO](https://whc.unesco.org/en/statesparties/tz/), [embassy tourism](https://www.mw.tzembassy.go.tz/tanzania/travel-and-tourism-in-tanzania), [major experiences](https://www.lonelyplanet.com/articles/top-things-to-do-in-tanzania). Seven properties, Kilwa/Songo Mnara, Serengeti, Ngorongoro, Kilimanjaro, Zanzibar, Mafia, Gombe and Mahale covered. Serengeti 97.90 and Kilimanjaro 95.50 plausible. [Kendwa deferred reconciliation](TZ/deferred-reconciliation-pass-1045.md).
+- RW: [UNESCO](https://whc.unesco.org/en/statesparties/rw), [Discover Rwanda](https://discoverrwanda.rw/top_attractions), [Visit Rwanda](https://visitrwanda.com/interests/hiking/). Both properties, four serial genocide memorials, Volcanoes, Akagera, Kivu, Congo Nile Trail, King's Palace and canopy activities covered. Volcanoes 96.85 and Nyungwe 95.25 plausible.
+- BI: [UNESCO](https://whc.unesco.org/en/statesparties/bi/), [tourism](https://tourisme.gov.bi/en/home/). Gishora, Tanganyika, Kibira, Rusizi, Ruvubu, Karera, Nyakazu and Nile source covered. Gishora 92.45 warrants future cross-cultural calibration, not automatic reduction.
+- CD: [UNESCO](https://whc.unesco.org/en/statesparties/cd), [embassy tourism](https://drcembassyuganda.org/tourism-and-culture/), [Virunga](https://visit.virunga.org/). Five inscribed areas, Congo River, Lola ya Bonobo, Nyiragongo, Boyoma and national museum covered. Virunga 96.40 and Kahuzi-Biega 94.45 plausible. [Two additions](CD/major-omission-pass-1045.md).
+- CG: [UNESCO](https://whc.unesco.org/en/statesparties/cg/), [embassy tourism](https://jp.ambacongo.org/en/the-congo/visit-the-congo/). Both properties, forest highlights and Brazzaville cultural sites covered. Odzala 96.00 and Nouabalé-Ndoki 95.15 plausible. [Bacongo revision](CG/major-omission-pass-1045.md).
+- CF: [UNESCO](https://whc.unesco.org/en/statesparties/cf/), [embassy tourism](https://www.usrcaembassy.org/tourism), [Dzanga-Sangha](https://dzanga-sangha.org/visit-dzanga-sangha/). Both inscribed properties, Chinko, Boali, Bangui and Dzanga experiences covered. Dzanga-Ndoki 96.10 plausible; nested wildlife activities require distinct scopes.
+
+### Draft and deferred reconciliation
+PR #242 was merged; PR #249 was closed unmerged. Compared all 164 unique sight-file links in the six country ranking files at PR #249 head 54b17f06fd490ebe95026300e7dcb17a44f0e974 to main: TZ 30, RW 47, BI 26, CD 17, CG 29, CF 25; none missing. The PR's file-list endpoint returns only 3000 of 4167 paths, so use the country inventories rather than treating the capped list as comprehensive. All 72 YAML filenames in Tunisia's cumulative pass-959 archive are already in main's TN ranking. This checks identities, not exact draft score equality. Kibira, Tchimpounga, Boganda and Lossi previously deferred are all now ranked. Kendwa recovered and rated; no new lower-bound score cutoff. Other unnamed or unavailable historical deferrals remain unresolved. No open PR before this pass. No exhaustive archive/content reconciliation claim.
