@@ -1,0 +1,17 @@
+id: sight-pe-sierra-del-divisor-national-park
+name: Sierra del Divisor National Park
+location:
+  country_code: PE
+  latitude: -7.458278
+  longitude: -74.094528
+scores:
+  impact: 8.9
+  uniqueness: 9.1
+  significance: 9.2
+  experience: 8.5
+  depth: 8.8
+  categories:
+    nature: 9.3
+    wildlife: 9.2
+    photography: 9
+    adventure: 8.7

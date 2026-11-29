@@ -1,0 +1,3 @@
+# Consolidation pass 1126
+
+Five added records: PE 2, EC 1, BR 2. Source-linked identities and scopes; official route and tentative-property documentation, with approximate mapped reference points. El Quimi tentative-submission longitude conflicts with other maps; reserve pin remains approximate pending polygon verification. No existing scores changed. Distinct named trails are evaluated independently of parent park scope; no access/safety deductions. 35 previously published plus these five leave 19 of 59 tracked priorities pending. Historical drafts and canonical register remain open. Required validation and ranking checks precede publication.

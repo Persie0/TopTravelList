@@ -4848,3 +4848,45 @@ Independent coordinates, peer YAML, global calibration and full Python validatio
 ### Pass 267 scope decisions
 
 8 additions, 7 source-linked provisional, 1 desk-based provisional, 3 90+, 28 ranking-row comparisons (12 international). PE 226 ranked / 228 total, +162 since baseline 66. Puno Alasitas distinct from Candelaria, national heritage not Bolivian UNESCO inscription. Pucará grouped archaeology/museum/crafts. Chacas excludes mountain excursions. Qenqo/Puka Pukara/Tambomachay exclude Sacsayhuamán main monument, non-additive to park-wide itinerary; legacy scope remains flagged. Santa Bárbara historic significance confirmed, deferred until safe visitor scope established (https://www.digesa.minsa.gob.pe/noticias/Julio2026/nota35.asp); access deferral not a score penalty. Cordillera Azul and Sierra del Divisor remain deferred pending documented authorized visitor routes. Prior UNESCO World Heritage 13/13 inscribed and 23/25 tentative partially represented carried forward, not independently remapped. PAUSED after 13 targeted passes to diversify worldwide discovery; remaining restricted-area/legacy-scope deferrals explicitly retained, resume on concrete new evidence. Existing scores and two unassessed preserved. Coordinates approximate; current access and schedules unverified.
+
+## sight-pe-huayna-picchu-summit-hike — Huayna Picchu (Waynapicchu) Summit Hike — 2026-11-29
+
+- [YAML](../../../countries/PE/sights/huayna-picchu-summit-hike.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Official route 3-A summit hike, with views of the Inca citadel; excludes broader sanctuary visitation. Mapped summit pin rather than route entrance. -13.1575, -72.54722.
+- Evidence: [primary source](https://www.machupicchu.gob.pe/circuits-and-routes/?lang=en) and [additional source](https://en.wikipedia.org/wiki/Huayna_Picchu), source links for named scope and representative location; UNESCO tentative submissions and national park and municipal tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Cordillera Huayhuash Trek (PE)](../../../countries/PE/sights/cordillera-huayhuash-trek.yaml) — 9.5 / 9.2 / 8.3 / 8.9 / 9.4 (90.85/100). Longer alpine traverse and greater depth.
+  - [Salkantay Mountain Pass and Andean Trekking Route (PE)](../../../countries/PE/sights/salkantay-trek.yaml) — 9.2 / 8.9 / 8.6 / 9.0 / 9.1 (89.65/100). Longer mountain journey with greater route breadth.
+  - [Isla del Sol Lake Titicaca Inca Archaeology and Community Hiking Trails (BO)](../../../countries/BO/sights/isla-del-sol.yaml) — 9.1 / 9.1 / 9.3 / 8.9 / 9.0 (91.00/100). Broader archaeological and island exploration.
+  - [El Altar Laguna Amarilla and Collanes Valley Trek (EC)](../../../countries/EC/sights/el-altar-laguna-amarilla.yaml) — 9.4 / 9.2 / 8.8 / 8.8 / 9.0 (91.00/100). More extensive alpine landscape; different summit scope.
+- Impact 9.3: Dramatic elevated views of citadel and mountain landscape.
+- Uniqueness 9: Distinct combination of steep mountain route and Inca-built features, but other Andean summit hikes exist.
+- Significance 8.7: Meaningful Inca historical setting, without inheriting the sanctuary's global significance.
+- Experience 9: Focused summit walking experience with rewarding views.
+- Depth 8.1: Short bounded hike rather than multi-day route or complete archaeological circuit.
+- Categories: adventure:9.2, photography:9.4, nature:8.9, history:8.8. Adventure reflects summit ascent; photography citadel and mountain vistas; nature mountain setting; history route-specific Inca context.
+- Computed overall: 89.40/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Broader sanctuary significance is not inherited.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1100](../worldwide-major-omission-pass-1100.md).
+
+## sight-pe-sierra-del-divisor-national-park — Sierra del Divisor National Park — 2026-11-29
+
+- [YAML](../../../countries/PE/sights/sierra-del-divisor-national-park.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Peruvian protected forest and mountainous Amazonian landscape, not Brazilian Serra do Divisor. UNESCO tentative submission reference point; not visitor entrance. Tourist potential documented, but no invented routes or contact with isolated Indigenous peoples. -7.458278, -74.094528.
+- Evidence: [primary source](https://whc.unesco.org/en/tentativelists/6420/) and [additional source](https://www.gob.pe/institucion/sernanp/noticias/78439-sernanp-elabora-diagnostico-de-potencial-turistico-del-parque-nacional-sierra-del-divisor), source links for named scope and representative location; UNESCO tentative submissions and national park and municipal tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Serra do Divisor National Park (BR)](../../../countries/BR/sights/serra-do-divisor-national-park.yaml) — 8.8 / 8.9 / 9.2 / 8.6 / 8.5 (88.45/100). Closest transboundary ecological analogue, separately administered park.
+  - [Pacaya Samiria National Reserve (PE)](../../../countries/PE/sights/pacaya-samiria-national-reserve.yaml) — 9.0 / 9.1 / 9.3 / 8.5 / 9.2 (90.30/100). Different floodplain-focused natural experience.
+  - [Yasuní National Park (EC)](../../../countries/EC/sights/yasuni-national-park.yaml) — 9.3 / 9.4 / 9.7 / 8.5 / 8.3 (91.85/100). Comparable Amazonian biodiversity, different relief.
+  - [Mount Roraima (Venezuelan sector) (VE)](../../../countries/VE/sights/mount-roraima-venezuelan-sector.yaml) — 9.7 / 9.8 / 9.2 / 8.7 / 8.8 (93.85/100). More extraordinary individual plateau landscape.
+- Impact 8.9: Forest-covered distinctive conical mountains create strong natural impact.
+- Uniqueness 9.1: Unusual mountain formations within Amazonian lowland context.
+- Significance 9.2: Endemic species, biodiversity and geomorphology support substantial significance.
+- Experience 8.5: Natural landscape and wildlife interpretation offer meaningful experience; specific established itineraries not comprehensively documented.
+- Depth 8.8: Multiple landforms and ecosystems support diverse exploration.
+- Categories: nature:9.3, wildlife:9.2, photography:9, adventure:8.7. Nature reflects mountain and forest ecosystems; wildlife biodiversity; photography unusual relief; adventure natural exploration, not an asserted operating tour.
+- Computed overall: 89.40/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Biodiversity alone does not establish a globally exceptional visitor programme.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1100](../worldwide-major-omission-pass-1100.md).

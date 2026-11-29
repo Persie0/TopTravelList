@@ -2829,3 +2829,24 @@ Independent coordinates, peer YAML, global calibration and full Python validatio
 ### Pass 282 scope decisions
 
 11 additions, 10 source-linked provisional, 1 desk-based provisional, 4 90+, 30 ranking-row comparisons (8 international). EC 131 ranked / 132 total, +77 since baseline 55. Prior 13/15 tentative properties at least partially represented; Chocó named components both represented. Rechecked El Quimi (https://whc.unesco.org/en/tentativelists/6986/) and Hermandad Galápagos extension (https://whc.unesco.org/en/tentativelists/6928/): natural heritage significance established but ordinary visitor scope unconfirmed, both deferred. Biosphere extension is not World Heritage inscription. Five inscribed properties represented per prior inventory (Qhapaq Ñan unassessed). Río Negro Sopladora prior deferral resolved narrowly to ranger-confirmed guided trails; El Altar non-additive to Sangay, Machachi excludes bull events and roping. Cotacachi-Cayapas lower zone, Bilsa and Sarayaku prior deferrals retained. PAUSED after six targeted passes to prioritize worldwide discovery; not exhaustive, known access and tentative-property questions remain. Existing scores and one unassessed preserved. Coordinates approximate; current schedules, permissions and safety unverified. Next country Bolivia.
+
+## sight-ec-el-quimi-biological-reserve — El Quimi Biological Reserve Sandstone Plateaus — 2026-11-29
+
+- [YAML](../../../countries/EC/sights/el-quimi-biological-reserve.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Ecuadorian reserve sandstone plateaus, forest and waterfalls; municipal source documents El Valle waterfall. Tentative submission longitude -79.060667 conflicts with reserve mapping at -78.409978 (https://es.wikipedia.org/wiki/Reserva_biol%C3%B3gica_El_Quimi) and -78.39165 (https://aroundus.com/p/4210589-reserva-biologica-el-quimi). Use approximate mapped reserve point rather than inconsistent submission pin; exact polygon validation pending. No claim unrestricted plateau visitation. -3.432713, -78.409978.
+- Evidence: [primary source](https://whc.unesco.org/en/tentativelists/6986/) and [additional source](https://gadgualaquiza.gob.ec/web/2021/03/24/turismo-reserva-biologica-el-quimi/), source links for named scope and representative location; UNESCO tentative submissions and national park and municipal tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Mount Roraima (Venezuelan sector) (VE)](../../../countries/VE/sights/mount-roraima-venezuelan-sector.yaml) — 9.7 / 9.8 / 9.2 / 8.7 / 8.8 (93.85/100). Stronger and more iconic plateau spectacle.
+  - [Serra do Divisor National Park (BR)](../../../countries/BR/sights/serra-do-divisor-national-park.yaml) — 8.8 / 8.9 / 9.2 / 8.6 / 8.5 (88.45/100). Comparable forested mountainous conservation landscape.
+  - [Pacaya Samiria National Reserve (PE)](../../../countries/PE/sights/pacaya-samiria-national-reserve.yaml) — 9.0 / 9.1 / 9.3 / 8.5 / 9.2 (90.30/100). Different floodplain wildlife experience.
+  - [El Altar Laguna Amarilla and Collanes Valley Trek (EC)](../../../countries/EC/sights/el-altar-laguna-amarilla.yaml) — 9.4 / 9.2 / 8.8 / 8.8 / 9.0 (91.00/100). More striking alpine relief, different ecosystems.
+- Impact 8.7: Distinct cliffs, waterfalls and forest create strong landscape appeal.
+- Uniqueness 9: Sandstone plateau ecosystems are unusual in the Ecuadorian Andes.
+- Significance 9.1: Endemism, geological formations and conservation context support strong natural significance.
+- Experience 8.4: Documented waterfall and landscape experience supports a conservative provisional visitor judgment.
+- Depth 8.5: Varied landforms and forest offer potential interpretation; named routes not exhaustively documented.
+- Categories: nature:9.2, wildlife:9.1, photography:8.8, adventure:8.6. Nature reflects sandstone formations and forest; wildlife documented biodiversity; photography waterfall and plateau scenery; adventure documented landscape exploration.
+- Computed overall: 87.90/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Smaller and less spectacular than Roraima; location discrepancy explicitly unresolved.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1100](../worldwide-major-omission-pass-1100.md).

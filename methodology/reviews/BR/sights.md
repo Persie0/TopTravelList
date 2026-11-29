@@ -5049,3 +5049,45 @@ Ranking rows and allowed categories checked; independent coordinate, peer YAML, 
 - Evidence reviewed 2026-11-28: [UNESCO](https://whc.unesco.org/en/list/998/) confirms major floodplain forests, channels and lakes, with diverse aquatic fauna and threatened species. Uniqueness, significance, nature 9.8 and wildlife 9.8 have strong ecological rationale; impact, experience and depth depend on seasonal observable habitats and component-specific visits. No guaranteed encounters or credit for the entire Amazon basin.
 - Qualitative comparison leads (peer YAML scores not independently rechecked): Okavango Delta (Botswana): comparable dynamic aquatic mosaic; Manu (Peru): exceptional Amazon biodiversity with different terrain; Pantanal (Brazil): open wetland wildlife visibility differs; Sian Ka'an (Mexico): smaller tropical wetland mosaic.
 - Current I/U/S/E/D: 9.3 / 9.6 / 9.8 / 9.0 / 9.0; overall 94.00/100. Retained unchanged pending full calibration; no new category or perfect score. Coordinates not independently verified. This is limited factual and scope verification, not comprehensive validation of the rating.
+
+## sight-br-pedra-da-gavea-summit-hike — Pedra da Gávea Summit Hike — 2026-11-29
+
+- [YAML](../../../countries/BR/sights/pedra-da-gavea-summit-hike.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Distinct coastal monolith summit hike within Tijuca National Park; summit pin from mapped hiking account. Parent park review excludes separate summit monuments. No claim of current route conditions. -22.998183, -43.284498.
+- Evidence: [primary source](https://parquenacionaldatijuca.rio/locais/pedra-da-gavea/) and [additional source](https://www.halfwayanywhere.com/south-america/brazil/hiking-pedra-da-gavea/?ak_action=reject_mobile), source links for named scope and representative location; UNESCO tentative submissions and national park and municipal tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Cordillera Huayhuash Trek (PE)](../../../countries/PE/sights/cordillera-huayhuash-trek.yaml) — 9.5 / 9.2 / 8.3 / 8.9 / 9.4 (90.85/100). More extensive alpine wilderness and depth.
+  - [Salkantay Mountain Pass and Andean Trekking Route (PE)](../../../countries/PE/sights/salkantay-trek.yaml) — 9.2 / 8.9 / 8.6 / 9.0 / 9.1 (89.65/100). Longer mountain journey with more diverse terrain.
+  - [El Altar Laguna Amarilla and Collanes Valley Trek (EC)](../../../countries/EC/sights/el-altar-laguna-amarilla.yaml) — 9.4 / 9.2 / 8.8 / 8.8 / 9.0 (91.00/100). Greater alpine scale and distinctive lake.
+  - [Tijuca National Park (BR)](../../../countries/BR/sights/tijuca-national-park.yaml) — 8.8 / 8.7 / 8.8 / 8.6 / 8.9 (87.55/100). Broader park landscape; separate summit route.
+- Impact 9.1: High coastal monolith and sweeping Rio views offer outstanding visual impact.
+- Uniqueness 8.7: Distinct urban coastline and tropical mountain combination.
+- Significance 7.9: Regional geological and landscape significance, not inherited city heritage.
+- Experience 9: Rewarding ascent and panoramic summit experience.
+- Depth 8.3: Focused single summit route with limited breadth compared with a multi-day trek.
+- Categories: adventure:9.2, nature:8.8, photography:9.3. Adventure reflects ascent; nature coastal mountain and forest; photography urban and ocean panoramas.
+- Computed overall: 86.65/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Rating reflects named hike, not overall Tijuca or Rio UNESCO landscape.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1100](../worldwide-major-omission-pass-1100.md).
+
+## sight-br-vale-do-pati-multiday-trek — Vale do Pati Multiday Trek — 2026-11-29
+
+- [YAML](../../../countries/BR/sights/vale-do-pati-multiday-trek.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Named multiday valley traverse and documented local household stays, not entire Chapada Diamantina park. Representative midpoint of valley geographic bounds from https://www2.uesb.br/ppg/ppgca/wp-content/uploads/2019/02/CONSERVA%C3%87%C3%83O-DOS-RECURSOS-NATURAIS-E-PERCEP%C3%87%C3%83O-AMBIENTAL-NO-VALE-DO-PATI-Wesley-Amaral-Vieira.pdf; not a trailhead or verified route waypoint. -12.7635, -41.4382.
+- Evidence: [primary source](https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/unidade-de-conservacao/unidades-de-biomas/caatinga/lista-de-ucs/parna-da-chapada-da-diamantina/informacoes-sobre-visitacao-parna-da-chapada-da-diamantina) and [additional source](https://www.gov.br/turismo/pt-br/assuntos/ultimas-noticia/chapada-diamantina-roteiros-para-descanso-e-aventura), source links for named scope and representative location; UNESCO tentative submissions and national park and municipal tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Cordillera Huayhuash Trek (PE)](../../../countries/PE/sights/cordillera-huayhuash-trek.yaml) — 9.5 / 9.2 / 8.3 / 8.9 / 9.4 (90.85/100). More dramatic high-alpine landscape.
+  - [Salkantay Mountain Pass and Andean Trekking Route (PE)](../../../countries/PE/sights/salkantay-trek.yaml) — 9.2 / 8.9 / 8.6 / 9.0 / 9.1 (89.65/100). More exceptional mountain and archaeological gateway setting.
+  - [Milford Track Multi-Day Fiordland Trek (NZ)](../../../countries/NZ/sights/milford-track.yaml) — 9.4 / 9.3 / 9.1 / 9.3 / 9.4 (93.00/100). Comparable multi-day scenic trek, distinct ecosystems and lodging context.
+  - [Isla del Sol Lake Titicaca Inca Archaeology and Community Hiking Trails (BO)](../../../countries/BO/sights/isla-del-sol.yaml) — 9.1 / 9.1 / 9.3 / 8.9 / 9.0 (91.00/100). More bounded island walking experience, less multi-day immersion.
+- Impact 9.2: Deep valleys, cliffs and waterfalls provide strong sustained scenery.
+- Uniqueness 8.8: Distinct plateau trekking and rural homestay combination, with international analogues.
+- Significance 8.2: Regional natural and rural cultural importance.
+- Experience 9.2: Multi-day trekking with household stays provides immersive journey.
+- Depth 9.1: Multiple days, viewpoints and varied landscapes provide substantial depth.
+- Categories: adventure:9.3, nature:9.2, photography:9.2, culture:8.6. Adventure and nature reflect sustained valley trekking; photography cliff and waterfall landscapes; culture documented household stays.
+- Computed overall: 88.90/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Distinct route rather than entire park; less globally unusual alpine spectacle than major Andean treks.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1100](../worldwide-major-omission-pass-1100.md).
