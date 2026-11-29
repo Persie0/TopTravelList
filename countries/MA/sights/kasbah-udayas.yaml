@@ -1,0 +1,17 @@
+id: sight-ma-kasbah-udayas
+name: "Kasbah of the Udayas"
+location:
+  country_code: MA
+  latitude: 34.03167
+  longitude: -6.83611
+scores:
+  impact: 8.8
+  uniqueness: 8.7
+  significance: 8.9
+  experience: 8.6
+  depth: 8.5
+  categories:
+    architecture: 9.1
+    history: 9.0
+    culture: 8.9
+    photography: 9.2
