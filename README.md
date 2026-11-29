@@ -176,7 +176,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Ghana](countries/GH/) (`GH`) | [20](countries/GH/cities.md) | [89](countries/GH/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Ghana) |
 | [Gibraltar](countries/GI/) (`GI`) | [1](countries/GI/cities.md) | [10](countries/GI/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Gibraltar) |
 | [Greece](countries/GR/) (`GR`) | [18](countries/GR/cities.md) | [115](countries/GR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Greece) |
-| [Greenland](countries/GL/) (`GL`) | [7](countries/GL/cities.md) | [15](countries/GL/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Greenland) |
+| [Greenland](countries/GL/) (`GL`) | [7](countries/GL/cities.md) | [19](countries/GL/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Greenland) |
 | [Grenada](countries/GD/) (`GD`) | [12](countries/GD/cities.md) | [56](countries/GD/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Grenada) |
 | [Guadeloupe](countries/GP/) (`GP`) | [5](countries/GP/cities.md) | [91](countries/GP/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guadeloupe) |
 | [Guam](countries/GU/) (`GU`) | [5](countries/GU/cities.md) | [18](countries/GU/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guam) |
@@ -194,7 +194,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [India](countries/IN/) (`IN`) | [97](countries/IN/cities.md) | [341](countries/IN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=India) |
 | [Indonesia](countries/ID/) (`ID`) | [79](countries/ID/cities.md) | [346](countries/ID/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Indonesia) |
 | [Iran](countries/IR/) (`IR`) | [15](countries/IR/cities.md) | [55](countries/IR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Iran) |
-| [Iraq](countries/IQ/) (`IQ`) | [14](countries/IQ/cities.md) | [38](countries/IQ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Iraq) |
+| [Iraq](countries/IQ/) (`IQ`) | [14](countries/IQ/cities.md) | [39](countries/IQ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Iraq) |
 | [Ireland](countries/IE/) (`IE`) | [20](countries/IE/cities.md) | [46](countries/IE/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Ireland) |
 | [Isle of Man](countries/IM/) (`IM`) | [7](countries/IM/cities.md) | [24](countries/IM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Isle%20of%20Man) |
 | [Israel](countries/IL/) (`IL`) | [12](countries/IL/cities.md) | [41](countries/IL/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Israel) |
@@ -256,7 +256,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Northern Mariana Islands](countries/MP/) (`MP`) | [4](countries/MP/cities.md) | [20](countries/MP/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Northern%20Mariana%20Islands) |
 | [Norway](countries/NO/) (`NO`) | [19](countries/NO/cities.md) | [55](countries/NO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Norway) |
 | [Oman](countries/OM/) (`OM`) | [24](countries/OM/cities.md) | [74](countries/OM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Oman) |
-| [Pakistan](countries/PK/) (`PK`) | [14](countries/PK/cities.md) | [58](countries/PK/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Pakistan) |
+| [Pakistan](countries/PK/) (`PK`) | [14](countries/PK/cities.md) | [60](countries/PK/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Pakistan) |
 | [Palau](countries/PW/) (`PW`) | [7](countries/PW/cities.md) | [28](countries/PW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Palau) |
 | [Palestine](countries/PS/) (`PS`) | [10](countries/PS/cities.md) | [36](countries/PS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Palestine) |
 | [Panama](countries/PA/) (`PA`) | [22](countries/PA/cities.md) | [227](countries/PA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Panama) |

@@ -1235,3 +1235,24 @@ These ratings describe the long-term visitor experience, not current safety or g
 - Both Ur records compared with [Jerash (JO)](../../../countries/JO/sights/jerash-archaeological-city.yaml) 9.5/9.3/9.5/9.4/9.3, broader standing city and visitor circuit; [Hegra (SA)](../../../countries/SA/sights/hegra.yaml) 9.3/9.3/9.2/8.9/8.7, more visually varied monumental visit; [Kara Tepe (UZ)](../../../countries/UZ/sights/kara-tepe-buddhist-monastery.yaml) 8.1/8.8/9.1/8.0/7.8, smaller archaeological circuit; [Abila (JO)](../../../countries/JO/sights/abila-archaeological-site.yaml) 7.3/7.9/8.3/7.1/7.2, limited ruins. Preserve distinct scopes without transferring depth between them.
 
 Iraq Museum remains unassessed pending confirmation of the announced 1 December 2026 reopening ([report](https://www.iraqinews.com/iraq/iraq-museum-baghdad-official-reopening-december-1-2026/)); the announcement is not confirmation of post-restoration visitor arrangements. All 14 city and 38 sight core vectors screened. Targeted editorial review, not comprehensive independent source/GPS verification; category-specific comparisons remain provisional.
+
+## sight-iq-karbala-arbaeen-pilgrimage — Arbaeen Pilgrimage and Karbala Hospitality Tradition — 2026-11-29
+
+- [YAML](../../../countries/IQ/sights/karbala-arbaeen-pilgrimage.yaml) · Action: new · **fact-checked** (identity and named scope checked; coordinates represent cited or inherited reference points, not independently surveyed routes; scores editorial).
+- Scope and location: Annual converging pilgrimage and volunteer hospitality in central and southern Iraq, with representative Karbala shrine destination pin inherited from the existing shrine record; distinct from permanent shrine architecture. 32.616, 44.031.
+- Evidence: [primary source](https://ich.unesco.org/en/RL/provision-of-services-and-hospitality-during-the-arbain-visitation-01474) and [additional source](https://ich.unesco.org/en/Decisions/14.COM/10.b.17), source links for named scope and representative location; UNESCO, Sikh heritage authority or national tourism sources checked 2026-11-29; map precision is explicitly limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Prayagraj Kumbh Mela Sacred Pilgrimage Festival (IN)](../../../countries/IN/sights/prayagraj-kumbh-mela.yaml) — 9.8 / 9.8 / 9.8 / 9.4 / 9.4 (97.00/100). Comparable exceptional pilgrimage scale, different ritual and settlement structure.
+  - [Imam Husayn Shrine (IQ)](../../../countries/IQ/sights/imam-husayn-shrine.yaml) — 9.1 / 9.2 / 9.4 / 8.7 / 8.0 (90.15/100). Same spiritual focus but permanent shrine rather than extended annual event.
+  - [Higüey Basilica of La Altagracia and National Pilgrimage (DO)](../../../countries/DO/sights/higuey-altagracia-pilgrimage.yaml) — 9.1 / 9.2 / 9.5 / 9.1 / 9.0 (91.95/100). Comparable national pilgrimage with smaller geographic scope.
+  - [Mompox Holy Week Historic Religious Processions (CO)](../../../countries/CO/sights/mompox-holy-week.yaml) — 9.0 / 9.2 / 9.3 / 9.0 / 8.8 (90.90/100). Comparable sacred procession but smaller programme.
+- Impact 9.6: Vast communal procession creates exceptional experiential impact.
+- Uniqueness 9.7: Distinct pilgrimage walking and volunteer hospitality culture is unusually difficult to substitute.
+- Significance 9.8: Central religious remembrance and internationally recognized living hospitality warrant exceptionally high significance.
+- Experience 9.4: Extended communal ritual offers immersive observation of a living tradition.
+- Depth 9.4: Multiple routes, hospitality traditions and ceremonies provide sustained depth.
+- Categories: culture:9.8, history:9.4, photography:9.2. Culture reflects living hospitality and devotion; history commemorative continuity; photography communal ceremony.
+- Computed overall: 96.15/100.
+- High-score challenge: Impact 9.6 reflects unusually extensive communal procession; uniqueness 9.7 reflects the distinctive volunteer hospitality; significance and culture 9.8 reflect central religious meaning and internationally recognized living tradition. Kumbh Mela has a broader temporary settlement and sacred bathing component; no 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1113](../worldwide-major-omission-pass-1113.md).

@@ -1873,3 +1873,45 @@
 
 - Takht-i-Bahi and Sahr-i-Bahlol remains unassessed as an aggregate serial property. [UNESCO](https://whc.unesco.org/en/list/140/) establishes both components; [Khyber PATH](https://pric.unive.it/projects/khyberpath/research-and-excavations/site-6-takht-i-bahi-and-butkara-i) confirms a visitor route at the monastery, not a representative combined visit. A separately scoped monastery record merits review.
 - Screened all 14 city and 58 sight core vectors. This is targeted editorial calibration, not comprehensive factual, specialist category or GPS verification. These scores reflect long-term visitor experience and are not current travel safety or opening guarantees; preserve security advisories.
+
+## sight-pk-kartarpur-darbar-sahib — Gurdwara Darbar Sahib Kartarpur — 2026-11-29
+
+- [YAML](../../../countries/PK/sights/kartarpur-darbar-sahib.yaml) · Action: new · **fact-checked** (identity and named scope checked; coordinates represent cited or inherited reference points, not independently surveyed routes; scores editorial).
+- Scope and location: Shrine complex on the historic settlement where Guru Nanak spent his final years, not border corridor infrastructure. Approximate mapped shrine coordinates, corroborated by https://en.wikipedia.org/wiki/Gurdwara_Darbar_Sahib_Kartarpur. 32.08735, 75.01658.
+- Evidence: [primary source](https://psgpc.gop.pk/gurdwara-darbar-sahib-kartarpur) and [additional source](https://www.salampakistan.gov.pk/where-to-go/category/sikh-heritage/location/gurdwara-darbar-sahib-kartarpur), source links for named scope and representative location; UNESCO, Sikh heritage authority or national tourism sources checked 2026-11-29; map precision is explicitly limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Golden Temple Amritsar (IN)](../../../countries/IN/sights/golden-temple-amritsar.yaml) — 9.7 / 9.7 / 9.7 / 9.6 / 9.1 (96.25/100). Closest faith and upper architectural reference; Kartarpur has narrower visual breadth.
+  - [Imam Husayn Shrine (IQ)](../../../countries/IQ/sights/imam-husayn-shrine.yaml) — 9.1 / 9.2 / 9.4 / 8.7 / 8.0 (90.15/100). Comparable central pilgrimage shrine with different religious history.
+  - [Higüey Basilica of La Altagracia and National Pilgrimage (DO)](../../../countries/DO/sights/higuey-altagracia-pilgrimage.yaml) — 9.1 / 9.2 / 9.5 / 9.1 / 9.0 (91.95/100). Comparable worship complex and pilgrimage function.
+  - [Church of the Nativity and Pilgrimage Route, Bethlehem (PS)](../../../countries/PS/sights/nativity-pilgrimage-route.yaml) — 9.0 / 9.2 / 9.4 / 8.7 / 8.4 (90.25/100). Comparable association with a religious founder's life, different tradition.
+- Impact 9: White shrine and spacious religious precinct create strong visual and devotional impact.
+- Uniqueness 9.2: Association with the founder's mature community makes it distinctive.
+- Significance 9.6: Founder’s final years and establishment of the Sikh community justify 9.6 significance.
+- Experience 9: Living worship and community traditions provide a rewarding visit.
+- Depth 8.6: Several religious and community spaces provide meaningful depth within one precinct.
+- Categories: culture:9.5, history:9.4, architecture:9.1, photography:9. Culture reflects foundational Sikh traditions; history the founder's community; architecture the shrine precinct; photography its built setting.
+- Computed overall: 91.30/100.
+- High-score challenge: Significance 9.6 and culture 9.5 reflect foundational Sikh association and living pilgrimage. Below Golden Temple's architectural and experiential breadth; no 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1115](../worldwide-major-omission-pass-1115.md).
+
+## sight-pk-nankana-sahib-janam-asthan — Gurdwara Janam Asthan Nankana Sahib — 2026-11-29
+
+- [YAML](../../../countries/PK/sights/nankana-sahib-janam-asthan.yaml) · Action: new · **fact-checked** (identity and named scope checked; coordinates represent cited or inherited reference points, not independently surveyed routes; scores editorial).
+- Scope and location: Birthplace shrine of Guru Nanak, with main shrine, sarovar, langar and memorial; not the whole Nankana Sahib town or its other gurdwaras. Approximate mapped shrine coordinates. 31.4475, 73.69722.
+- Evidence: [primary source](https://psgpc.gop.pk/gurdwara-janam-asthan-nankana-sahib) and [additional source](https://mapcarta.com/W633355235), source links for named scope and representative location; UNESCO, Sikh heritage authority or national tourism sources checked 2026-11-29; map precision is explicitly limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Golden Temple Amritsar (IN)](../../../countries/IN/sights/golden-temple-amritsar.yaml) — 9.7 / 9.7 / 9.7 / 9.6 / 9.1 (96.25/100). Same tradition, more monumental upper benchmark.
+  - [Imam Husayn Shrine (IQ)](../../../countries/IQ/sights/imam-husayn-shrine.yaml) — 9.1 / 9.2 / 9.4 / 8.7 / 8.0 (90.15/100). Comparable important shrine but different devotional focus.
+  - [Higüey Basilica of La Altagracia and National Pilgrimage (DO)](../../../countries/DO/sights/higuey-altagracia-pilgrimage.yaml) — 9.1 / 9.2 / 9.5 / 9.1 / 9.0 (91.95/100). Comparable national pilgrimage shrine.
+  - [Church of the Nativity and Pilgrimage Route, Bethlehem (PS)](../../../countries/PS/sights/nativity-pilgrimage-route.yaml) — 9.0 / 9.2 / 9.4 / 8.7 / 8.4 (90.25/100). Close birthplace-heritage analogy across faiths.
+- Impact 8.9: Sacred complex provides strong visual and devotional impact.
+- Uniqueness 9.2: Birthplace association differentiates the shrine from other Sikh destinations.
+- Significance 9.7: Founder's birthplace provides exceptional historical and religious significance.
+- Experience 9: Living pilgrimage and communal worship reward visitors.
+- Depth 8.7: Religious, memorial and community spaces provide substantive precinct exploration.
+- Categories: culture:9.5, history:9.5, architecture:9, photography:8.9. Culture and history reflect Sikh origins and continuing pilgrimage; architecture and photography reflect the bounded shrine compound.
+- Computed overall: 91.30/100.
+- High-score challenge: Significance 9.7 and culture/history 9.5 reflect the founder's birthplace and continuing worship; below Golden Temple in visual and experiential breadth. No 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1115](../worldwide-major-omission-pass-1115.md).

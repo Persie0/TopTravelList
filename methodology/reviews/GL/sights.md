@@ -231,3 +231,87 @@
 - Remaining gaps: precise GPS, claims and access, specialist/category peer calibration.
 
 - [Pass 1065 individual reviews](sights-pass-1065.md)
+
+## sight-gl-point-660-ice-sheet-walking — Point 660 Greenland Ice Sheet Walking — 2026-11-29
+
+- [YAML](../../../countries/GL/sights/point-660-ice-sheet-walking.yaml) · Action: new · **fact-checked** (identity and named scope checked; coordinates represent cited or inherited reference points, not independently surveyed routes; scores editorial).
+- Scope and location: Walking on the continental ice sheet at Point 660, separate from Russell Glacier's exposed front. Mapped viewpoint reference; no guarantee of fixed ice margin or exact route. 67.15202, -50.04785.
+- Evidence: [primary source](https://visitgreenland.com/destinations/kangerlussuaq/) and [additional source](https://mapcarta.com/N9171158090), source links for named scope and representative location; UNESCO, Sikh heritage authority or national tourism sources checked 2026-11-29; map precision is explicitly limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Perito Moreno Glacier (AR)](../../../countries/AR/sights/perito-moreno-glacier.yaml) — 9.8 / 9.6 / 9.2 / 9.3 / 8.4 (94.15/100). Greater dramatic calving frontage; different surface experience.
+  - [Great Aletsch Glacier viewpoints and trails (CH)](../../../countries/CH/sights/aletsch-glacier.yaml) — 9.5 / 9.3 / 9.3 / 9.0 / 8.8 (92.65/100). Comparable major glacier landscape, different continental scale.
+  - [Vatnajökull Natural Blue Ice-cave Exploration (IS)](../../../countries/IS/sights/vatnajokull-ice-caves.yaml) — 9.2 / 9.2 / 8.6 / 9.1 / 8.2 (89.65/100). Immersive ice features, narrower cave route.
+  - [Russell Glacier (GL)](../../../countries/GL/sights/russell-glacier.yaml) — 9.2 / 9.0 / 8.7 / 8.8 / 8.3 (89.00/100). Nearby ice margin but distinct walking-on-ice scope.
+- Impact 9.5: Continental ice expanse and glacial terrain create rare visual impact.
+- Uniqueness 9.4: Direct walking experience on a continental ice sheet is unusual.
+- Significance 9.3: Major ice sheet has global natural and scientific significance.
+- Experience 9.2: Guided ice walking yields direct exploration rather than distant viewing.
+- Depth 8.8: Ice margin excursions offer meaningful discovery without claiming the entire ice sheet.
+- Categories: nature:9.5, adventure:9.4, photography:9.3. Nature reflects ice sheet; adventure direct ice exploration; photography broad icy landscape.
+- Computed overall: 93.20/100.
+- High-score challenge: Impact and nature 9.5 reflect direct encounter with the vast continental ice surface. Less dramatic glacier frontage than Perito Moreno and narrower than an entire ice park; no 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1109](../worldwide-major-omission-pass-1109.md).
+
+## sight-gl-tasiilaq-traditional-dog-sledding — Tasiilaq Traditional Greenlandic Dog Sledding — 2026-11-29
+
+- [YAML](../../../countries/GL/sights/tasiilaq-traditional-dog-sledding.yaml) · Action: new · **fact-checked** (identity and named scope checked; coordinates represent cited or inherited reference points, not independently surveyed routes; scores editorial).
+- Scope and location: Traditional locally guided sled travel in Tasiilaq hinterland, not Sermilik Fjord boat touring or generic Arctic transport. GeoNames settlement reference https://www.geonames.org/3424607/tasiilaq.html; variable routes. 65.61451, -37.63676.
+- Evidence: [primary source](https://visitgreenland.com/destinations/tasiilaq/) and [additional source](https://eastgreenland.com/adventures/dogsledding/), source links for named scope and representative location; UNESCO, Sikh heritage authority or national tourism sources checked 2026-11-29; map precision is explicitly limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Rovaniemi Husky Sledding Experience (FI)](../../../countries/FI/sights/rovaniemi-husky-sledding.yaml) — 8.6 / 8.4 / 7.9 / 9.2 / 8.0 (84.40/100). Closest experience; East Greenland adds distinctive working-dog heritage.
+  - [Geographic South Pole Fly-in and Ski Expedition Experience (AQ)](../../../countries/AQ/sights/south-pole.yaml) — 9.8 / 9.9 / 9.9 / 9.1 / 9.1 (96.70/100). More exceptional expedition scope, not a sledding analogue.
+  - [Arctic Circle Trail (GL)](../../../countries/GL/sights/arctic-circle-trail.yaml) — 9.1 / 9.0 / 8.3 / 9.1 / 9.3 (89.35/100). Long Arctic exploration with greater hiking depth.
+  - [Kötlujökull (Katla) Ice-cave Exploration (IS)](../../../countries/IS/sights/katla-ice-cave.yaml) — 9.0 / 9.1 / 8.5 / 9.0 / 8.2 (88.45/100). Different guided winter adventure, bounded glacial scope.
+- Impact 9.2: Snowbound mountain and fjord settings provide powerful experiential impact.
+- Uniqueness 9.5: Living Greenlandic working-dog and local musher tradition offers distinctive cultural context.
+- Significance 9.3: Continuing Inuit transport heritage adds cultural significance.
+- Experience 9.3: Direct sled travel with local mushers offers immersive exploration.
+- Depth 8.9: Short and multi-day outings provide meaningful range; not all East Greenland routes combined.
+- Categories: adventure:9.4, culture:9.4, nature:9.1, photography:9.2. Adventure reflects sled travel; culture working-dog heritage; nature and photography winter landscape.
+- Computed overall: 92.80/100.
+- High-score challenge: Uniqueness 9.5 is provisional for the combined East Greenland landscape and living transport tradition, not dog sledding alone. Rovaniemi is the closest direct stored peer; remaining comparisons use mixed Arctic adventure types. No 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1109](../worldwide-major-omission-pass-1109.md).
+
+## sight-gl-kangerlussuaq-northern-lights — Kangerlussuaq Northern Lights Viewing — 2026-11-29
+
+- [YAML](../../../countries/GL/sights/kangerlussuaq-northern-lights.yaml) · Action: new · **fact-checked** (identity and named scope checked; coordinates represent cited or inherited reference points, not independently surveyed routes; scores editorial).
+- Scope and location: Dark-sky aurora observation around Kangerlussuaq. Settlement reference from https://www.geodatos.net/en/coordinates/greenland/kangerlussuaq; variable viewing locations, no guarantee of sightings. 67.00876, -50.68937.
+- Evidence: [primary source](https://visitgreenland.com/destinations/kangerlussuaq/) and [additional source](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1002/pan3.70394), source links for named scope and representative location; UNESCO, Sikh heritage authority or national tourism sources checked 2026-11-29; map precision is explicitly limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Yellowknife Northern Lights Guided Viewing (CA)](../../../countries/CA/sights/yellowknife-aurora.yaml) — 9.4 / 9.2 / 8.9 / 9.3 / 9.1 (92.05/100). Comparable strong displays; broader established interpretation.
+  - [Churchill Manitoba Guided Northern Lights Viewing (CA)](../../../countries/CA/sights/churchill-aurora.yaml) — 9.4 / 9.2 / 8.8 / 9.3 / 9.0 (91.75/100). Comparable dark-sky viewing and Arctic setting.
+  - [Abisko Aurora Sky Station Northern Lights Experience (SE)](../../../countries/SE/sights/aurora-sky-station.yaml) — 9.1 / 8.9 / 8.1 / 9.1 / 8.0 (87.40/100). Comparable northern viewing experience and dedicated station.
+  - [Fairbanks Region Aurora Borealis Viewing (US)](../../../countries/US/sights/fairbanks-aurora.yaml) — 9.3 / 9.3 / 8.7 / 9.1 / 9.0 (91.20/100). Comparable atmospheric spectacle with extensive excursion scope.
+- Impact 9.5: Strong auroral display in dark Arctic landscape can provide elite visual impact.
+- Uniqueness 8.9: Aurora is not unique to Greenland; local setting differentiates it.
+- Significance 8.1: Natural atmospheric phenomenon with regional cultural and scientific context.
+- Experience 9.2: Dark inland settings and guided viewing support rewarding observation.
+- Depth 8.2: Several viewing settings, but inherently a bounded activity.
+- Categories: nature:9.4, photography:9.4, adventure:8.9. Nature and photography reflect auroral spectacle; adventure reflects guided outings.
+- Computed overall: 88.95/100.
+- High-score challenge: Impact 9.5 refers to the normal strong display itself, not guaranteed observation. Comparable auroral destinations constrain uniqueness; no 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1109](../worldwide-major-omission-pass-1109.md).
+
+## sight-gl-kuannit-basalt-coast-hike — Kuannit Basalt Coast Hike on Disko Island — 2026-11-29
+
+- [YAML](../../../countries/GL/sights/kuannit-basalt-coast-hike.yaml) · Action: new · **fact-checked** (identity and named scope checked; coordinates represent cited or inherited reference points, not independently surveyed routes; scores editorial).
+- Scope and location: Marked coastal hike to contorted basalt formations and angelica-rich landscape, distinct from Disko Bay marine excursions. Qeqertarsuaq town reference https://www.wikidata.org/wiki/Q847668; trailhead and exact formations not independently geocoded. 69.24722, -53.53333.
+- Evidence: [primary source](https://visitgreenland.com/destinations/qeqertarsuaq/) and [additional source](https://alongcameanelephant.com/things-to-do-qeqertarsuaq-on-disko-island-greenland/), source links for named scope and representative location; UNESCO, Sikh heritage authority or national tourism sources checked 2026-11-29; map precision is explicitly limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Giant's Causeway and Causeway Coast (GB)](../../../countries/GB/sights/giants-causeway.yaml) — 9.4 / 9.5 / 9.1 / 9.1 / 8.7 (92.50/100). Stronger flagship basalt ensemble.
+  - [Svartifoss waterfall (IS)](../../../countries/IS/sights/svartifoss.yaml) — 8.8 / 8.9 / 8.2 / 8.7 / 7.6 (85.70/100). Comparable basalt formations, different waterfall context.
+  - [Reynisfjara black sand beach (IS)](../../../countries/IS/sights/reynisfjara.yaml) — 9.2 / 9.1 / 8.4 / 8.4 / 7.7 (87.45/100). Comparable coastal volcanic landscape.
+  - [Ōhiro Bay Chatham Islands Basalt Columns (NZ)](../../../countries/NZ/sights/chatham-basalt.yaml) — 8.8 / 8.9 / 8.3 / 8.5 / 8.1 (86.10/100). Close smaller basalt coast peer.
+- Impact 9: Twisted basalt and Arctic coastal scenery create strong visual impact.
+- Uniqueness 8.9: Volcanic columns in Greenland's distinct landscape differentiate it from other basalt sites.
+- Significance 8.3: Regional volcanic geology and ecology are notable.
+- Experience 8.8: Marked half-day coastal walking offers rewarding exploration.
+- Depth 8.5: Several geological and coastal features, smaller than major geological ensembles.
+- Categories: nature:9.1, photography:9.2, adventure:8.9. Nature reflects volcanic and coastal setting; photography forms and coastline; adventure hike.
+- Computed overall: 87.55/100.
+- High-score challenge: Below 90; no 9.5+ fields. Giant's Causeway remains stronger for geological scale and distinctiveness.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1109](../worldwide-major-omission-pass-1109.md).
