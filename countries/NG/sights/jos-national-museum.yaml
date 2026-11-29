@@ -1,0 +1,16 @@
+id: sight-ng-jos-national-museum
+name: "Jos National Museum and Museum of Traditional Nigerian Architecture"
+location:
+  country_code: NG
+  latitude: 9.913233
+  longitude: 8.884747
+scores:
+  impact: 8.3
+  uniqueness: 8.8
+  significance: 9.1
+  experience: 8.1
+  depth: 8.8
+  categories:
+    history: 9.3
+    architecture: 9.1
+    culture: 9.2
