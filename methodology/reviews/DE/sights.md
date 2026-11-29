@@ -3552,3 +3552,7 @@
 ## Pass 1075 additions
 
 - [Individual decisions](sights-pass-1075.md)
+
+## Pass 1076 additions
+
+- [Individual decisions](sights-pass-1076.md)

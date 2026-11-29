@@ -12103,3 +12103,7 @@ Ranking rows checked; factual, coordinate, peer YAML and international calibrati
 - Evidence reviewed 2026-11-28: [UNESCO](https://whc.unesco.org/en/list/1426/) describes exceptional preserved early figurative artwork. [French Ministry of Culture](https://archeologie.culture.gouv.fr/en/chauvet-cave) confirms the original has never been open to the public for conservation; [replica description](https://archeologie.culture.gouv.fr/chauvet/en/grotte-chauvet-2-ardeche) describes the distinct public interpretation. High impact, uniqueness, significance, history 9.7 and culture 9.6 reflect original art, not replica attractions. Experience 8.7 is explicitly hypothetical; depth 9.4 reflects artistic richness, not a public itinerary. Permanent restriction is not itself a score penalty.
 - Qualitative comparison leads (peer YAML scores not independently rechecked): Altamira (Spain): comparable Paleolithic art and conservation restrictions; Lascaux (France): comparable original/replica distinction; Bhimbetka (India): broad rock-shelter tradition; Cueva de las Manos (Argentina): distinctive rock art with a different setting.
 - Current I/U/S/E/D: 9.5 / 9.6 / 9.7 / 8.7 / 9.4; overall 94.35/100. Retained unchanged pending full calibration; no new category or perfect score. Coordinates not independently verified. This is limited factual and scope verification, not comprehensive validation of the rating.
+
+## Pass 1076 additions
+
+- [Individual decisions](sights-pass-1076.md)

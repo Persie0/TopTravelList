@@ -162,3 +162,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1075 — Western Europe
 
 - DE, NL, BE, LU: [report](worldwide-major-omission-pass-1075.md). Eleven additions. Fresh screened count 97/250 upon publication. Not exhaustive.
+
+## Pass 1076 — Germany follow-up and western Europe
+
+- DE follow-up; FR, MC, AD fresh short screening: [report](worldwide-major-omission-pass-1076.md). Seven additions. Fresh screened count 100/250 upon publication. Not exhaustive.

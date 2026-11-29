@@ -935,3 +935,7 @@
 - High-score challenge: Not applicable. No approved 10.
 - Evidence: [Visit Andorra](https://visitandorra.com/en/culture/churches-in-andorra/) — page or excerpt inspected 2026-11-25; limited named identity, location or visitor context, not full claim verification.
 - Remaining gaps: exact GPS except UNESCO reference, source-level facts, current access and complete dimension-specific comparisons. Shared comparison ladders may mix scope.
+
+## Pass 1076 additions
+
+- [Individual decisions](sights-pass-1076.md)

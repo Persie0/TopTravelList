@@ -1,0 +1,16 @@
+id: sight-ad-roc-desquers-via-ferrata
+name: "Roc d’Esquers Via Ferrata"
+location:
+  country_code: AD
+  latitude: 42.503
+  longitude: 1.558
+scores:
+  impact: 8.2
+  uniqueness: 8.2
+  significance: 7.5
+  experience: 8.8
+  depth: 8.0
+  categories:
+    adventure: 9.2
+    nature: 8.7
+    photography: 8.8

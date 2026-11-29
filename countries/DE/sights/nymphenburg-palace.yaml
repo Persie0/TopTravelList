@@ -1,0 +1,16 @@
+id: sight-de-nymphenburg-palace
+name: "Nymphenburg Palace and Park"
+location:
+  country_code: DE
+  latitude: 48.158
+  longitude: 11.503
+scores:
+  impact: 9.1
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 9.1
+  depth: 9.2
+  categories:
+    architecture: 9.4
+    history: 9.2
+    photography: 9.3

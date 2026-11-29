@@ -1,0 +1,16 @@
+id: sight-de-nurburgring-nordschleife
+name: "Nürburgring Nordschleife Motorsport Experience"
+location:
+  country_code: DE
+  latitude: 50.346
+  longitude: 6.966
+scores:
+  impact: 8.8
+  uniqueness: 9.1
+  significance: 8.7
+  experience: 9.2
+  depth: 8.8
+  categories:
+    adventure: 9.5
+    history: 9.0
+    culture: 8.8
