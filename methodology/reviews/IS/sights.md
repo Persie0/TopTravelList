@@ -2095,3 +2095,24 @@ Direct [Vatnajökull UNESCO description](https://whc.unesco.org/en/list/1604) an
 ## Pass 1068 additions
 
 - [Individual decisions](sights-pass-1068.md)
+
+## sight-is-vestmannaeyjar-outer-islands-boat-tour — Vestmannaeyjar Outer Islands Puffin and Sea Cave Boat Tour — 2026-11-29
+
+- [YAML](../../../countries/IS/sights/vestmannaeyjar-outer-islands-boat-tour.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Boat excursion to outer islets including Ellidaey and Bjarnaey, sea caves and seasonal seabirds, distinct from inhabited Heimaey land scope. Representative harbor https://www.geonames.org/advanced-search.html?country=IS&q=Vestmannaeyjar; no landings or guaranteed sightings. 63.445291, -20.275869.
+- Evidence: [primary source](https://www.visiticeland.com/article/westman-islands/) and [additional source](https://visitwestmanislands.com/tour/1-hour-boat-tour-to-see-puffins-and-the-islands/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Vestmanna Bird Cliffs and Sea Caves Boat Tour (FO)](../../../countries/FO/sights/vestmanna-bird-cliffs.yaml) — 9.2 / 8.9 / 8.7 / 9.0 / 8.6 (89.35/100). Closest seabird cliff and sea cave boat analogue.
+  - [Heimaey (Westman Islands) (IS)](../../../countries/IS/sights/heimaey.yaml) — 8.9 / 8.8 / 8.8 / 8.9 / 9.0 (88.65/100). Broader inhabited island land scope.
+  - [Kidney Cove Murrell Farm Guided Penguin and Coastal Wildlife Tours (FK)](../../../countries/FK/sights/kidney-cove-penguin-tours.yaml) — 9.0 / 9.1 / 8.6 / 9.1 / 8.7 (89.30/100). Comparable wildlife excursions but different species and terrain.
+  - [Berlengas Nature Reserve and Island Fort (PT)](../../../countries/PT/sights/berlengas-reserve.yaml) — 9.0 / 8.9 / 8.7 / 8.6 / 8.7 (88.25/100). Island reserve with fort and broader land exploration.
+- Impact 9.2: Dramatic volcanic sea cliffs, caves and seabirds.
+- Uniqueness 9: Distinctive island archipelago and marine wildlife combination.
+- Significance 8.6: Important seabird habitat and volcanic island geography.
+- Experience 9.1: Documented boat exploration with sea caves and seasonal wildlife.
+- Depth 8.6: Several outer islands and coastal formations provide focused depth.
+- Categories: wildlife:9.3, nature:9.3, photography:9.4, adventure:9.1. Wildlife seasonal seabirds; nature volcanic coastline; photography caves and cliffs; adventure boat excursion.
+- Computed overall: 89.55/100.
+- High-score challenge: Below 90; no 9.5+ or 10. No speculative wildlife sightings or Surtsey access.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).

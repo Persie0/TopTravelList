@@ -1105,3 +1105,24 @@ Inventory scope: all eight inscribed and six tentative UNESCO properties represe
 ## Pass 1068 additions
 
 - [Individual decisions](sights-pass-1068.md)
+
+## sight-no-rauma-railway-scenic-journey — Rauma Railway Romsdalen Scenic Journey — 2026-11-29
+
+- [YAML](../../../countries/NO/sights/rauma-railway-scenic-journey.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Scenic railway through the valley, Trollveggen, river and Kylling Bridge; distinct from ridge hiking and Trollstigen road. Representative Andalsnes terminus https://togspor.no/en/stasjon/aandalsnes-stasjon. 62.5674, 7.6906.
+- Evidence: [primary source](https://www.visitnorway.com/listings/togtur-med-raumabanen/13766/) and [additional source](https://www.romsdalen.no/articles/romsdalen-mountains-hiking-and-nature-experiences), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Flåm Railway (NO)](../../../countries/NO/sights/flam-railway.yaml) — 8.9 / 8.8 / 8.5 / 9.1 / 8.2 (87.55/100). Comparable scenic railway, shorter route.
+  - [Trollstigen mountain road and viewpoints (NO)](../../../countries/NO/sights/trollstigen.yaml) — 9.2 / 9.1 / 8.4 / 9.0 / 8.2 (88.85/100). Distinct road and viewpoints rather than railway.
+  - [Glacier Express scenic rail journey (CH)](../../../countries/CH/sights/glacier-express.yaml) — 9.2 / 9.0 / 8.8 / 9.2 / 9.2 (90.70/100). Longer and more varied alpine journey.
+  - [Rhaetian Railway Albula and Bernina landscapes (Swiss section) (CH)](../../../countries/CH/sights/rhaetian-railway.yaml) — 9.3 / 9.4 / 9.2 / 9.4 / 9.2 (93.10/100). Stronger internationally recognized engineering heritage.
+- Impact 9.1: Steep mountain walls and river landscapes.
+- Uniqueness 8.9: Distinctive valley railway engineering and mountain scenery.
+- Significance 8.5: Regional railway and engineering heritage.
+- Experience 9: Sustained scenic rail journey and interpretation.
+- Depth 8.8: Varied landscapes and railway structures along the route.
+- Categories: photography:9.4, nature:9.2, history:8.8. Photography and nature reflect valley panoramas, history reflects railway engineering.
+- Computed overall: 88.85/100.
+- High-score challenge: Below 90; no 9.5+ or 10. No inherited rating from the valley or ridge.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).

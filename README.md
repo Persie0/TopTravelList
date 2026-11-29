@@ -190,7 +190,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Honduras](countries/HN/) (`HN`) | [31](countries/HN/cities.md) | [132](countries/HN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Honduras) |
 | [Hong Kong](countries/HK/) (`HK`) | [1](countries/HK/cities.md) | [38](countries/HK/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Hong%20Kong) |
 | [Hungary](countries/HU/) (`HU`) | [18](countries/HU/cities.md) | [52](countries/HU/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Hungary) |
-| [Iceland](countries/IS/) (`IS`) | [15](countries/IS/cities.md) | [67](countries/IS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Iceland) |
+| [Iceland](countries/IS/) (`IS`) | [15](countries/IS/cities.md) | [68](countries/IS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Iceland) |
 | [India](countries/IN/) (`IN`) | [97](countries/IN/cities.md) | [341](countries/IN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=India) |
 | [Indonesia](countries/ID/) (`ID`) | [79](countries/ID/cities.md) | [346](countries/ID/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Indonesia) |
 | [Iran](countries/IR/) (`IR`) | [15](countries/IR/cities.md) | [56](countries/IR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Iran) |
@@ -254,7 +254,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [North Korea](countries/KP/) (`KP`) | [8](countries/KP/cities.md) | [22](countries/KP/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=North%20Korea) |
 | [North Macedonia](countries/MK/) (`MK`) | [14](countries/MK/cities.md) | [36](countries/MK/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=North%20Macedonia) |
 | [Northern Mariana Islands](countries/MP/) (`MP`) | [4](countries/MP/cities.md) | [20](countries/MP/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Northern%20Mariana%20Islands) |
-| [Norway](countries/NO/) (`NO`) | [19](countries/NO/cities.md) | [55](countries/NO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Norway) |
+| [Norway](countries/NO/) (`NO`) | [19](countries/NO/cities.md) | [56](countries/NO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Norway) |
 | [Oman](countries/OM/) (`OM`) | [24](countries/OM/cities.md) | [75](countries/OM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Oman) |
 | [Pakistan](countries/PK/) (`PK`) | [14](countries/PK/cities.md) | [61](countries/PK/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Pakistan) |
 | [Palau](countries/PW/) (`PW`) | [7](countries/PW/cities.md) | [28](countries/PW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Palau) |

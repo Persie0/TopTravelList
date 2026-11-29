@@ -254,3 +254,31 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1098 — Central America and Colombia
 
 - NI, CR, PA, CO fresh short screening: [report](worldwide-major-omission-pass-1098.md). Four additions. All 20 national inscribed scopes represented. Fresh screened count 180/250.
+
+
+## Pass 1131 — Worldwide short-screen register reconciliation
+
+All 250 registered geographies now have a canonical short-screen reference: 180 previously recorded, plus 70 distinct additional geographies from the 18 reports below. The three repeat reviews (FK, GS, GL) are explicitly not counted again. The 59 tracked major-omission candidates have published YAML records, checked against the integration commits; this is not an assertion that all heritage components or attractions are represented. Historical scores remain unchanged in this documentation pass.
+
+| Newly registered codes | Previously registered follow-up | Screening report | Outcome and remaining scope |
+| --- | --- | --- | --- |
+| EC, PE, VE | — | [1099](worldwide-major-omission-pass-1099.md) | Three priorities integrated in 1126; Los Roques specialist scope remains optional. |
+| BO, BR, GY, SR | — | [1100](worldwide-major-omission-pass-1100.md) | Two Brazilian trails integrated in 1126; tentative and serial boundaries not exhaustive. |
+| AR, CL, UY, PY | — | [1101](worldwide-major-omission-pass-1101.md) | Two priorities integrated in 1129; Cerro Otto remains optional. |
+| GF, AW | FK, GS | [1102](worldwide-major-omission-pass-1102.md) | Three priorities integrated across 1124 and 1129; FK and GS already counted in 1065. |
+| CW, BQ, SX, MF | — | [1103](worldwide-major-omission-pass-1103.md) | Two priorities integrated across 1124 and 1129; optional aquarium discovery remains. |
+| AI, BL, AG, KN | — | [1104](worldwide-major-omission-pass-1104.md) | No mandatory new candidate; optional Wingfield rainforest route. |
+| MS, GP, DM, MQ | — | [1105](worldwide-major-omission-pass-1105.md) | No mandatory addition; optional named canyoning routes remain. |
+| LC, VC, BB, GD | — | [1106](worldwide-major-omission-pass-1106.md) | Two Saint Lucia priorities integrated in 1130; Barbados industrial heritage component scope remains open. |
+| TT, VG, VI, PR | — | [1107](worldwide-major-omission-pass-1107.md) | No mandatory addition; two Puerto Rico optional discoveries. |
+| DO, HT, JM, CU | — | [1108](worldwide-major-omission-pass-1108.md) | No mandatory addition; optional Cuban, Dominican and Jamaican discoveries and Saut-d'Eau overlap check remain. |
+| BS, TC, KY | GL | [1109](worldwide-major-omission-pass-1109.md) | Four Greenland additions integrated in 1122; GL already counted in 1065; optional Bahamas and Turks and Caicos discoveries. |
+| GB, IE, GG, JE | — | [1110](worldwide-major-omission-pass-1110.md) | Five priorities integrated in 1124 and 1128; optional London Eye and Jersey tidal walk. |
+| IM, PM, BV, TK | — | [1111](worldwide-major-omission-pass-1111.md) | Two priorities integrated in 1128; optional Manx cultural discovery. |
+| SA, AE, QA, BH | — | [1112](worldwide-major-omission-pass-1112.md) | Four priorities integrated in 1123, 1127 and 1128. |
+| OM, YE, KW, IQ | — | [1113](worldwide-major-omission-pass-1113.md) | Six priorities integrated in 1121, 1122, 1127 and 1130; additional Yemen tentative scopes remain unresolved. |
+| JO, IL, PS, LB, SY | — | [1114](worldwide-major-omission-pass-1114.md) | Five priorities integrated in 1123 and 1127; Jerusalem registry and tentative components remain open. |
+| IR, AF, PK, IN | — | [1115](worldwide-major-omission-pass-1115.md) | Eight scored and five Indian heritage priorities integrated in 1117, 1121, 1122, 1125 and 1130; additional Indian/Iranian heritage scope checks remain. |
+| BD, BT, LK, MV, NP | — | [1116](worldwide-major-omission-pass-1116.md) | Six priorities integrated in 1117 and 1125; exact tentative and serial component reconciliation remains open. |
+
+The separate [historical reconciliation](worldwide-draft-reconciliation-1046.md) recorded 63 resolved historic path differences and 1,499 structured deferred rows (1,498 rated, one canonicalized, zero missing at that snapshot). This prior audit is not a new scan of every historical ref. The [missing-sights discovery backlog](../missing-sights-backlog.md) contains grouped unchecked entries, not a count of missing records. Continue individual scope checks and recover any genuinely absent candidates, along with explicit historic accessibility/safety rating penalties. No additional closure or safety penalties are appropriate.
