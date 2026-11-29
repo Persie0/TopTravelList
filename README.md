@@ -248,7 +248,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [New Zealand](countries/NZ/) (`NZ`) | [12](countries/NZ/cities.md) | [126](countries/NZ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=New%20Zealand) |
 | [Nicaragua](countries/NI/) (`NI`) | [13](countries/NI/cities.md) | [85](countries/NI/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Nicaragua) |
 | [Niger](countries/NE/) (`NE`) | [10](countries/NE/cities.md) | [35](countries/NE/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Niger) |
-| [Nigeria](countries/NG/) (`NG`) | [12](countries/NG/cities.md) | [37](countries/NG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Nigeria) |
+| [Nigeria](countries/NG/) (`NG`) | [12](countries/NG/cities.md) | [44](countries/NG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Nigeria) |
 | [Niue](countries/NU/) (`NU`) | [4](countries/NU/cities.md) | [18](countries/NU/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Niue) |
 | [Norfolk Island](countries/NF/) (`NF`) | [1](countries/NF/cities.md) | [13](countries/NF/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Norfolk%20Island) |
 | [North Korea](countries/KP/) (`KP`) | [8](countries/KP/cities.md) | [22](countries/KP/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=North%20Korea) |

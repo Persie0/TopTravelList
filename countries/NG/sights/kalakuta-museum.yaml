@@ -1,0 +1,15 @@
+id: sight-ng-kalakuta-museum
+name: "Kalakuta Museum"
+location:
+  country_code: NG
+  latitude: 6.60296
+  longitude: 3.34859
+scores:
+  impact: 8.5
+  uniqueness: 8.9
+  significance: 9.3
+  experience: 8.4
+  depth: 8.4
+  categories:
+    culture: 9.5
+    history: 9.2

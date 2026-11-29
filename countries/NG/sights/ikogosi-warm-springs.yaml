@@ -1,0 +1,16 @@
+id: sight-ng-ikogosi-warm-springs
+name: "Ikogosi Warm Springs"
+location:
+  country_code: NG
+  latitude: 7.59
+  longitude: 4.9917
+scores:
+  impact: 8
+  uniqueness: 8.5
+  significance: 7.6
+  experience: 8.4
+  depth: 7.4
+  categories:
+    nature: 8.7
+    relaxation: 8.8
+    photography: 8.3

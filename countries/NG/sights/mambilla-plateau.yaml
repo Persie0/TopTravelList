@@ -1,0 +1,16 @@
+id: sight-ng-mambilla-plateau
+name: "Mambilla Plateau"
+location:
+  country_code: NG
+  latitude: 6.916
+  longitude: 11.175
+scores:
+  impact: 8.7
+  uniqueness: 8.7
+  significance: 8.2
+  experience: 8.5
+  depth: 8.6
+  categories:
+    nature: 9.2
+    photography: 9.2
+    adventure: 8.8

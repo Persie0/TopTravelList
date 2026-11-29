@@ -1,0 +1,16 @@
+id: sight-ng-afi-mountain-drill-ranch
+name: "Afi Mountain Wildlife Sanctuary and Drill Ranch"
+location:
+  country_code: NG
+  latitude: 6.311319
+  longitude: 8.990746
+scores:
+  impact: 8.8
+  uniqueness: 9.4
+  significance: 9.5
+  experience: 8.4
+  depth: 8.7
+  categories:
+    wildlife: 9.6
+    nature: 9.3
+    adventure: 8.7

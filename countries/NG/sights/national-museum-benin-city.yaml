@@ -1,0 +1,15 @@
+id: sight-ng-national-museum-benin-city
+name: "National Museum Benin City"
+location:
+  country_code: NG
+  latitude: 6.3329
+  longitude: 5.6222
+scores:
+  impact: 8.1
+  uniqueness: 8.8
+  significance: 9.4
+  experience: 8
+  depth: 8.6
+  categories:
+    history: 9.5
+    culture: 9.3
