@@ -1,0 +1,16 @@
+id: sight-sn-fathala-wildlife-reserve
+name: "Fathala Wildlife Reserve"
+location:
+  country_code: SN
+  latitude: 13.65321
+  longitude: -16.44613
+scores:
+  impact: 8.5
+  uniqueness: 8.2
+  significance: 8.2
+  experience: 8.8
+  depth: 8.1
+  categories:
+    wildlife: 9.1
+    nature: 8.8
+    adventure: 8.6

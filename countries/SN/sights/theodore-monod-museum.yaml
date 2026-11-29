@@ -1,0 +1,16 @@
+id: sight-sn-theodore-monod-museum
+name: "Théodore Monod African Art Museum"
+location:
+  country_code: SN
+  latitude: 14.6637
+  longitude: -17.43834
+scores:
+  impact: 8
+  uniqueness: 8.8
+  significance: 9.1
+  experience: 8.3
+  depth: 8.6
+  categories:
+    culture: 9.4
+    history: 9.2
+    architecture: 8.3
