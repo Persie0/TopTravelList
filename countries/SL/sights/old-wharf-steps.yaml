@@ -1,0 +1,15 @@
+id: sight-sl-old-wharf-steps
+name: "Old Wharf Steps and Guard House"
+location:
+  country_code: SL
+  latitude: 8.488925
+  longitude: -13.2377222
+scores:
+  impact: 7.3
+  uniqueness: 8.6
+  significance: 9.2
+  experience: 7.4
+  depth: 7
+  categories:
+    history: 9.4
+    culture: 8.8

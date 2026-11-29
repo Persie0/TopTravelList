@@ -1,0 +1,16 @@
+id: sight-sl-lake-sonfon
+name: "Lake Sonfon Sacred Mountain Lake"
+location:
+  country_code: SL
+  latitude: 9.25
+  longitude: -11.516667
+scores:
+  impact: 8.4
+  uniqueness: 8.9
+  significance: 8.8
+  experience: 8
+  depth: 8.3
+  categories:
+    nature: 9
+    culture: 9.1
+    photography: 8.9
