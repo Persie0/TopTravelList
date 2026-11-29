@@ -1,0 +1,18 @@
+id: sight-ma-menara-gardens
+name: "Menara Gardens"
+location:
+  country_code: MA
+  latitude: 31.613889
+  longitude: -8.022222
+scores:
+  impact: 8.5
+  uniqueness: 8.4
+  significance: 8.8
+  experience: 8.4
+  depth: 8.0
+  categories:
+    architecture: 8.7
+    history: 9.0
+    nature: 8.3
+    photography: 9.0
+    relaxation: 8.7
