@@ -643,3 +643,44 @@
 
 [UNESCO country inventory](https://whc.unesco.org/en/statesparties/ly) lists five inscribed and six tentative properties, all represented. The 2026 nominations of Qasr al-Haj, Awjila mosque and Sayeda Mariam Square are included. Tadrart Acacus is not disaggregated into individual rock-art panels; further archaeology, desert routes, sites in Ghat, Green Mountain, war heritage and coast remain backlog. Historic and modern cities separately scoped.
 
+
+
+## sight-ly-ancient-garama-germa-museum — Ancient Garama and Germa Archaeological Museum — 2026-11-29 (pass 897)
+
+- [YAML](../../../countries/LY/sights/ancient-garama-germa-museum.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: Ancient Garamantian capital and associated museum, grouped as one archaeological experience. [Excavation monograph](https://www.jstor.org/stable/j.ctv2m7c4z0), [academic research](https://www.cambridge.org/core/journals/libyan-studies/article/garamantes-of-fezzan-an-interim-report-of-research-19651973/02E6858E7CEC5263D503614D426681CB), [archaeological atlas](https://vici.org/vici/19199/?lang=en), [museum](https://vici.org/vici/19198/?lang=en), [advertised tour](https://www.destination.ly/en/t4.html). Historical visitor scope; current exhibits and admission unverified.
+- Coordinates 26.544544, 13.06332: representative point, not access instructions.
+- Comparison anchors: [kerma-archaeological-site (SD)](../../../countries/SD/sights/kerma-archaeological-site.yaml); [meroe-royal-city (SD)](../../../countries/SD/sights/meroe-royal-city.yaml); [pella-archaeological-site (JO)](../../../countries/JO/sights/pella-archaeological-site.yaml); [ghirza (LY)](../../../countries/LY/sights/ghirza.yaml). Comparable to Meroe Royal City and Kerma in civilizational significance, less monumental standing architecture than Kerma; greater focused urban/museum scope than Pella and Ghirza. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.5 / 9.2 / 9.5 / 8.1 / 8.8; overall 88.45/100. Current safety and access not assessed.
+
+
+## sight-ly-ghat-old-town-fortress — Ghat Old Town and Fortress — 2026-11-29 (pass 897)
+
+- [YAML](../../../countries/LY/sights/ghat-old-town-fortress.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: Historic caravan town, traditional streets and fortress, no separate fortress rating or Acacus rock-art scope. [Historic visitor description](https://viajacongus.com/en/libia/ghat/), [operator itinerary](https://www.destination.ly/en/t4.html), [independent specialist operator](https://untamedborders.com/destinations/libya/), [fortress location](https://mapcarta.com/38466078) and [coordinate reference](https://en.wikipedia.org/wiki/Fortress_of_Ghat). Historical/advertised experience only.
+- Coordinates 24.96702, 10.18051: representative point, not access instructions.
+- Comparison anchors: [ghadames-old-town (LY)](../../../countries/LY/sights/ghadames-old-town.yaml); [massawa-old-town (ER)](../../../countries/ER/sights/massawa-old-town.yaml); [as-salt-historic-core (JO)](../../../countries/JO/sights/as-salt-historic-core.yaml); [ghirza (LY)](../../../countries/LY/sights/ghirza.yaml). Below Ghadames in preserved architecture and international heritage significance; comparable to Massawa and As-Salt, narrower documented depth than both. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.4 / 8.9 / 8.8 / 8 / 8.3; overall 85.35/100. Current safety and access not assessed.
+
+
+## sight-ly-ghat-international-tourism-festival — Ghat International Tourism Festival — 2026-11-29 (pass 897)
+
+- [YAML](../../../countries/LY/sights/ghat-international-tourism-festival.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: Recurring seasonal Tuareg cultural celebration, distinct from permanent Ghat architecture. [2016 completion](https://libyaobserver.ly/life/ghat-tourism-festival-ends), [2018 edition](https://libyaobserver.ly/culture/international-tourism-festival-kicks-ghat-south-libya), [2020 reporting](https://libyaobserver.ly/culture/ghat-festival-kicks-despite-covid-19), [2025 edition operator](https://www.intolibya.com/tourbuilder/festivals-and-events/ghat-international-tourism-festival-libya-3-day-event), [event listing](https://saafer.ly/sw/events/ghat-tourism-festival). Fortress point is town proxy; December 2026 dates not independently confirmed.
+- Coordinates 24.96702, 10.18051: representative point, not access instructions.
+- Comparison anchors: [national-eritrean-festival (ER)](../../../countries/ER/sights/national-eritrean-festival.yaml); [mundari-cultural-festival (SS)](../../../countries/SS/sights/mundari-cultural-festival.yaml); [marula-festival (SZ)](../../../countries/SZ/sights/marula-festival.yaml); [ghadames-old-town (LY)](../../../countries/LY/sights/ghadames-old-town.yaml). Comparable to National Eritrean Festival, Mundari and Marula for local living heritage; more distinctive desert heritage but smaller documented programme than broad international festivals. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.4 / 8.9 / 8.9 / 8.4 / 8.6; overall 86.45/100. Current safety and access not assessed.
+
+
+## sight-ly-gaberoun-lake — Ubari Desert Lakes and Dunes (including Gaberoun) — 2026-11-29 (pass 897)
+
+- [YAML](../../../countries/LY/sights/gaberoun-lake.yaml) · revised · provisional historical/intrinsic assessment.
+- Scope and sources: Retain existing ID and representative Gaberoun coordinate; expand to documented multi-lake landscape including Umm al-Maa, Mandara and adjacent dunes, no separate duplicate lake entries. [Tour operator](https://www.destination.ly/en/t4.html), [historical lake itinerary](https://www.temehu.com/tours/ubari_lakes.htm), [tourism overview](https://tourism-libya.com/destinations/ubari-desert-lakes/), [mapped Umm al-Maa](https://mapcarta.com/W138339363). Mandara water levels variable; no swimming, current service or guaranteed water asserted.
+- Coordinates 26.8037, 13.5377: representative point, not access instructions.
+- Comparison anchors: [waw-an-namus (LY)](../../../countries/LY/sights/waw-an-namus.yaml); [wadi-rum-protected-area (JO)](../../../countries/JO/sights/wadi-rum-protected-area.yaml); [tadrart-acacus (LY)](../../../countries/LY/sights/tadrart-acacus.yaml); [ghadames-old-town (LY)](../../../countries/LY/sights/ghadames-old-town.yaml). Broader scenic and visitor depth than the former Gaberoun-only record. Comparable to Waw an Namus in desert spectacle but lower geological distinctiveness; much narrower landscape than Wadi Rum. Independent peer YAML verification pending.
+- I/U/S/E/D: 9.3 / 9.2 / 8 / 8.7 / 8.5; overall 88.45/100. Current safety and access not assessed.
+
+
+## Pass 897 reconciliation
+
+[UNESCO register](https://whc.unesco.org/en/statesparties/LY/) confirms all 5 inscribed and 6 tentative sites represented. Ghadames removed from Danger List July 2025 [decision](https://whc.unesco.org/en/decisions/8914/); remaining four subject to 2026 conservation monitoring [UNESCO](https://whc.unesco.org/en/documents/226088/). [Reuters](https://www.reuters.com/world/africa/libyas-red-castle-museum-opens-first-time-since-fall-gaddafi-2025-12-13/) confirms Red Castle museum reopened December 2025; retain existing museum score pending exhibition-depth reassessment. Red Castle, museum and medina legacy overlap requires scope review. [Australia](https://www.smartraveller.gov.au/destinations/africa/libya) and [New Zealand](https://www.safetravel.govt.nz/Destinations/Libya) advise against all travel; UK regional advice varies. Next: Qasr Kabaw, other Nafusa granaries, Jebel Akhdar coastal landscapes, Ghadames festival and regional museums.
