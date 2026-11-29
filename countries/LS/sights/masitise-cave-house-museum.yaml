@@ -1,0 +1,16 @@
+id: sight-ls-masitise-cave-house-museum
+name: "Masitise Cave House Museum"
+location:
+  country_code: LS
+  latitude: -30.405128
+  longitude: 27.643236
+scores:
+  impact: 7.4
+  uniqueness: 8.6
+  significance: 8.3
+  experience: 7.6
+  depth: 7.2
+  categories:
+    history: 8.8
+    architecture: 8.5
+    culture: 8.5

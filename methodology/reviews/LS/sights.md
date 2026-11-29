@@ -723,3 +723,48 @@
 - High-score challenge: Not applicable. No approved 10.
 - Evidence: No independently checked per-record source; editorial judgment only.
 - Remaining gaps: Normal permitted visitor experience and routes unresolved.
+
+
+## sight-ls-roof-of-africa-hard-enduro — Roof of Africa Hard Enduro — 2026-11-29 (pass 881)
+
+- [YAML](../../../countries/LS/sights/roof-of-africa-hard-enduro.yaml) · Action: new · source-linked provisional.
+- Scope and sources: International hard enduro event, spectator and participant experience distinct from ordinary mountain trails. [FIM 2026 event and start coordinates](https://fim-hardenduro.com/news/how-the-roof-of-africa-works-hewc-2026-round-6-guide), [government announcement](https://www.gov.ls/sports/lesotho-proudly-stands-prepared-to-host-the-roof-of-africa-rally-flagship-event-for-both-sport-and-tourism/), [organizer](https://theroofofafrica.com/). 2026 start proxy, future route and access change. No result or future dates claimed.
+- GPS -29.433201, 27.647614: representative point.
+- Worldwide ranking-row peers: [cape-epic (ZA)](../../../countries/ZA/sights/cape-epic.yaml); [mtn-bushfire-festival (SZ)](../../../countries/SZ/sights/mtn-bushfire-festival.yaml); [khawa-dune-challenge (BW)](../../../countries/BW/sights/khawa-dune-challenge.yaml); [makgadikgadi-epic (BW)](../../../countries/BW/sights/makgadikgadi-epic.yaml). Comparable specialist sporting heritage to Cape Epic; lower spectator and participation accessibility, narrower audience than Bushfire; distinct technical mountain sport compared with Khawa and Makgadikgadi Epic. Individual peer YAML verification pending.
+- I/U/S/E/D: 8.7 / 9.2 / 9.1 / 8.5 / 8.6; overall 88.65/100. Categories provisional; no 9.5+ fields.
+
+
+## sight-ls-moshoeshoe-heritage-walk — Moshoeshoe Heritage Walk — 2026-11-29 (pass 881)
+
+- [YAML](../../../countries/LS/sights/moshoeshoe-heritage-walk.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Annual approximately 116 km historical commemorative trek, separate seasonal experience rather than another score for the static monuments. [2026 peer-reviewed cultural history](https://journals.co.za/doi/10.54272/sach.2026.v40n1a6), [government 2026 account](https://www.gov.ls/tourism/her-majesty-queen-masenate-mohato-seeiso-joined-and-supported-3-day-moshoeshoes-walk/), [UN 2026 account](https://lesotho.un.org/en/311929-walking-forward-together-migration-and-spirit-king-moshoeshoe), [UNESCO tentative property start component](https://whc.unesco.org/en/tentativelists/6920/). Menkhoaneng representative start point, not exact event registration.
+- GPS -28.890083, 28.222017: representative point.
+- Worldwide ranking-row peers: [ganga-talao-grand-bassin (MU)](../../../countries/MU/sights/ganga-talao-grand-bassin.yaml); [pere-laval-pilgrimage (MU)](../../../countries/MU/sights/pere-laval-pilgrimage.yaml); [dithubaruba-cultural-festival (BW)](../../../countries/BW/sights/dithubaruba-cultural-festival.yaml); [marula-festival (SZ)](../../../countries/SZ/sights/marula-festival.yaml). Deep national founding history, below Ganga Talao and Pere Laval for international pilgrimage scale; comparable community heritage to Dithubaruba, more demanding multi-day format than Marula. Individual peer YAML verification pending.
+- I/U/S/E/D: 8.5 / 9 / 9.2 / 8.5 / 8.9; overall 88.05/100. Categories provisional; no 9.5+ fields.
+
+
+## sight-ls-maletsunyane-braai-festival — Maletsunyane Braai Festival — 2026-11-29 (pass 881)
+
+- [YAML](../../../countries/LS/sights/maletsunyane-braai-festival.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Seasonal culinary and music event near waterfall, not repeat rating for landscape or abseil. [Tourism authority 2025 event report](https://www.visitlesotho.org.ls/news/maletsunyane-braai-festival-where-memories-are-made), [organizer 2026 dates](https://maletsunyanebraaifest.co.ls/ticket), [organizer profile](https://maletsunyanebraaifest.co.ls/). 27–29 November 2026 scheduled, completion not independently confirmed. Existing waterfall vicinity proxy, not festival gate.
+- GPS -29.869, 28.051: representative point.
+- Worldwide ranking-row peers: [luju-food-lifestyle-festival (SZ)](../../../countries/SZ/sights/luju-food-lifestyle-festival.yaml); [mtn-bushfire-festival (SZ)](../../../countries/SZ/sights/mtn-bushfire-festival.yaml); [son-of-the-soil-festival (BW)](../../../countries/BW/sights/son-of-the-soil-festival.yaml); [marula-festival (SZ)](../../../countries/SZ/sights/marula-festival.yaml). Below Luju and Bushfire in international reach and programming; comparable food and social scope to Son of the Soil, less inherited ceremonial depth than Marula. Individual peer YAML verification pending.
+- I/U/S/E/D: 8 / 8.4 / 8 / 8.8 / 8.1; overall 82.30/100. Categories provisional; no 9.5+ fields.
+
+
+## sight-ls-lake-letsie-nature-reserve — Lake Letsie Nature Reserve — 2026-11-29 (pass 881)
+
+- [YAML](../../../countries/LS/sights/lake-letsie-nature-reserve.yaml) · Action: new · source-linked provisional.
+- Scope and sources: High-altitude water body and surrounding protected wetlands, one Ramsar site; [tourism authority](https://www.visitlesotho.org.ls/place-to-visit/lake-letsie), [4x4 visitor route](https://www.visitlesotho.org.ls/place-to-visit/quthing-valley-4x4), [mapped lake coordinates](https://en.wikipedia.org/wiki/Lake_Letsie). Lake center, not access point; no pristine natural-origin claim, bird encounters or road access guarantee.
+- GPS -30.30972, 28.16528: representative point.
+- Worldwide ranking-row peers: [isimangaliso-wetland-park (ZA)](../../../countries/ZA/sights/isimangaliso-wetland-park.yaml); [linyanti-wetlands (BW)](../../../countries/BW/sights/linyanti-wetlands.yaml); [lake-ngami (BW)](../../../countries/BW/sights/lake-ngami.yaml); [bras-d-eau-national-park (MU)](../../../countries/MU/sights/bras-d-eau-national-park.yaml). Less scale and biodiversity than iSimangaliso and Linyanti; less birding richness than Lake Ngami, more distinctive alpine setting than Bras d'Eau. Individual peer YAML verification pending.
+- I/U/S/E/D: 8 / 8.3 / 8.5 / 7.5 / 7.6; overall 80.60/100. Categories provisional; no 9.5+ fields.
+
+
+## sight-ls-masitise-cave-house-museum — Masitise Cave House Museum — 2026-11-29 (pass 881)
+
+- [YAML](../../../countries/LS/sights/masitise-cave-house-museum.yaml) · Action: new · source-linked provisional.
+- Scope and sources: 1866 mission dwelling adapted into rock shelter, museum collection distinct from Morija main museum and Quthing footprint site. [Tourism authority southern route](https://www.visitlesotho.org.ls/place-to-visit/southern-rustic-route), [independent guide](https://www.lonelyplanet.com/points-of-interest/masitise-cave-house-museum/1122575), [architectural inventory and coordinates](https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=15535). No independent current hours confirmation.
+- GPS -30.405128, 27.643236: representative point.
+- Worldwide ranking-row peers: [bulembu-museum (SZ)](../../../countries/SZ/sights/bulembu-museum.yaml); [phuthadikobo-museum (BW)](../../../countries/BW/sights/phuthadikobo-museum.yaml); [national-history-museum-mahebourg (MU)](../../../countries/MU/sights/national-history-museum-mahebourg.yaml); [stuebing-open-air-museum (AT)](../../../countries/AT/sights/stuebing-open-air-museum.yaml). Greater architectural distinctiveness than Bulembu, Phuthadikobo and Mahebourg but smaller collections; below Stübing for historical breadth and interpretation. Individual peer YAML verification pending.
+- I/U/S/E/D: 7.4 / 8.6 / 8.3 / 7.6 / 7.2; overall 78.90/100. Categories provisional; no 9.5+ fields.

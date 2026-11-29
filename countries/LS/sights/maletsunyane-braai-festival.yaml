@@ -1,0 +1,18 @@
+id: sight-ls-maletsunyane-braai-festival
+name: "Maletsunyane Braai Festival"
+location:
+  country_code: LS
+  latitude: -29.869
+  longitude: 28.051
+scores:
+  impact: 8.0
+  uniqueness: 8.4
+  significance: 8.0
+  experience: 8.8
+  depth: 8.1
+  categories:
+    food: 9.1
+    culture: 8.8
+    nightlife: 8.6
+    photography: 8.7
+    family: 8.2
