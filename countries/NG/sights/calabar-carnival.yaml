@@ -1,0 +1,16 @@
+id: sight-ng-calabar-carnival
+name: "Carnival Calabar"
+location:
+  country_code: NG
+  latitude: 4.9757165
+  longitude: 8.3417006
+scores:
+  impact: 9.4
+  uniqueness: 9
+  significance: 9.1
+  experience: 9.6
+  depth: 9.2
+  categories:
+    culture: 9.5
+    nightlife: 9.6
+    photography: 9.5
