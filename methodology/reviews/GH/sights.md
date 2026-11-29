@@ -978,3 +978,5 @@ Follow-up review, 2026-11-25: per-record source supplementation and conservation
 - High-score challenge: Not applicable. No approved 10.
 - Evidence: [Follow-up reference](https://www.keybiodiversityareas.org/en/site/factsheet/6343), accessed 2026-11-25 in search excerpt; destination identity or regional context only, not all visitor claims. Original status editorial-only.
 - Remaining gaps: Independent claim-level verification, GPS where unchecked, access conditions and individual peer/category calibration.
+
+- [Pass 1057 individual reviews](sights-pass-1057.md)

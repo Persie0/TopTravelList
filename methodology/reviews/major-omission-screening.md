@@ -86,3 +86,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1056 — Central Africa
 
 - CM, TD, GQ, GA: [four-country short screening](worldwide-major-omission-pass-1056.md). Three new Cameroon sights; other reviewed countries had no major identified omissions in the limited sources. Cameroon two tentative aggregate scopes remain open; represented components are not exact aggregate matches. Fresh screened count 27/250 upon publication. Not exhaustive.
+
+## Pass 1057 — West Africa
+
+- NG, BJ, TG, GH: [four-country short screening](worldwide-major-omission-pass-1057.md). Four new sights; all inscribed UNESCO properties represented. CRIKOT aggregate and named follow-up candidates remain open. Fresh screened count 31/250 upon publication. Not exhaustive.
