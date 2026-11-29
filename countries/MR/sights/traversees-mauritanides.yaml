@@ -1,0 +1,15 @@
+id: sight-mr-traversees-mauritanides
+name: "Traversées Mauritanides Literary Festival"
+location:
+  country_code: MR
+  latitude: 18.08581
+  longitude: -15.9785
+scores:
+  impact: 8.2
+  uniqueness: 8.6
+  significance: 8.7
+  experience: 8.4
+  depth: 8.7
+  categories:
+    culture: 9.3
+    history: 8.4

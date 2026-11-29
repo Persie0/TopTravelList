@@ -1,0 +1,15 @@
+id: sight-mr-nouakchott-jazz-festival
+name: "Nouakchott Jazz Festival"
+location:
+  country_code: MR
+  latitude: 18.08581
+  longitude: -15.9785
+scores:
+  impact: 8.3
+  uniqueness: 8.4
+  significance: 8.3
+  experience: 8.8
+  depth: 8.3
+  categories:
+    culture: 9.1
+    photography: 8.5
