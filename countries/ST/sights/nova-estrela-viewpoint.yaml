@@ -2,14 +2,14 @@ id: sight-st-nova-estrela-viewpoint
 name: "Nova Estrela Viewpoint"
 location:
   country_code: ST
-  latitude: 1.5830
-  longitude: 7.4390
+  latitude: 1.614222
+  longitude: 7.427167
 scores:
   impact: 8.6
   uniqueness: 8.3
-  significance: 6.6
+  significance: 7.6
   experience: 8.2
-  depth: 6.2
+  depth: 6.7
   categories:
     photography: 9.2
     nature: 8.7

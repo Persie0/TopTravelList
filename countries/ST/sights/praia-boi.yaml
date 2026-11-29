@@ -1,15 +1,15 @@
 id: sight-st-praia-boi
-name: "Praia Boi"
+name: "Praia Boi and Antena Viewpoint"
 location:
   country_code: ST
-  latitude: 1.6730
-  longitude: 7.4510
+  latitude: 1.680278
+  longitude: 7.460833
 scores:
   impact: 8.8
   uniqueness: 8.3
-  significance: 6.1
+  significance: 6.9
   experience: 8.5
-  depth: 7.0
+  depth: 7.3
   categories:
     beaches: 9.1
     photography: 9.0

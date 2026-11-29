@@ -1,0 +1,16 @@
+id: sight-st-praia-evora-principe
+name: "Praia Évora Beach (Príncipe)"
+location:
+  country_code: ST
+  latitude: 1.643917
+  longitude: 7.439306
+scores:
+  impact: 7.5
+  uniqueness: 7.7
+  significance: 7.2
+  experience: 7.8
+  depth: 6.8
+  categories:
+    beaches: 8.2
+    photography: 8.2
+    nature: 8.1
