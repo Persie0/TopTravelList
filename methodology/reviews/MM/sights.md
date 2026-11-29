@@ -1264,3 +1264,7 @@ Current conflict and earthquake recovery materially affect travel. The [Australi
 - Worldwide peers: [Dambulla (LK)](../../../countries/LK/sights/dambulla-cave-temple.yaml) 9.2/9.5/9.5/9.1/8.8, more exceptional historic art and broad shrine complex; [Batu Caves (MY)](../../../countries/MY/sights/batu-caves.yaml) 9.1/9.2/8.9/8.9/8.3, larger visual and visitor scale; [Khor Virap (AM)](../../../countries/AM/sights/khor-virap-monastery.yaml) 8.9/8.8/9.1/8.7/7.0, stronger landscape and history, narrower visit; [Lavra (GE)](../../../countries/GE/sights/david-gareja-lavra-monastery.yaml) 8.4/8.7/8.6/8.2/7.1, smaller permitted precinct.
 
 Kuthodaw remains unassessed: [ICOMOS earthquake assessment](https://www.icomos.org/news/myanmar-earthquake-heritage-joint-mission-2025/) reports serious structural damage; permanent visitor scope and recovery are not sufficiently established. All original 12 city and 39 sight core profiles screened; Bagan and Shwedagon provisional totals retained. This is targeted editorial review, not comprehensive independent source/GPS verification.
+
+## Pass 1086 additions
+
+- [Individual decisions](sights-pass-1086.md)

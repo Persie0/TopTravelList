@@ -1,0 +1,17 @@
+id: sight-th-songkran-chiang-mai
+name: "Songkran New Year Festival (Chiang Mai)"
+location:
+  country_code: TH
+  latitude: 18.7884
+  longitude: 98.9852
+scores:
+  impact: 9.2
+  uniqueness: 9.0
+  significance: 9.2
+  experience: 9.3
+  depth: 8.6
+  categories:
+    culture: 9.6
+    photography: 9.1
+    history: 9.0
+    nightlife: 8.7

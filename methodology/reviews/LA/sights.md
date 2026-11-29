@@ -6,3 +6,7 @@
 - [Quality and evidence audit](quality-audit-2026.md).
 
 Total: 186 records, 185 ranked. Source links are not comprehensive factual verification.
+
+## Pass 1086 additions
+
+- [Individual decisions](sights-pass-1086.md)

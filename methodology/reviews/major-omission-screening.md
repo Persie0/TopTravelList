@@ -202,3 +202,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1085 — Taiwan, Hong Kong, Macao and Vietnam
 
 - TW, HK, MO, VN fresh short screening: [report](worldwide-major-omission-pass-1085.md). Seven additions. Fresh screened count 128/250. Vietnam inscribed scopes represented; tentative reconciliation remains open.
+
+## Pass 1086 — Mainland Southeast Asia
+
+- LA, KH, TH, MM fresh short screening: [report](worldwide-major-omission-pass-1086.md). Seven additions. All 20 inscribed country-property scopes represented. Fresh screened count 132/250. Not exhaustive.
