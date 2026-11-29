@@ -665,3 +665,39 @@ Follow-up 2026-11-25: UNESCO 1/1 inscribed and 1/1 tentative property confirmed.
 - GPS 15.33652, 38.94536: representative point.
 - Worldwide ranking-row peers: [mtn-bushfire-festival (SZ)](../../../countries/SZ/sights/mtn-bushfire-festival.yaml); [maitisong-festival (BW)](../../../countries/BW/sights/maitisong-festival.yaml); [dithubaruba-cultural-festival (BW)](../../../countries/BW/sights/dithubaruba-cultural-festival.yaml); [marula-festival (SZ)](../../../countries/SZ/sights/marula-festival.yaml). Below Bushfire and Maitisong in documented arts breadth and independent visitor infrastructure, below Dithubaruba in historical interpretation, similar national cultural significance to Marula. Independent peer YAML verification pending.
 - I/U/S/E/D: 8.1 / 8.3 / 8.7 / 8.4 / 8.2; overall 83.25/100. Categories provisional.
+
+
+## sight-er-segeneiti-valley-of-sycamores — Segeneiti Valley of Sycamores — 2026-11-29 (pass 886)
+
+- [YAML](../../../countries/ER/sights/segeneiti-valley-of-sycamores.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Traditional sycamore gathering landscape, distinct from Mariam Dearit shrine. [Government cultural account](https://shabait.com/2013/09/13/a-pilgrimage-to-the-valley-of-sycamores/), [local itinerary](https://explore-eritrea.com/to_book/tour-1-explore-eritrea/), [second operator](https://www.italtoursudan.com/itinerari/eritrea/), [GeoNames town proxy](https://www.geonames.org/search.html?country=&q=Segheneyti). Representative town coordinates, not individual tree; no age claim, community consent and permit conditions apply.
+- GPS 15.052778, 39.187222: representative point.
+- Worldwide ranking-row peers: [richtersveld-cultural-landscape (ZA)](../../../countries/ZA/sights/richtersveld-cultural-landscape.yaml); [sir-seewoosagur-ramgoolam-botanical-garden (MU)](../../../countries/MU/sights/sir-seewoosagur-ramgoolam-botanical-garden.yaml); [shewula-nature-reserve (SZ)](../../../countries/SZ/sights/shewula-nature-reserve.yaml); [muti-muti-mabuda-farm (SZ)](../../../countries/SZ/sights/muti-muti-mabuda-farm.yaml). More focused landscape than Richtersveld and Pamplemousses, comparable nature-cultural outing to Shewula and Muti Muti, stronger specific tree symbolism but lower activity depth. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.7 / 8.4 / 8.3 / 7.8 / 7.1; overall 79.50/100. Categories provisional.
+
+
+## sight-er-dekemhare-rationalist-architecture — Dekemhare Rationalist Architecture Circuit — 2026-11-29 (pass 886)
+
+- [YAML](../../../countries/ER/sights/dekemhare-rationalist-architecture.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Distinct former industrial town outside Asmara inscription; public streets and building exteriors. [Embassy visitor description](https://home.eritreaembassy.ch/discover-eritrea/tourism-and-travel), [visitor circuit](https://viajacongus.com/en/eritrea/dekemhare/), [organized regional tour](https://thousandvoyages.net/tours/eritreatour), [GeoNames](https://www.geonames.org/339537). Town representative point, no interior access or inscription implied.
+- GPS 15.07, 39.0475: representative point.
+- Worldwide ranking-row peers: [as-salt-historic-core (JO)](../../../countries/JO/sights/as-salt-historic-core.yaml); [bo-kaap (ZA)](../../../countries/ZA/sights/bo-kaap.yaml); [asmara-modernist-historic-urban-ensemble (ER)](../../../countries/ER/sights/asmara-modernist-historic-urban-ensemble.yaml); [massawa-old-town (ER)](../../../countries/ER/sights/massawa-old-town.yaml). Less complete and internationally recognized urban fabric than As-Salt, Massawa or Asmara; lower visitor depth than Bo-Kaap, distinctive rationalist regional architecture. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.7 / 8.2 / 8.5 / 7.5 / 7.7; overall 79.55/100. Categories provisional.
+
+
+## sight-er-eritrean-national-road-cycling-championships — Eritrean National Road Cycling Championships — 2026-11-29 (pass 886)
+
+- [YAML](../../../countries/ER/sights/eritrean-national-road-cycling-championships.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Seasonal elite road-racing spectator event in Asmara, distinct from older Tour of Eritrea stage race and independence carnival. [UCI calendar](https://www.uci.org/competition-details/2026/ROA/79735) confirms 25–28 June 2026, [official completion](https://shabait.com/amp/2026/06/28/milkias-maekele-becomes-champion-of-eritrean-cycling-championship/), [independent results](https://www.procyclingstats.com/race/nc-eritrea/2026/result). Asmara city proxy, no fixed spectator route or 2027 schedule assumed. Adventure category reflects sporting interest, not public participation.
+- GPS 15.335278, 38.935833: representative point.
+- Worldwide ranking-row peers: [cape-epic (ZA)](../../../countries/ZA/sights/cape-epic.yaml); [cape-town-cycle-tour (ZA)](../../../countries/ZA/sights/cape-town-cycle-tour.yaml); [lesotho-sky-mountain-bike-stage-race (LS)](../../../countries/LS/sights/lesotho-sky-mountain-bike-stage-race.yaml); [roof-of-africa-hard-enduro (LS)](../../../countries/LS/sights/roof-of-africa-hard-enduro.yaml). Smaller spectator infrastructure and international reach than Cape Epic and Cape Town Cycle Tour, narrower endurance experience than Lesotho Sky and Roof of Africa; significant national cycling culture. Independent peer YAML verification pending.
+- I/U/S/E/D: 8 / 8.3 / 8.5 / 8 / 7.6; overall 81.35/100. Categories provisional.
+
+
+## sight-er-massawa-old-town — Massawa Old Town and Taulud Architectural Heritage — 2026-11-29 (pass 886)
+
+- [YAML](../../../countries/ER/sights/massawa-old-town.yaml) · Action: revise · source-linked provisional.
+- Scope and sources: Existing ID and location retained. Group historic coral-stone old town with neighboring Taulud historic exterior circuit, including damaged Imperial Palace exterior, not separate palace admission, museum or festival. [Lonely Planet palace](https://www.lonelyplanet.com/points-of-interest/imperial-palace/437880), [government architectural history](https://shabait.com/2018/08/15/massawa-pearl-of-the-r-ed-sea-2/), [built heritage reference](https://www.habeshahistory.com/encyclopedia/architecture-in-massawa-p0882-b-y0400-v3). No access to unsafe ruins, port facilities or photography permissions implied.
+- GPS 15.608, 39.474: representative point.
+- Worldwide ranking-row peers: [asmara-modernist-historic-urban-ensemble (ER)](../../../countries/ER/sights/asmara-modernist-historic-urban-ensemble.yaml); [as-salt-historic-core (JO)](../../../countries/JO/sights/as-salt-historic-core.yaml); [bo-kaap (ZA)](../../../countries/ZA/sights/bo-kaap.yaml); [castle-of-good-hope (ZA)](../../../countries/ZA/sights/castle-of-good-hope.yaml). Depth +0.4 for explicitly documented adjacent circuit, all other fields unchanged. Below Asmara and As-Salt in condition and visitor accessibility; comparable to Bo-Kaap, narrower interpreted scope than Castle of Good Hope. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.6 / 8.9 / 9.1 / 8 / 8.4; overall 86.65/100. Categories provisional.

@@ -1,5 +1,5 @@
 id: sight-er-massawa-old-town
-name: "Massawa Old Town"
+name: "Massawa Old Town and Taulud Architectural Heritage"
 location:
   country_code: ER
   latitude: 15.608
@@ -9,7 +9,7 @@ scores:
   uniqueness: 8.9
   significance: 9.1
   experience: 8.0
-  depth: 8.0
+  depth: 8.4
   categories:
     architecture: 9.2
     history: 9.3
