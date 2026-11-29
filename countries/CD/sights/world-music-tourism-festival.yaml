@@ -1,0 +1,14 @@
+id: sight-cd-world-music-tourism-festival
+name: "Kinshasa World Music and Tourism Festival"
+location:
+  country_code: CD
+  latitude: -4.34
+  longitude: 15.31
+scores:
+  impact: 8.7
+  uniqueness: 8.9
+  significance: 9.1
+  experience: 9.1
+  depth: 8.6
+  categories:
+    culture: 9.6

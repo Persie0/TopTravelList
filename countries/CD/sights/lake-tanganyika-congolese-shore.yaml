@@ -1,0 +1,17 @@
+id: sight-cd-lake-tanganyika-congolese-shore
+name: "Lake Tanganyika Congolese Shore and Visitor Waters"
+location:
+  country_code: CD
+  latitude: -5.91
+  longitude: 29.2
+scores:
+  impact: 9.1
+  uniqueness: 9.3
+  significance: 9.4
+  experience: 8.6
+  depth: 8.5
+  categories:
+    nature: 9.5
+    wildlife: 9.4
+    photography: 9.2
+    relaxation: 9.0

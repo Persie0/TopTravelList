@@ -1,0 +1,15 @@
+id: sight-cd-kisantu-botanical-garden
+name: "Kisantu Botanical Garden"
+location:
+  country_code: CD
+  latitude: -5.13
+  longitude: 15.08
+scores:
+  impact: 8.0
+  uniqueness: 8.1
+  significance: 8.7
+  experience: 8.3
+  depth: 8.2
+  categories:
+    nature: 9.0
+    history: 8.7
