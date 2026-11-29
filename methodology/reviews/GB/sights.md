@@ -2827,3 +2827,45 @@ The British Museum's provisional 94.90 is supported by its multi-gallery, multi-
 - Approved 10 registry: none.
 - Final decision: provisional V2 editorial assessment; earlier decision: none.
 - Verification still needed: independent factual corroboration and current access checks.
+
+## sight-gb-edinburgh-festival-fringe — Edinburgh Festival Fringe Performing Arts — 2026-11-29
+
+- [YAML](../../../countries/GB/sights/edinburgh-festival-fringe.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Annual open-access performing arts festival across Edinburgh, not permanent Old and New Town heritage or other separately organised Edinburgh festivals. Representative city-centre pin inherited from historic ensemble. 55.95, -3.194.
+- Evidence: [primary source](https://www.edfringe.com/about/what-is-the-fringe/) and [additional source](https://www.edfringe.com/about/news-and-blogs/edinburgh-festival-fringe-2026-concludes-with-its-80th-anniversary-firmly-in-sight/), source links for named scope and representative location; Official festival, tourism and cultural inventory sources and marine research linked; map precision limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Broadway Theatre Performances New York (US)](../../../countries/US/sights/broadway-theatre.yaml) — 9.2 / 9.2 / 9.2 / 9.3 / 9.0 (91.95/100). Strong permanent theatre district, less concentrated multi-genre open-access festival scope.
+  - [Reggae Sumfest Music Festival (JM)](../../../countries/JM/sights/reggae-sumfest.yaml) — 9.3 / 9.3 / 9.4 / 9.4 / 9.1 (93.15/100). Major music festival but narrower genre range.
+  - [Sainte-Anne Festival de Gwoka Traditional Music Dance and Workshops (GP)](../../../countries/GP/sights/gwoka-festival.yaml) — 9.0 / 9.4 / 9.5 / 9.1 / 9.2 (92.35/100). Distinct living music tradition, smaller programme.
+  - [Rio de Janeiro Carnival Samba School Parades and Street Festivities (BR)](../../../countries/BR/sights/rio-carnival.yaml) — 9.6 / 9.5 / 9.5 / 9.6 / 9.4 (95.35/100). Greater mass spectacle; Fringe offers much broader individual performing arts choice.
+- Impact 9.3: Concentrated live and street performance transforms the historic city into a varied artistic setting.
+- Uniqueness 9.4: Open-access multi-genre format and extraordinary international breadth differentiate it from curated festivals.
+- Significance 9.2: Longstanding influential international performing arts platform, originating in 1947.
+- Experience 9.5: Exceptional choice across genres and venues supports 9.5 experience.
+- Depth 9.4: Thousands of shows and weeks of programming offer sustained discovery, not a single performance.
+- Categories: culture:9.5, nightlife:9.4. Culture reflects exceptionally broad performing arts; nightlife evening performances.
+- Computed overall: 93.45/100.
+- High-score challenge: Experience and culture 9.5 reflect exceptional genre and venue breadth; the official 2026 review reports 4,232 shows and 61,277 performances. Rio has stronger processional spectacle; no 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1110](../worldwide-major-omission-pass-1110.md).
+
+## sight-gb-royal-edinburgh-military-tattoo — Royal Edinburgh Military Tattoo Music and Pageantry — 2026-11-29
+
+- [YAML](../../../countries/GB/sights/royal-edinburgh-military-tattoo.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Annual choreographed musical and ceremonial show on Edinburgh Castle Esplanade, not castle visitation or Fringe. Esplanade reference pin https://britishlistedbuildings.co.uk/200365429-esplanade-edinburgh-castle-edinburgh. 55.9487, -3.1974.
+- Evidence: [primary source](https://edinburgh.org/festivals/the-royal-edinburgh-military-tattoo/) and [additional source](https://www.edinburghfestivalcity.com/inspiration/534-edinburgh-festival-venues), source links for named scope and representative location; Official festival, tourism and cultural inventory sources and marine research linked; map precision limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Reggae Sumfest Music Festival (JM)](../../../countries/JM/sights/reggae-sumfest.yaml) — 9.3 / 9.3 / 9.4 / 9.4 / 9.1 (93.15/100). Comparable live music event, different programme and setting.
+  - [Barranquilla Carnival Grand Parades Music and Dance (CO)](../../../countries/CO/sights/barranquilla-carnival.yaml) — 9.5 / 9.4 / 9.5 / 9.5 / 9.3 (94.55/100). Greater street-procession breadth.
+  - [Sainte-Anne Festival de Gwoka Traditional Music Dance and Workshops (GP)](../../../countries/GP/sights/gwoka-festival.yaml) — 9.0 / 9.4 / 9.5 / 9.1 / 9.2 (92.35/100). Comparable rooted performance traditions.
+  - [Edinburgh Castle (GB)](../../../countries/GB/sights/edinburgh-castle.yaml) — 9.2 / 9.1 / 9.3 / 9.0 / 8.8 (91.25/100). Same backdrop, but physical monument is separately scored.
+- Impact 9.2: Massed musical performances against historic castle backdrop create memorable spectacle.
+- Uniqueness 9.2: Distinct blend of pipe bands and international ceremonial performances.
+- Significance 8.9: Long-standing Scottish performance institution with international connections.
+- Experience 9.3: Coherent choreographed live programme offers strong immersion.
+- Depth 8.8: Recurring shows offer substantial but more bounded breadth than Fringe.
+- Categories: culture:9.3, nightlife:9.1, photography:9.2. Culture reflects ceremonial musical traditions; nightlife evening performance; photography visual pageantry.
+- Computed overall: 91.15/100.
+- High-score challenge: 90+ reflects distinctive setting and performance quality, not inherited castle history; no 9.5+ or 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1110](../worldwide-major-omission-pass-1110.md).

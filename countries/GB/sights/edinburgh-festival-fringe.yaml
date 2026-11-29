@@ -1,0 +1,15 @@
+id: sight-gb-edinburgh-festival-fringe
+name: Edinburgh Festival Fringe Performing Arts
+location:
+  country_code: GB
+  latitude: 55.95
+  longitude: -3.194
+scores:
+  impact: 9.3
+  uniqueness: 9.4
+  significance: 9.2
+  experience: 9.5
+  depth: 9.4
+  categories:
+    culture: 9.5
+    nightlife: 9.4

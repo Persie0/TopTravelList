@@ -575,3 +575,24 @@ No numerical score or evidence-status changes made by this pass.
 - Final decision: provisional worldwide V2 editorial score for specified visitor scope.
 - Earlier decision: none.
 - Verification still needed: independent GPS, current access and full material-claim verification.
+
+## sight-cw-curasub-deep-reef-submersible — CuraSub Deep Reef Submersible Experience — 2026-11-29
+
+- [YAML](../../../countries/CW/sights/curasub-deep-reef-submersible.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Public crewed submersible descents to deep reefs, including research-linked dives; distinct from conventional diving and aquarium. Published scientific sampling point near Substation downline is representative offshore reference, not boarding point. No guarantee of depths or wildlife. 12.083197, -68.899058.
+- Evidence: [primary source](https://www.curacao.com/en/activity/substation-curacao) and [additional source](https://pmc.ncbi.nlm.nih.gov/articles/PMC5270743/), source links for named scope and representative location; Official festival, tourism and cultural inventory sources and marine research linked; map precision limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Saba National Marine Park Volcanic Pinnacles Wall and Reef Diving (BQ)](../../../countries/BQ/sights/saba-marine-park.yaml) — 9.3 / 9.4 / 9.0 / 9.3 / 9.2 (92.55/100). Greater extensive reef exploration; conventional diving differs from submersible scope.
+  - [Darwin and Wolf Islands Liveaboard Diving Circuit (EC)](../../../countries/EC/sights/darwin-wolf-liveaboard-diving.yaml) — 9.6 / 9.7 / 9.3 / 8.9 / 9.1 (94.10/100). More exceptional marine wildlife and longer expedition depth.
+  - [Mushroom Forest Coral Formations and Blue Room Sea Cave Diving (CW)](../../../countries/CW/sights/mushroom-forest-blue-room.yaml) — 9.1 / 9.3 / 8.2 / 9.2 / 8.5 (89.25/100). Comparable distinctive local reef; shallower conventional diving.
+  - [Tintamarre Le Remorqueur Wreck and Aviateurs Reef Diving (MF)](../../../countries/MF/sights/tintamarre-wreck-reef.yaml) — 8.6 / 8.5 / 8.2 / 9.0 / 8.5 (85.45/100). Comparable underwater exploration with less unusual depth.
+- Impact 9.1: Direct viewing of deep reef environments from submersible provides powerful unusual encounter.
+- Uniqueness 9.4: Public access to deep reef observation by submersible is relatively rare.
+- Significance 8.9: Documented scientific research links support natural significance, distinct from tourist spectacle.
+- Experience 9.1: Immersive submarine observation gives coherent rewarding experience.
+- Depth 8.6: Different depth excursions and reef features offer meaningful but bounded discovery.
+- Categories: adventure:9.3, nature:9.2, wildlife:9.1, photography:8.9. Adventure reflects deep descent; nature and wildlife the reef environment; photography views from submersible windows.
+- Computed overall: 90.85/100.
+- High-score challenge: 90+ supported by unusual depth and research context, without borrowing the scientific value of the entire deep sea. No 9.5+ or 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1103](../worldwide-major-omission-pass-1103.md).

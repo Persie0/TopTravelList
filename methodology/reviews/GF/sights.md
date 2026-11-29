@@ -708,3 +708,23 @@ Ranking rows checked; independent factual, coordinate, peer YAML and internation
 
 Ranking rows checked; independent factual, coordinate, peer YAML and international calibration checks and full Python validation pending.
 
+## sight-gf-cayenne-carnival-touloulou — Cayenne Carnival and Touloulou Masked Ball Tradition — 2026-11-29
+
+- [YAML](../../../countries/GF/sights/cayenne-carnival-touloulou.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Cayenne street parades, music and distinctive masked-ball tradition, not all French Guiana events or historic centre. Representative central location inherited from existing Cayenne heritage ensemble. 4.938, -52.335.
+- Evidence: [primary source](https://pcilab-new.huma-num.fr/en/fiche-d-inventaire/fiche/458) and [additional source](https://ville-cayenne.com/lancement-des-cavalcades-du-carnaval-2024/), source links for named scope and representative location; Official festival, tourism and cultural inventory sources and marine research linked; map precision limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Barranquilla Carnival Grand Parades Music and Dance (CO)](../../../countries/CO/sights/barranquilla-carnival.yaml) — 9.5 / 9.4 / 9.5 / 9.5 / 9.3 (94.55/100). Greater mass parade scale and internationally established heritage.
+  - [Aruba Carnival Grand Parades Lighting Parade and Jouvert (AW)](../../../countries/AW/sights/aruba-carnival.yaml) — 9.2 / 9.1 / 9.2 / 9.4 / 9.1 (91.95/100). Stronger parade spectacle; Cayenne's masked balls are distinctive.
+  - [Georgetown Mashramani Republic Day Costume and Float Parade (GY)](../../../countries/GY/sights/georgetown-mashramani.yaml) — 9.3 / 9.2 / 9.3 / 9.3 / 9.1 (92.55/100). Comparable regional costume and float celebration.
+  - [Paramaribo Owru Yari Public New Year Street Music Festival (SR)](../../../countries/SR/sights/paramaribo-owru-yari.yaml) — 9.2 / 9.2 / 8.9 / 9.4 / 9.1 (91.60/100). Comparable regional street music and festivities.
+- Impact 9: Colourful costumes and public festivities create strong impact.
+- Uniqueness 9.2: Touloulou masked dance customs make this carnival distinct from other regional celebrations.
+- Significance 9: French intangible heritage inventory documents continuing cultural significance.
+- Experience 9: Public parades and masked dance tradition support varied festival experience.
+- Depth 8.6: Multiple event types over the season offer substantial but bounded exploration.
+- Categories: culture:9.4, nightlife:9.2, photography:9.1. Culture reflects Touloulou customs and living carnival; nightlife masked balls; photography costume and parade displays.
+- Computed overall: 90.10/100.
+- High-score challenge: 90+ reflects distinctive living ritual, not UNESCO World Heritage inscription; less spectacle and scale than flagship carnival peers. No 9.5+ or 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1102](../worldwide-major-omission-pass-1102.md).

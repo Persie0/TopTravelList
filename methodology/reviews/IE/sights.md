@@ -1635,3 +1635,24 @@
 - [Kerry Marine National Park](../../../countries/IE/sights/kerry-marine-national-park.yaml): [park authority](https://www.nationalparks.ie/mara-ciarrai/) and [July 2026 legislative update](https://www.nationalparks.ie/mara-ciarrai/irelands-first-marine-national-park-to-be-supported-by-new-national-parks-legislation/) establish designation and ongoing statutory development; distinct park-wide visitor scope remains unresolved. Retain null E/D.
 
 [UNESCO country register](https://whc.unesco.org/en/statesparties/ie) confirms both inscribed and all four tentative nominations represented, not all component-level coverage. All 66 records have supporting sources, 63 ranked and three unassessed. No existing fully assessed vector, category, GPS or global weight changed. Full independent verification and closer comparison of all original exceptional scores remain outstanding.
+
+## sight-ie-dublin-st-patricks-festival — Dublin St Patrick's Festival Parade and Cultural Celebrations — 2026-11-29
+
+- [YAML](../../../countries/IE/sights/dublin-st-patricks-festival.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Dublin national-holiday parade and associated cultural events, not worldwide St Patrick's celebrations or permanent city landmarks. Representative central Dublin pin inherited from Dublin Castle, not parade start. 53.343, -6.267.
+- Evidence: [primary source](https://stpatricksfestival.ie/event/st-patricks-festival-parade/) and [additional source](https://www.dublincity.ie/business-and-events/city-events-and-festivals), source links for named scope and representative location; Official festival, tourism and cultural inventory sources and marine research linked; map precision limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Rio de Janeiro Carnival Samba School Parades and Street Festivities (BR)](../../../countries/BR/sights/rio-carnival.yaml) — 9.6 / 9.5 / 9.5 / 9.6 / 9.4 (95.35/100). Greater flagship carnival spectacle.
+  - [Barranquilla Carnival Grand Parades Music and Dance (CO)](../../../countries/CO/sights/barranquilla-carnival.yaml) — 9.5 / 9.4 / 9.5 / 9.5 / 9.3 (94.55/100). Comparable large public parade; stronger distinctive costume tradition.
+  - [Aruba Carnival Grand Parades Lighting Parade and Jouvert (AW)](../../../countries/AW/sights/aruba-carnival.yaml) — 9.2 / 9.1 / 9.2 / 9.4 / 9.1 (91.95/100). Comparable celebratory multi-day event, different cultural identity.
+  - [Mompox Holy Week Historic Religious Processions (CO)](../../../countries/CO/sights/mompox-holy-week.yaml) — 9.0 / 9.2 / 9.3 / 9.0 / 8.8 (90.90/100). Comparable religious-historical association, distinct sacred procession scope.
+- Impact 9.2: Large floats and international bands create strong public spectacle.
+- Uniqueness 9.1: Distinct Irish national celebration with worldwide diaspora links, though similar parades exist elsewhere.
+- Significance 9.3: Important national cultural identity and community celebration.
+- Experience 9.2: Multi-day public arts, parade and music provide engaging experience.
+- Depth 8.9: Several venues and event types offer sustained but bounded depth.
+- Categories: culture:9.4, nightlife:9.2, photography:9.2. Culture reflects national identity and diaspora tradition; nightlife associated performances; photography floats and public festivities.
+- Computed overall: 91.65/100.
+- High-score challenge: 90+ supported by national cultural significance and broad public programme; below Rio in visual spectacle and uniqueness. No 9.5+ or 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1110](../worldwide-major-omission-pass-1110.md).
