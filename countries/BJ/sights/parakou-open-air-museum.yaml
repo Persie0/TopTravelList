@@ -1,0 +1,16 @@
+id: sight-bj-parakou-open-air-museum
+name: "Parakou Open-Air Ethnographic Museum"
+location:
+  country_code: BJ
+  latitude: 9.32897
+  longitude: 2.61853
+scores:
+  impact: 7.8
+  uniqueness: 8.5
+  significance: 8.7
+  experience: 8
+  depth: 8.3
+  categories:
+    culture: 9
+    history: 8.8
+    architecture: 8.6

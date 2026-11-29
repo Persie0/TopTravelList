@@ -1,0 +1,16 @@
+id: sight-bj-songhai-centre
+name: "Porto-Novo Songhaï Agroecology Centre"
+location:
+  country_code: BJ
+  latitude: 6.50107
+  longitude: 2.61575
+scores:
+  impact: 7.8
+  uniqueness: 8.7
+  significance: 8.7
+  experience: 8.5
+  depth: 8.8
+  categories:
+    culture: 8.9
+    nature: 8.5
+    food: 8.5

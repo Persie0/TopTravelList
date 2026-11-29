@@ -1,0 +1,16 @@
+id: sight-bj-finab-arts-festival
+name: "Cotonou International Arts Festival of Benin (FInAB)"
+location:
+  country_code: BJ
+  latitude: 6.3654
+  longitude: 2.4183
+scores:
+  impact: 8.9
+  uniqueness: 9
+  significance: 9.2
+  experience: 9.2
+  depth: 9.1
+  categories:
+    culture: 9.5
+    photography: 9.1
+    nightlife: 8.8

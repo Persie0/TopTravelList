@@ -1,0 +1,15 @@
+id: sight-bj-natitingou-regional-museum
+name: "Natitingou Regional Museum"
+location:
+  country_code: BJ
+  latitude: 10.31089
+  longitude: 1.38036
+scores:
+  impact: 7.6
+  uniqueness: 8.4
+  significance: 8.7
+  experience: 8
+  depth: 8.1
+  categories:
+    history: 9
+    culture: 9.1
