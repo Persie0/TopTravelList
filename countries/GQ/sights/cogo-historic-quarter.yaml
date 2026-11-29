@@ -1,0 +1,16 @@
+id: sight-gq-cogo-historic-quarter
+name: "Cogo Historic Quarter and Estuary Heritage"
+location:
+  country_code: GQ
+  latitude: 1.0866
+  longitude: 9.6943
+scores:
+  impact: 7.4
+  uniqueness: 8.0
+  significance: 8.4
+  experience: 7.5
+  depth: 7.2
+  categories:
+    history: 8.8
+    architecture: 8.4
+    culture: 8.5
