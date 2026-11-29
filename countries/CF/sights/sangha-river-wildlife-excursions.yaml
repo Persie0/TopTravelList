@@ -1,0 +1,16 @@
+id: sight-cf-sangha-river-wildlife-excursions
+name: "Sangha River Guided Wildlife and Forest Excursions"
+location:
+  country_code: CF
+  latitude: 2.92
+  longitude: 16.25
+scores:
+  impact: 8.6
+  uniqueness: 8.8
+  significance: 8.6
+  experience: 8.9
+  depth: 8.5
+  categories:
+    nature: 9.3
+    wildlife: 9.2
+    adventure: 9.0
