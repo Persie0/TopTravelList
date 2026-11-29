@@ -1127,3 +1127,7 @@
 - Impact 8.1: evocative rock-cut remains and courtyards, not fully preserved monumental interiors. Uniqueness 8.8 and significance 9.1 retained for the rare Central Asian Buddhist monastic context. Experience 8.0: meaningful permitted guided exploration; no penalty for permit logistics themselves. Depth 7.8: multiple features but bounded documented visit. History 9.3 retained. Overall 84.30/100. No exceptional or perfect-ten fields.
 - Current worldwide peers: [Ajanta (IN)](../../../countries/IN/sights/ajanta-caves.yaml) 9.8/9.9/9.9/9.6/9.7, vastly more extensive preserved paintings and caves; [Ellora (IN)](../../../countries/IN/sights/ellora-caves.yaml) 9.8/9.9/9.9/9.8/9.8, extraordinary sculptural and architectural breadth; [Seokguram (KR)](../../../countries/KR/sights/seokguram-grotto.yaml) 9.0/9.4/9.5/8.9/7.7, more singular preserved sculptural achievement but similarly bounded visit; [Abila (JO)](../../../countries/JO/sights/abila-archaeological-site.yaml) 7.3/7.9/8.3/7.1/7.2, more fragmentary ordinary ruins with less distinctive religious context.
 - GPS unchanged and provisional. No unrestricted travel recommendation.
+
+## Pass 1080 additions
+
+- [Individual decisions](sights-pass-1080.md)

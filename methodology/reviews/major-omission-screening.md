@@ -178,3 +178,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1079 — Eastern Mediterranean and Caucasus
 
 - CY, TR, GE, AM: [report](worldwide-major-omission-pass-1079.md). Eight additions. All 32 inscribed property scopes represented. Fresh screened count 112/250 upon publication. Not exhaustive.
+
+## Pass 1080 — Eurasia
+
+- AZ, RU, KZ, UZ: [report](worldwide-major-omission-pass-1080.md). Eight additions. All 53 inscribed property scopes represented. Fresh screened count 116/250 upon publication. Not exhaustive.

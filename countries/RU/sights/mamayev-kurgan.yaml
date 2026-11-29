@@ -1,0 +1,16 @@
+id: sight-ru-mamayev-kurgan
+name: "Mamayev Kurgan Memorial Complex"
+location:
+  country_code: RU
+  latitude: 48.7425
+  longitude: 44.537
+scores:
+  impact: 9.0
+  uniqueness: 9.1
+  significance: 9.2
+  experience: 8.5
+  depth: 8.5
+  categories:
+    history: 9.5
+    architecture: 9.2
+    culture: 9.0

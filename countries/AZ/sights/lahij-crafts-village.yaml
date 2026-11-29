@@ -1,0 +1,16 @@
+id: sight-az-lahij-crafts-village
+name: "Lahij Historic Village and Coppersmith Workshops"
+location:
+  country_code: AZ
+  latitude: 40.845
+  longitude: 48.383
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 8.7
+  experience: 8.8
+  depth: 8.5
+  categories:
+    culture: 9.2
+    history: 8.9
+    architecture: 8.7

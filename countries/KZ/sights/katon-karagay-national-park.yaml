@@ -1,0 +1,16 @@
+id: sight-kz-katon-karagay-national-park
+name: "Katon-Karagay National Park"
+location:
+  country_code: KZ
+  latitude: 49.458
+  longitude: 86.518
+scores:
+  impact: 8.9
+  uniqueness: 8.8
+  significance: 8.6
+  experience: 8.8
+  depth: 9.0
+  categories:
+    nature: 9.3
+    wildlife: 9.1
+    adventure: 9.1

@@ -1159,3 +1159,7 @@
 ## Follow-up: screening and unresolved visitor scope — 2026-11-25
 
 - All 18 city and 59 sight profiles screened. Kolsai three-lake route remains unassessed separately: [route/access guide](https://charyn.kz/eng/national-parks/kolsai/) reports no official confirmation of current upper-lake opening; do not transfer the documented lower/middle-lake experience to the complete three-lake itinerary. Other unresolved serial and protected-area visitor scopes remain unranked rather than guessed. No scoring formula or new perfect scores changed. Targeted editorial review, not comprehensive independent factual/GPS verification.
+
+## Pass 1080 additions
+
+- [Individual decisions](sights-pass-1080.md)

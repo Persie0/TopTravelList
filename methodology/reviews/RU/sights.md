@@ -1426,3 +1426,7 @@
 - Current I/U/S/E/D: 9.4 / 9.4 / 9.4 / 9.3 / 9.4; overall 93.85/100. All ratings retained provisionally; no coordinate or category changes. This limited review is not full international calibration or verification of current access.
 
 - [Pass 1050 grouped-backlog individual review](sights-pass-1050.md)
+
+## Pass 1080 additions
+
+- [Individual decisions](sights-pass-1080.md)

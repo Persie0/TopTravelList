@@ -1,0 +1,16 @@
+id: sight-kz-markakol-lake-reserve
+name: "Lake Markakol and State Nature Reserve"
+location:
+  country_code: KZ
+  latitude: 48.74
+  longitude: 85.76
+scores:
+  impact: 8.6
+  uniqueness: 8.5
+  significance: 8.4
+  experience: 8.5
+  depth: 8.5
+  categories:
+    nature: 9.1
+    wildlife: 9.0
+    photography: 9.1
