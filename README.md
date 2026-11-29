@@ -162,7 +162,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Eswatini](countries/SZ/) (`SZ`) | [15](countries/SZ/cities.md) | [46](countries/SZ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Eswatini) |
 | [Ethiopia](countries/ET/) (`ET`) | [8](countries/ET/cities.md) | [83](countries/ET/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Ethiopia) |
 | [Falkland Islands (Malvinas)](countries/FK/) (`FK`) | [3](countries/FK/cities.md) | [26](countries/FK/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Falkland%20Islands%20%28Malvinas%29) |
-| [Faroe Islands](countries/FO/) (`FO`) | [4](countries/FO/cities.md) | [8](countries/FO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Faroe%20Islands) |
+| [Faroe Islands](countries/FO/) (`FO`) | [4](countries/FO/cities.md) | [11](countries/FO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Faroe%20Islands) |
 | [Fiji](countries/FJ/) (`FJ`) | [7](countries/FJ/cities.md) | [27](countries/FJ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Fiji) |
 | [Finland](countries/FI/) (`FI`) | [19](countries/FI/cities.md) | [53](countries/FI/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Finland) |
 | [France](countries/FR/) (`FR`) | [25](countries/FR/cities.md) | [1100](countries/FR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=France) |
@@ -229,7 +229,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Martinique](countries/MQ/) (`MQ`) | [4](countries/MQ/cities.md) | [73](countries/MQ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Martinique) |
 | [Mauritania](countries/MR/) (`MR`) | [10](countries/MR/cities.md) | [41](countries/MR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mauritania) |
 | [Mauritius](countries/MU/) (`MU`) | [22](countries/MU/cities.md) | [81](countries/MU/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mauritius) |
-| [Mayotte](countries/YT/) (`YT`) | [2](countries/YT/cities.md) | [20](countries/YT/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mayotte) |
+| [Mayotte](countries/YT/) (`YT`) | [2](countries/YT/cities.md) | [21](countries/YT/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mayotte) |
 | [Mexico](countries/MX/) (`MX`) | [36](countries/MX/cities.md) | [514](countries/MX/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mexico) |
 | [Micronesia, Federated States of](countries/FM/) (`FM`) | [6](countries/FM/cities.md) | [20](countries/FM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Micronesia%2C%20Federated%20States%20of) |
 | [Moldova](countries/MD/) (`MD`) | [18](countries/MD/cities.md) | [33](countries/MD/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Moldova) |

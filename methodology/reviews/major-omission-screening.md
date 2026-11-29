@@ -74,3 +74,7 @@ PR #242 was merged; PR #249 was closed unmerged. Compared all 174 unique sight-f
 ## Pass 1046 — worldwide historical draft inventory
 
 All 250 geographies checked against 427 distinct historical Git snapshots. See [reconciliation](worldwide-draft-reconciliation-1046.md) for 63 path differences, canonical mappings and recovered archived additions. This is a repository-wide draft-path inventory; separate manual major-omission source screens remain at 21/250. Historical deferred textual names still require resolution; no claim of completion.
+
+## Pass 1052 — Mayotte
+
+- YT: [tourism highlights](https://www.mayotte-tourisme.com/explorez/naturellement-sauvage/les-incontournables/), [regional tourism guides](https://www.mayotte-tourisme.com/explorez/les-cinq-terres/), [lagoon](https://www.mayotte-tourisme.com/explorez/le-lagon-un-terrain-de-jeu-unique/), [OFB](https://ofb.gouv.fr/le-parc-naturel-marin-de-mayotte) and [UNESCO France list](https://whc.unesco.org/en/statesparties/fr) checked against 20 existing sight rows. No Mayotte-named inscribed property found. Major lagoon aggregate added, retaining existing marine components; Choizil, Dziani, Moya, N’Gouja, Choungui, Bénara, Soulou, Tsingoni and ylang-ylang experiences already present. Dzaoudzi district and Mbouzi reserve warrant additional scope review; not exhaustive. [Individual decision](YT/sights-pass-1052.md) and [grouped report](worldwide-grouped-backlog-1052.md). Fresh screened count 22/250 upon publication; Faroe Islands still pending.

@@ -643,3 +643,4 @@ Ranking rows checked; independent factual, coordinate, peer YAML and internation
 
 Ranking rows checked; independent factual, coordinate, peer YAML and international calibration checks and full Python validation pending.
 
+- [Pass 1052 grouped-backlog individual review](sights-pass-1052.md)

@@ -309,3 +309,5 @@ No numerical score or evidence-status changes made by this pass.
 - Verification still needed: independent coordinate and claim-level review and current permitted visitor scope.
 
 - [Pass 1051 grouped-backlog individual review](sights-pass-1051.md)
+
+- [Pass 1052 grouped-backlog individual review](sights-pass-1052.md)
