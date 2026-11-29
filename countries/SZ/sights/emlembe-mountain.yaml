@@ -1,0 +1,16 @@
+id: sight-sz-emlembe-mountain
+name: "Emlembe Mountain"
+location:
+  country_code: SZ
+  latitude: -25.92126
+  longitude: 31.12673
+scores:
+  impact: 8.2
+  uniqueness: 8.3
+  significance: 8.4
+  experience: 8.0
+  depth: 7.8
+  categories:
+    nature: 8.7
+    adventure: 9.0
+    photography: 8.8

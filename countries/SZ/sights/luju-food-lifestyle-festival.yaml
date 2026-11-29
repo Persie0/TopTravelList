@@ -1,0 +1,17 @@
+id: sight-sz-luju-food-lifestyle-festival
+name: "Luju Food and Lifestyle Festival"
+location:
+  country_code: SZ
+  latitude: -26.4981694
+  longitude: 31.2147246
+scores:
+  impact: 8.2
+  uniqueness: 8.6
+  significance: 8.5
+  experience: 9.0
+  depth: 8.4
+  categories:
+    culture: 9.2
+    food: 9.4
+    nightlife: 8.6
+    family: 8.4

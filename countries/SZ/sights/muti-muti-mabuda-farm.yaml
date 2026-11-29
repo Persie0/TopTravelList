@@ -1,0 +1,18 @@
+id: sight-sz-muti-muti-mabuda-farm
+name: "Muti Muti Conservancy and Mabuda Farm"
+location:
+  country_code: SZ
+  latitude: -26.46473
+  longitude: 31.94516
+scores:
+  impact: 7.5
+  uniqueness: 8.0
+  significance: 7.8
+  experience: 8.2
+  depth: 7.8
+  categories:
+    nature: 8.6
+    food: 8.7
+    wildlife: 8.2
+    relaxation: 8.5
+    adventure: 8.2
