@@ -1,0 +1,17 @@
+id: sight-ao-flamingos-coast
+name: "Flamingos Beach and Desert Coast"
+location:
+  country_code: AO
+  latitude: -15.57053
+  longitude: 12.01989
+scores:
+  impact: 8.5
+  uniqueness: 8.4
+  significance: 7.2
+  experience: 8.1
+  depth: 7.5
+  categories:
+    nature: 8.8
+    photography: 9.0
+    adventure: 8.7
+    beaches: 8.5
