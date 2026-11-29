@@ -1,0 +1,16 @@
+id: sight-et-national-palace-museum
+name: "National Palace Museum"
+location:
+  country_code: ET
+  latitude: 9.01657
+  longitude: 38.76037
+scores:
+  impact: 8.5
+  uniqueness: 8.6
+  significance: 9.1
+  experience: 8.7
+  depth: 8.7
+  categories:
+    history: 9.2
+    architecture: 9.0
+    culture: 8.9
