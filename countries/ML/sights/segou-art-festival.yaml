@@ -1,0 +1,16 @@
+id: sight-ml-segou-art-festival
+name: "Ségou’Art Festival sur le Niger"
+location:
+  country_code: ML
+  latitude: 13.44032
+  longitude: -6.25947
+scores:
+  impact: 9.1
+  uniqueness: 8.9
+  significance: 9.2
+  experience: 9.4
+  depth: 9
+  categories:
+    culture: 9.6
+    nightlife: 8.8
+    photography: 9
