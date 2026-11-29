@@ -1,0 +1,16 @@
+id: sight-gn-mount-gangan
+name: "Mount Gangan"
+location:
+  country_code: GN
+  latitude: 10.072778
+  longitude: -12.898889
+scores:
+  impact: 8.4
+  uniqueness: 8.6
+  significance: 8.8
+  experience: 8
+  depth: 8.2
+  categories:
+    nature: 9.2
+    adventure: 8.7
+    photography: 9

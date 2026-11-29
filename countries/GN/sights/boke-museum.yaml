@@ -1,0 +1,16 @@
+id: sight-gn-boke-museum
+name: "Boké Museum (Fortin de Boké)"
+location:
+  country_code: GN
+  latitude: 10.93336
+  longitude: -14.29591
+scores:
+  impact: 7.6
+  uniqueness: 8.4
+  significance: 9
+  experience: 7.8
+  depth: 7.8
+  categories:
+    history: 9.3
+    culture: 8.9
+    architecture: 8.3

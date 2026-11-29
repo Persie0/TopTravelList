@@ -1,0 +1,15 @@
+id: sight-gn-fouta-djallon-museum
+name: "Fouta Djallon Museum"
+location:
+  country_code: GN
+  latitude: 11.31318
+  longitude: -12.30654
+scores:
+  impact: 7.7
+  uniqueness: 8.5
+  significance: 8.9
+  experience: 8
+  depth: 8
+  categories:
+    culture: 9.2
+    history: 9
