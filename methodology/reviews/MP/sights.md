@@ -783,3 +783,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 ### Pass 217 scope decisions
 
 April 2026 Super Typhoon Sinlaku recovery documented by MVA (https://www.mymarianas.com/marianas-tourism-recovery-updates/; https://mva.mymarianas.com/press-release/marianas-records-5051-arrivals-in-september-2026/). Actual site reopening and lasting damage not verified. Tinian historical public visitor scope only, island locality proxy, restrictions and heritage integrity pending. Chugai pictographs deferred pending Historic Preservation Office permission and protection scope. Saipan heritage dives distinct from Managaha beach and terrestrial memorials. Two existing unassessed retained. Bounded candidate queue complete.
+
+## Pass 1093 additions
+
+- [Individual decisions](sights-pass-1093.md)

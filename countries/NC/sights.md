@@ -2,7 +2,7 @@
 
 # New Caledonia (NC) — Sights & attractions ranking
 
-**34 ranked** · **0 unassessed** · **34 total** · Worldwide scoring **v2**
+**35 ranked** · **0 unassessed** · **35 total** · Worldwide scoring **v2**
 
 [Other ranking](cities.md) · [Worldwide scoring rules](../../rules.md) · [Scoring weights](../../methodology/scoring.json) · [Source YAML](sights/)
 
@@ -10,7 +10,7 @@ This is the **complete ranking for this country's available dataset**, using abs
 
 **Core dimensions (out of 10):** I = Impact (30%), U = Uniqueness (25%), S = Significance (20%), E = Experience (15%), D = Depth (10%). Click a destination for its source YAML, its **Google Maps** name-and-country search, or its GPS coordinates for a representative map point. Locations are approximate representative points, not necessarily entrance coordinates.
 
-## Complete ranked list (34)
+## Complete ranked list (35)
 
 | Rank | Destination (click for YAML) | Type | Overall /100 | Categories /10 (best first) | I / U / S / E / D | GPS → Google Maps | Name + country search |
 | ---: | --- | --- | ---: | --- | --- | --- | --- |
@@ -44,10 +44,11 @@ This is the **complete ranking for this country's available dataset**, using abs
 | 28 | [Wadiana Goro Waterfall and Forest Pools](sights/goro-wadiana.yaml) | Waterfall | **85.60** | **Photography 9.3**, **Nature 9.2**, **Relaxation 9.0** | 8.6 / 8.6 / 8.3 / 8.8 / 8.5 | [-22.28, 166.96](https://www.google.com/maps/search/?api=1&query=-22.28,166.96) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Wadiana%20Goro%20Waterfall%20and%20Forest%20Pools%2C%20New%20Caledonia) |
 | 29 | [Amédée Lighthouse and Island](sights/amedee-lighthouse.yaml) | Island | **84.25** | **Photography 8.8**, **Nature 8.6**, **History 8.3** | 8.6 / 8.5 / 8.0 / 8.8 / 8.0 | [-22.478, 166.467](https://www.google.com/maps/search/?api=1&query=-22.478,166.467) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Am%C3%A9d%C3%A9e%20Lighthouse%20and%20Island%2C%20New%20Caledonia) |
 | 30 | [Kuto and Kanuméra Beaches, Isle of Pines](sights/kuto-kanumera-beaches.yaml) | Beach / bay | **84.15** | **Beaches 9.3**, **Relaxation 9.1**, **Photography 9.0**, Nature 8.8 | 8.7 / 8.4 / 7.8 / 8.9 / 8.1 | [-22.660486, 167.442691](https://www.google.com/maps/search/?api=1&query=-22.660486,167.442691) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Kuto%20and%20Kanum%C3%A9ra%20Beaches%2C%20Isle%20of%20Pines%2C%20New%20Caledonia) |
-| 31 | [Lékiny Cliffs](sights/lekiny-cliffs.yaml) | Attraction | **84.05** | **Photography 9.0**, **Nature 8.9** | 8.8 / 8.5 / 8.1 / 8.4 / 7.6 | [-20.706, 166.453](https://www.google.com/maps/search/?api=1&query=-20.706,166.453) | [Google Maps](https://www.google.com/maps/search/?api=1&query=L%C3%A9kiny%20Cliffs%2C%20New%20Caledonia) |
-| 32 | [Jokin Cliffs](sights/jokin-cliffs.yaml) | Attraction | **83.15** | **Photography 8.9**, **Nature 8.8** | 8.7 / 8.4 / 7.9 / 8.5 / 7.5 | [-20.71, 167.211](https://www.google.com/maps/search/?api=1&query=-20.71,167.211) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Jokin%20Cliffs%2C%20New%20Caledonia) |
-| 33 | [Mouli Beach](sights/mouli-beach.yaml) | Beach / bay | **81.55** | **Beaches 9.3**, **Photography 9.1**, **Relaxation 9.1** | 9.0 / 8.3 / 6.8 / 8.8 / 7.0 | [-20.714, 166.427](https://www.google.com/maps/search/?api=1&query=-20.714,166.427) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Mouli%20Beach%2C%20New%20Caledonia) |
-| 34 | [Aquarium des Lagons](sights/aquarium-des-lagons.yaml) | Attraction | **81.40** | **Family 8.6**, **Wildlife 8.6**, **Nature 8.3** | 7.9 / 8.3 / 8.1 / 8.5 / 8.0 | [-22.3, 166.442](https://www.google.com/maps/search/?api=1&query=-22.3,166.442) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Aquarium%20des%20Lagons%2C%20New%20Caledonia) |
+| 31 | [Foire de Bourail Agricultural and Cultural Fair](sights/foire-de-bourail.yaml) | Attraction | **84.10** | **Culture 9.1**, **Family 8.8**, **Food 8.7** | 8.3 / 8.4 / 8.4 / 8.8 / 8.2 | [-21.58071, 165.54435](https://www.google.com/maps/search/?api=1&query=-21.58071,165.54435) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Foire%20de%20Bourail%20Agricultural%20and%20Cultural%20Fair%2C%20New%20Caledonia) |
+| 32 | [Lékiny Cliffs](sights/lekiny-cliffs.yaml) | Attraction | **84.05** | **Photography 9.0**, **Nature 8.9** | 8.8 / 8.5 / 8.1 / 8.4 / 7.6 | [-20.706, 166.453](https://www.google.com/maps/search/?api=1&query=-20.706,166.453) | [Google Maps](https://www.google.com/maps/search/?api=1&query=L%C3%A9kiny%20Cliffs%2C%20New%20Caledonia) |
+| 33 | [Jokin Cliffs](sights/jokin-cliffs.yaml) | Attraction | **83.15** | **Photography 8.9**, **Nature 8.8** | 8.7 / 8.4 / 7.9 / 8.5 / 7.5 | [-20.71, 167.211](https://www.google.com/maps/search/?api=1&query=-20.71,167.211) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Jokin%20Cliffs%2C%20New%20Caledonia) |
+| 34 | [Mouli Beach](sights/mouli-beach.yaml) | Beach / bay | **81.55** | **Beaches 9.3**, **Photography 9.1**, **Relaxation 9.1** | 9.0 / 8.3 / 6.8 / 8.8 / 7.0 | [-20.714, 166.427](https://www.google.com/maps/search/?api=1&query=-20.714,166.427) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Mouli%20Beach%2C%20New%20Caledonia) |
+| 35 | [Aquarium des Lagons](sights/aquarium-des-lagons.yaml) | Attraction | **81.40** | **Family 8.6**, **Wildlife 8.6**, **Nature 8.3** | 7.9 / 8.3 / 8.1 / 8.5 / 8.0 | [-22.3, 166.442](https://www.google.com/maps/search/?api=1&query=-22.3,166.442) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Aquarium%20des%20Lagons%2C%20New%20Caledonia) |
 
 ---
 

@@ -1,0 +1,16 @@
+id: sight-nc-foire-de-bourail
+name: "Foire de Bourail Agricultural and Cultural Fair"
+location:
+  country_code: NC
+  latitude: -21.58071
+  longitude: 165.54435
+scores:
+  impact: 8.3
+  uniqueness: 8.4
+  significance: 8.4
+  experience: 8.8
+  depth: 8.2
+  categories:
+    culture: 9.1
+    food: 8.7
+    family: 8.8

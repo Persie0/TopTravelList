@@ -230,3 +230,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1092 — Eastern Polynesia
 
 - CK, PF, PN, WF fresh short screening: [report](worldwide-major-omission-pass-1092.md). Five additions; duplicate Poi pilgrimage avoided. Three inscribed property scopes represented. Fresh screened count 156/250.
+
+## Pass 1093 — Pacific territories
+
+- NC, NF, GU, MP fresh short screening: [report](worldwide-major-omission-pass-1093.md). Four additions. Fresh screened count 160/250.

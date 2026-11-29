@@ -652,3 +652,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 ### Pass 217 scope decisions
 
 Paired Apra wrecks grouped; Blue Hole distinct offshore formation; Fish Eye Piti Bay separate from Tumon. Cetti/Sella grouped. No base entry or wreck penetration assumed; one existing unassessed retained. Bounded candidate queue complete.
+
+## Pass 1093 additions
+
+- [Individual decisions](sights-pass-1093.md)

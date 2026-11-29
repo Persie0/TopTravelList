@@ -514,3 +514,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 ### Pass 209 scope decisions
 
 Distinct literary and folk museum tours. Kingston serial heritage overlap unchanged; Phillip Island restricted visitor scope remains unassessed.
+
+## Pass 1093 additions
+
+- [Individual decisions](sights-pass-1093.md)

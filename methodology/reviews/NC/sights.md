@@ -902,3 +902,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML and internation
 - Current I/U/S/E/D: 9.4 / 9.4 / 9.5 / 9.3 / 9.2; overall 93.85/100. All ratings retained provisionally; no coordinate or category changes. This limited review is not full international calibration or verification of current access.
 
 - [Pass 1051 grouped-backlog individual review](sights-pass-1051.md)
+
+## Pass 1093 additions
+
+- [Individual decisions](sights-pass-1093.md)

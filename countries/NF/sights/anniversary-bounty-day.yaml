@@ -1,0 +1,16 @@
+id: sight-nf-anniversary-bounty-day
+name: "Norfolk Island Anniversary Bounty Day"
+location:
+  country_code: NF
+  latitude: -29.056
+  longitude: 167.961
+scores:
+  impact: 8.1
+  uniqueness: 8.9
+  significance: 8.9
+  experience: 8.5
+  depth: 8.1
+  categories:
+    culture: 9.3
+    history: 9.2
+    photography: 8.7
