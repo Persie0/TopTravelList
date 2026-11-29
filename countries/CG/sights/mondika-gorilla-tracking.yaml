@@ -1,0 +1,16 @@
+id: sight-cg-mondika-gorilla-tracking
+name: "Mondika Authorized Western Lowland Gorilla Tracking"
+location:
+  country_code: CG
+  latitude: 2.6
+  longitude: 16.55
+scores:
+  impact: 9.3
+  uniqueness: 9.6
+  significance: 9.4
+  experience: 9.1
+  depth: 8.9
+  categories:
+    wildlife: 9.8
+    nature: 9.6
+    adventure: 9.3
