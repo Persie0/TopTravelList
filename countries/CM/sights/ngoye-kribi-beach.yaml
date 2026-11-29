@@ -1,0 +1,16 @@
+id: sight-cm-ngoye-kribi-beach
+name: "Ngoyè Beach, Kribi"
+location:
+  country_code: CM
+  latitude: 2.957389
+  longitude: 9.91025
+scores:
+  impact: 8.0
+  uniqueness: 7.7
+  significance: 7.4
+  experience: 8.5
+  depth: 7.6
+  categories:
+    beaches: 8.8
+    relaxation: 8.7
+    photography: 8.3
