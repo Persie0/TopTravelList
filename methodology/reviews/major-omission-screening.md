@@ -250,3 +250,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1097 — Central America
 
 - GT, BZ, HN, SV fresh short screening: [report](worldwide-major-omission-pass-1097.md). Five additions. All eight inscribed scopes represented. Fresh screened count 176/250.
+
+## Pass 1098 — Central America and Colombia
+
+- NI, CR, PA, CO fresh short screening: [report](worldwide-major-omission-pass-1098.md). Four additions. All 20 national inscribed scopes represented. Fresh screened count 180/250.

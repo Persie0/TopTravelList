@@ -3556,3 +3556,7 @@ Independent coordinates, peer YAML, global calibration and full Python validatio
 - Evidence reviewed 2026-11-28: [UNESCO biosphere profile](https://www.unesco.org/en/mab/sierra-nevada-de-santa-marta) identifies the coastal mountain landscape. [Colombian park authority search excerpt](https://old.parquesnacionales.gov.co/portal/es/ecoturismo/parques/region-caribe/parque-nacional-natural-sierra-nevada-de-santa-marta-2/) describes restrictions on tourism in sensitive upper ecosystems and sacred areas; a newer authority article returned HTTP 403 on full-page access. Strong relief and ecological/cultural distinctiveness support impact, uniqueness, significance, nature 9.7, wildlife 9.5 and culture 9.5 as provisional judgments. Do not equate park, broader biosphere or nearby trekking destinations. Experience and depth require specific scope evidence; no invented sacred-area access.
 - Qualitative comparison leads (peer YAML scores not independently rechecked): Mount Kilimanjaro (Tanzania): high relief and ecological belts, different cultural setting; Huascarán (Peru): comparable high mountain landscape; Kinabalu (Malaysia): strong elevational biodiversity; Tayrona (Colombia): narrower coastal landscape.
 - Current I/U/S/E/D: 9.5 / 9.5 / 9.6 / 8.9 / 9.3; overall 94.10/100. Retained unchanged pending full calibration; no new category or perfect score. Coordinates not independently verified. This is limited factual and scope verification, not comprehensive validation of the rating.
+
+## Pass 1098 additions
+
+- [Individual decisions](sights-pass-1098.md)

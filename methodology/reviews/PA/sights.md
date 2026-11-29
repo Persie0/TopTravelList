@@ -1806,3 +1806,7 @@ Ranking-row comparisons preliminary, including cross-type references; independen
 12 provisional additions (10 source-linked, 2 desk-based), 5 90+, 24 ranking-row comparisons (12 international, 12 domestic). PA 89 ranked / 89 total, +36 since baseline 53; 15 new 90+ across three passes. January Mil Polleras distinct public parade from July craft competition; Manito, Isla Cañas, Pearl Islands whale watching and IFF sourced. Isla Cañas declining nesting frequency considered separately from access. Pearl Islands original scope ordinary island-hopping, whale excursion distinct. Railway passenger cruise excursions sourced, independent departure continuity unverified; canal scenery non-additive. Toro Guapo rescheduled for December 2026, no occurrence assumed. La Yeguada and Montijo listed in official protected-area portal. Prior UNESCO 5 inscribed and 1 tentative represented; component audit and November pollera deferral retained. Panama OPEN. Coordinates approximate, current access and future schedules unverified. Existing ratings preserved. Full Python validation, independent peer YAML and same-type global calibration pending.
 
 > Merge reconciliation (PR #388): historical pass counts and proposed ratings above describe the source branch before consolidation. See [reconciliation record](../pr-388-reconciliation.md) for canonical IDs, retained main ratings and updated totals.
+
+## Pass 1098 additions
+
+- [Individual decisions](sights-pass-1098.md)

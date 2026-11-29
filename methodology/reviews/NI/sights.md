@@ -1081,3 +1081,7 @@ Initial inventory, not exhaustive. All scores are editorial; no fully independen
 - [YAML](../../../countries/NI/sights/indio-maiz-biological-reserve.yaml) · **source-linked-unverified** · wildlife null → 9.2/10. Lowland rainforest and river-associated wildlife interest; distinct from the whole southeastern biosphere region, with no guarantee of charismatic sightings.
 - Comparative context: Bwindi (9.8), Volcanoes (9.9), Lopé (9.3), Loango (9.7): compare animal diversity and documented observation potential. Indexed source reviewed 2026-11-28: https://www.mapanicaragua.com/en/nature/
 - Core ratings and other fields unchanged; access restrictions not a penalty.
+
+## Pass 1098 additions
+
+- [Individual decisions](sights-pass-1098.md)
