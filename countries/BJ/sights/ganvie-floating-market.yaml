@@ -1,16 +1,17 @@
 id: sight-bj-ganvie-floating-market
-name: "Ganvié Floating Market"
+name: "Ganvié Stilt Village and Floating Market"
 location:
   country_code: BJ
-  latitude: 6.4640
-  longitude: 2.4130
+  latitude: 6.4667
+  longitude: 2.4167
 scores:
-  impact: 7.9
-  uniqueness: 8.9
-  significance: 7.6
-  experience: 8.4
-  depth: 6.8
+  impact: 9.1
+  uniqueness: 9.5
+  significance: 9.1
+  experience: 9.1
+  depth: 8.7
   categories:
-    culture: 9.2
+    culture: 9.5
+    architecture: 9.3
+    photography: 9.5
     food: 8.5
-    photography: 8.7
