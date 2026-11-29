@@ -684,3 +684,44 @@
 ## Pass 897 reconciliation
 
 [UNESCO register](https://whc.unesco.org/en/statesparties/LY/) confirms all 5 inscribed and 6 tentative sites represented. Ghadames removed from Danger List July 2025 [decision](https://whc.unesco.org/en/decisions/8914/); remaining four subject to 2026 conservation monitoring [UNESCO](https://whc.unesco.org/en/documents/226088/). [Reuters](https://www.reuters.com/world/africa/libyas-red-castle-museum-opens-first-time-since-fall-gaddafi-2025-12-13/) confirms Red Castle museum reopened December 2025; retain existing museum score pending exhibition-depth reassessment. Red Castle, museum and medina legacy overlap requires scope review. [Australia](https://www.smartraveller.gov.au/destinations/africa/libya) and [New Zealand](https://www.safetravel.govt.nz/Destinations/Libya) advise against all travel; UK regional advice varies. Next: Qasr Kabaw, other Nafusa granaries, Jebel Akhdar coastal landscapes, Ghadames festival and regional museums.
+
+
+## sight-ly-qasr-kabaw — Qasr Kabaw Communal Granary — 2026-11-29 (pass 898)
+
+- [YAML](../../../countries/LY/sights/qasr-kabaw.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: [Libyan embassy](https://www.embassyoflibyadc.org/news/ancient-cities-of-libya-kabaw), [UNESCO tentative Qasr al-Hajj nomination](https://whc.unesco.org/en/tentativelists/7013/) identifies Kabaw as part of regional architectural tradition, not a separate UNESCO nomination. [Tour itinerary](https://cruiselibya.com/portfolio-item/kabaw/), [viewpoint coordinates](https://mapcarta.com/N5234298523). Distinct granary, no interior access asserted.
+- Coordinates 31.84472, 11.32708: representative point, not access instructions.
+- Comparison anchors: [nalut-granary (LY)](../../../countries/LY/sights/nalut-granary.yaml); [qasr-al-haj (LY)](../../../countries/LY/sights/qasr-al-haj.yaml); [ksar-ouled-soltane (TN)](../../../countries/TN/sights/ksar-ouled-soltane.yaml); [chenini-heritage-village (TN)](../../../countries/TN/sights/chenini-heritage-village.yaml). Comparable to Nalut, below Qasr al-Haj and Ouled Soltane in documented architectural and visitor scope, narrower than Chenini village. Peer ranking rows consulted; independent peer YAML verification pending.
+- I/U/S/E/D: 8.5 / 9 / 8.6 / 8.1 / 7.5; overall 84.85/100. Current safety and access not assessed.
+
+
+## sight-ly-ghadames-heritage-festival — Ghadamès Days for Shopping and Heritage Festival — 2026-11-29 (pass 898)
+
+- [YAML](../../../countries/LY/sights/ghadames-heritage-festival.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: [2023 Africanews coverage](https://www.africanews.com/2023/02/04/thousands-flock-to-pearl-of-the-desert-in-libya-for-heritage-event/), [October 2025 edition](https://libyaobserver.ly/culture/libya-signs-deal-safeguard-unesco-heritage-city-ghadames), [LANA 2023](https://lana.gov.ly/post.php?id=269198&lang=fr). Separate seasonal programme from permanent town architecture. Existing Ghadames representative coordinate; future dates unverified.
+- Coordinates 30.133333, 9.5: representative point, not access instructions.
+- Comparison anchors: [ghat-international-tourism-festival (LY)](../../../countries/LY/sights/ghat-international-tourism-festival.yaml); [national-eritrean-festival (ER)](../../../countries/ER/sights/national-eritrean-festival.yaml); [marula-festival (SZ)](../../../countries/SZ/sights/marula-festival.yaml); [ghadames-old-town (LY)](../../../countries/LY/sights/ghadames-old-town.yaml). Comparable to Ghat and Eritrean festivals in heritage breadth; somewhat more diverse documented programme than Marula, distinct from permanent old town. Peer ranking rows consulted; independent peer YAML verification pending.
+- I/U/S/E/D: 8.4 / 8.7 / 8.9 / 8.5 / 8.7; overall 86.20/100. Current safety and access not assessed.
+
+
+## sight-ly-ras-al-hilal-coastal-landscape — Ras al-Hilal Coastal Cliffs and Waterfall — 2026-11-29 (pass 898)
+
+- [YAML](../../../countries/LY/sights/ras-al-hilal-coastal-landscape.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: [2022 geosite inventory](https://www.researchgate.net/publication/365402591_An_Inventory_Study_of_the_Geosites_in_the_Area_From_Susa_to_Darnah_in_Al_Jabal_al_Akhdar_Libya_a_Proposed_Geopark), [visitor profile](https://tourism-libya.com/destinations/ras-al-helal/), [mapped waterfall](https://mapcarta.com/N5510127224). Group cliffs and waterfall as local landscape, excluding Apollonia and Haua Fteah. No actual UNESCO geopark designation or current waterfall flow assumed.
+- Coordinates 32.86577, 22.1793: representative point, not access instructions.
+- Comparison anchors: [chamarel-waterfall (MU)](../../../countries/MU/sights/chamarel-waterfall.yaml); [rochester-falls (MU)](../../../countries/MU/sights/rochester-falls.yaml); [tamarind-falls-seven-cascades (MU)](../../../countries/MU/sights/tamarind-falls-seven-cascades.yaml); [magoebaskloof (ZA)](../../../countries/ZA/sights/magoebaskloof.yaml). More varied coastal geology than Chamarel and Rochester, less documented trail and recreation depth than Tamarind Falls and Magoebaskloof. Peer ranking rows consulted; independent peer YAML verification pending.
+- I/U/S/E/D: 8.6 / 8.4 / 8.2 / 8 / 8.1; overall 83.30/100. Current safety and access not assessed.
+
+
+## sight-ly-nalut-dinosaur-museum — Nalut Dinosaur and Natural History Museum — 2026-11-29 (pass 898)
+
+- [YAML](../../../countries/LY/sights/nalut-dinosaur-museum.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: [LANA specialist interview](https://lana.gov.ly/post.php?id=299042&lang=ar), [Nalut University educational visit](https://nu.edu.ly/en/blog/scientific-visit-15/a-scientific-and-cultural-visit-to-the-city-of-nalut-178), [visitor description](https://viajacongus.com/en/libia/nalut/). Small existing fossil museum only, no credit for planned new building. Existing Nalut granary point is town proxy, museum entrance unverified; distinct exhibit experience.
+- Coordinates 31.868, 10.984: representative point, not access instructions.
+- Comparison anchors: [ditsong-natural-history (ZA)](../../../countries/ZA/sights/ditsong-natural-history.yaml); [national-museum-bloemfontein (ZA)](../../../countries/ZA/sights/national-museum-bloemfontein.yaml); [natural-history-museum-port-louis (MU)](../../../countries/MU/sights/natural-history-museum-port-louis.yaml); [qasr-libya-mosaic-museum (LY)](../../../countries/LY/sights/qasr-libya-mosaic-museum.yaml). Smaller exhibit breadth than Ditsong and Bloemfontein, comparable to Port Louis natural history museum, less comprehensive heritage scope than Qasr Libya mosaic museum. Peer ranking rows consulted; independent peer YAML verification pending.
+- I/U/S/E/D: 7.2 / 8.5 / 8.6 / 7.6 / 7.3; overall 78.75/100. Current safety and access not assessed.
+
+
+## Pass 898 reconciliation
+
+Further Nafusa granaries, Jadu/Yefren/Gharyan heritage, Al Kouf National Park and Al Athrun coastal sites remain for scope and access review. Existing Tripoli museum and Red Castle/medina overlap unresolved. [January 2026 museum ticket reporting](https://en.alwasat.ly/news/culture/503335) confirms public admission after reopening but no current access guaranteed. Travel advice remains restrictive. No credit for proposed Nalut museum building or geopark designation.
