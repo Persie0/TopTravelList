@@ -1,0 +1,16 @@
+id: sight-cv-salinas-sao-jorge
+name: "Salinas de São Jorge Natural Pools (Fogo)"
+location:
+  country_code: CV
+  latitude: 15.02021
+  longitude: -24.43509
+scores:
+  impact: 8.5
+  uniqueness: 8.4
+  significance: 7.2
+  experience: 8
+  depth: 7.2
+  categories:
+    nature: 8.8
+    photography: 9
+    relaxation: 8.2

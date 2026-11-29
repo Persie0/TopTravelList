@@ -1,16 +1,17 @@
 id: sight-cv-cruzinha-ponta-do-sol-coastal-trail
-name: "Cruzinha-Ponta do Sol Coastal Trail"
+name: "Cruzinha-Ponta do Sol Coastal Trail (Fontainhas)"
 location:
   country_code: CV
-  latitude: 17.1910
-  longitude: -25.1470
+  latitude: 17.191
+  longitude: -25.147
 scores:
   impact: 9.3
-  uniqueness: 9.0
-  significance: 7.2
+  uniqueness: 9
+  significance: 7.8
   experience: 9.1
-  depth: 8.3
+  depth: 8.5
   categories:
     adventure: 9.4
     photography: 9.4
     nature: 9.1
+    culture: 8.7
