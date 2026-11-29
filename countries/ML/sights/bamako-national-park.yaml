@@ -1,0 +1,17 @@
+id: sight-ml-bamako-national-park
+name: "National Park of Mali (Bamako)"
+location:
+  country_code: ML
+  latitude: 12.6584781
+  longitude: -7.9993692
+scores:
+  impact: 7.8
+  uniqueness: 7.8
+  significance: 8
+  experience: 8.4
+  depth: 8.1
+  categories:
+    family: 8.6
+    architecture: 8.4
+    nature: 8.3
+    relaxation: 8.5
