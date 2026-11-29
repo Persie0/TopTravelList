@@ -3,13 +3,13 @@ name: "Bassar Ancient Iron Metallurgy Sites"
 location:
   country_code: TG
   latitude: 9.283333
-  longitude: 0.800000
+  longitude: 0.8
 scores:
-  impact: 7.7
-  uniqueness: 8.8
-  significance: 8.9
+  impact: 8
+  uniqueness: 9.1
+  significance: 9.4
   experience: 7.8
-  depth: 7.6
+  depth: 8.4
   categories:
-    history: 9.2
-    culture: 9.1
+    history: 9.5
+    culture: 9.2
