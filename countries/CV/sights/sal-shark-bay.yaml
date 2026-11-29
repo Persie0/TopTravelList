@@ -1,0 +1,16 @@
+id: sight-cv-sal-shark-bay
+name: "Sal Shark Bay (Baía da Parda)"
+location:
+  country_code: CV
+  latitude: 16.75201
+  longitude: -22.89725
+scores:
+  impact: 8.6
+  uniqueness: 8.9
+  significance: 8.7
+  experience: 8.5
+  depth: 7.9
+  categories:
+    wildlife: 9.3
+    nature: 8.9
+    photography: 8.7

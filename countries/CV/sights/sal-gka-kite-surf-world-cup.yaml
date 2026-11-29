@@ -1,0 +1,16 @@
+id: sight-cv-sal-gka-kite-surf-world-cup
+name: "Sal GKA Kite-Surf World Cup"
+location:
+  country_code: CV
+  latitude: 16.60574
+  longitude: -22.92983
+scores:
+  impact: 8.7
+  uniqueness: 8.8
+  significance: 8.6
+  experience: 8.7
+  depth: 8
+  categories:
+    adventure: 9.3
+    photography: 9.1
+    culture: 8.3
