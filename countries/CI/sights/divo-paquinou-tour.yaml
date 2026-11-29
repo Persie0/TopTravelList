@@ -1,0 +1,16 @@
+id: sight-ci-divo-paquinou-tour
+name: "Divo Paquinou Tour"
+location:
+  country_code: CI
+  latitude: 5.832802
+  longitude: -5.358513
+scores:
+  impact: 8.6
+  uniqueness: 8.7
+  significance: 8.9
+  experience: 8.8
+  depth: 8.5
+  categories:
+    culture: 9.4
+    photography: 9
+    history: 8.7

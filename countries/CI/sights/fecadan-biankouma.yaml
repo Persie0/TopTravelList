@@ -1,0 +1,16 @@
+id: sight-ci-fecadan-biankouma
+name: "Biankouma Festival of Dan Culture and Arts (FECADAN)"
+location:
+  country_code: CI
+  latitude: 7.7391
+  longitude: -7.6138
+scores:
+  impact: 8.5
+  uniqueness: 8.8
+  significance: 8.9
+  experience: 8.7
+  depth: 8.5
+  categories:
+    culture: 9.5
+    photography: 9.1
+    history: 8.8
