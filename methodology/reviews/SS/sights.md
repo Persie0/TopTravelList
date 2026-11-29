@@ -453,3 +453,35 @@ Follow-up 2026-11-25: [UNESCO decision 48 COM 8B](https://whc.unesco.org/en/deci
 - [YAML](../../../countries/SS/sights/zeraf-game-reserve.yaml) · **editorial-only** · wildlife null → 8.7/10. Large wetland-associated game habitat potential, but no site-specific evidence justifies inheriting the whole Sudd rating.
 - Comparative context: Okavango (9.9), Banc d’Arguin (9.7), Bijagós (9.7), Sudd (9.7, this batch): wider or more exceptional wetland fauna. Desk-based editorial estimate; no independent source or population verification.
 - Core ratings and other fields unchanged; access restrictions not a penalty.
+
+
+## sight-ss-derik-cultural-festival — Derik Cultural Festival (Juba) — 2026-11-29 (pass 891)
+
+- [YAML](../../../countries/SS/sights/derik-cultural-festival.yaml) · Action: new · provisional intrinsic/historical assessment.
+- Scope and sources: Sixth edition opened 7 November 2026 at University of Juba; poetry and cultural performances, peacebuilding and artistic exchange. [Opening report](https://eyeradio.org/derik-cultural-festival-2026-names-professor-peter-adwok-nyaba-personality-of-the-year/), [programme and venue](https://www.sudanspost.com/derik-cultural-festival-returns-to-juba-with-focus-on-peacebuilding/), [campus coordinate](https://mapcarta.com/33026626). Event-specific scope; future dates and access unverified.
+- GPS 4.84109, 31.59085: representative point, not access directions.
+- Worldwide ranking-row peers: [mtn-bushfire-festival (SZ)](../../../countries/SZ/sights/mtn-bushfire-festival.yaml); [maitisong-festival (BW)](../../../countries/BW/sights/maitisong-festival.yaml); [morija-arts-cultural-festival (LS)](../../../countries/LS/sights/morija-arts-cultural-festival.yaml); [national-eritrean-festival (ER)](../../../countries/ER/sights/national-eritrean-festival.yaml). Below Bushfire, Maitisong, Morija and National Eritrean Festival for established visitor breadth and scale; strong local peacebuilding and cultural exchange role. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.9 / 8.4 / 8.6 / 8 / 8.2; overall 82.10/100. [FCDO](https://www.gov.uk/foreign-travel-advice/south-sudan) and [Australia](https://www.smartraveller.gov.au/destinations/africa/south-sudan) advise against all travel, including Juba. No current access or safety assessed.
+
+
+## sight-ss-nyakuron-cultural-centre — Nyakuron Cultural Centre (Juba) — 2026-11-29 (pass 891)
+
+- [YAML](../../../countries/SS/sights/nyakuron-cultural-centre.yaml) · Action: new · provisional intrinsic/historical assessment.
+- Scope and sources: Longstanding cultural venue, film, comedy, art and exhibitions, not a second ranking for any specific festival. [Juba City Council](https://jcc.gov.ss/en/about-juba/visit), [Azande event venue](https://azandesupreme.org/events/azande-cultural-festival-2026/), [representative coordinate](https://south-sudan.worldplaces.me/review/180739478-nyakuron-cultural-centre.html). Programme and ordinary visitor admission unverified.
+- GPS 4.84251, 31.58489: representative point, not access directions.
+- Worldwide ranking-row peers: [yebo-contemporary-art-gallery (SZ)](../../../countries/SZ/sights/yebo-contemporary-art-gallery.yaml); [botswana-national-museum (BW)](../../../countries/BW/sights/botswana-national-museum.yaml); [northern-red-sea-regional-museum (ER)](../../../countries/ER/sights/northern-red-sea-regional-museum.yaml); [maitisong-festival (BW)](../../../countries/BW/sights/maitisong-festival.yaml). Comparable cultural function to Yebo, with less documented permanent exhibition scope than Botswana National Museum or Northern Red Sea Regional Museum; narrower than Maitisong festival. Independent peer YAML verification pending.
+- I/U/S/E/D: 6.8 / 7.7 / 8.3 / 7.3 / 7.5; overall 74.70/100. [FCDO](https://www.gov.uk/foreign-travel-advice/south-sudan) and [Australia](https://www.smartraveller.gov.au/destinations/africa/south-sudan) advise against all travel, including Juba. No current access or safety assessed.
+
+
+## sight-ss-st-marys-cathedral-wau — St Mary's Cathedral (Wau) — 2026-11-29 (pass 891)
+
+- [YAML](../../../countries/SS/sights/st-marys-cathedral-wau.yaml) · Action: new · provisional intrinsic/historical assessment.
+- Scope and sources: Cathedral opened 1956, brick architecture with dome and rose window, and important community refuge history. [UNMIS history](https://unmis.unmissions.org/en/node/65095), [diocese listing](https://mail.gcatholic.org/churches/africa/3234), [historical humanitarian role](https://macmillan.yale.edu/africa/stories/church-offers-age-old-sanctuary-south-sudans-dispossessed), [published coordinates](https://commons.wikimedia.org/wiki/Category:Saint_Mary_Cathedral_in_Wau). Heritage significance only; displaced people and humanitarian services must not be treated as tourism attractions. Current access unverified.
+- GPS 7.698889, 27.9979: representative point, not access directions.
+- Worldwide ranking-row peers: [our-lady-of-victories-cathedral (LS)](../../../countries/LS/sights/our-lady-of-victories-cathedral.yaml); [all-saints-cathedral-juba (SS)](../../../countries/SS/sights/all-saints-cathedral-juba.yaml); [enda-mariam-orthodox-cathedral (ER)](../../../countries/ER/sights/enda-mariam-orthodox-cathedral.yaml); [church-of-our-lady-of-the-rosary-asmara (ER)](../../../countries/ER/sights/church-of-our-lady-of-the-rosary-asmara.yaml). Stronger documented historical and architectural significance than Our Lady of Victories or All Saints in Juba, below Enda Mariam and Asmara Rosary Church for architectural distinction. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.2 / 7.9 / 8.6 / 7.1 / 7; overall 76.20/100. [FCDO](https://www.gov.uk/foreign-travel-advice/south-sudan) and [Australia](https://www.smartraveller.gov.au/destinations/africa/south-sudan) advise against all travel, including Juba. No current access or safety assessed.
+
+
+## Pass 891 — inventory reconciliation
+
+UNESCO [property](https://whc.unesco.org/en/list/1808/) and [decision](https://whc.unesco.org/en/decisions/9153/) confirm first inscription and simultaneous Danger listing in July 2026, parent/park records overlap; no duplicate added. [Azande inaugural festival](https://catholicradionetwork.org/2026/10/19/azande-community-announces-first-cultural-festival-to-promote-peace-and-unity/) scheduled 27–28 November 2026, [opening-day press report](https://www.onecitizendaily.com/index.php/2026/11/27/culture-azande-cultural-festival-set-to-preserve-tradition-pass-heritage-to-generations/) does not independently verify completed event or recurrence; defer separate score. [Juba council](https://jcc.gov.ss/en/about-juba/culture) identifies film festival and wrestling, investigate independent edition and visitor scope. [FCDO](https://www.gov.uk/foreign-travel-advice/south-sudan) and [Australia](https://www.smartraveller.gov.au/destinations/africa/south-sudan) warn against all travel. Existing migration score not current tourism recommendation.

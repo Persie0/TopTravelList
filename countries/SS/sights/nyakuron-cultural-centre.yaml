@@ -1,0 +1,16 @@
+id: sight-ss-nyakuron-cultural-centre
+name: "Nyakuron Cultural Centre (Juba)"
+location:
+  country_code: SS
+  latitude: 4.84251
+  longitude: 31.58489
+scores:
+  impact: 6.8
+  uniqueness: 7.7
+  significance: 8.3
+  experience: 7.3
+  depth: 7.5
+  categories:
+    culture: 8.8
+    history: 8.1
+    photography: 7.4

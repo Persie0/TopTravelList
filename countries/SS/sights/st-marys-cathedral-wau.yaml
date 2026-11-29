@@ -1,0 +1,16 @@
+id: sight-ss-st-marys-cathedral-wau
+name: "St Mary's Cathedral (Wau)"
+location:
+  country_code: SS
+  latitude: 7.698889
+  longitude: 27.9979
+scores:
+  impact: 7.2
+  uniqueness: 7.9
+  significance: 8.6
+  experience: 7.1
+  depth: 7.0
+  categories:
+    architecture: 8.4
+    history: 8.8
+    culture: 8.5
