@@ -1,0 +1,16 @@
+id: sight-ci-fakaha-painted-textiles
+name: "Fakaha Traditional Painted Textiles"
+location:
+  country_code: CI
+  latitude: 9.29552
+  longitude: -5.49055
+scores:
+  impact: 8.5
+  uniqueness: 9.1
+  significance: 9
+  experience: 8.6
+  depth: 8.5
+  categories:
+    culture: 9.5
+    photography: 8.9
+    history: 8.9

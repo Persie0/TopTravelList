@@ -1,0 +1,16 @@
+id: sight-ci-niofoin-traditional-village
+name: "Niofoin Traditional Village"
+location:
+  country_code: CI
+  latitude: 9.61257
+  longitude: -6.07602
+scores:
+  impact: 8.4
+  uniqueness: 9
+  significance: 8.9
+  experience: 8.2
+  depth: 8.4
+  categories:
+    architecture: 9.4
+    culture: 9.3
+    photography: 9

@@ -1,0 +1,16 @@
+id: sight-ci-katiola-festipom
+name: "Katiola Mangoro Pottery Festival (FESTIPOM)"
+location:
+  country_code: CI
+  latitude: 8.13728
+  longitude: -5.10095
+scores:
+  impact: 8.6
+  uniqueness: 8.9
+  significance: 9
+  experience: 8.8
+  depth: 8.6
+  categories:
+    culture: 9.5
+    photography: 9
+    history: 8.9
