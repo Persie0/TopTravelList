@@ -1,0 +1,16 @@
+id: sight-ci-femua-festival
+name: "Abidjan FEMUA Urban Music Festival"
+location:
+  country_code: CI
+  latitude: 5.3
+  longitude: -3.98
+scores:
+  impact: 9.1
+  uniqueness: 9
+  significance: 9.2
+  experience: 9.4
+  depth: 8.9
+  categories:
+    culture: 9.5
+    nightlife: 9.6
+    photography: 9

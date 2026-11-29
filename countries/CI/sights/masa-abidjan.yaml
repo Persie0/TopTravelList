@@ -1,0 +1,16 @@
+id: sight-ci-masa-abidjan
+name: "Abidjan Market for Performing Arts (MASA)"
+location:
+  country_code: CI
+  latitude: 5.31
+  longitude: -4.01
+scores:
+  impact: 8.9
+  uniqueness: 9
+  significance: 9.3
+  experience: 9.1
+  depth: 9
+  categories:
+    culture: 9.6
+    nightlife: 9
+    photography: 8.8

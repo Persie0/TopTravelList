@@ -1,0 +1,16 @@
+id: sight-ci-abissa-festival
+name: "Grand-Bassam Abissa Festival"
+location:
+  country_code: CI
+  latitude: 5.196
+  longitude: -3.737
+scores:
+  impact: 9.2
+  uniqueness: 9.5
+  significance: 9.4
+  experience: 9.2
+  depth: 9
+  categories:
+    culture: 9.7
+    photography: 9.5
+    history: 9.2
