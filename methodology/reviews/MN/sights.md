@@ -1008,3 +1008,7 @@
 - Assigned: photography 9.0. Three sites preserve extensive rock carvings in an Altai mountain setting. Photography 9.0 reflects both motifs and landscape context, slightly above the deer-stone series (8.8) but below large-scale iconic landscapes or monumental ensembles such as Angkor (9.5). No assumption of unrestricted access to individual panels.
 - Sources consulted 2026-11-28 (indexed descriptions): https://whc.unesco.org/en/list/1382/. These are editorial scores, not ratings assigned by the source organizations. Qualitative peer comparisons are provisional.
 - Core scores, coordinates and other categories unchanged. No perfect score and no new null fields.
+
+## Pass 1083 additions
+
+- [Individual decisions](sights-pass-1083.md)

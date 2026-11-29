@@ -1,0 +1,16 @@
+id: sight-cn-chengjiang-fossil-site
+name: "Chengjiang Fossil Site and Museum"
+location:
+  country_code: CN
+  latitude: 24.668889
+  longitude: 102.977222
+scores:
+  impact: 8.3
+  uniqueness: 9.3
+  significance: 9.5
+  experience: 8.3
+  depth: 8.8
+  categories:
+    nature: 9.3
+    history: 9.1
+    family: 8.6

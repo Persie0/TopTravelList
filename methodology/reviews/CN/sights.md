@@ -272,3 +272,7 @@ Dated corrections to historical audit; this does not claim a new review of every
 - Approved 10 registry: none.
 - Earlier decision: [prior YAML](https://github.com/Persie0/TopTravelList/blob/f72884a2bf772d85a89d699566180a0087d2be7f/countries/CN/sights/humble-administrators-garden.yaml); earlier historical review entries preserved.
 - Verification still needed: precise GPS, independent source corroboration and visitor access boundaries; scores are editorial.
+
+## Pass 1083 additions
+
+- [Individual decisions](sights-pass-1083.md)

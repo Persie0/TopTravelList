@@ -134,7 +134,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Central African Republic](countries/CF/) (`CF`) | [10](countries/CF/cities.md) | [30](countries/CF/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Central%20African%20Republic) |
 | [Chad](countries/TD/) (`TD`) | [10](countries/TD/cities.md) | [35](countries/TD/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Chad) |
 | [Chile](countries/CL/) (`CL`) | [33](countries/CL/cities.md) | [179](countries/CL/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Chile) |
-| [China](countries/CN/) (`CN`) | [229](countries/CN/cities.md) | [467](countries/CN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=China) |
+| [China](countries/CN/) (`CN`) | [229](countries/CN/cities.md) | [471](countries/CN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=China) |
 | [Christmas Island](countries/CX/) (`CX`) | [1](countries/CX/cities.md) | [13](countries/CX/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Christmas%20Island) |
 | [Cocos (Keeling) Islands](countries/CC/) (`CC`) | [2](countries/CC/cities.md) | [12](countries/CC/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Cocos%20%28Keeling%29%20Islands) |
 | [Colombia](countries/CO/) (`CO`) | [46](countries/CO/cities.md) | [184](countries/CO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Colombia) |
@@ -234,7 +234,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Micronesia, Federated States of](countries/FM/) (`FM`) | [6](countries/FM/cities.md) | [20](countries/FM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Micronesia%2C%20Federated%20States%20of) |
 | [Moldova](countries/MD/) (`MD`) | [18](countries/MD/cities.md) | [34](countries/MD/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Moldova) |
 | [Monaco](countries/MC/) (`MC`) | [1](countries/MC/cities.md) | [30](countries/MC/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Monaco) |
-| [Mongolia](countries/MN/) (`MN`) | [18](countries/MN/cities.md) | [50](countries/MN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mongolia) |
+| [Mongolia](countries/MN/) (`MN`) | [18](countries/MN/cities.md) | [52](countries/MN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mongolia) |
 | [Montenegro](countries/ME/) (`ME`) | [33](countries/ME/cities.md) | [97](countries/ME/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Montenegro) |
 | [Montserrat](countries/MS/) (`MS`) | [2](countries/MS/cities.md) | [30](countries/MS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Montserrat) |
 | [Morocco](countries/MA/) (`MA`) | [12](countries/MA/cities.md) | [119](countries/MA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Morocco) |

@@ -1,0 +1,17 @@
+id: sight-mn-national-naadam-festival
+name: "National Naadam Festival (Ulaanbaatar)"
+location:
+  country_code: MN
+  latitude: 47.9013
+  longitude: 106.9097
+scores:
+  impact: 9.0
+  uniqueness: 9.2
+  significance: 9.3
+  experience: 9.2
+  depth: 8.5
+  categories:
+    culture: 9.7
+    photography: 9.2
+    history: 9.0
+    food: 8.3

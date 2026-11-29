@@ -1,0 +1,16 @@
+id: sight-cn-national-museum-of-chinese-writing
+name: "National Museum of Chinese Writing"
+location:
+  country_code: CN
+  latitude: 36.11238
+  longitude: 114.39383
+scores:
+  impact: 8.3
+  uniqueness: 8.9
+  significance: 9.0
+  experience: 8.5
+  depth: 8.9
+  categories:
+    history: 9.3
+    culture: 9.2
+    family: 8.4
