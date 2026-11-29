@@ -1,0 +1,16 @@
+id: sight-ci-kroubi-festival
+name: "Bondoukou International Kroubi Festival"
+location:
+  country_code: CI
+  latitude: 8.033333
+  longitude: -2.8
+scores:
+  impact: 8.6
+  uniqueness: 9.1
+  significance: 9
+  experience: 8.8
+  depth: 8.5
+  categories:
+    culture: 9.5
+    photography: 9.1
+    history: 8.9

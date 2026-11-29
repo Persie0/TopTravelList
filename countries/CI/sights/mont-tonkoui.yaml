@@ -1,0 +1,16 @@
+id: sight-ci-mont-tonkoui
+name: "Mont Tonkoui Mountain"
+location:
+  country_code: CI
+  latitude: 7.453889
+  longitude: -7.636944
+scores:
+  impact: 8.4
+  uniqueness: 8.4
+  significance: 7.7
+  experience: 8.5
+  depth: 8.1
+  categories:
+    nature: 9
+    photography: 9.2
+    adventure: 8.8

@@ -1,0 +1,16 @@
+id: sight-ci-bingerville-botanical-garden
+name: "Bingerville Botanical Garden"
+location:
+  country_code: CI
+  latitude: 5.36549
+  longitude: -3.88638
+scores:
+  impact: 7.8
+  uniqueness: 8
+  significance: 8.3
+  experience: 8.2
+  depth: 7.8
+  categories:
+    nature: 8.7
+    history: 8.4
+    relaxation: 8.7
