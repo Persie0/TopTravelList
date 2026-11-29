@@ -1,0 +1,16 @@
+id: sight-na-daan-viljoen-game-park
+name: "Daan Viljoen Game Park"
+location:
+  country_code: NA
+  latitude: -22.52825
+  longitude: 16.95815
+scores:
+  impact: 8.0
+  uniqueness: 7.9
+  significance: 8.0
+  experience: 8.4
+  depth: 7.9
+  categories:
+    nature: 8.5
+    wildlife: 8.5
+    adventure: 8.3

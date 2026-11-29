@@ -1,0 +1,16 @@
+id: sight-ao-mupa-national-park
+name: "Mupa National Park"
+location:
+  country_code: AO
+  latitude: -15.97032
+  longitude: 15.39707
+scores:
+  impact: 7.9
+  uniqueness: 8.1
+  significance: 8.5
+  experience: 8.0
+  depth: 8.4
+  categories:
+    nature: 8.8
+    wildlife: 8.4
+    adventure: 8.4
