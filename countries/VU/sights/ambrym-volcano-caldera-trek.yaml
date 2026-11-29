@@ -1,0 +1,16 @@
+id: sight-vu-ambrym-volcano-caldera-trek
+name: "Ambrym Volcanic Caldera Trek (Marum and Benbow)"
+location:
+  country_code: VU
+  latitude: -16.25
+  longitude: 168.12
+scores:
+  impact: 9.2
+  uniqueness: 9.3
+  significance: 8.9
+  experience: 9.0
+  depth: 9.0
+  categories:
+    nature: 9.5
+    adventure: 9.5
+    photography: 9.4

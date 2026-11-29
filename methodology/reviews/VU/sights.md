@@ -795,3 +795,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 ### Pass 218 scope decisions
 
 Maskelyne journey includes marine encounters, not separate Gaspard Bay duplicate. Hideaway reef and post office grouped. Ambrym crater access deferral retained. Bounded regional screen closed.
+
+## Pass 1090 additions
+
+- [Individual decisions](sights-pass-1090.md)

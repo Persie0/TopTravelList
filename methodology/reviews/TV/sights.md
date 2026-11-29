@@ -591,3 +591,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 ### Pass 216 scope decisions
 
 Public craft centre separately scoped. UNESCO Funafuti component includes broader historical sites; no duplicate Funafala or generic WWII trail. Nine unassessed retained.
+
+## Pass 1090 additions
+
+- [Individual decisions](sights-pass-1090.md)

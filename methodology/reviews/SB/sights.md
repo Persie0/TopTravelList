@@ -777,3 +777,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 ### Pass 218 scope decisions
 
 Arnavon public conservation visitor scope only, no handling or precise nesting points. Existing Marovo and other dive scopes retained. Bounded regional screen closed.
+
+## Pass 1090 additions
+
+- [Individual decisions](sights-pass-1090.md)

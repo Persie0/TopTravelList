@@ -218,3 +218,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1089 — Central Pacific
 
 - FM, MH, NR, KI fresh short screening: [report](worldwide-major-omission-pass-1089.md). Three additions; no forced additions in MH or NR. All three inscribed scopes represented. Fresh screened count 144/250.
+
+## Pass 1090 — South Pacific
+
+- SB, VU, FJ, TV fresh short screening: [report](worldwide-major-omission-pass-1090.md). Four additions. All three inscribed scopes represented. Fresh screened count 148/250.
