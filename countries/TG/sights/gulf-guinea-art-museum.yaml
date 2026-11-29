@@ -1,0 +1,15 @@
+id: sight-tg-gulf-guinea-art-museum
+name: "International Museum of African Art of the Gulf of Guinea"
+location:
+  country_code: TG
+  latitude: 6.13267
+  longitude: 1.25059
+scores:
+  impact: 8
+  uniqueness: 8.4
+  significance: 8.8
+  experience: 8.2
+  depth: 8.3
+  categories:
+    culture: 9
+    history: 8.8

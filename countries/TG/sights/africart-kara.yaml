@@ -1,0 +1,15 @@
+id: sight-tg-africart-kara
+name: "Kara Africart Museum"
+location:
+  country_code: TG
+  latitude: 9.546837
+  longitude: 1.193264
+scores:
+  impact: 7.7
+  uniqueness: 8.4
+  significance: 8.5
+  experience: 8.2
+  depth: 8.2
+  categories:
+    culture: 9
+    history: 8.7
