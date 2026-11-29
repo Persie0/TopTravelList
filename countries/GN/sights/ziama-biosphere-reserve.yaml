@@ -1,0 +1,16 @@
+id: sight-gn-ziama-biosphere-reserve
+name: "Ziama Massif Biosphere Reserve"
+location:
+  country_code: GN
+  latitude: 8.252
+  longitude: -9.288
+scores:
+  impact: 8.7
+  uniqueness: 9
+  significance: 9.4
+  experience: 8.1
+  depth: 8.7
+  categories:
+    nature: 9.5
+    wildlife: 9.3
+    adventure: 8.7

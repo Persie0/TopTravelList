@@ -1,0 +1,15 @@
+id: sight-gn-diecke-classified-forest
+name: "Diécké Classified Forest"
+location:
+  country_code: GN
+  latitude: 7.525327
+  longitude: -8.922195
+scores:
+  impact: 8.2
+  uniqueness: 8.6
+  significance: 9
+  experience: 7.6
+  depth: 8.3
+  categories:
+    nature: 9.2
+    wildlife: 9.1
