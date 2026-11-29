@@ -1,0 +1,16 @@
+id: sight-bj-tanougou-waterfall
+name: "Tanougou Waterfall"
+location:
+  country_code: BJ
+  latitude: 10.80328
+  longitude: 1.44252
+scores:
+  impact: 8.5
+  uniqueness: 8.2
+  significance: 7.5
+  experience: 8.5
+  depth: 7.5
+  categories:
+    nature: 8.8
+    photography: 8.9
+    adventure: 8.5

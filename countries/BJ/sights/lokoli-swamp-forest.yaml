@@ -1,0 +1,15 @@
+id: sight-bj-lokoli-swamp-forest
+name: "Lokoli (Hlanzoun) Swamp Forest"
+location:
+  country_code: BJ
+  latitude: 7.05
+  longitude: 2.25
+scores:
+  impact: 8
+  uniqueness: 8.7
+  significance: 8.8
+  experience: 7.8
+  depth: 8.3
+  categories:
+    nature: 9
+    wildlife: 8.8

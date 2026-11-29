@@ -1,0 +1,16 @@
+id: sight-bj-lama-forest
+name: "Lama Classified Forest"
+location:
+  country_code: BJ
+  latitude: 6.958333
+  longitude: 2.133333
+scores:
+  impact: 8.2
+  uniqueness: 8.8
+  significance: 9
+  experience: 8
+  depth: 8.4
+  categories:
+    nature: 9.2
+    wildlife: 9
+    adventure: 8.3
