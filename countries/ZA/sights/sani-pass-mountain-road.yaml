@@ -1,0 +1,16 @@
+id: sight-za-sani-pass-mountain-road
+name: "Sani Pass — South African Mountain Road"
+location:
+  country_code: ZA
+  latitude: -29.58686
+  longitude: 29.29104
+scores:
+  impact: 9.2
+  uniqueness: 9.0
+  significance: 8.3
+  experience: 9.0
+  depth: 8.4
+  categories:
+    nature: 9.2
+    photography: 9.4
+    adventure: 9.2
