@@ -5,7 +5,7 @@ Started 2026-11-29 (pass 1042). This is a new short-review phase, distinct from 
 | Country | Published sights at review | Inscribed properties represented | Major-omission outcome | Remaining issues |
 | --- | ---: | --- | --- | --- |
 | MA Morocco | 119 | 9/9 | 3 additions; Telouet access penalty corrected; PR 399 already merged | Tétouan extension boundary comparison; historical ratings not individually reverified |
-| DZ Algeria | 202 | 7/7 | No major omission identified from UNESCO and national tourism highlights | Earlier pass 1029 archive unavailable; two conflicting draft scores retained in separate archive; Royal Mausoleum exterior qualifier flagged for later source-specific review |
+| DZ Algeria | 204 | 7/7 | No major omission identified from UNESCO and national tourism highlights | Pass 1029 recovered and two records added in pass 1046; two conflicting draft scores retained in separate archive; Royal Mausoleum exterior qualifier flagged for later source-specific review |
 | TN Tunisia | 131 | 10/10 | No major omission identified in UNESCO and flagship attraction screen | Testour exterior qualifier flagged; not independently audited every record |
 | LY Libya | 56 | 5/5 | No major omission identified; all six tentative UNESCO properties also represented | Not independently audited every record |
 
@@ -70,3 +70,7 @@ No open repository PR after prior pass merge (search to be reconfirmed at end); 
 
 ### Draft and deferred reconciliation
 PR #242 was merged; PR #249 was closed unmerged. Compared all 174 unique sight-file links in the six country ranking files at PR #249 head 54b17f06fd490ebe95026300e7dcb17a44f0e974 to main: TZ 30, RW 47, BI 26, CD 17, CG 29, CF 25; none missing. The PR's file-list endpoint returns only 3000 of 4167 paths, so use the country inventories rather than treating the capped list as comprehensive. All 72 YAML filenames in Tunisia's cumulative pass-959 archive are already in main's TN ranking. This checks identities, not exact draft score equality. Kibira, Tchimpounga, Boganda and Lossi previously deferred are all now ranked. Kendwa recovered and rated; no new lower-bound score cutoff. Other unnamed or unavailable historical deferrals remain unresolved. No open PR before this pass. No exhaustive archive/content reconciliation claim.
+
+## Pass 1046 — worldwide historical draft inventory
+
+All 250 geographies checked against 427 distinct historical Git snapshots. See [reconciliation](worldwide-draft-reconciliation-1046.md) for 63 path differences, canonical mappings and recovered archived additions. This is a repository-wide draft-path inventory; separate manual major-omission source screens remain at 21/250. Historical deferred textual names still require resolution; no claim of completion.
