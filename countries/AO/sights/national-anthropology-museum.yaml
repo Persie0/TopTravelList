@@ -1,0 +1,16 @@
+id: sight-ao-national-anthropology-museum
+name: "National Museum of Anthropology"
+location:
+  country_code: AO
+  latitude: -8.81358
+  longitude: 13.2278
+scores:
+  impact: 7.8
+  uniqueness: 8.5
+  significance: 9.0
+  experience: 8.1
+  depth: 8.5
+  categories:
+    culture: 9.2
+    history: 9.0
+    architecture: 7.8

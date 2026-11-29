@@ -1,0 +1,16 @@
+id: sight-ao-national-natural-history-museum
+name: "National Museum of Natural History"
+location:
+  country_code: AO
+  latitude: -8.81536
+  longitude: 13.23846
+scores:
+  impact: 7.4
+  uniqueness: 7.8
+  significance: 8.5
+  experience: 7.8
+  depth: 8.0
+  categories:
+    nature: 8.8
+    wildlife: 8.7
+    family: 8.3
