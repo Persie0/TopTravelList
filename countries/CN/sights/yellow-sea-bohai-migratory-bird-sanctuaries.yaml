@@ -1,0 +1,16 @@
+id: sight-cn-yellow-sea-bohai-migratory-bird-sanctuaries
+name: "Yellow Sea-Bohai Gulf Migratory Bird Sanctuaries"
+location:
+  country_code: CN
+  latitude: 32.931944
+  longitude: 121.016814
+scores:
+  impact: 8.6
+  uniqueness: 9.1
+  significance: 9.4
+  experience: 8.3
+  depth: 8.8
+  categories:
+    nature: 9.4
+    wildlife: 9.5
+    photography: 8.9

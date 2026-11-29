@@ -1,0 +1,16 @@
+id: sight-jp-gion-matsuri
+name: "Gion Matsuri Festival (Kyoto)"
+location:
+  country_code: JP
+  latitude: 35.00361
+  longitude: 135.77861
+scores:
+  impact: 9.0
+  uniqueness: 9.0
+  significance: 9.3
+  experience: 9.2
+  depth: 8.5
+  categories:
+    culture: 9.6
+    history: 9.2
+    photography: 9.3

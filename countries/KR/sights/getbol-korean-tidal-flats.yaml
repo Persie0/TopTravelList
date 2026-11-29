@@ -1,0 +1,16 @@
+id: sight-kr-getbol-korean-tidal-flats
+name: "Getbol Korean Tidal Flats (Serial Property)"
+location:
+  country_code: KR
+  latitude: 34.977
+  longitude: 126.229
+scores:
+  impact: 8.6
+  uniqueness: 9.0
+  significance: 9.4
+  experience: 8.3
+  depth: 8.8
+  categories:
+    nature: 9.3
+    wildlife: 9.4
+    photography: 8.9

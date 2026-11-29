@@ -194,3 +194,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1083 — East Asia
 
 - MN, CN fresh short screening: [report](worldwide-major-omission-pass-1083.md). Six additions. Fresh screened count 121/250 upon publication. Chinese property and component reconciliation remains open.
+
+## Pass 1084 — East Asia and China follow-up
+
+- JP, KR, KP fresh short screening; CN follow-up: [report](worldwide-major-omission-pass-1084.md). Eight additions. Fresh screened count 124/250. Chinese heritage reconciliation remains open.

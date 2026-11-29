@@ -35,3 +35,7 @@
 - Approved 10 registry: none.
 - Final decision: provisional independent-scope V2 editorial assessment; earlier decision: none.
 - Verification still needed: detailed independent corroboration and current access.
+
+## Pass 1084 additions
+
+- [Individual decisions](sights-pass-1084.md)

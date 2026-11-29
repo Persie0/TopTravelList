@@ -718,3 +718,7 @@
 [UNESCO national inventory](https://whc.unesco.org/en/statesparties/KP/) confirms all three inscribed and five tentative properties represented. The property-level inventory is complete, not all component sites or tourist attractions. All 30 records now have relevant supporting sources, including five previously without individual sources. Eight fully scored editorial records, 22 unassessed. No new perfect ten, no 90+ total, no global weight change. Historical guides corroborate identity but do not establish present access. For the Myohyang, war museum, metro and friendship exhibition rankings, the cited 2026 report refers in part to an advertised 2027 itinerary; this is itinerary evidence, not confirmation that a 2026 visit occurred. No claim of general tourism eligibility, present unrestricted access or independent verification of all material claims/GPS.
 
 - [Dated worldwide reassessment pass 56 — 2026-11-26](worldwide-deferred-pass56-2026-11-26.md)
+
+## Pass 1084 short screening
+
+- [UNESCO state-party inventory](https://whc.unesco.org/en/statesparties/kp/): all three inscribed and all five tentative scopes represented. No new major omission established from this short check; 22 existing records retained.

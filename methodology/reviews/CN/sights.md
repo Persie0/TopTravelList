@@ -276,3 +276,7 @@ Dated corrections to historical audit; this does not claim a new review of every
 ## Pass 1083 additions
 
 - [Individual decisions](sights-pass-1083.md)
+
+## Pass 1084 additions
+
+- [Individual decisions](sights-pass-1084.md)
