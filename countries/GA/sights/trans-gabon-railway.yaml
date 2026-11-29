@@ -1,0 +1,16 @@
+id: sight-ga-trans-gabon-railway
+name: "Trans-Gabon Railway Forest and Savanna Journey"
+location:
+  country_code: GA
+  latitude: 0.29
+  longitude: 9.5
+scores:
+  impact: 8.6
+  uniqueness: 9.2
+  significance: 8.8
+  experience: 8.7
+  depth: 9.0
+  categories:
+    nature: 9.3
+    adventure: 9.0
+    photography: 9.1

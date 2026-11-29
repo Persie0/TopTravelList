@@ -169,7 +169,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [French Guiana](countries/GF/) (`GF`) | [4](countries/GF/cities.md) | [24](countries/GF/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=French%20Guiana) |
 | [French Polynesia](countries/PF/) (`PF`) | [5](countries/PF/cities.md) | [40](countries/PF/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=French%20Polynesia) |
 | [French Southern Territories](countries/TF/) (`TF`) | [0](countries/TF/cities.md) | [7](countries/TF/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=French%20Southern%20Territories) |
-| [Gabon](countries/GA/) (`GA`) | [14](countries/GA/cities.md) | [35](countries/GA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Gabon) |
+| [Gabon](countries/GA/) (`GA`) | [14](countries/GA/cities.md) | [41](countries/GA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Gabon) |
 | [Gambia](countries/GM/) (`GM`) | [16](countries/GM/cities.md) | [31](countries/GM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Gambia) |
 | [Georgia](countries/GE/) (`GE`) | [14](countries/GE/cities.md) | [38](countries/GE/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Georgia) |
 | [Germany](countries/DE/) (`DE`) | [30](countries/DE/cities.md) | [101](countries/DE/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Germany) |

@@ -1,0 +1,15 @@
+id: sight-ga-fete-des-cultures
+name: "Libreville Fête des Cultures National Cultural Festival"
+location:
+  country_code: GA
+  latitude: 0.39
+  longitude: 9.45
+scores:
+  impact: 8.7
+  uniqueness: 9.0
+  significance: 9.1
+  experience: 9.0
+  depth: 8.6
+  categories:
+    culture: 9.7
+    history: 9.0
