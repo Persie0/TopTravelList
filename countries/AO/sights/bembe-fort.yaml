@@ -1,0 +1,16 @@
+id: sight-ao-bembe-fort
+name: "Bembe Fort"
+location:
+  country_code: AO
+  latitude: -7.029
+  longitude: 14.306
+scores:
+  impact: 6.6
+  uniqueness: 7.5
+  significance: 8.6
+  experience: 6.0
+  depth: 7.0
+  categories:
+    history: 8.8
+    architecture: 7.4
+    culture: 7.6
