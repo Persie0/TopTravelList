@@ -126,7 +126,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Bulgaria](countries/BG/) (`BG`) | [18](countries/BG/cities.md) | [46](countries/BG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bulgaria) |
 | [Burkina Faso](countries/BF/) (`BF`) | [9](countries/BF/cities.md) | [49](countries/BF/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Burkina%20Faso) |
 | [Burundi](countries/BI/) (`BI`) | [12](countries/BI/cities.md) | [36](countries/BI/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Burundi) |
-| [Cabo Verde](countries/CV/) (`CV`) | [24](countries/CV/cities.md) | [57](countries/CV/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Cabo%20Verde) |
+| [Cabo Verde](countries/CV/) (`CV`) | [24](countries/CV/cities.md) | [60](countries/CV/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Cabo%20Verde) |
 | [Cambodia](countries/KH/) (`KH`) | [72](countries/KH/cities.md) | [260](countries/KH/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Cambodia) |
 | [Cameroon](countries/CM/) (`CM`) | [10](countries/CM/cities.md) | [59](countries/CM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Cameroon) |
 | [Canada](countries/CA/) (`CA`) | [16](countries/CA/cities.md) | [384](countries/CA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Canada) |

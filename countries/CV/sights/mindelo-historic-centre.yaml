@@ -1,0 +1,16 @@
+id: sight-cv-mindelo-historic-centre
+name: "Mindelo Historic Centre"
+location:
+  country_code: CV
+  latitude: 16.89014
+  longitude: -24.98042
+scores:
+  impact: 8.5
+  uniqueness: 8.4
+  significance: 8.7
+  experience: 8.7
+  depth: 8.6
+  categories:
+    architecture: 9
+    culture: 9.2
+    history: 8.9

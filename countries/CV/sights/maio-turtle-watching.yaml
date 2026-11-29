@@ -1,0 +1,16 @@
+id: sight-cv-maio-turtle-watching
+name: "Maio Sea Turtle Watching"
+location:
+  country_code: CV
+  latitude: 15.13823
+  longitude: -23.21158
+scores:
+  impact: 8.7
+  uniqueness: 8.9
+  significance: 9
+  experience: 8.7
+  depth: 8.2
+  categories:
+    wildlife: 9.5
+    nature: 9.1
+    adventure: 8.6
