@@ -1,0 +1,16 @@
+id: sight-gm-historic-georgetown
+name: "Historic Georgetown (Janjanbureh)"
+location:
+  country_code: GM
+  latitude: 13.54039
+  longitude: -14.76374
+scores:
+  impact: 8.4
+  uniqueness: 8.7
+  significance: 9.1
+  experience: 8.2
+  depth: 8.6
+  categories:
+    history: 9.4
+    culture: 9
+    architecture: 8.7
