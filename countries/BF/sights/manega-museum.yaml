@@ -1,0 +1,15 @@
+id: sight-bf-manega-museum
+name: "Manéga Museum of Bendrology"
+location:
+  country_code: BF
+  latitude: 12.78292
+  longitude: -1.50887
+scores:
+  impact: 8.1
+  uniqueness: 8.9
+  significance: 9
+  experience: 8.1
+  depth: 8.7
+  categories:
+    culture: 9.3
+    history: 9.1

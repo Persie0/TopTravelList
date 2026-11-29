@@ -1,0 +1,15 @@
+id: sight-bf-ouagadougou-cathedral
+name: "Ouagadougou Cathedral of the Immaculate Conception"
+location:
+  country_code: BF
+  latitude: 12.361979
+  longitude: -1.526989
+scores:
+  impact: 7.9
+  uniqueness: 8.2
+  significance: 8.5
+  experience: 7.8
+  depth: 7.5
+  categories:
+    architecture: 8.8
+    history: 8.6
