@@ -1,0 +1,16 @@
+id: sight-ma-taghazout-anchor-point
+name: "Taghazout Anchor Point Surf Break"
+location:
+  country_code: MA
+  latitude: 30.544
+  longitude: -9.7278
+scores:
+  impact: 8.5
+  uniqueness: 8.7
+  significance: 8.2
+  experience: 9.0
+  depth: 8.4
+  categories:
+    adventure: 9.3
+    nature: 8.6
+    photography: 8.7
