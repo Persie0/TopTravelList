@@ -1,0 +1,16 @@
+id: sight-cf-sangha-nocturnal-wildlife
+name: "Sangha Guided Nocturnal Rainforest Wildlife and Pangolin Observation"
+location:
+  country_code: CF
+  latitude: 2.90496
+  longitude: 16.26028
+scores:
+  impact: 8.8
+  uniqueness: 9.2
+  significance: 8.9
+  experience: 8.7
+  depth: 8.6
+  categories:
+    wildlife: 9.6
+    nature: 9.4
+    adventure: 9.0
