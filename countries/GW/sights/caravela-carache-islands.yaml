@@ -1,0 +1,16 @@
+id: sight-gw-caravela-carache-islands
+name: "Caravela and Carache Islands"
+location:
+  country_code: GW
+  latitude: 11.53333
+  longitude: -16.33333
+scores:
+  impact: 8.5
+  uniqueness: 8.8
+  significance: 8.2
+  experience: 8.5
+  depth: 8.3
+  categories:
+    nature: 9
+    culture: 9
+    beaches: 8.8
