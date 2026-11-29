@@ -1,0 +1,16 @@
+id: sight-ma-thamusida-archaeological-site
+name: "Thamusida Archaeological Site"
+location:
+  country_code: MA
+  latitude: 34.33525
+  longitude: -6.49035
+scores:
+  impact: 7.7
+  uniqueness: 8.2
+  significance: 8.8
+  experience: 7.8
+  depth: 8.0
+  categories:
+    history: 9.0
+    architecture: 8.0
+    culture: 8.2
