@@ -74,6 +74,14 @@ The [worldwide sight review](methodology/sight-review-2026-summary.md) contains 
 
 The [follow-on sight review](methodology/sight-review-2026-summary.md) records explicit changes to named site profiles and an [exhaustive one-row-per-sight screening register](methodology/sight-review-2026-full-audit.md). Automatically screened records **have not** received independently researched re-evaluations. The 189 frozen calibration profiles remain historical evidence, not active authoritative scores; updated YAML is authoritative. Do not rerun any archival correction curve.
 
+### Major-omission screening phase (29 November 2026)
+
+- For every registered country or territory, perform a short major-attraction coverage review rather than an exhaustive search for minor regional additions. Prioritize plausible worldwide 90+ sights, then genuinely important 85–90 sights. These are search priorities, not quotas, inclusion cutoffs or scoring adjustments.
+- Cross-check inscribed World Heritage properties, leading natural landmarks, distinctive cultural experiences and major national visitor highlights against existing records, including aliases, parent ensembles and separately registered territories. Do not automatically add every component of a parent ensemble.
+- Briefly review top-tier score consistency, obvious duplication and explicit prior accessibility/safety deductions. Preserve scores unless there is a documented reason to revise them. Do not use current accessibility or safety as a prerequisite.
+- Reconcile recoverable pending sight drafts and open PRs, integrate validated qualifying additions and merge them before marking the country screened. Record missing/unavailable drafts and remaining material concerns; never claim exhaustive coverage. Do not expand into long regional audits merely to raise the record count.
+- Maintain the [major-omission screening register](methodology/reviews/major-omission-screening.md) with one row per screened country, sources, additions, review outcome and remaining issues. Mark a country screened even when no major omissions are found. A screening is not independent verification of every record.
+
 ## Core dimensions and weights
 
 | Dimension | Weight | Question |

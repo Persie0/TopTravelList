@@ -1,0 +1,16 @@
+id: sight-ma-chouara-tanneries
+name: "Chouara Tanneries"
+location:
+  country_code: MA
+  latitude: 34.06593
+  longitude: -4.97093
+scores:
+  impact: 8.8
+  uniqueness: 9.0
+  significance: 8.6
+  experience: 8.6
+  depth: 7.9
+  categories:
+    culture: 9.2
+    history: 8.8
+    photography: 9.3
