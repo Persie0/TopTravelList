@@ -1,0 +1,16 @@
+id: sight-ao-lake-carumbo
+name: "Lake Carumbo"
+location:
+  country_code: AO
+  latitude: -7.80964
+  longitude: 19.95014
+scores:
+  impact: 8.4
+  uniqueness: 8.6
+  significance: 9.0
+  experience: 7.3
+  depth: 8.2
+  categories:
+    nature: 9.3
+    wildlife: 9.1
+    photography: 8.7

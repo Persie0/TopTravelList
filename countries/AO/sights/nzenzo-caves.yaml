@@ -1,0 +1,16 @@
+id: sight-ao-nzenzo-caves
+name: "Nzenzo Caves"
+location:
+  country_code: AO
+  latitude: -7.520067
+  longitude: 14.565602
+scores:
+  impact: 8.7
+  uniqueness: 8.8
+  significance: 8.0
+  experience: 7.6
+  depth: 7.7
+  categories:
+    nature: 9.0
+    adventure: 8.8
+    photography: 8.7

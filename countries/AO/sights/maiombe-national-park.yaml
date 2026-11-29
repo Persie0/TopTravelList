@@ -1,0 +1,16 @@
+id: sight-ao-maiombe-national-park
+name: "Maiombe National Park and Rainforest"
+location:
+  country_code: AO
+  latitude: -4.678906
+  longitude: 12.720164
+scores:
+  impact: 8.8
+  uniqueness: 9.1
+  significance: 9.2
+  experience: 7.4
+  depth: 8.8
+  categories:
+    nature: 9.5
+    wildlife: 9.3
+    adventure: 8.7
