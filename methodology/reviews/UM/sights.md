@@ -458,3 +458,7 @@ No numerical score or evidence-status changes made by this pass.
 - Final decision: Partial assessment only.
 - Earlier decision: none.
 - Verification still needed: independent GPS, complete factual checks and current permitted visitor access/condition.
+
+## Pass 1094 short screening
+
+- Nine island/atoll records retained. Midway is a component of Papahānaumokuākea, not the full property. [Regional review](../worldwide-major-omission-pass-1094.md).

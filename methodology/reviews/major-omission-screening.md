@@ -234,3 +234,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1093 — Pacific territories
 
 - NC, NF, GU, MP fresh short screening: [report](worldwide-major-omission-pass-1093.md). Four additions. Fresh screened count 160/250.
+
+## Pass 1094 — Remote island territories
+
+- CX, CC, HM, UM fresh short screening: [report](worldwide-major-omission-pass-1094.md). Three additions; no forced additions in HM or UM. Fresh screened count 164/250.

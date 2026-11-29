@@ -497,3 +497,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 ### Pass 209 scope decisions
 
 Separate guided diving from existing snorkel/canoe routes and community-led culture tour from heritage interiors. Historical seagrass loss retained as caveat; Pulu Keeling restricted visitor scope remains unassessed.
+
+## Pass 1094 additions
+
+- [Individual decisions](sights-pass-1094.md)

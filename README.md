@@ -135,8 +135,8 @@ Every registered country has a linked folder below. The status is determined fro
 | [Chad](countries/TD/) (`TD`) | [10](countries/TD/cities.md) | [35](countries/TD/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Chad) |
 | [Chile](countries/CL/) (`CL`) | [33](countries/CL/cities.md) | [179](countries/CL/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Chile) |
 | [China](countries/CN/) (`CN`) | [229](countries/CN/cities.md) | [474](countries/CN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=China) |
-| [Christmas Island](countries/CX/) (`CX`) | [1](countries/CX/cities.md) | [13](countries/CX/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Christmas%20Island) |
-| [Cocos (Keeling) Islands](countries/CC/) (`CC`) | [2](countries/CC/cities.md) | [12](countries/CC/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Cocos%20%28Keeling%29%20Islands) |
+| [Christmas Island](countries/CX/) (`CX`) | [1](countries/CX/cities.md) | [15](countries/CX/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Christmas%20Island) |
+| [Cocos (Keeling) Islands](countries/CC/) (`CC`) | [2](countries/CC/cities.md) | [13](countries/CC/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Cocos%20%28Keeling%29%20Islands) |
 | [Colombia](countries/CO/) (`CO`) | [46](countries/CO/cities.md) | [184](countries/CO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Colombia) |
 | [Comoros](countries/KM/) (`KM`) | [14](countries/KM/cities.md) | [44](countries/KM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Comoros) |
 | [Congo](countries/CG/) (`CG`) | [12](countries/CG/cities.md) | [38](countries/CG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Congo) |

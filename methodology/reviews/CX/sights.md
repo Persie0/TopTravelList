@@ -544,3 +544,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 ### Pass 209 scope decisions
 
 Existing red crab migration 94.15 retained, not duplicated. Offshore dive scope excludes Flying Fish Cove, dedicated birding circuit excludes individual walk scope; heat stress alerts are not site-level coral health data. Winifred Beach unassessed retained.
+
+## Pass 1094 additions
+
+- [Individual decisions](sights-pass-1094.md)

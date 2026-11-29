@@ -53,3 +53,7 @@ No numerical score or evidence-status changes made by this pass.
 - Final decision: staged migration, preserve all prior numeric values and null fields.
 - Earlier decision: [AU review snapshot](migration-history-AU.md), [original AU YAML at pinned commit](https://github.com/Persie0/TopTravelList/blob/18f737d49e0e3ea5e0a6cd5a2a201561a81d024c/countries/AU/sights/heard-mcdonald-islands.yaml).
 - Verification still needed: cross-PR migration completion, current permitted visit scope and independent material claims.
+
+## Pass 1094 short screening
+
+- Single UNESCO property-level record retained; separate Big Ben and Mawson Peak records would duplicate the existing scope. [Regional review](../worldwide-major-omission-pass-1094.md).
