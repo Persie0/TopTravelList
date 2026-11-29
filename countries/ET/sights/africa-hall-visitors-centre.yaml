@@ -1,0 +1,16 @@
+id: sight-et-africa-hall-visitors-centre
+name: "Africa Hall and Visitors Centre"
+location:
+  country_code: ET
+  latitude: 9.01471
+  longitude: 38.7641
+scores:
+  impact: 8.3
+  uniqueness: 8.8
+  significance: 9.4
+  experience: 8.5
+  depth: 8.7
+  categories:
+    history: 9.4
+    architecture: 9.1
+    culture: 9.0
