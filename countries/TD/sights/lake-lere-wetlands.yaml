@@ -1,0 +1,15 @@
+id: sight-td-lake-lere-wetlands
+name: "Lake Léré and Tréné Wetlands"
+location:
+  country_code: TD
+  latitude: 9.6168
+  longitude: 14.1659
+scores:
+  impact: 8.1
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 7.6
+  depth: 8.3
+  categories:
+    nature: 9.3
+    wildlife: 9.2
