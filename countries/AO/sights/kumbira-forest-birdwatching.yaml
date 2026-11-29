@@ -1,0 +1,17 @@
+id: sight-ao-kumbira-forest-birdwatching
+name: "Kumbira Forest and Birdwatching"
+location:
+  country_code: AO
+  latitude: -11.116667
+  longitude: 14.283333
+scores:
+  impact: 8.4
+  uniqueness: 9.4
+  significance: 9.5
+  experience: 8.0
+  depth: 8.6
+  categories:
+    nature: 9.4
+    wildlife: 9.6
+    adventure: 8.6
+    photography: 8.7

@@ -1,0 +1,16 @@
+id: sight-ao-humpata-historic-heritage
+name: "Humpata Historic Heritage and Boer Cemetery"
+location:
+  country_code: AO
+  latitude: -15.00907
+  longitude: 13.40995
+scores:
+  impact: 7.0
+  uniqueness: 8.1
+  significance: 8.3
+  experience: 7.2
+  depth: 7.6
+  categories:
+    history: 8.8
+    culture: 8.5
+    architecture: 7.8
