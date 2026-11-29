@@ -1,0 +1,16 @@
+id: sight-at-pile-dwellings
+name: "Prehistoric Pile Dwellings around the Alps (Austrian components)"
+location:
+  country_code: AT
+  latitude: 47.8947
+  longitude: 13.53
+scores:
+  impact: 7.5
+  uniqueness: 8.9
+  significance: 9.2
+  experience: 7.6
+  depth: 8.1
+  categories:
+    history: 9.2
+    culture: 8.5
+    nature: 8.0

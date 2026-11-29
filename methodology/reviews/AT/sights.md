@@ -37,3 +37,7 @@ New records only; existing historical review files remain authoritative for thei
 - Approved 10 registry: none.
 - Final decision: provisional independent-scope V2 assessment; earlier decision: none.
 - Verification still needed: full independent corroboration and current access.
+
+## Pass 1074 additions
+
+- [Individual decisions](sights-pass-1074.md)

@@ -1620,3 +1620,7 @@
 - Approved 10 registry: none.
 - Final decision: provisional V2 editorial assessment; earlier decision: none.
 - Verification still needed: independent factual corroboration and current access checks.
+
+## Pass 1074 additions
+
+- [Individual decisions](sights-pass-1074.md)

@@ -1,0 +1,16 @@
+id: sight-at-thayatal-national-park
+name: "Thayatal National Park"
+location:
+  country_code: AT
+  latitude: 48.84
+  longitude: 15.86
+scores:
+  impact: 8.2
+  uniqueness: 8.4
+  significance: 8.3
+  experience: 8.5
+  depth: 8.3
+  categories:
+    nature: 8.9
+    wildlife: 8.8
+    photography: 8.7

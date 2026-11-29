@@ -1,0 +1,16 @@
+id: sight-at-donau-auen-national-park
+name: "Donau-Auen National Park"
+location:
+  country_code: AT
+  latitude: 48.14
+  longitude: 16.73
+scores:
+  impact: 8.5
+  uniqueness: 8.7
+  significance: 8.8
+  experience: 8.6
+  depth: 8.6
+  categories:
+    nature: 9.2
+    wildlife: 9.0
+    adventure: 8.5

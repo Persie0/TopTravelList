@@ -647,3 +647,7 @@
 - High-score challenge: Not applicable (all fields below 9.5; total below 90).
 - Evidence: [Official theme trail inventory](https://en.tourismus.li/entdecken/sommer-herbst/familien/themenwege-und-lehrpfade.html) — page or search excerpt inspected 2026-11-25. Official theme trail inventory. Supports named identity or limited context, not all claims.
 - Remaining gaps: most exact GPS, factual claims, current access and complete dimension-specific peer comparisons. Repeated ladders contain mixed scopes; no assertion of independent comparison for each peer.
+
+## Pass 1074 additions
+
+- [Individual decisions](sights-pass-1074.md)

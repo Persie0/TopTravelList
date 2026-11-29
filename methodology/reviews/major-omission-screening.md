@@ -154,3 +154,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1073 — Western Balkans
 
 - AL, ME, BA, HR: [report](worldwide-major-omission-pass-1073.md). Nine additions, all 23 inscribed property listings represented at property or component level. Fresh screened count 89/250 upon publication. Not exhaustive.
+
+## Pass 1074 — Alpine Europe
+
+- SI, AT, CH, LI: [report](worldwide-major-omission-pass-1074.md). Eleven additions; Austrian heritage ensemble and national park gaps addressed. Fresh screened count 93/250 upon publication. Not exhaustive.

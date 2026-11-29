@@ -1,0 +1,16 @@
+id: sight-at-vienna-historic-centre
+name: "Historic Centre of Vienna"
+location:
+  country_code: AT
+  latitude: 48.2085
+  longitude: 16.3731
+scores:
+  impact: 9.5
+  uniqueness: 9.3
+  significance: 9.6
+  experience: 9.5
+  depth: 9.6
+  categories:
+    architecture: 9.7
+    history: 9.6
+    culture: 9.7

@@ -1,0 +1,16 @@
+id: sight-at-graz-historic-centre
+name: "Graz Historic Centre and Schloss Eggenberg (UNESCO ensemble)"
+location:
+  country_code: AT
+  latitude: 47.071
+  longitude: 15.438
+scores:
+  impact: 8.9
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 8.9
+  depth: 9.0
+  categories:
+    architecture: 9.3
+    history: 9.1
+    culture: 9.1

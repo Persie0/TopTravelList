@@ -1676,3 +1676,7 @@ Impact, Uniqueness, Significance, Experience, Depth (worldwide v2 core fields).
 - [Dated worldwide reassessment pass 57 — 2026-11-26](worldwide-deferred-pass57-2026-11-26.md)
 
 - [Dated worldwide reassessment pass 61 — 2026-11-26](worldwide-deferred-pass61-2026-11-26.md)
+
+## Pass 1074 additions
+
+- [Individual decisions](sights-pass-1074.md)
