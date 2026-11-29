@@ -448,3 +448,24 @@ No numerical score or evidence-status changes made by this pass.
 - Final decision: provisional worldwide V2 assessment of specified visitor scope.
 - Earlier decision: none.
 - Verification still needed: precise GPS, independent claims and current permitted access/condition.
+
+## sight-fk-cape-bougainville-wildlife — Cape Bougainville Penguin Colonies and Coastal Wildlife — 2026-11-29
+
+- [YAML](../../../countries/FK/sights/cape-bougainville-wildlife.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Named East Falkland headland with documented rockhopper and other penguins, cormorants and sea lions. Representative headland coordinates from Falkland Islands Maritime Authority Harbour and Ports Information Booklet (51 degrees 17.87 minutes south, 58 degrees 27.70 minutes west); not colony entrance. -51.297833, -58.461667.
+- Evidence: [primary source](https://discoveryfalklands.net/tours/) and [additional source](https://www.falklandislands.com/interactive-map), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Volunteer Point King Penguin Colony and Coastal Wildlife Viewing (FK)](../../../countries/FK/sights/volunteer-point.yaml) — 9.5 / 9.4 / 9.2 / 9.2 / 8.8 (93.00/100). More exceptional king penguin concentration.
+  - [Gypsy Cove and Yorke Bay Penguin Colonies and Coastal Walking (FK)](../../../countries/FK/sights/gypsy-cove.yaml) — 8.9 / 8.7 / 8.6 / 9.0 / 8.4 (87.55/100). Comparable coastal penguin viewing with distinct species mix.
+  - [Cape Dolphin National Nature Reserve Wildlife and Coastal Scenery (FK)](../../../countries/FK/sights/cape-dolphin.yaml) — 8.8 / 8.8 / 8.7 / 8.4 / 8.5 (86.90/100). Comparable but geographically separate headland wildlife.
+  - [Isla de Lobos Marine National Park Fur Seal and Sea Lion Boat Watching (UY)](../../../countries/UY/sights/isla-de-lobos-marine-protected-area.yaml) — 9.0 / 9.3 / 9.3 / 8.8 / 8.5 (90.55/100). Greater marine mammal concentration and significance.
+- Impact 8.7: Coastal scenery and mixed seabird colonies create memorable impact.
+- Uniqueness 8.6: Combined coastal seabird and sea lion experience has regional analogues.
+- Significance 8.5: Meaningful breeding habitat and wildlife significance.
+- Experience 8.6: Documented guided wildlife outings offer focused observation.
+- Depth 8.3: Multiple species and coastal habitats provide depth but narrower than extended wildlife expeditions.
+- Categories: wildlife:9.3, nature:9.1, photography:9.2. Wildlife reflects documented mixed colonies; nature and photography reflect headland habitats and scenery.
+- Computed overall: 85.80/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Evaluate individual named scope independently; no parent score inherited.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1102](../worldwide-major-omission-pass-1102.md).

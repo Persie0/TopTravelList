@@ -1,0 +1,16 @@
+id: sight-fk-cape-bougainville-wildlife
+name: Cape Bougainville Penguin Colonies and Coastal Wildlife
+location:
+  country_code: FK
+  latitude: -51.297833
+  longitude: -58.461667
+scores:
+  impact: 8.7
+  uniqueness: 8.6
+  significance: 8.5
+  experience: 8.6
+  depth: 8.3
+  categories:
+    wildlife: 9.3
+    nature: 9.1
+    photography: 9.2

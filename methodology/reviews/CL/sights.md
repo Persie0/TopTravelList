@@ -3164,3 +3164,24 @@ Ranking-row comparisons are preliminary; independent peer YAML, coordinate verif
 12 provisional additions (5 source-linked, 7 desk-based), 4 90+, 24 ranking-row comparisons (12 international, 12 domestic). CL 156 ranked / 156 total, +89 since baseline 67, 33 new 90+ across eight passes. Paranal, Puñihuil, Frutillar and SANFIC researched; La Silla public tours also sourced. ALMA routine public programme remains suspended despite two special October visits (https://www.almaobservatory.org/en/visits/ ; https://www.almaobservatory.org/en/announcements/during-science-month-alma-opens-its-doors-to-celebrate-15-years-of-observing-the-universe/); defer separate visitor scope. Patagonian parks route inventory screened (https://chile.travel/en/destinations/patagonian-parks-route/): Corcovado, Melimoyu and Yendegaia deferred for distinct established visitor activity scope, rather than lack of physical access alone (https://www.conaf.cl/parque_nacionales/parque-nacional-corcovado/ ; https://www.conaf.cl/parque_nacionales/parque-nacional-melimoyu/ ; https://www.conaf.cl/parque_nacionales/parque-nacional-yendegaia/). Chañaral de Aceituno boat wildlife overlaps Humboldt Penguin reserve (https://chile.travel/en/attractions/humboldt-penguin-national-reserve/). Prior Kawésqar, Aysén Isla Magdalena, Salar del Huasco, Villarrica crater, Carretera Austral and UNESCO component deferrals retained. Bounded current discovery queue closed, not exhaustive; reopen for concrete substantial omission. Existing scores preserved; coordinates approximate, access and future schedules unverified. Full Python validation, independent peer YAML and same-type global calibration pending.
 
 > Merge reconciliation (PR #388): historical pass counts and proposed ratings above describe the source branch before consolidation. See [reconciliation record](../pr-388-reconciliation.md) for canonical IDs, retained main ratings and updated totals.
+
+## sight-cl-el-morado-natural-monument — El Morado Natural Monument Glacial Valley and Trek — 2026-11-29
+
+- [YAML](../../../countries/CL/sights/el-morado-natural-monument.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Individual protected glacial valley, lagoon and mountain trekking route, distinct from regional Cajon del Maipo. Representative protected-area map point https://mapcarta.com/W141008372; not trailhead. -33.7818, -70.0738.
+- Evidence: [primary source](https://chile.travel/en/attractions/el-morado-natural-monument/) and [additional source](https://www.conaf.cl/parque_nacionales/monumento-natural-el-morado/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Cajón del Maipo (CL)](../../../countries/CL/sights/cajon-del-maipo.yaml) — 8.6 / 8.2 / 7.4 / 8.5 / 8.5 (82.35/100). Broader regional valley rather than the specific protected trek.
+  - [Cerro Castillo National Park Laguna Castillo and Las Horquetas Trekking (CL)](../../../countries/CL/sights/cerro-castillo-national-park.yaml) — 9.5 / 9.3 / 8.7 / 9.2 / 9.3 (92.25/100). More dramatic and extensive alpine trekking landscape.
+  - [El Altar Laguna Amarilla and Collanes Valley Trek (EC)](../../../countries/EC/sights/el-altar-laguna-amarilla.yaml) — 9.4 / 9.2 / 8.8 / 8.8 / 9.0 (91.00/100). Higher altitude spectacle and deeper mountain journey.
+  - [Salkantay Mountain Pass and Andean Trekking Route (PE)](../../../countries/PE/sights/salkantay-trek.yaml) — 9.2 / 8.9 / 8.6 / 9.0 / 9.1 (89.65/100). Longer Andean journey with more varied terrain.
+- Impact 9: Mountain cirque and glacier panorama offer strong visual impact.
+- Uniqueness 8.6: Distinctive local glacial landscape but comparable Andean valleys exist.
+- Significance 7.8: Regional protected mountain habitat and glacial geology.
+- Experience 8.8: Named trekking route and glacier views provide immersive outdoor experience.
+- Depth 8.5: Lagoon and mountain route offer meaningful depth but narrower than multiday circuits.
+- Categories: nature:9.1, photography:9.2, adventure:9.1. Nature and photography reflect the glacial valley; adventure reflects the named hiking route.
+- Computed overall: 85.80/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Evaluate individual named scope independently; no parent score inherited.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1101](../worldwide-major-omission-pass-1101.md).

@@ -728,3 +728,24 @@ Ranking rows checked; independent factual, coordinate, peer YAML and internation
 - High-score challenge: 90+ reflects distinctive living ritual, not UNESCO World Heritage inscription; less spectacle and scale than flagship carnival peers. No 9.5+ or 10.
 - Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
 - Earlier provisional decision: [pass 1102](../worldwide-major-omission-pass-1102.md).
+
+## sight-gf-nouragues-nature-reserve — Nouragues Nature Reserve Primary Rainforest and Historical Ecotourism — 2026-11-29
+
+- [YAML](../../../countries/GF/sights/nouragues-nature-reserve.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Distinct reserve with primary Amazonian forest, long-term ecological research and documented historical public forest programme. Representative documented in-reserve research sampling point https://pmc.ncbi.nlm.nih.gov/articles/PMC11907244/; not a visitor entrance or claim of access to research sites. 4.08712, -52.67874.
+- Evidence: [primary source](https://www.nouragues.fr/la-reserve-naturelle-des-nouragues/presentation/les-nouragues/) and [additional source](https://www.nouragues.fr/accueil-du-public/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Iwokrama Rainforest Guided Wildlife and Conservation Expeditions (GY)](../../../countries/GY/sights/iwokrama-rainforest.yaml) — 9.2 / 9.2 / 9.3 / 9.1 / 9.4 (92.25/100). More developed documented guided wildlife programme.
+  - [Central Suriname Nature Reserve Authorized Rainforest and Inselberg Expeditions (UNESCO property) (SR)](../../../countries/SR/sights/central-suriname-nature-reserve.yaml) — 9.3 / 9.3 / 9.6 / 8.7 / 8.9 (92.30/100). More exceptional inselberg and wilderness scale.
+  - [Guiana Amazonian National Park (GF)](../../../countries/GF/sights/guyane-park.yaml) — 8.8 / 9.2 / 9.3 / 8.3 / 8.6 (89.05/100). Separate protected area, larger national park scope.
+  - [Pacaya Samiria National Reserve (PE)](../../../countries/PE/sights/pacaya-samiria-national-reserve.yaml) — 9.0 / 9.1 / 9.3 / 8.5 / 9.2 (90.30/100). Different floodplain wildlife and aquatic ecosystem.
+- Impact 8.8: Intact primary rainforest provides immersive natural spectacle.
+- Uniqueness 9.1: Extensive relatively undisturbed tropical forest and research landscape.
+- Significance 9.3: Major conservation and ecological research significance.
+- Experience 8.4: Documented historical forest stays and guided interpretation support meaningful experience without assuming unrestricted exploration.
+- Depth 8.8: Large forest environment and ecological interpretation supply depth.
+- Categories: nature:9.4, wildlife:9.3, adventure:8.8. Nature and wildlife reflect forest biodiversity; adventure reflects historically documented forest excursions.
+- Computed overall: 89.15/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Evaluate individual named scope independently; no parent score inherited.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1102](../worldwide-major-omission-pass-1102.md).

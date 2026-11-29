@@ -4107,3 +4107,24 @@ Independent coordinates, peer YAML, same-type global calibration and full Python
 ### Pass 317 scope decisions
 
 12 provisional additions (8 source-linked, 4 desk-based), 2 90+, 24 ranking-row comparisons (12 international, 12 domestic). AR 201 ranked / 202 total, +137 since baseline 65, 54 new 90+ across eleven passes. Prior UNESCO 12 inscribed and 8 tentative represented; component mapping incomplete. Lollapalooza and sea-lion snorkeling researched, distinct from existing music and land-based wildlife entries. El Nogalar, Pizarro and Formosa reserve visitor trails verified against national park authority; Ansenuza official tourism activities still in planning and Miramar shoreline already represented. End of the World railway distinct transport experience; prison and maritime museums grouped. International jazz historical programme distinct from FEJA, no future edition claimed. Prior El Shincal, Tastil, La Salamanca, rotating theatre festival, Campos del Tuyu, Ansenuza and Isla de los Estados deferrals retained. Bounded priority queue closed after eleven passes; reopen for concrete significant omission, not exhaustive. Existing scores and one unassessed preserved. Coordinates approximate; permissions, conditions and future schedules unverified. Full Python validation, independent peer YAML checks and same-type international calibration pending.
+
+## sight-ar-quebrada-de-las-flechas — Quebrada de las Flechas and Angastaco Natural Monument — 2026-11-29
+
+- [YAML](../../../countries/AR/sights/quebrada-de-las-flechas.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Distinct named angular sandstone landscape and Ruta 40 viewpoints, not the entirety of Valle Calchaqui or Quebrada de las Conchas. Mapped road attraction point, not polygon. -25.701, -66.13851.
+- Evidence: [primary source](https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/transitar-por-la-quebrada-de-las-flechas) and [additional source](https://mapcarta.com/35734618), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Quebrada de las Conchas (AR)](../../../countries/AR/sights/quebrada-de-las-conchas.yaml) — 9.0 / 8.8 / 7.8 / 8.8 / 8.3 (86.10/100). More varied erosional formations and visitor stops at Conchas.
+  - [Valle Calchaquí (AR)](../../../countries/AR/sights/valle-calchaqui.yaml) — 9.1 / 8.9 / 8.4 / 8.8 / 9.1 (88.65/100). Much broader cultural landscape; individual gorge evaluated independently.
+  - [Tupiza Quebrada de Palala El Sillar and Puerta del Diablo Geological Circuit (BO)](../../../countries/BO/sights/tupiza-geoforms.yaml) — 9.3 / 9.1 / 8.5 / 9.2 / 8.8 (90.25/100). Broader geological circuit with more varied formations.
+  - [Atacama Valle de la Luna Salt Formations Dunes and Desert Trails (CL)](../../../countries/CL/sights/valle-de-la-luna.yaml) — 9.5 / 9.1 / 8.6 / 9.1 / 8.5 (90.60/100). Greater desert spectacle and trail breadth.
+- Impact 9: Dramatic tilted rock formations produce strong visual impact.
+- Uniqueness 8.9: Distinctive blade-like erosional landforms.
+- Significance 7.8: Regional geological heritage, less globally significant than flagship geological sites.
+- Experience 8.5: Scenic drive and viewpoints provide focused visitor experience.
+- Depth 8: Individual landscape and viewpoints offer narrower exploration than a long trekking circuit.
+- Categories: nature:9.2, photography:9.4, adventure:8.5. Nature and photography reflect the geological formations; adventure reflects documented scenic exploration.
+- Computed overall: 85.60/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Evaluate individual named scope independently; no parent score inherited.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1101](../worldwide-major-omission-pass-1101.md).

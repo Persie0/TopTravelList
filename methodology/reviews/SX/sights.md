@@ -443,3 +443,24 @@ No numerical score or evidence-status changes made by this pass.
 - Final decision: Unranked pending permitted visitor scope confirmation.
 - Earlier decision: none.
 - Verification still needed: independently confirm coordinates, claims, current condition and visitor scope.
+
+## sight-sx-caribbean-multihull-challenge — Caribbean Multihull Challenge Race and Rally — 2026-11-29
+
+- [YAML](../../../countries/SX/sights/caribbean-multihull-challenge.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Independent multihull race and rally event with social programme, not the Heineken Regatta or Americas Cup 12 Metre experience. Mapped organizer club at Simpson Bay Bridge https://mapcarta.com/W177883124, representative event point only. 18.03567, -63.09377.
+- Evidence: [primary source](https://caribbeanmultihullchallenge.com/race/) and [additional source](https://caribbeanmultihullchallenge.com/rally/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Sint Maarten Heineken Regatta and International Sailing Festival (SX)](../../../countries/SX/sights/heineken-regatta.yaml) — 9.3 / 9.2 / 9.2 / 9.4 / 9.0 (92.40/100). Greater international scope and established event breadth.
+  - [America's Cup 12 Metre Regatta Yacht Racing Experience (SX)](../../../countries/SX/sights/americas-cup-regatta.yaml) — 9.2 / 9.5 / 8.9 / 9.4 / 8.8 (92.05/100). More direct hands-on racing experience.
+  - [Bonaire International Sailing Regatta and Waterfront Celebrations (BQ)](../../../countries/BQ/sights/bonaire-regatta.yaml) — 8.4 / 8.6 / 8.6 / 8.9 / 8.4 (85.65/100). Comparable sailing festival with stronger community tradition.
+  - [Festa do Peão de Barretos Rodeo Music and Rural Cultural Festival (BR)](../../../countries/BR/sights/barretos-festa-do-peao.yaml) — 9.0 / 8.9 / 9.2 / 9.3 / 9.0 (90.60/100). Much broader public sporting-cultural festival.
+- Impact 8.6: Multihull racing and coastal sailing create strong sporting spectacle.
+- Uniqueness 8.9: Specialized multihull race and rally format is distinctive.
+- Significance 8: Contemporary regional sporting event, less historically significant than major longstanding regattas.
+- Experience 8.8: Multiple race days and public-facing social programme support rewarding experience.
+- Depth 8.4: Race and rally routes and associated festivities offer several days of activity.
+- Categories: adventure:9.1, culture:8.7, photography:8.8, nightlife:8.5. Adventure reflects sailing programme, photography maritime spectacle, culture and nightlife associated public events.
+- Computed overall: 85.65/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Evaluate individual named scope independently; no parent score inherited.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1103](../worldwide-major-omission-pass-1103.md).
