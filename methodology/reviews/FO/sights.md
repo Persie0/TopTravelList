@@ -315,3 +315,5 @@ No numerical score or evidence-status changes made by this pass.
 - [Pass 1053 individual reviews](sights-pass-1053.md)
 
 - [Pass 1054 individual reviews](sights-pass-1054.md)
+
+- [Pass 1055 individual reviews](sights-pass-1055.md)
