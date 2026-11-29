@@ -1,0 +1,15 @@
+id: sight-ss-kilkilu-ana-comedy-show
+name: "Kilkilu Ana Comedy Show"
+location:
+  country_code: SS
+  latitude: 4.84251
+  longitude: 31.58489
+scores:
+  impact: 7.8
+  uniqueness: 8.6
+  significance: 8.5
+  experience: 8.4
+  depth: 7.8
+  categories:
+    culture: 9.0
+    nightlife: 8.6
