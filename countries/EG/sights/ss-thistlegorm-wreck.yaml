@@ -1,0 +1,17 @@
+id: sight-eg-ss-thistlegorm-wreck
+name: "SS Thistlegorm Shipwreck Diving"
+location:
+  country_code: EG
+  latitude: 27.8085
+  longitude: 33.91866
+scores:
+  impact: 9.2
+  uniqueness: 9.3
+  significance: 9.0
+  experience: 9.2
+  depth: 8.9
+  categories:
+    adventure: 9.4
+    history: 9.2
+    photography: 9.3
+    wildlife: 8.5
