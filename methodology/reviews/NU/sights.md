@@ -743,3 +743,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 ### Pass 220 scope decisions
 
 Village show days grouped island-wide as recurring cultural tradition; Uluvehi separately scoped. Beveridge Reef visitor evidence inconsistency remains deferred.
+
+## Pass 1091 short screening
+
+- Eighteen existing records retained. No major omission established from the official coastal track inventory; smaller tracks Hio and Opaahi not forced into the major-omission pass. [Regional review](../worldwide-major-omission-pass-1091.md).

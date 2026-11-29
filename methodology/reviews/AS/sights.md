@@ -614,3 +614,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 Flag Day and fautasi regatta grouped as recurring public event. Alega community sanctuary distinct from Fagatele and Ofu. Homestay deferred pending current host programme confirmation; no blanket national park or marine sanctuary parent added. Two existing remote unassessed unchanged.
 
 - [Pass 1051 grouped-backlog individual review](sights-pass-1051.md)
+
+## Pass 1091 additions
+
+- [Individual decisions](sights-pass-1091.md)

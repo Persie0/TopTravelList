@@ -1082,3 +1082,7 @@ Teuila recurring public festival distinct from village tours, Upolu surf distinc
 - [YAML](../../../countries/WS/sights/vaipu-swamp-conservation-area.yaml) · **editorial-only** · wildlife null → 8.0/10. Localized freshwater swamp habitat with bird and aquatic fauna potential; narrower than internationally important migration wetlands.
 - Comparative context: Okavango (9.9), Banc d’Arguin (9.7), Bijagós (9.7), Sudd (9.7, this batch): wider or more exceptional wetland fauna. Desk-based editorial estimate; no independent source or population verification.
 - Core ratings and other fields unchanged; access restrictions not a penalty.
+
+## Pass 1091 additions
+
+- [Individual decisions](sights-pass-1091.md)

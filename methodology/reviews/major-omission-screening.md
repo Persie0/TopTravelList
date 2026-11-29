@@ -222,3 +222,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1090 — South Pacific
 
 - SB, VU, FJ, TV fresh short screening: [report](worldwide-major-omission-pass-1090.md). Four additions. All three inscribed scopes represented. Fresh screened count 148/250.
+
+## Pass 1091 — Polynesia
+
+- WS, AS, TO, NU fresh short screening: [report](worldwide-major-omission-pass-1091.md). Four additions; no forced additions in Niue. Four tentative Samoa/Tonga property scopes represented. Fresh screened count 152/250.

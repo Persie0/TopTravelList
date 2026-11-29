@@ -871,3 +871,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, broader intern
 ### Pass 218 scope decisions
 
 Ancient Tonga centre separate from archaeological capital. Tofua active volcano tour advertised but route and permission remain insufficiently established; deferred (https://www.tongatourism.travel/see-and-do/sightseeing-tours). Bounded regional screen closed.
+
+## Pass 1091 additions
+
+- [Individual decisions](sights-pass-1091.md)

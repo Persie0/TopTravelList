@@ -2,7 +2,7 @@
 
 # American Samoa (AS) — Sights & attractions ranking
 
-**16 ranked** · **0 unassessed** · **16 total** · Worldwide scoring **v2**
+**18 ranked** · **0 unassessed** · **18 total** · Worldwide scoring **v2**
 
 [Other ranking](cities.md) · [Worldwide scoring rules](../../rules.md) · [Scoring weights](../../methodology/scoring.json) · [Source YAML](sights/)
 
@@ -10,7 +10,7 @@ This is the **complete ranking for this country's available dataset**, using abs
 
 **Core dimensions (out of 10):** I = Impact (30%), U = Uniqueness (25%), S = Significance (20%), E = Experience (15%), D = Depth (10%). Click a destination for its source YAML, its **Google Maps** name-and-country search, or its GPS coordinates for a representative map point. Locations are approximate representative points, not necessarily entrance coordinates.
 
-## Complete ranked list (16)
+## Complete ranked list (18)
 
 | Rank | Destination (click for YAML) | Type | Overall /100 | Categories /10 (best first) | I / U / S / E / D | GPS → Google Maps | Name + country search |
 | ---: | --- | --- | ---: | --- | --- | --- | --- |
@@ -29,7 +29,9 @@ This is the **complete ranking for this country's available dataset**, using abs
 | 13 | [Tumu Mountain Trail (Ofu)](sights/tumu-mountain.yaml) | Mountain / peak | **83.40** | **Photography 9.0**, **Adventure 8.7**, **Nature 8.7** | 8.9 / 8.4 / 8.0 / 8.0 / 7.7 | [-14.172, -169.657](https://www.google.com/maps/search/?api=1&query=-14.172,-169.657) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Tumu%20Mountain%20Trail%20%28Ofu%29%2C%20American%20Samoa) |
 | 14 | [Tuafanua rainforest and coastal trail](sights/tuafanua-trail.yaml) | Forest | **82.45** | **Nature 8.7**, **Photography 8.7**, **Adventure 8.6** | 8.6 / 8.3 / 8.0 / 8.2 / 7.6 | [-14.243, -170.674](https://www.google.com/maps/search/?api=1&query=-14.243,-170.674) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Tuafanua%20rainforest%20and%20coastal%20trail%2C%20American%20Samoa) |
 | 15 | [Tauese P F Sunia Ocean Center Pago Pago](sights/tauese-ocean-centre.yaml) | Attraction | **82.05** | **Family 8.9**, **Nature 8.9**, **Culture 8.8** | 7.8 / 8.4 / 8.5 / 8.3 / 8.2 | [-14.28, -170.69](https://www.google.com/maps/search/?api=1&query=-14.28,-170.69) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Tauese%20P%20F%20Sunia%20Ocean%20Center%20Pago%20Pago%2C%20American%20Samoa) |
-| 16 | [Jean P. Haydon Museum](sights/haydon-museum.yaml) | Museum / heritage | **80.75** | **Culture 8.9**, **History 8.8**, **Architecture 7.8** | 7.5 / 8.4 / 8.7 / 8.1 / 7.7 | [-14.281, -170.692](https://www.google.com/maps/search/?api=1&query=-14.281,-170.692) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Jean%20P.%20Haydon%20Museum%2C%20American%20Samoa) |
+| 16 | [Matafao Peak National Natural Landmark](sights/matafao-peak.yaml) | Mountain / peak | **80.80** | **Nature 8.8**, **Photography 8.7**, **Adventure 8.5** | 8.2 / 8.1 / 8.2 / 7.9 / 7.7 | [-14.2939, -170.7045](https://www.google.com/maps/search/?api=1&query=-14.2939,-170.7045) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Matafao%20Peak%20National%20Natural%20Landmark%2C%20American%20Samoa) |
+| 17 | [Jean P. Haydon Museum](sights/haydon-museum.yaml) | Museum / heritage | **80.75** | **Culture 8.9**, **History 8.8**, **Architecture 7.8** | 7.5 / 8.4 / 8.7 / 8.1 / 7.7 | [-14.281, -170.692](https://www.google.com/maps/search/?api=1&query=-14.281,-170.692) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Jean%20P.%20Haydon%20Museum%2C%20American%20Samoa) |
+| 18 | [Turtle and Shark Cultural Site (Vaitogi)](sights/turtle-and-shark-vaitogi.yaml) | Attraction | **80.25** | **Culture 9.1**, **History 8.9**, **Photography 8.1** | 7.4 / 8.8 / 8.8 / 7.5 / 7.2 | [-14.357222, -170.735556](https://www.google.com/maps/search/?api=1&query=-14.357222,-170.735556) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Turtle%20and%20Shark%20Cultural%20Site%20%28Vaitogi%29%2C%20American%20Samoa) |
 
 ---
 
