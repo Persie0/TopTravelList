@@ -1,0 +1,16 @@
+id: sight-sd-ghazali-monastery
+name: "Ghazali Monastery Archaeological Site"
+location:
+  country_code: SD
+  latitude: 18.44167
+  longitude: 31.93139
+scores:
+  impact: 8.3
+  uniqueness: 8.9
+  significance: 9.2
+  experience: 8.2
+  depth: 8.7
+  categories:
+    history: 9.3
+    architecture: 8.8
+    culture: 8.8

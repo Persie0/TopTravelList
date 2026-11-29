@@ -885,3 +885,39 @@
 ## National Museum of Sudan — wartime status correction (pass 887)
 
 [UNESCO emergency safeguarding assessment](https://www.unesco.org/en/culture-emergencies/heritage-emergency-fund/urgent-safeguarding-response-damaged-collections-sudan-national-museum) confirms severe gallery damage, systematic looting and infrastructure collapse. [2026 digital heritage research](https://www.cambridge.org/core/journals/antiquity/article/digitally-preserving-sudans-cultural-heritage/3F5A63ADF0FD10F7D1A6853BECB7CF3B) documents virtual preservation of lost or looted exhibits. Retain existing historical/intrinsic score provisionally, explicitly relabel in YAML and ranking; no claim that collection is intact, open or restored. Current experience not assessed; independent recalibration after condition assessment pending.
+
+
+## sight-sd-sabu-jaddi-rock-art — Sabu-Jaddi Rock Art — 2026-11-29 (pass 888)
+
+- [YAML](../../../countries/SD/sights/sabu-jaddi-rock-art.yaml) · Action: new · source-linked provisional historical/intrinsic assessment.
+- Scope and sources: Extensive multi-period rock engravings; [British Museum](https://africanrockart.britishmuseum.org/country/sudan/) documents dam threat; [historical visitor profile](https://discoversudan.de/en/travel/sudan/locations/sabu); [published regional inventory](https://rainerebert.com/2017/08/25/archaeological-sites-in-sudan/). Rounded locality, not individual panels. Distinct from Tombos quarry and inscriptions; no present access or condition guarantee.
+- GPS 19.94, 30.55: representative point.
+- Worldwide ranking-row peers: [tsodilo-hills (BW)](../../../countries/BW/sights/tsodilo-hills.yaml); [wildebeest-kuil (ZA)](../../../countries/ZA/sights/wildebeest-kuil.yaml); [lepokole-hills (BW)](../../../countries/BW/sights/lepokole-hills.yaml); [nsangwini-rock-art (SZ)](../../../countries/SZ/sights/nsangwini-rock-art.yaml). Below Tsodilo for global heritage scope and established visitor interpretation; comparable historical significance to Wildebeest Kuil, greater chronological scope than Lepokole and Nsangwini. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.7 / 9.2 / 9.4 / 7.9 / 8.6; overall 88.35/100. Categories provisional. [Australian advisory](https://www.smartraveller.gov.au/destinations/africa/sudan) and [Canada](https://travel.gc.ca/destinations/sudan) advise against all travel; no current visitor experience assessed.
+
+
+## sight-sd-ghazali-monastery — Ghazali Monastery Archaeological Site — 2026-11-29 (pass 888)
+
+- [YAML](../../../countries/SD/sights/ghazali-monastery.yaml) · Action: new · source-linked provisional historical/intrinsic assessment.
+- Scope and sources: Medieval Nubian monastery, settlement and associated archaeological landscape. [University of Warsaw visitor preparation and digital reconstruction](https://pcma.uw.edu.pl/en/2020/09/14/virtual-nubia-visit-a-medieval-monastery-on-your-screen/), [historical visitor profile](https://discoversudan.de/en/travel/sudan/locations/ghazali), [published site inventory](https://rainerebert.com/2017/08/25/archaeological-sites-in-sudan/). Site coordinate, not current entrance. Separate from Old Dongola and Banganarti.
+- GPS 18.44167, 31.93139: representative point.
+- Worldwide ranking-row peers: [old-dongola (SD)](../../../countries/SD/sights/old-dongola.yaml); [debre-libanos-jemma-gorge (ET)](../../../countries/ET/sights/debre-libanos-jemma-gorge.yaml); [debre-damo-monastery (ET)](../../../countries/ET/sights/debre-damo-monastery.yaml); [madaba-archaeological-park (JO)](../../../countries/JO/sights/madaba-archaeological-park.yaml). Less monumental than Old Dongola and Debre Libanos, comparable medieval religious heritage to Debre Damo but different visitor experience; greater archaeological breadth than Madaba park. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.3 / 8.9 / 9.2 / 8.2 / 8.7; overall 86.55/100. Categories provisional. [Australian advisory](https://www.smartraveller.gov.au/destinations/africa/sudan) and [Canada](https://travel.gc.ca/destinations/sudan) advise against all travel; no current visitor experience assessed.
+
+
+## sight-sd-kawa-archaeological-site — Kawa Archaeological Site — 2026-11-29 (pass 888)
+
+- [YAML](../../../countries/SD/sights/kawa-archaeological-site.yaml) · Action: new · source-linked provisional historical/intrinsic assessment.
+- Scope and sources: Ancient temple-town and cemetery; [Sudan Archaeological Research Society](https://www.sudarchrs.org.uk/fieldwork/kawa-excavation-project/), [historical tour description](https://discoversudan.de/en/reisen/sudan/orte/kawa), [published site inventory](https://rainerebert.com/2017/08/25/archaeological-sites-in-sudan/). Limited standing remains; no current permit or excavations access assumed.
+- GPS 19.12317, 30.49703: representative point.
+- Worldwide ranking-row peers: [gadara-archaeological-site-umm-qais (JO)](../../../countries/JO/sights/gadara-archaeological-site-umm-qais.yaml); [soleb-temple (SD)](../../../countries/SD/sights/soleb-temple.yaml); [pella-archaeological-site (JO)](../../../countries/JO/sights/pella-archaeological-site.yaml); [domboshaba-ruins (BW)](../../../countries/BW/sights/domboshaba-ruins.yaml). Less visible architecture than Gadara and Soleb; greater historical significance than Pella or Domboshaba but less accessible interpretation. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.7 / 8.8 / 9.4 / 7.2 / 8.2; overall 82.90/100. Categories provisional. [Australian advisory](https://www.smartraveller.gov.au/destinations/africa/sudan) and [Canada](https://travel.gc.ca/destinations/sudan) advise against all travel; no current visitor experience assessed.
+
+
+## sight-sd-khalifa-house-mahdi-tomb — Khalifa House Museum and Mahdi's Tomb (Wartime Damage) — 2026-11-29 (pass 888)
+
+- [YAML](../../../countries/SD/sights/khalifa-house-mahdi-tomb.yaml) · Action: new · source-linked provisional historical/intrinsic assessment.
+- Scope and sources: One historic precinct, not separate adjacent scores. [Cambridge heritage restoration project](https://www.heritage.arch.cam.ac.uk/community-museums-western-sudan-omdurman-el-obeid-nyala), [peer-reviewed wartime damage](https://www.cambridge.org/core/journals/antiquity/article/archaeology-and-cultural-heritage-in-wartime-sudan-20232025/DF3E9D9EC1C8D76146648B96D49DE131), [historical museum guide](https://visitsudan.org/en/guide-museums), [mapped museum](https://mapcarta.com/W192533469). Rounded precinct coordinate. Historical collection rating only; no current opening or intact exhibits claimed.
+- GPS 15.64, 32.489: representative point.
+- Worldwide ranking-row peers: [freedom-park (ZA)](../../../countries/ZA/sights/freedom-park.yaml); [castle-of-good-hope (ZA)](../../../countries/ZA/sights/castle-of-good-hope.yaml); [anglo-boer-war-museum (ZA)](../../../countries/ZA/sights/anglo-boer-war-museum.yaml); [harar-jugol (ET)](../../../countries/ET/sights/harar-jugol.yaml). Below Freedom Park, Castle of Good Hope and Anglo-Boer War Museum in historical visitor interpretation breadth; smaller historical urban scope than Harar. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.2 / 8.8 / 9.3 / 7.8 / 8.6; overall 85.50/100. Categories provisional. [Australian advisory](https://www.smartraveller.gov.au/destinations/africa/sudan) and [Canada](https://travel.gc.ca/destinations/sudan) advise against all travel; no current visitor experience assessed.
