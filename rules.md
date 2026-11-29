@@ -81,7 +81,7 @@ The [follow-on sight review](methodology/sight-review-2026-summary.md) records e
 | **Impact** | **30%** | How memorable, beautiful, or extraordinary is the destination for a visitor? |
 | **Uniqueness** | **25%** | How distinct or hard to substitute is this destination worldwide? |
 | **Significance** | **20%** | How important is it historically, culturally, scientifically or naturally? |
-| **Experience** | **15%** | How rewarding and engaging is an actual visit, independently of price or distance? |
+| **Experience** | **15%** | How rewarding and engaging is the attraction's normal visitor experience, independently of price, distance, accessibility or travel safety? |
 | **Depth** | **10%** | How much meaningful exploration or discovery does the destination offer relative to its type? |
 
 These ratings are **editorial judgments**, not objective measurements. Early country scores are provisional first-pass assessments and may be recalibrated against worldwide benchmarks as the database grows.
@@ -136,7 +136,7 @@ Use the following global calibration anchors. They are *examples*, not an automa
 - `impact`: Is the emotional, visual or experiential effect in the world's absolute top tier (e.g. the Great Wall on its best stretches), or just outstanding within one region?
 - `uniqueness`: Is the experience globally difficult to substitute? Ancient imperial sites, singular landforms and radically distinctive cultural places may qualify; a locally distinctive old town usually does not.
 - `significance`: Compare worldwide historical, scientific, cultural and ecological consequence; UNESCO recognition alone does **not** imply 10.
-- `experience`: Judge an actual visit on its own merits. A globally famous landmark with an underwhelming or restricted visit may score lower here.
+- `experience`: Judge the attraction's normal visitor experience on its own merits. An intrinsically underwhelming experience may score lower here; accessibility and travel safety must not affect any rating.
 - `depth`: Compare the discovery possible **relative to type**. A museum, city, fortress or mountain needs depth matching the strongest worldwide peers of that type, not a score proportional to its physical size.
 
 **Category comparisons:** A 10 in `architecture` should rival the world's iconic built environments, not the best building in its city. A 10 in `nature` should compare to global flagship landscapes rather than the best park in one country. Apply equivalent global peers to beaches, history, culture, food, wildlife, adventure, nightlife, photography, family and relaxation. Leave room for places not yet cataloged; no category is guaranteed a 10.
@@ -187,6 +187,13 @@ Only add a category where it is **applicable**. Omit inapplicable categories ent
 ## What the score does *not* measure
 
 Keep these outside the universal quality score: prices, safety advisories, travel distance, accessibility, weather, crowds, visas, transport quality, and popularity. They may matter for itinerary decisions, but should not distort global quality rankings. Do not add these data fields during the foundation phase.
+
+### Mandatory accessibility- and safety-neutral rating and inclusion rule
+
+- Rate the attraction itself, based exclusively on its intrinsic qualities and normal visitor experience, including its documented experience when it was accessible or as it would be under normal accessible conditions.
+- Accessibility and travel safety are irrelevant to both scoring and inclusion. Current closures, renovations, opening hours, permit restrictions, conflict, crime, political instability and travel advisories must never lower any core or category score, impose a score cap, exclude an otherwise qualifying attraction or defer its assessment.
+- Do not research or verify accessibility or safety as a prerequisite to rating an attraction. Reconsider previous deferrals, exclusions and downgrades based solely on these factors.
+- Assess the documented attraction rather than inventing unsupported features or experiences. Apply the same worldwide scoring weights, peer calibration and field-specific 10/10 approval requirements.
 
 ## Location rule
 
