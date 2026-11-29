@@ -1,0 +1,3 @@
+# Consolidation pass 1121
+
+Six new records: three Yemen tentative heritage ensembles and three Indian religious festivals. Six factual identities and scopes checked against UNESCO or national tourism sources; coordinates are representative points, ratings editorial. No existing scores changed or access/safety deductions. Eight previously published additions plus these six leave 45 scored priorities pending, subject to overlap resolution; no unscored priority candidates in the tracked set. Historical deferrals and canonical screening finalization remain open. All required checks run before publication.

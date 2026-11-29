@@ -19,3 +19,5 @@ The [six subsequent field-specific calibrations](second-calibration-2026.md) **s
 The 2026 historical audit of the original 1,913 sights is unchanged. Populating India does not imply every potential Indian destination has been discovered. For future additions use the [workflow](../../future-country-workflow.md), [review template](../../review-record-template.md), and [evidence standard](../../evidence-and-quality-standard.md).
 
 - [Five additional heritage reviews (pass 1120)](sights-consolidation-1120.md).
+
+- [Three religious festival reviews (pass 1121)](sights-consolidation-1121.md).

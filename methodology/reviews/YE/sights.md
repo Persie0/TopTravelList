@@ -1103,3 +1103,66 @@
 - Evidence reviewed 2026-11-28: [UNESCO](https://whc.unesco.org/en/list/1263/) confirms four islands and two rocky islets and exceptional endemic plants, reptiles and land snails. Distinctive island habitats support uniqueness/significance; impact reflects natural landscapes, not all island features indiscriminately. Experience and depth remain hypothetical aggregate estimates pending component-specific itineraries; distinguish separately ranked Socotra main island. No field currently reaches 9.5.
 - Qualitative comparison leads (peer YAML ratings not independently checked): Galápagos (Ecuador): island endemism and broader marine interpretation; Aldabra (Seychelles): narrower atoll; Canary Islands (Spain): different volcanic island ecology; Socotra main island: narrower component.
 - Current I/U/S/E/D: 9.4 / 9.4 / 9.4 / 9.3 / 9.4; overall 93.85/100. All ratings retained provisionally; no coordinate or category changes. This limited review is not full international calibration or verification of current access.
+
+## sight-ye-historic-taiz-landmarks — Historic Taiz Medieval Heritage Ensemble — 2026-11-29
+
+- [YAML](../../../countries/YE/sights/historic-taiz-landmarks.yaml) · Action: new · **fact-checked** (identity and named scope checked; coordinates represent cited or inherited reference points, not independently surveyed routes; scores editorial).
+- Scope and location: Old Taiz fortress, schools, mosques, gates and market ensemble, not modern city. Representative Al-Qahira fortress pin from state-party submission, not independent GPS survey. 13.580833, 44.013333.
+- Evidence: [primary source](https://whc.unesco.org/en/tentativelists/6869/) and [additional source](https://whc.unesco.org/en/statesparties/ye/), source links for named scope and representative location; UNESCO nomination or intangible heritage entries and national tourism sources checked 2026-11-29.
+- Worldwide peers (I/U/S/E/D):
+  - [Medina of Fez (MA)](../../../countries/MA/sights/medina-fez.yaml) — 9.5 / 9.6 / 9.6 / 9.0 / 9.4 (94.60/100). Fez offers greater extensive urban fabric and internationally renowned scholarship.
+  - [Historic City of Yazd (IR)](../../../countries/IR/sights/historic-yazd.yaml) — 9.0 / 9.2 / 9.1 / 8.8 / 8.7 (90.10/100). Yazd comparable living regional urban architecture; Taiz features a hilltop fortress.
+  - [Old City of Sana'a (YE)](../../../countries/YE/sights/old-sanaa.yaml) — 9.3 / 9.4 / 9.3 / 9 / 9.1 (92.60/100). Sana'a's distinctive tower-house ensemble is more visually striking.
+  - [Old Walled City of Shibam (YE)](../../../countries/YE/sights/old-shibam.yaml) — 9.3 / 9.4 / 9.1 / 8.7 / 7.9 (90.55/100). Shibam has more singular vertical architecture; Taiz a wider range of monuments.
+- Impact 8.8: Hilltop fortification and historic streets create a strong architectural setting.
+- Uniqueness 9: Rasulid-era educational and religious fabric adds distinctive heritage.
+- Significance 9.2: Medieval Ayyubid and Rasulid capital, major role in regional scholarship.
+- Experience 8.7: Varied architecture and market exploration in normal historic conditions.
+- Depth 9: Multiple monuments and civic fabric provide substantial depth.
+- Categories: architecture:9.2, history:9.3, culture:9, photography:9.1. Architecture reflects fortress and madrasa forms; history medieval capital; culture market and learning heritage; photography hillside setting.
+- Computed overall: 89.35/100.
+- High-score challenge: No 9.5+ ratings; below Fez and Sana'a in scale and monumental density.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1113](../worldwide-major-omission-pass-1113.md).
+
+## sight-ye-historic-city-saada — Historic City of Saada Earthen Architecture Ensemble — 2026-11-29
+
+- [YAML](../../../countries/YE/sights/historic-city-saada.yaml) · Action: new · **fact-checked** (identity and named scope checked; coordinates represent cited or inherited reference points, not independently surveyed routes; scores editorial).
+- Scope and location: Historic walled city and traditional residential and religious fabric, not the modern governorate. Reference coordinates from state-party submission. 16.941389, 43.764722.
+- Evidence: [primary source](https://whc.unesco.org/en/tentativelists/6871/) and [additional source](https://whc.unesco.org/en/statesparties/ye/), source links for named scope and representative location; UNESCO nomination or intangible heritage entries and national tourism sources checked 2026-11-29.
+- Worldwide peers (I/U/S/E/D):
+  - [Medina of Fez (MA)](../../../countries/MA/sights/medina-fez.yaml) — 9.5 / 9.6 / 9.6 / 9.0 / 9.4 (94.60/100). Fez has broader institutional and monumental heritage.
+  - [Historic City of Yazd (IR)](../../../countries/IR/sights/historic-yazd.yaml) — 9.0 / 9.2 / 9.1 / 8.8 / 8.7 (90.10/100). Yazd is a close earthen urban comparison; Saada has distinctive tower/courtyard forms.
+  - [Old City of Sana'a (YE)](../../../countries/YE/sights/old-sanaa.yaml) — 9.3 / 9.4 / 9.3 / 9 / 9.1 (92.60/100). Sana'a has more elaborate dense tower-house streetscapes.
+  - [Old Walled City of Shibam (YE)](../../../countries/YE/sights/old-shibam.yaml) — 9.3 / 9.4 / 9.1 / 8.7 / 7.9 (90.55/100). Shibam has more striking vertical forms, smaller scope.
+- Impact 8.8: Earthen buildings, walls and gates form striking cohesive urban fabric.
+- Uniqueness 9.2: Combination of tower and courtyard layouts distinguishes the highland city.
+- Significance 9.1: Long-standing trade, religious and learning centre.
+- Experience 8.7: Varied historic streets and civic monuments support meaningful exploration.
+- Depth 8.9: Complete historic urban typology offers sustained discovery.
+- Categories: architecture:9.3, history:9.2, culture:9.1, photography:9. Architecture reflects earthen residential fabric; history the trade and learning role; culture historic neighbourhoods; photography city walls and streets.
+- Computed overall: 89.55/100.
+- High-score challenge: No 9.5+ fields; comparable to Yazd for earthen heritage, below Fez in scale.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1113](../worldwide-major-omission-pass-1113.md).
+
+## sight-ye-hadramawt-kingdom-shabwah-sites — Ancient Hadramawt Kingdom Archaeological Ensemble in Shabwah — 2026-11-29
+
+- [YAML](../../../countries/YE/sights/hadramawt-kingdom-shabwah-sites.yaml) · Action: new · **fact-checked** (identity and named scope checked; coordinates represent cited or inherited reference points, not independently surveyed routes; scores editorial).
+- Scope and location: Proposed serial archaeological ensemble of Shabwah and associated Hadramawt settlements, port and trade infrastructure; pin at former capital from nomination. Separate from Saba Marib and Baraqish. 15.369369, 47.0249.
+- Evidence: [primary source](https://whc.unesco.org/en/tentativelists/6855/) and [additional source](https://whc.unesco.org/en/statesparties/ye/), source links for named scope and representative location; UNESCO nomination or intangible heritage entries and national tourism sources checked 2026-11-29.
+- Worldwide peers (I/U/S/E/D):
+  - [Ashur (Qal'at Sherqat) (IQ)](../../../countries/IQ/sights/ashur.yaml) — 8.1 / 9.1 / 9.4 / 8.1 / 8.8 (86.80/100). Comparable former capital with strong historic importance.
+  - [Landmarks of the Ancient Kingdom of Saba, Marib (YE)](../../../countries/YE/sights/saba-marib.yaml) — 8.5 / 9.2 / 9.4 / 8.5 / 9.1 (89.15/100). Close South Arabian kingdom counterpart; separately scoped.
+  - [Baraqish Archaeological Site (YE)](../../../countries/YE/sights/baraqish.yaml) — 8.1 / 8.8 / 9.0 / 8.1 / 8.7 (85.15/100). Smaller fortified settlement with less network breadth.
+  - [Shisr (Ubar) Archaeological Site (OM)](../../../countries/OM/sights/shisr-ubar-archaeological-site.yaml) — 6.9 / 8.1 / 8.6 / 7.2 / 6.5 (75.45/100). Related incense-route heritage, substantially narrower site.
+- Impact 8.3: Archaeological remains in desert and limestone landscape offer strong but relatively restrained spectacle.
+- Uniqueness 9.1: Distinctive ancient South Arabian trade and hydraulic systems.
+- Significance 9.3: Former capital and frankincense trading network document a major ancient kingdom.
+- Experience 8.3: Normal archaeological exploration and interpretation rewarding but ruins less visually intact than flagship monuments.
+- Depth 9.1: Several complementary settlement, trade, inscription and irrigation components offer substantial depth.
+- Categories: history:9.4, architecture:8.9, culture:9.1, photography:8.7. History reflects ancient kingdom; architecture settlement and engineering remains; culture trade network; photography archaeological landscape.
+- Computed overall: 87.80/100.
+- High-score challenge: No 9.5+ fields; historically significant but below iconic monumental archaeological landscapes in visual effect.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1113](../worldwide-major-omission-pass-1113.md).
