@@ -789,3 +789,42 @@ Sanjarshakh: retain incomplete until visitor-specific evidence is available.
 
 [Evidence](reviews/worldwide-deferred-pass99-2026-11-26.md).
 
+
+## Live validation and named-deferral follow-up
+
+[Playground validation run 46269836094](https://github.com/Persie0/Playground/actions/runs/46269836094) succeeded against PR #404 head 835e7d5f242faaaab8338837b68493470d89737c; merged in f8b0587a96872b39615658fb6066b45c425229a0. All 63 canonical path mappings exist. All 1,499 structured historical-deferral rows were checked against live YAML: 1,498 rated, 1 canonicalized (Barbados overlapping aggregate), 0 absent, 0 unassessed. All 180 distinct linked sight paths extracted from the explicit Deferred sections in root worldwide-deferred-reassessment notes are already numerically rated (these overlap the structured inventory, not additive counts).
+
+Reviewed the remaining unlinked named deferrals in the November 27 sections against current country rankings, including aliases. The following are already represented; no redundant records or historical score overwrites:
+
+| Country | Previously deferred names | Current canonical sight slugs |
+| --- | --- | --- |
+| FI | KELA headquarters | kela-main-office |
+| RO | Cucuteni–Trypillia | cucuteni-trypillia |
+| ZA | Sites of Satyagraha | satyagraha-sites |
+| CR | Batambal, El Silencio, Grijalba-2, Barbilla | batambal-archaeological-site; el-silencio-archaeological-site; grijalba-2-archaeological-site; barbilla-national-park |
+| CO | Sierra Nevada de Santa Marta | sierra-nevada-de-santa-marta-national-natural-park |
+| CY | Khandria, Kionia, Klirou Bridge, Malounta Bridge | khandria; kionia; klirou-bridge; malounta-bridge |
+| MA | Tinmel, El Gour | tinmel-mosque; el-gour |
+| JO | Fifa | fifa-nature-reserve |
+| GH | Fort Orange | fort-orange-sekondi |
+| KG | Aigul-Tash, Kan-i-Gut | aigul-tash-mountain; kan-i-gut-caves |
+| MG | Mantasoa | mantasoa-industrial-site |
+| WS | Pulemelei | pulemelei-mound |
+| VC | Fort Charlotte, Falls of Baleine | fort-charlotte; falls-of-baleine |
+| FR | Southern France concretion caves | southern-caves (and individual Aven Armand) |
+| GR | Ancient Aegean towers | aegean-towers |
+| DO | Pre-Hispanic rock art | prehispanic-rock-art (and Pomier caves) |
+| BD | Tanguar Haor | tanguar-haor-wetland |
+| BH | Awali | awali-oil-settlement-heritage-area |
+| PA | Camino de Cruces sections 1–3 | camino-de-cruces-unesco-section-1; camino-de-cruces-unesco-section-2; camino-de-cruces-unesco-section-3 |
+| PH | Turtle Islands | turtle-islands |
+| MX | San Nicolás de Quijas chapel | san-nicolas-de-quijas-chapel |
+| SI | Franja | franja-hospital |
+| SA | Al-Faw, ancient dams, oil industrial heritage | al-faw; ancient-dams; oil-industrial-heritage |
+| IR | Golestan, Chehel Sotoun, Naqsh-e Jahan, Hegmataneh, Alamut, Jameh Mosque, Tape Sialk, Hawraman, Khorramabad, Damavand | golestan-palace; chehel-sotoun; naqsh-e-jahan; hegmataneh; alamut-fortifications; jameh-isfahan; tape-sialk; hawraman; khorramabad-valley; damavand |
+| IQ | Taq Kasra | taq-kasra |
+| LK | Pidurutalagala | pidurutalagala |
+| LB | Tyre terrestrial sites | tyre-archaeological-sites |
+| TJ | Sanjarshakh | sanjarshakh-settlement |
+
+The historical missing-sights-backlog.md still includes 17 unchecked **grouped** checklist entries (including old aliases, broad candidate categories and a withdrawn scope). These are a separate candidate-discovery queue and not 17 confirmed missing attractions. The 21/250 newer manual major-omission screens are unchanged. Prior draft numeric ratings are not automatically overwritten; explicit access-based penalties in published records and newly identified distinct omissions still require editorial review.
