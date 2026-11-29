@@ -258,7 +258,7 @@
 ### Worldwide peer comparisons
 - NC Prony Historic Village 86.30: comparable industrial heritage landscape
 - NC Fort Téremba 87.80: broader penal and military history
-- FO National Museum 85.80: broader general collections
+- FO National Museum 85.55: broader general collections
 - FO Tinganes 82.05: political versus specialized industrial heritage
 
 ### Scoring decisions
