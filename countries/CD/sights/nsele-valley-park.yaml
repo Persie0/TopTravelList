@@ -1,0 +1,17 @@
+id: sight-cd-nsele-valley-park
+name: "Nsele Valley Park"
+location:
+  country_code: CD
+  latitude: -4.24512
+  longitude: 15.57524
+scores:
+  impact: 8.1
+  uniqueness: 8.0
+  significance: 7.8
+  experience: 8.8
+  depth: 8.1
+  categories:
+    nature: 8.8
+    wildlife: 8.5
+    adventure: 8.9
+    family: 8.8
