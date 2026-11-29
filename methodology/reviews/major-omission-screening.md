@@ -186,3 +186,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1081 — Central Asia and Russian follow-up
 
 - RU follow-up; KG, TJ, TM fresh short screening: [report](worldwide-major-omission-pass-1081.md). Eight additions. All 13 Central Asian inscribed property scopes represented. Fresh screened count 119/250 upon publication. Not exhaustive.
+
+## Pass 1082 — Central Asian follow-up
+
+- KG, TJ, TM: [report](worldwide-major-omission-pass-1082.md). Four additions. Fresh screening remains 119/250. Tentative scopes not exhaustively reconciled.

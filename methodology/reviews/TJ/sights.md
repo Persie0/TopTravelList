@@ -939,3 +939,7 @@
 ## Pass 1081 additions
 
 - [Individual decisions](sights-pass-1081.md)
+
+## Pass 1082 additions
+
+- [Individual decisions](sights-pass-1082.md)
