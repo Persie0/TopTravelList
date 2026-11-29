@@ -206,3 +206,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1086 — Mainland Southeast Asia
 
 - LA, KH, TH, MM fresh short screening: [report](worldwide-major-omission-pass-1086.md). Seven additions. All 20 inscribed country-property scopes represented. Fresh screened count 132/250. Not exhaustive.
+
+## Pass 1087 — Maritime Southeast Asia
+
+- MY, SG, BN, ID fresh short screening: [report](worldwide-major-omission-pass-1087.md). Seven additions. All 17 inscribed country-property scopes represented. Fresh screened count 136/250. Not exhaustive.

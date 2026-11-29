@@ -1,0 +1,16 @@
+id: sight-my-batu-caves-thaipusam
+name: "Batu Caves Thaipusam Festival"
+location:
+  country_code: MY
+  latitude: 3.2379
+  longitude: 101.684
+scores:
+  impact: 9.0
+  uniqueness: 9.1
+  significance: 9.2
+  experience: 9.1
+  depth: 8.4
+  categories:
+    culture: 9.6
+    photography: 9.3
+    history: 9.0

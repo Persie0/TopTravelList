@@ -122,7 +122,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Bouvet Island](countries/BV/) (`BV`) | [0](countries/BV/cities.md) | [1](countries/BV/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bouvet%20Island) |
 | [Brazil](countries/BR/) (`BR`) | [42](countries/BR/cities.md) | [270](countries/BR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Brazil) |
 | [British Indian Ocean Territory (Chagos Archipelago)](countries/IO/) (`IO`) | [0](countries/IO/cities.md) | [5](countries/IO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=British%20Indian%20Ocean%20Territory%20%28Chagos%20Archipelago%29) |
-| [Brunei](countries/BN/) (`BN`) | [9](countries/BN/cities.md) | [41](countries/BN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Brunei) |
+| [Brunei](countries/BN/) (`BN`) | [9](countries/BN/cities.md) | [42](countries/BN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Brunei) |
 | [Bulgaria](countries/BG/) (`BG`) | [18](countries/BG/cities.md) | [48](countries/BG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Bulgaria) |
 | [Burkina Faso](countries/BF/) (`BF`) | [9](countries/BF/cities.md) | [52](countries/BF/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Burkina%20Faso) |
 | [Burundi](countries/BI/) (`BI`) | [12](countries/BI/cities.md) | [36](countries/BI/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Burundi) |
@@ -192,7 +192,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Hungary](countries/HU/) (`HU`) | [18](countries/HU/cities.md) | [52](countries/HU/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Hungary) |
 | [Iceland](countries/IS/) (`IS`) | [15](countries/IS/cities.md) | [67](countries/IS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Iceland) |
 | [India](countries/IN/) (`IN`) | [97](countries/IN/cities.md) | [333](countries/IN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=India) |
-| [Indonesia](countries/ID/) (`ID`) | [79](countries/ID/cities.md) | [344](countries/ID/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Indonesia) |
+| [Indonesia](countries/ID/) (`ID`) | [79](countries/ID/cities.md) | [346](countries/ID/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Indonesia) |
 | [Iran](countries/IR/) (`IR`) | [15](countries/IR/cities.md) | [55](countries/IR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Iran) |
 | [Iraq](countries/IQ/) (`IQ`) | [14](countries/IQ/cities.md) | [38](countries/IQ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Iraq) |
 | [Ireland](countries/IE/) (`IE`) | [20](countries/IE/cities.md) | [46](countries/IE/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Ireland) |
@@ -221,7 +221,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Macau](countries/MO/) (`MO`) | [1](countries/MO/cities.md) | [13](countries/MO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Macau) |
 | [Madagascar](countries/MG/) (`MG`) | [6](countries/MG/cities.md) | [79](countries/MG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Madagascar) |
 | [Malawi](countries/MW/) (`MW`) | [18](countries/MW/cities.md) | [54](countries/MW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Malawi) |
-| [Malaysia](countries/MY/) (`MY`) | [65](countries/MY/cities.md) | [213](countries/MY/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Malaysia) |
+| [Malaysia](countries/MY/) (`MY`) | [65](countries/MY/cities.md) | [215](countries/MY/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Malaysia) |
 | [Maldives](countries/MV/) (`MV`) | [25](countries/MV/cities.md) | [42](countries/MV/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Maldives) |
 | [Mali](countries/ML/) (`ML`) | [11](countries/ML/cities.md) | [46](countries/ML/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mali) |
 | [Malta](countries/MT/) (`MT`) | [23](countries/MT/cities.md) | [40](countries/MT/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Malta) |
@@ -288,7 +288,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Serbia](countries/RS/) (`RS`) | [18](countries/RS/cities.md) | [44](countries/RS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Serbia) |
 | [Seychelles](countries/SC/) (`SC`) | [14](countries/SC/cities.md) | [71](countries/SC/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Seychelles) |
 | [Sierra Leone](countries/SL/) (`SL`) | [13](countries/SL/cities.md) | [48](countries/SL/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Sierra%20Leone) |
-| [Singapore](countries/SG/) (`SG`) | [1](countries/SG/cities.md) | [99](countries/SG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Singapore) |
+| [Singapore](countries/SG/) (`SG`) | [1](countries/SG/cities.md) | [101](countries/SG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Singapore) |
 | [Sint Maarten (Dutch part)](countries/SX/) (`SX`) | [2](countries/SX/cities.md) | [35](countries/SX/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Sint%20Maarten%20%28Dutch%20part%29) |
 | [Slovakia](countries/SK/) (`SK`) | [15](countries/SK/cities.md) | [64](countries/SK/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Slovakia) |
 | [Slovenia](countries/SI/) (`SI`) | [18](countries/SI/cities.md) | [46](countries/SI/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Slovenia) |

@@ -1,0 +1,16 @@
+id: sight-sg-singapore-grand-prix
+name: "Singapore Formula 1 Grand Prix"
+location:
+  country_code: SG
+  latitude: 1.2915306
+  longitude: 103.86385
+scores:
+  impact: 9.0
+  uniqueness: 8.9
+  significance: 8.7
+  experience: 9.3
+  depth: 8.5
+  categories:
+    culture: 8.7
+    nightlife: 9.2
+    photography: 9.2

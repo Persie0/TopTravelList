@@ -1,0 +1,17 @@
+id: sight-bn-offshore-wreck-diving
+name: "Brunei Offshore Shipwreck Diving"
+location:
+  country_code: BN
+  latitude: 4.9911
+  longitude: 115.0674
+scores:
+  impact: 8.2
+  uniqueness: 8.7
+  significance: 8.2
+  experience: 8.7
+  depth: 8.0
+  categories:
+    adventure: 9.0
+    history: 8.7
+    wildlife: 8.6
+    photography: 8.7

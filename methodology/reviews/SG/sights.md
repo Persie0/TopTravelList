@@ -1981,3 +1981,7 @@
 - High-score challenge: Not applicable. Approved 10 registry: none.
 - Evidence: No exact-site source checked; editorial knowledge only.
 - Remaining evidence: individual site boundaries, exact GPS, site-level claims and category-specific comparisons need verification.
+
+## Pass 1087 additions
+
+- [Individual decisions](sights-pass-1087.md)

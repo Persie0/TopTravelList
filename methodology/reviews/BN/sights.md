@@ -780,3 +780,7 @@
 - High-score challenge: Not applicable. No perfect-ten approval.
 - Evidence: [Brunei Tourism](https://www.bruneitourism.com/temburong/), search excerpt reviewed 2026-11-25 for district park and bridge context; broad listings do not confirm every claim or GPS.
 - Remaining gaps: exact boundaries, location checks, detailed site facts and complete field-specific peer comparisons.
+
+## Pass 1087 additions
+
+- [Individual decisions](sights-pass-1087.md)

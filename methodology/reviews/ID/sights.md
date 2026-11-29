@@ -53,3 +53,7 @@ See [quality audit](quality-audit-2026.md) and [leading-score benchmark checks](
 - Approved 10 registry: none.
 - Final decision: provisional independent-scope V2 editorial assessment; earlier decision: none.
 - Verification still needed: full independent corroboration and current access.
+
+## Pass 1087 additions
+
+- [Individual decisions](sights-pass-1087.md)
