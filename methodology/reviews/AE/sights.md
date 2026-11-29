@@ -2140,3 +2140,24 @@ Peer links and dimensions matched to current ranking rows; individual YAML check
 - Approved 10 registry: none.
 - Final decision: provisional independent-scope V2 editorial assessment; earlier decision: none.
 - Verification still needed: independent corroboration and current access.
+
+## sight-ae-abu-dhabi-falcon-hospital — Abu Dhabi Falcon Hospital and Falconry Heritage Tour — 2026-11-29
+
+- [YAML](../../../countries/AE/sights/abu-dhabi-falcon-hospital.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Specialist veterinary and falconry heritage tour, not wild birdwatching or a general animal park. Approximate mapped institution coordinates https://mapcarta.com/W190241034. 24.40769, 54.69883.
+- Evidence: [primary source](https://www.falconhospital.com/services/adfh-tourism/abu-dhabi-falcon-hospital-tour/) and [additional source](https://ead.gov.ae/en/experience-green-abu-dhabi/places-to-go/abu-dhabi-falcon-hospital), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Yerette Home of the Hummingbird Guided Wildlife Photography and Education (TT)](../../../countries/TT/sights/yerette-hummingbirds.yaml) — 9.1 / 9.3 / 8.7 / 9.2 / 8.5 (90.25/100). Closest specialist bird interpretation experience, stronger natural wildlife observation.
+  - [Rastafari Indigenous Village Living Cultural Experience (JM)](../../../countries/JM/sights/rastafari-indigenous-village.yaml) — 8.9 / 9.4 / 9.3 / 9.2 / 9.0 (91.60/100). Comparable guided living heritage experience with different traditions.
+  - [King Abdulaziz Center for World Culture (Ithra) (SA)](../../../countries/SA/sights/ithra-cultural-centre.yaml) — 8.9 / 9.0 / 8.5 / 8.9 / 9.0 (88.55/100). Comparable cultural education institution, broader programme.
+  - [Gardens by the Bay (SG)](../../../countries/SG/sights/gardens-by-the-bay.yaml) — 9.5 / 9.5 / 8.4 / 9.4 / 9.3 (92.45/100). Stronger monumental visual impact and broader visitor spaces.
+- Impact 8.6: Direct observation of falcons and specialist veterinary work creates memorable impact.
+- Uniqueness 9.3: Unusual combination of a working specialist hospital and falconry heritage interpretation.
+- Significance 9: Continuing Emirati falconry tradition and avian medicine support cultural and educational significance.
+- Experience 9.1: Guided interpretation and encounters provide a rewarding focused experience.
+- Depth 8.6: Documented two-hour specialist tour offers substantive but bounded depth.
+- Categories: culture:9.3, wildlife:9.1, photography:8.8. Culture reflects falconry traditions; wildlife reflects specialist captive-bird observation and education, not wild abundance; photography reflects documented close observation.
+- Computed overall: 89.30/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Educational and falconry scope is distinct; animal encounters are not represented as wild observation.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1112](../worldwide-major-omission-pass-1112.md).

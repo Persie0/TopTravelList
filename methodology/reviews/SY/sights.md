@@ -1044,3 +1044,24 @@ Direct UNESCO property descriptions were checked against the individual record i
 - Verification still needed: public opening schedule and full circuit.
 
 Inventory review: all six inscribed and twelve tentative nominations represented. Damascus Citadel added; other religious sites, museums and landscapes (e.g. Saint Ananias chapel, Saydnaya, Jaabar Citadel and additional coastal sites) are candidates for expansion, not asserted to be exhaustively covered by this inventory. All 31 sight records now have at least a subject-relevant source link across their review history; no claim that all facts or numerical ratings are independently verified.
+
+## sight-sy-our-lady-of-saydnaya-monastery — Our Lady of Saydnaya Patriarchal Monastery — 2026-11-29
+
+- [YAML](../../../countries/SY/sights/our-lady-of-saydnaya-monastery.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Historic Greek Orthodox convent and Marian pilgrimage shrine in Saydnaya, distinct from Maaloula and nearby Cherubim monastery. Representative mapped monastery coordinates https://www.syriatrails.com/en/place/our-lady-of-saidnaya-monastery-sy-025944/; precise founding date not asserted. 33.6996, 36.375.
+- Evidence: [primary source](https://antiochpatriarchate.org/en/print/page/146/) and [additional source](https://mapcarta.com/W374475187), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Maaloula Historic and Religious Landscape (SY)](../../../countries/SY/sights/maaloula-heritage.yaml) — 8.6 / 8.9 / 8.7 / 8.0 / 7.7 (85.15/100). Related Syrian Christian heritage, separate town and broader landscape.
+  - [Our Lady of Lebanon at Harissa (LB)](../../../countries/LB/sights/our-lady-of-lebanon-at-harissa.yaml) — 8.4 / 8.2 / 8.3 / 8.6 / 7.3 (82.50/100). Comparable Marian pilgrimage tradition, different monumental setting.
+  - [Church of the Nativity and Pilgrimage Route, Bethlehem (PS)](../../../countries/PS/sights/nativity-pilgrimage-route.yaml) — 9.0 / 9.2 / 9.4 / 8.7 / 8.4 (90.25/100). Greater worldwide Christian association and monumental significance.
+  - [Higüey Basilica of La Altagracia and National Pilgrimage (DO)](../../../countries/DO/sights/higuey-altagracia-pilgrimage.yaml) — 9.1 / 9.2 / 9.5 / 9.1 / 9.0 (91.95/100). Comparable Marian pilgrimage, more extensive national event scope.
+- Impact 8.7: Hillside convent and sacred setting offer strong visual and cultural impact.
+- Uniqueness 8.8: Distinct historic Marian pilgrimage tradition and monastic setting.
+- Significance 9.1: Historically documented pilgrimage and continuing importance in Antiochian Orthodox heritage.
+- Experience 8.5: Meaningful exploration of religious architecture and devotional tradition under normal conditions.
+- Depth 8.6: Convent, church and historically documented sacred heritage give focused depth.
+- Categories: history:9.2, culture:9.2, architecture:8.9, photography:8.8. History and culture reflect the convent's pilgrimage heritage; architecture historic monastic fabric; photography hillside setting.
+- Computed overall: 87.65/100.
+- High-score challenge: Below 90; no 9.5+ or 10. No access, gender or security deductions; no assertion of unrestricted admission.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1114](../worldwide-major-omission-pass-1114.md).

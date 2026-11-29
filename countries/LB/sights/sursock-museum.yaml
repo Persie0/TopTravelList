@@ -1,0 +1,16 @@
+id: sight-lb-sursock-museum
+name: Sursock Museum of Modern and Contemporary Art
+location:
+  country_code: LB
+  latitude: 33.892942
+  longitude: 35.516228
+scores:
+  impact: 8.5
+  uniqueness: 8.7
+  significance: 8.9
+  experience: 8.7
+  depth: 8.8
+  categories:
+    culture: 9.2
+    architecture: 9
+    history: 8.9

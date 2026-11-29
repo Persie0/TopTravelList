@@ -1,0 +1,3 @@
+# Consolidation pass 1127
+
+Five added records: AE, OM, SA, SY, LB. Source-linked identities, named scopes, institutional or government programme evidence and representative coordinates; ratings editorial. No existing scores changed. Seasonal programmes are distinguished from permanent attractions and ordinary monsoon scenery; falcon hospital is a managed educational experience, not wild birdwatching. No access or safety deductions. 40 previously published plus these five leave 14 of 59 tracked priorities pending. Historical drafts and canonical register remain open. Required validation and ranking checks precede publication.

@@ -2387,3 +2387,24 @@ Peer links and dimensions matched to current ranking rows; individual YAML check
 - Evidence reviewed 2026-11-28: [Saudipedia](https://saudipedia.com/en/grand-mosque) identifies the mosque surrounding the Kaaba and its successive expansions. [Official mosque authority search excerpt](https://alharamain.gov.sa/public/?page=masjid-haram-en) confirms central religious significance; full page timed out. Experience 9.5 is a pilgrimage/worship-specific editorial estimate rather than generic sightseeing. Depth concerns the mosque precinct, not every Hajj site. Distinguish access rules from intrinsic value; do not invent visits for people who cannot enter.
 - Qualitative comparison leads (peer YAML scores not independently rechecked): Saint Peter's Basilica (Vatican City): major pilgrimage church with different liturgical and visitor scope; Golden Temple (India): major living sacred complex; Ise Grand Shrine (Japan): sacred precinct with distinct ritual tradition; Prophet's Mosque (Saudi Arabia): related but separate pilgrimage destination.
 - Current I/U/S/E/D: 9.4 / 9.4 / 9.4 / 9.5 / 9.3; overall 94.05/100. Retained unchanged pending full calibration; no new category or perfect score. Coordinates not independently verified. This is limited factual and scope verification, not comprehensive validation of the rating.
+
+## sight-sa-riyadh-season-entertainment-programme — Riyadh Season Multi-Venue Entertainment Programme — 2026-11-29
+
+- [YAML](../../../countries/SA/sights/riyadh-season-entertainment-programme.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Recurring multi-zone concerts, cultural events, performances and themed entertainment, not merely Boulevard World. Existing Boulevard World coordinates used as representative venue, not entire programme. 24.77668, 46.60096.
+- Evidence: [primary source](https://www.visitsaudi.com/en/seasons/riyadh-season) and [additional source](https://www.spa.gov.sa/en/w2686677), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Boulevard World Riyadh (SA)](../../../countries/SA/sights/boulevard-world-riyadh.yaml) — 8.8 / 8.5 / 6.8 / 9.0 / 9.1 (83.85/100). Component venue with narrower programme; not duplicated as a second rating for the same zone.
+  - [Global Village (Dubai) (AE)](../../../countries/AE/sights/global-village-dubai.yaml) — 8.5 / 8.6 / 7.1 / 9.0 / 9.0 (83.70/100). Comparable themed entertainment with narrower site scope.
+  - [Edinburgh Festival Fringe Performing Arts (GB)](../../../countries/GB/sights/edinburgh-festival-fringe.yaml) — 9.3 / 9.4 / 9.2 / 9.5 / 9.4 (93.45/100). Greater performing arts distinctiveness and historic artistic significance.
+  - [Gardens by the Bay (SG)](../../../countries/SG/sights/gardens-by-the-bay.yaml) — 9.5 / 9.5 / 8.4 / 9.4 / 9.3 (92.45/100). Greater individual landscape and architectural impact.
+- Impact 9: Large-scale themed entertainment and live shows provide strong impact.
+- Uniqueness 8.8: Distinct concentration of varied entertainment zones, although comparable international programmes exist.
+- Significance 8: Contemporary entertainment programme rather than deeply rooted historic tradition.
+- Experience 9.3: Multiple shows and event types offer highly rewarding choice.
+- Depth 9.2: Multi-zone and multi-week programme supplies substantial depth beyond one venue.
+- Categories: nightlife:9.3, family:9.2, culture:8.6, food:8.9. Nightlife reflects live evening programmes; family themed entertainment; culture international cultural events; food varied documented dining programme.
+- Computed overall: 88.15/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Does not inherit individual attraction scores; contemporary significance remains lower than historic cultural festivals.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1112](../worldwide-major-omission-pass-1112.md).

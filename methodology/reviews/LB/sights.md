@@ -764,3 +764,24 @@ All 13 city and 37 sight profiles screened; remaining unresolved visitor fields 
 - High-score challenge: 90+ reflects the distinctive venue and artistic programme; no field reaches 9.5, and no score inherited from the archaeological complex. No 10.
 - Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
 - Earlier provisional decision: [pass 1114](../worldwide-major-omission-pass-1114.md).
+
+## sight-lb-sursock-museum — Sursock Museum of Modern and Contemporary Art — 2026-11-29
+
+- [YAML](../../../countries/LB/sights/sursock-museum.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Beirut modern and contemporary art institution in historic Sursock mansion, not the National Museum of Beirut or adjacent Sursock Palace. Mapped museum coordinates https://en.wikipedia.org/wiki/Sursock_Museum. 33.892942, 35.516228.
+- Evidence: [primary source](https://sursock.museum/content/history) and [additional source](https://sursock.museum/content/plan-your-visit), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Museum of Modern Art (MoMA, New York) (US)](../../../countries/US/sights/museum-of-modern-art-new-york.yaml) — 9.3 / 9.4 / 9.4 / 9.3 / 9.4 (93.55/100). Much larger international modern art canon and collection breadth.
+  - [Tate Modern (GB)](../../../countries/GB/sights/tate-modern.yaml) — 9.1 / 9.2 / 9.2 / 9.2 / 9.2 (91.70/100). Greater global art programme and architectural scale.
+  - [National Gallery Singapore (SG)](../../../countries/SG/sights/national-gallery-singapore.yaml) — 8.9 / 8.9 / 8.9 / 9.0 / 9.1 (89.35/100). Comparable regional art interpretation, more extensive institution.
+  - [National Gallery of Jamaica (JM)](../../../countries/JM/sights/national-gallery-jamaica.yaml) — 8.7 / 8.9 / 9.4 / 8.6 / 9.2 (89.25/100). Comparable nationally significant art institution with distinct collections.
+- Impact 8.5: Historic mansion and exhibition spaces provide strong visual impact.
+- Uniqueness 8.7: Distinct Lebanese art and architecture combination, with international museum analogues.
+- Significance 8.9: Important institutional role in Lebanese modern art and cultural memory.
+- Experience 8.7: Curated exhibitions and architectural setting provide rewarding museum experience.
+- Depth 8.8: Collection, archives and changing exhibitions offer substantive exploration.
+- Categories: culture:9.2, architecture:9, history:8.9. Culture reflects modern and contemporary art; architecture the mansion and museum adaptation; history the institution's cultural role.
+- Computed overall: 86.90/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Strong regional importance but narrower globally than MoMA and Tate Modern.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1114](../worldwide-major-omission-pass-1114.md).

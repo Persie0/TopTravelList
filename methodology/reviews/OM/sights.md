@@ -1673,3 +1673,24 @@ Peer links and dimensions matched to current ranking rows; individual YAML check
 - Approved 10 registry: none.
 - Final decision: provisional independent-scope V2 editorial assessment; earlier decision: none.
 - Verification still needed: independent corroboration and current access.
+
+## sight-om-khareef-dhofar-tourism-festival — Khareef Dhofar Tourism Festival and Cultural Programme — 2026-11-29
+
+- [YAML](../../../countries/OM/sights/khareef-dhofar-tourism-festival.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Recurring Salalah and Dhofar seasonal cultural programme, theatre, performances, heritage and family events, distinct from natural monsoon scenery and separately rated sites. Mapped festival area reference https://mapcarta.com/W89251035; not all venues. 17.03762, 54.05563.
+- Evidence: [primary source](https://www.salalahairport.co.om/en/content/attractions) and [additional source](https://timesofoman.com/article/159231-dhofar-municipality-reveals-details-of-dhofar-khareef-season-2025), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Dublin St Patrick's Festival Parade and Cultural Celebrations (IE)](../../../countries/IE/sights/dublin-st-patricks-festival.yaml) — 9.2 / 9.1 / 9.3 / 9.2 / 8.9 (91.65/100). Stronger internationally recognized national celebration.
+  - [Cayenne Carnival and Touloulou Masked Ball Tradition (GF)](../../../countries/GF/sights/cayenne-carnival-touloulou.yaml) — 9 / 9.2 / 9 / 9 / 8.6 (90.10/100). More distinctive masked-ball tradition.
+  - [Global Village (Dubai) (AE)](../../../countries/AE/sights/global-village-dubai.yaml) — 8.5 / 8.6 / 7.1 / 9.0 / 9.0 (83.70/100). Comparable broad entertainment and heritage experiences.
+  - [Edinburgh Festival Fringe Performing Arts (GB)](../../../countries/GB/sights/edinburgh-festival-fringe.yaml) — 9.3 / 9.4 / 9.2 / 9.5 / 9.4 (93.45/100). Far broader performing arts choice and international programme.
+- Impact 9: Festive performances and seasonal setting deliver strong sensory impact.
+- Uniqueness 8.9: Combination of Dhofari heritage and monsoon-season cultural activities is distinctive.
+- Significance 8.5: Important regional cultural celebration, with less international historic significance than flagship sacred festivals.
+- Experience 9.1: Varied public performances and heritage activities provide immersive engagement.
+- Depth 8.9: Multi-venue programme over the season supports meaningful depth.
+- Categories: culture:9.2, nightlife:8.9, food:8.8, family:9. Culture reflects regional heritage performances; nightlife evening events; food documented regional culinary offerings; family varied recreational activities.
+- Computed overall: 88.80/100.
+- High-score challenge: Below 90; no 9.5+ or 10. Natural monsoon landmarks are not counted as festival spectacle.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1113](../worldwide-major-omission-pass-1113.md).
