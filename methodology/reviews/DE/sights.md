@@ -3556,3 +3556,87 @@
 ## Pass 1076 additions
 
 - [Individual decisions](sights-pass-1076.md)
+
+## sight-de-pergamon-museum — Pergamon Museum Berlin — 2026-11-29
+
+- [YAML](../../../countries/DE/sights/pergamon-museum.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Normal historic museum experience of monumental classical, ancient Near Eastern and Islamic art displays, not all Museum Island or the separate Panorama. Institution coordinate https://gazetteer.dainst.org/doc/2100199.html. Renovation and phased reopening do not reduce rating; no claim all exhibits currently on view. 52.520662, 13.397204.
+- Evidence: [primary source](https://www.smb.museum/en/museums-institutions/pergamonmuseum/collections-research/collections/) and [additional source](https://www.berlin.de/en/museums/3108456-3104050-pergamon-museum.en.html), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Museum Island Berlin (DE)](../../../countries/DE/sights/museum-island.yaml) — 9.3 / 9.4 / 9.5 / 9.2 / 9.5 (93.70/100). Broader five-institution ensemble; individual museum offers focused monumental installations.
+  - [Neues Museum (Berlin) (DE)](../../../countries/DE/sights/neues-museum.yaml) — 9.1 / 9.3 / 9.3 / 9.0 / 9.1 (91.75/100). Neues Museum has different archaeological and Egyptian collections; Pergamon emphasizes architectural ensembles.
+  - [British Museum (GB)](../../../countries/GB/sights/british-museum.yaml) — 9.4 / 9.5 / 9.7 / 9.3 / 9.6 (94.90/100). British Museum has broader global coverage and higher significance benchmark.
+  - [Capitoline Museums Rome (IT)](../../../countries/IT/sights/capitoline-museums.yaml) — 9.1 / 9.1 / 9.4 / 8.9 / 9.2 (91.40/100). Capitoline Museums strong classical scope, less cross-regional monumental architecture.
+- Impact 9.4: Monumental reconstructed architecture and archaeological objects.
+- Uniqueness 9.4: Unusual scale of architectural ensembles in museum context.
+- Significance 9.4: Major collections of antiquities and Islamic and Near Eastern art.
+- Experience 9.2: Immersive monumental displays and interpretive galleries in normal configuration.
+- Depth 9.4: Several distinct collections and major archaeological ensembles.
+- Categories: history:9.4, culture:9.4, architecture:9.4. History, culture and architecture reflect original collections and reconstructed architectural ensembles.
+- Computed overall: 93.70/100.
+- High-score challenge: Extended 90+ review: operator collection documentation, Berlin government corroboration, German Archaeological Institute coordinate, four actual peers. No score above 9.4. No temporary closure penalty.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
+
+## sight-de-alte-nationalgalerie — Alte Nationalgalerie Berlin Nineteenth-Century Art Museum — 2026-11-29
+
+- [YAML](../../../countries/DE/sights/alte-nationalgalerie.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Historic museum building and nineteenth-century painting and sculpture, German Romanticism and French Impressionism; excludes other Nationalgalerie campuses and aggregate Museum Island. Published building point https://en.wikipedia.org/wiki/Alte_Nationalgalerie. 52.52083, 13.39806.
+- Evidence: [primary source](https://www.museumsinsel-berlin.de/en/buildings/alte-nationalgalerie/) and [additional source](https://www.visitberlin.de/en/alte-nationalgalerie), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Museum Island Berlin (DE)](../../../countries/DE/sights/museum-island.yaml) — 9.3 / 9.4 / 9.5 / 9.2 / 9.5 (93.70/100). Aggregate has greater breadth and significance.
+  - [Neues Museum (Berlin) (DE)](../../../countries/DE/sights/neues-museum.yaml) — 9.1 / 9.3 / 9.3 / 9.0 / 9.1 (91.75/100). Different archaeology and architectural restoration scope.
+  - [Pinacoteca di Brera Milan (IT)](../../../countries/IT/sights/pinacoteca-brera.yaml) — 9.0 / 9.0 / 9.2 / 8.9 / 9.0 (90.25/100). Comparable strong fine-art collection, different chronological concentration.
+  - [Thyssen-Bornemisza National Museum (ES)](../../../countries/ES/sights/thyssen-bornemisza-museum.yaml) — 9.0 / 9.0 / 9.1 / 9.1 / 9.2 (90.55/100). Thyssen spans a longer period; Alte Nationalgalerie stronger German Romantic specialization.
+- Impact 9: Temple-like building and major paintings and sculpture.
+- Uniqueness 8.9: Distinct German Romantic focus within wider European nineteenth-century art.
+- Significance 9.2: Important national art collection and historic museum architecture.
+- Experience 9: Coherent galleries with recognized European artworks.
+- Depth 9.1: Multiple artistic movements and media within defined period.
+- Categories: culture:9.4, history:9.1, architecture:9. Culture reflects art collections, history reflects nineteenth-century movements and architecture reflects museum building.
+- Computed overall: 90.25/100.
+- High-score challenge: 90+ review: institutional building history and official city tourism evidence, published point, four actual peers. No high-score exceptions.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
+
+## sight-de-mercedes-benz-museum — Mercedes-Benz Museum Stuttgart Automotive History — 2026-11-29
+
+- [YAML](../../../countries/DE/sights/mercedes-benz-museum.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Nine-level museum with automotive development, commercial vehicles and brand history; approximately 160 vehicles and over 1500 exhibits. Published GeoNames-based point https://mapcarta.com/25742608. Excludes dealership or factory tour. 48.78829, 9.23422.
+- Evidence: [primary source](https://group.mercedes-benz.com/company/tradition/museums-historical-sites/mercedes-benz-museum.html) and [additional source](https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/mercedes-benz-museum), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Musée National de l’Automobile Mulhouse Schlumpf Collection (FR)](../../../countries/FR/sights/mulhouse-automobile.yaml) — 9.4 / 9.4 / 9.3 / 9.4 / 9.4 (93.80/100). Mulhouse broader multi-brand collection; Stuttgart has exceptionally coherent brand and technology chronology.
+  - [Petersen Automotive Museum and Vault Los Angeles (US)](../../../countries/US/sights/petersen-automotive.yaml) — 9.2 / 9.3 / 9.2 / 9.3 / 9.3 (92.50/100). Petersen comparable specialist museum, Stuttgart greater early automobile heritage.
+  - [National Automobile Museum Turin (IT)](../../../countries/IT/sights/turin-automobile-museum.yaml) — 8.7 / 8.9 / 8.8 / 9.0 / 8.9 (88.35/100). Turin broad automotive history but lower existing depth benchmark.
+  - [Deutsches Museum, Munich (DE)](../../../countries/DE/sights/deutsches-museum.yaml) — 9.0 / 9.0 / 9.2 / 9.3 / 9.5 (91.35/100). Deutsches Museum broader scientific scope, less automotive specialization.
+- Impact 9.3: Large purpose-designed building and extensive historic vehicle displays.
+- Uniqueness 9.3: Chronological automotive and contemporary-history presentation with original examples.
+- Significance 9.3: Important early automobile and industrial technology heritage.
+- Experience 9.3: Two interlinked routes and varied displays support immersive visit.
+- Depth 9.3: Extensive collection across vehicle types and technological eras.
+- Categories: culture:9.4, history:9.4, family:9.3, architecture:9.2. Culture and history reflect automobile and industrial heritage, family reflects interpretive exhibitions, architecture reflects building design.
+- Computed overall: 93.00/100.
+- High-score challenge: 90+ review: manufacturer and municipal tourism corroborate scope and counts; representative map coordinates; four existing global peers. No 9.5+ scores.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
+
+## sight-de-porsche-museum — Porsche Museum Stuttgart Sports Car and Motorsport Heritage — 2026-11-29
+
+- [YAML](../../../countries/DE/sights/porsche-museum.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Purpose-built museum with more than 80 vehicles and smaller exhibits, product and motorsport history. Published coordinates https://www.outdooractive.com/en/poi/stuttgart-und-umgebung/porsche-museum/66618441/. Excludes factory tours and driving experiences. 48.834223, 9.152559.
+- Evidence: [primary source](https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/porsche-museum) and [additional source](https://www.stuttgart-tourist.de/en/a-porsche-museum), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [M24 Musée du Sport Automobile Le Mans Motorsport Museum (FR)](../../../countries/FR/sights/m24-le-mans.yaml) — 9.3 / 9.4 / 9.2 / 9.3 / 9.3 (93.05/100). Le Mans museum broader motorsport heritage across manufacturers.
+  - [Petersen Automotive Museum and Vault Los Angeles (US)](../../../countries/US/sights/petersen-automotive.yaml) — 9.2 / 9.3 / 9.2 / 9.3 / 9.3 (92.50/100). Petersen broader multi-brand automobile collection.
+  - [National Automobile Museum Turin (IT)](../../../countries/IT/sights/turin-automobile-museum.yaml) — 8.7 / 8.9 / 8.8 / 9.0 / 8.9 (88.35/100). Turin broader chronological range; Porsche stronger focused motorsport specialization.
+  - [Musée de L’Aventure Peugeot Sochaux Industrial and Automobile Heritage (FR)](../../../countries/FR/sights/aventure-peugeot.yaml) — 9.1 / 9.3 / 9.2 / 9.2 / 9.2 (91.95/100). Peugeot broader industrial development and historical product types.
+- Impact 9: Distinctive architecture and historic sports and racing cars.
+- Uniqueness 9.1: Focused engineering and motorsport chronology with recognized examples.
+- Significance 8.9: Important sports car and racing technology heritage, narrower than whole automobile history.
+- Experience 9.1: Multimedia interpretation and well-defined vehicle exhibition.
+- Depth 8.9: Substantial focused collection but smaller scope than major comprehensive museums.
+- Categories: history:9.2, culture:9.3, family:9.1, architecture:9.1. Culture and history reflect vehicle design and racing heritage; family and architecture reflect museum experience.
+- Computed overall: 90.10/100.
+- High-score challenge: Below 90 or borderline review: municipal and tourism source evidence, coordinate reference, four peers. No 9.5+.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).

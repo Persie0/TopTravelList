@@ -1,0 +1,17 @@
+id: sight-de-porsche-museum
+name: Porsche Museum Stuttgart Sports Car and Motorsport Heritage
+location:
+  country_code: DE
+  latitude: 48.834223
+  longitude: 9.152559
+scores:
+  impact: 9
+  uniqueness: 9.1
+  significance: 8.9
+  experience: 9.1
+  depth: 8.9
+  categories:
+    history: 9.2
+    culture: 9.3
+    family: 9.1
+    architecture: 9.1
