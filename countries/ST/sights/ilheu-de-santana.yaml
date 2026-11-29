@@ -1,0 +1,17 @@
+id: sight-st-ilheu-de-santana
+name: "Ilhéu de Santana and Marine Excursions"
+location:
+  country_code: ST
+  latitude: 0.24138
+  longitude: 6.75965
+scores:
+  impact: 8.3
+  uniqueness: 8.5
+  significance: 7.5
+  experience: 8.4
+  depth: 7.8
+  categories:
+    nature: 8.9
+    adventure: 8.9
+    photography: 8.8
+    wildlife: 8.5
