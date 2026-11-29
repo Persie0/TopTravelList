@@ -1,0 +1,15 @@
+id: sight-gq-moka-wildlife-center
+name: "Moka Wildlife Center Conservation Education"
+location:
+  country_code: GQ
+  latitude: 3.36
+  longitude: 8.67
+scores:
+  impact: 7.7
+  uniqueness: 8.3
+  significance: 8.9
+  experience: 7.8
+  depth: 8.0
+  categories:
+    wildlife: 9.1
+    nature: 8.9
