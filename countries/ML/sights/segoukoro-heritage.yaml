@@ -1,0 +1,16 @@
+id: sight-ml-segoukoro-heritage
+name: "Ségoukoro Historic Village and Bamana Royal Heritage"
+location:
+  country_code: ML
+  latitude: 13.3972
+  longitude: -6.3494
+scores:
+  impact: 8.1
+  uniqueness: 8.7
+  significance: 9.1
+  experience: 8.1
+  depth: 8.3
+  categories:
+    history: 9.3
+    culture: 9
+    architecture: 8.5

@@ -1,0 +1,16 @@
+id: sight-ml-bamako-photography-biennale
+name: "Rencontres de Bamako African Photography Biennale"
+location:
+  country_code: ML
+  latitude: 12.652
+  longitude: -7.998
+scores:
+  impact: 9
+  uniqueness: 9.1
+  significance: 9.4
+  experience: 9.1
+  depth: 9.2
+  categories:
+    culture: 9.6
+    photography: 9.8
+    history: 8.9

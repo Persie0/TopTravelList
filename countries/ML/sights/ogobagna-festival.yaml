@@ -1,0 +1,16 @@
+id: sight-ml-ogobagna-festival
+name: "Bamako Ogobagna Cultural Festival"
+location:
+  country_code: ML
+  latitude: 12.65
+  longitude: -8
+scores:
+  impact: 8.8
+  uniqueness: 9.1
+  significance: 9.2
+  experience: 8.9
+  depth: 8.7
+  categories:
+    culture: 9.6
+    photography: 9.2
+    history: 8.8
