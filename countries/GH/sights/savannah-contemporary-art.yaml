@@ -1,0 +1,15 @@
+id: sight-gh-savannah-contemporary-art
+name: "Savannah Centre for Contemporary Art"
+location:
+  country_code: GH
+  latitude: 9.41478
+  longitude: -0.81548
+scores:
+  impact: 8.2
+  uniqueness: 8.7
+  significance: 8.8
+  experience: 8.5
+  depth: 8.6
+  categories:
+    culture: 9.2
+    photography: 8.4

@@ -1,0 +1,15 @@
+id: sight-gh-pikworo-slave-camp
+name: "Pikworo Slave Camp"
+location:
+  country_code: GH
+  latitude: 10.96468
+  longitude: -1.11711
+scores:
+  impact: 8.3
+  uniqueness: 8.8
+  significance: 9.3
+  experience: 8.1
+  depth: 8.2
+  categories:
+    history: 9.5
+    culture: 9

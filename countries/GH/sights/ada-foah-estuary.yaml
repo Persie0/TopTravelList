@@ -1,0 +1,17 @@
+id: sight-gh-ada-foah-estuary
+name: "Ada Foah Volta River Estuary and Boat Tours"
+location:
+  country_code: GH
+  latitude: 5.783333
+  longitude: 0.633333
+scores:
+  impact: 8.7
+  uniqueness: 8.4
+  significance: 8.1
+  experience: 8.9
+  depth: 8.3
+  categories:
+    nature: 8.9
+    relaxation: 9
+    photography: 9
+    beaches: 8.5
