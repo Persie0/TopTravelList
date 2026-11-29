@@ -1,0 +1,17 @@
+id: sight-et-unity-park
+name: "Unity Park and Imperial Palace Heritage"
+location:
+  country_code: ET
+  latitude: 9.02256
+  longitude: 38.76329
+scores:
+  impact: 8.3
+  uniqueness: 8.4
+  significance: 8.7
+  experience: 8.8
+  depth: 8.5
+  categories:
+    history: 9.0
+    culture: 8.9
+    architecture: 8.8
+    family: 8.7

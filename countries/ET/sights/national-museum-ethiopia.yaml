@@ -1,0 +1,16 @@
+id: sight-et-national-museum-ethiopia
+name: "National Museum of Ethiopia"
+location:
+  country_code: ET
+  latitude: 9.0385
+  longitude: 38.7615
+scores:
+  impact: 8.4
+  uniqueness: 9.4
+  significance: 9.8
+  experience: 8.4
+  depth: 9.0
+  categories:
+    history: 9.7
+    culture: 9.2
+    family: 8.2
