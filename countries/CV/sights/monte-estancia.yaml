@@ -1,0 +1,16 @@
+id: sight-cv-monte-estancia
+name: "Monte Estância Natural Monument (Boa Vista)"
+location:
+  country_code: CV
+  latitude: 16.04667
+  longitude: -22.755
+scores:
+  impact: 8.1
+  uniqueness: 8
+  significance: 7.6
+  experience: 7.8
+  depth: 7.2
+  categories:
+    nature: 8.6
+    photography: 8.8
+    adventure: 8.3

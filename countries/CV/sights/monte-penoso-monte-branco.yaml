@@ -1,0 +1,16 @@
+id: sight-cv-monte-penoso-monte-branco
+name: "Monte Penoso and Monte Branco Protected Landscape"
+location:
+  country_code: CV
+  latitude: 15.227778
+  longitude: -23.13
+scores:
+  impact: 8
+  uniqueness: 8.1
+  significance: 8
+  experience: 8.1
+  depth: 7.5
+  categories:
+    nature: 8.7
+    photography: 8.6
+    adventure: 8.5
