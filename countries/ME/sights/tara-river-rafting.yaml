@@ -1,0 +1,16 @@
+id: sight-me-tara-river-rafting
+name: "Tara River Rafting (Montenegro section)"
+location:
+  country_code: ME
+  latitude: 43.15
+  longitude: 19.294
+scores:
+  impact: 9.0
+  uniqueness: 8.9
+  significance: 8.5
+  experience: 9.3
+  depth: 8.8
+  categories:
+    nature: 9.3
+    adventure: 9.5
+    photography: 9.2

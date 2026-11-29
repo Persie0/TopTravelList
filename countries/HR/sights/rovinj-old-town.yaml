@@ -1,0 +1,16 @@
+id: sight-hr-rovinj-old-town
+name: "Rovinj Old Town and Historic Peninsula"
+location:
+  country_code: HR
+  latitude: 45.081
+  longitude: 13.632
+scores:
+  impact: 8.9
+  uniqueness: 8.6
+  significance: 8.6
+  experience: 9.0
+  depth: 8.6
+  categories:
+    architecture: 9.1
+    photography: 9.4
+    culture: 9.0

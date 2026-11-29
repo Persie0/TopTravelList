@@ -1,0 +1,16 @@
+id: sight-hr-zadar-sea-organ
+name: "Zadar Sea Organ and Greeting to the Sun"
+location:
+  country_code: HR
+  latitude: 44.11737
+  longitude: 15.21986
+scores:
+  impact: 8.5
+  uniqueness: 9.1
+  significance: 8.0
+  experience: 8.8
+  depth: 7.7
+  categories:
+    architecture: 9.1
+    culture: 8.8
+    photography: 9.0

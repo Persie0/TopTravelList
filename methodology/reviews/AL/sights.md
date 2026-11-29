@@ -1806,3 +1806,7 @@
 - High-score challenge: Not applicable. No approved 10.
 - Evidence: No exact-site independent supporting source checked.
 - Remaining gaps: exact scope, GPS except checked component points, claim-level evidence, complete per-field peer comparisons and current access.
+
+## Pass 1073 additions
+
+- [Individual decisions](sights-pass-1073.md)

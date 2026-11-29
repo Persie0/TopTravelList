@@ -1,0 +1,16 @@
+id: sight-me-nevidio-canyon
+name: "Nevidio Canyon and Canyoning"
+location:
+  country_code: ME
+  latitude: 42.990769
+  longitude: 19.067597
+scores:
+  impact: 8.8
+  uniqueness: 8.9
+  significance: 8.3
+  experience: 9.2
+  depth: 8.3
+  categories:
+    nature: 9.2
+    adventure: 9.4
+    photography: 9.0

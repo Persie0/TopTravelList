@@ -1920,3 +1920,7 @@
 - High-score challenge: Not applicable. No approved 10.
 - Evidence: No exact-site independent source checked.
 - Remaining gaps: exact site extent, coordinates, source-level evidence and complete category-specific peer comparisons.
+
+## Pass 1073 additions
+
+- [Individual decisions](sights-pass-1073.md)

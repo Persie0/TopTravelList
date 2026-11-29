@@ -150,3 +150,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1072 — Balkans
 
 - BG, RS, XK, MK: [report](worldwide-major-omission-pass-1072.md). Eight additions including two missing North Macedonian tentative properties. Fresh screened count 85/250 upon publication. Not exhaustive.
+
+## Pass 1073 — Western Balkans
+
+- AL, ME, BA, HR: [report](worldwide-major-omission-pass-1073.md). Nine additions, all 23 inscribed property listings represented at property or component level. Fresh screened count 89/250 upon publication. Not exhaustive.
