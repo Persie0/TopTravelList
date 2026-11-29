@@ -949,3 +949,7 @@
 - Aigul-Tash remains unassessed: [Kabar](https://en.kabar.kg/news/aigul-flower-blooms-in-batken/) reports protected-area visits banned from 1 March 2026 to 1 March 2030. This is an access advisory, not a reduction of intrinsic ecological importance. Insufficient documented representative normal visitor scope to fill remaining fields.
 - Kan-i-Gut remains unassessed: [Bookit](https://bookit.kg/en/kyrgyzstan/batken/kan-i-gut) describes unprepared mine/cave passages, not a standard equipped visit. Other unresolved serial, strict reserve and archaeological visitor scopes remain unranked rather than guessed.
 - All 18 city and 46 sight core profiles screened; prior Sary-Chelek and Ala-Kul scope corrections and Kel-Suu retention preserved. Independent factual/GPS and specialist category checks remain incomplete.
+
+## Pass 1081 additions
+
+- [Individual decisions](sights-pass-1081.md)

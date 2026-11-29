@@ -935,3 +935,7 @@
 - Evidence reviewed 2026-11-28: [UNESCO glacier profile](https://whc.unesco.org/en/documents/221293) identifies the nearly 77-km glacier as the longest outside polar regions, within Tajik National Park. [NASA](https://science.nasa.gov/earth/earth-observatory/fedchenko-glacier-78967/) documents glacier morphology and retreat (search excerpt reviewed). Impact/uniqueness/nature 9.6 and photography 9.5 have strong glacier-specific rationale; significance reflects climate/water research. Depth and experience remain expedition-scale editorial estimates, not proof of an accessible route or credit for all Pamir features.
 - Qualitative comparison leads (peer YAML ratings not independently checked): Aletsch (Switzerland): smaller Alpine glacier; Perito Moreno (Argentina): concentrated glacier-front viewing; Baltoro (Pakistan): high mountain glacier with distinct scenery; Vatnajökull (Iceland): extensive ice cap rather than a single valley glacier.
 - Current I/U/S/E/D: 9.6 / 9.6 / 9.4 / 8.6 / 9.2; overall 93.70/100. All ratings retained provisionally; no coordinate or category changes. This limited review is not full international calibration or verification of current access.
+
+## Pass 1081 additions
+
+- [Individual decisions](sights-pass-1081.md)

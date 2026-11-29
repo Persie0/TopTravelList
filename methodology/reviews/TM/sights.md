@@ -795,3 +795,7 @@
 ## Follow-up: remaining gaps — 2026-11-25
 
 - All 12 city and 40 sight profiles screened. Keep the newer Kugitang tentative nomination unassessed: [UNESCO](https://whc.unesco.org/en/tentativelists/6887/) confirms scientific-permit restrictions on exceptional cave interiors, and the existing older Koytendag record already represents selected visitor features. No duplicate visitor credit. Other undocumented serial and protected-area visitor scopes remain unranked. This is targeted editorial calibration, not comprehensive independent factual or GPS verification.
+
+## Pass 1081 additions
+
+- [Individual decisions](sights-pass-1081.md)

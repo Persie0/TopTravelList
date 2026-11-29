@@ -1,0 +1,16 @@
+id: sight-ru-moscow-metro-architecture
+name: "Moscow Metro Historic Station Architecture"
+location:
+  country_code: RU
+  latitude: 55.7748
+  longitude: 37.6549
+scores:
+  impact: 9.1
+  uniqueness: 9.4
+  significance: 9.0
+  experience: 9.0
+  depth: 8.7
+  categories:
+    architecture: 9.6
+    history: 9.2
+    photography: 9.3

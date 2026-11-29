@@ -1430,3 +1430,7 @@
 ## Pass 1080 additions
 
 - [Individual decisions](sights-pass-1080.md)
+
+## Pass 1081 additions
+
+- [Individual decisions](sights-pass-1081.md)

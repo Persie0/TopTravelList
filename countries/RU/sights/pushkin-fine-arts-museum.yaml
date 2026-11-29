@@ -1,0 +1,15 @@
+id: sight-ru-pushkin-fine-arts-museum
+name: "Pushkin State Museum of Fine Arts (Main Building)"
+location:
+  country_code: RU
+  latitude: 55.7473
+  longitude: 37.6052
+scores:
+  impact: 9.0
+  uniqueness: 9.0
+  significance: 9.3
+  experience: 9.1
+  depth: 9.4
+  categories:
+    culture: 9.5
+    history: 9.4
