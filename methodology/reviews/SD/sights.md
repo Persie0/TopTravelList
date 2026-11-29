@@ -844,3 +844,44 @@
 - Assigned: nature 8.3, wildlife 7.7. The national tentative submission describes desert and semi-desert habitat and protection of rare Barbary sheep. Nature 8.3 reflects the dryland ecosystem, below Aïr and Ténéré's much broader landscape (9.7). Wildlife 7.7 recognizes the specialized fauna without assuming current population abundance or guaranteed sightings; below Aïr and Ténéré (8.0) and major savanna reserves. No closure-related deduction.
 - Sources consulted 2026-11-28 (indexed descriptions): https://whc.unesco.org/en/tentativelists/6517/. These are editorial scores, not ratings assigned by the source organizations. Qualitative peer comparisons are provisional.
 - Core scores, coordinates and other categories unchanged. No perfect score and no new null fields.
+
+
+## sight-sd-tombos-archaeological-landscape — Tombos Archaeological Landscape — 2026-11-29 (pass 887)
+
+- [YAML](../../../countries/SD/sights/tombos-archaeological-landscape.yaml) · Action: new · source-linked provisional historical/intrinsic assessment.
+- Scope and sources: Third Cataract inscriptions, historic quarry and burial landscape; group related sites, no separate quarry rating. [Research project](https://tombos.org/), [historical tour profile](https://discoversudan.de/en/travel/sudan/locations/tombos), [tourism ministry](https://mociat.gov.sd/en/archaeological-sites/). Historical visit only.
+- GPS 19.713, 30.3995: rounded representative point from [published archaeological site inventory](https://rainerebert.com/2017/08/25/archaeological-sites-in-sudan/), not entrance or current travel directions.
+- Worldwide ranking-row peers: [kerma-archaeological-site (SD)](../../../countries/SD/sights/kerma-archaeological-site.yaml); [soleb-temple (SD)](../../../countries/SD/sights/soleb-temple.yaml); [sai-island (SD)](../../../countries/SD/sights/sai-island.yaml); [pella-archaeological-site (JO)](../../../countries/JO/sights/pella-archaeological-site.yaml). Lower monumental impact than Kerma and Soleb, comparable historical significance to Sai; more focused and less interpreted than Pella. Independent peer YAML verification and broader international calibration pending; regional peers dominate.
+- I/U/S/E/D: 8.1 / 8.9 / 9.2 / 7.8 / 8.6; overall 85.25/100. Categories provisional. [FCDO](https://www.gov.uk/foreign-travel-advice/sudan) advises against all travel as of 28 November 2026.
+
+
+## sight-sd-sedeinga-archaeological-site — Sedeinga Archaeological Site — 2026-11-29 (pass 887)
+
+- [YAML](../../../countries/SD/sights/sedeinga-archaeological-site.yaml) · Action: new · source-linked provisional historical/intrinsic assessment.
+- Scope and sources: Tiye temple and later burial and settlement heritage, separate from Soleb. [Ministry](https://mociat.gov.sd/en/archaeological-sites/), [historical visitor profile](https://discoversudan.de/en/travel/sudan/locations/sedeinga). No present admission or condition verified.
+- GPS 20.5531, 30.2938: rounded representative point from [published archaeological site inventory](https://rainerebert.com/2017/08/25/archaeological-sites-in-sudan/), not entrance or current travel directions.
+- Worldwide ranking-row peers: [soleb-temple (SD)](../../../countries/SD/sights/soleb-temple.yaml); [el-kurru (SD)](../../../countries/SD/sights/el-kurru.yaml); [sai-island (SD)](../../../countries/SD/sights/sai-island.yaml); [pella-archaeological-site (JO)](../../../countries/JO/sights/pella-archaeological-site.yaml). Less intact architectural spectacle than Soleb and El-Kurru, comparable historical scope to Sai and Pella, more limited visitor interpretation. Independent peer YAML verification and broader international calibration pending; regional peers dominate.
+- I/U/S/E/D: 8 / 8.9 / 9.2 / 7.5 / 8.3; overall 84.20/100. Categories provisional. [FCDO](https://www.gov.uk/foreign-travel-advice/sudan) advises against all travel as of 28 November 2026.
+
+
+## sight-sd-sesebi-temple-town — Sesebi Temple Town — 2026-11-29 (pass 887)
+
+- [YAML](../../../countries/SD/sights/sesebi-temple-town.yaml) · Action: new · source-linked provisional historical/intrinsic assessment.
+- Scope and sources: Fortified New Kingdom temple-town, distinct from Soleb and Tombos; [ministry](https://mociat.gov.sd/en/archaeological-sites/), [historical tour profile](https://discoversudan.de/en/travel/sudan/locations/sesebi). No current access or excavation access implied.
+- GPS 20.1102, 30.54197: rounded representative point from [published archaeological site inventory](https://rainerebert.com/2017/08/25/archaeological-sites-in-sudan/), not entrance or current travel directions.
+- Worldwide ranking-row peers: [soleb-temple (SD)](../../../countries/SD/sights/soleb-temple.yaml); [kerma-archaeological-site (SD)](../../../countries/SD/sights/kerma-archaeological-site.yaml); [pella-archaeological-site (JO)](../../../countries/JO/sights/pella-archaeological-site.yaml); [sanam (SD)](../../../countries/SD/sights/sanam.yaml). Below Soleb and Kerma for surviving architecture and scope, comparable to Pella and Sanam but more limited interpretation. Independent peer YAML verification and broader international calibration pending; regional peers dominate.
+- I/U/S/E/D: 7.8 / 8.6 / 9 / 7.5 / 8; overall 82.15/100. Categories provisional. [FCDO](https://www.gov.uk/foreign-travel-advice/sudan) advises against all travel as of 28 November 2026.
+
+
+## sight-sd-wad-ben-naga — Wad Ben Naga Archaeological Site — 2026-11-29 (pass 887)
+
+- [YAML](../../../countries/SD/sights/wad-ben-naga.yaml) · Action: new · source-linked provisional historical/intrinsic assessment.
+- Scope and sources: Separate Meroitic urban site, palace and temple remains; [Czech National Museum research](https://www.nm.cz/en/non-periodical-publications/wad-ben-naga-report-i-an-introduction-to-the-site), [historical tour profile](https://discoversudan.de/en/travel/sudan/locations/wad-ban-naga), [ministry](https://mociat.gov.sd/en/tourism-in-sudan/). Not an additional UNESCO component; no current access implied.
+- GPS 16.511, 33.1128: rounded representative point from [published archaeological site inventory](https://rainerebert.com/2017/08/25/archaeological-sites-in-sudan/), not entrance or current travel directions.
+- Worldwide ranking-row peers: [meroe-royal-city (SD)](../../../countries/SD/sights/meroe-royal-city.yaml); [musawwarat-es-sufra (SD)](../../../countries/SD/sights/musawwarat-es-sufra.yaml); [sanam (SD)](../../../countries/SD/sights/sanam.yaml); [pella-archaeological-site (JO)](../../../countries/JO/sights/pella-archaeological-site.yaml). Below Meroe Royal City and Musawwarat in monumental visitor scope; historical significance comparable to Sanam and Pella, lower organized interpretation. Independent peer YAML verification and broader international calibration pending; regional peers dominate.
+- I/U/S/E/D: 7.9 / 8.7 / 9.2 / 7.5 / 8.5; overall 83.60/100. Categories provisional. [FCDO](https://www.gov.uk/foreign-travel-advice/sudan) advises against all travel as of 28 November 2026.
+
+
+## National Museum of Sudan — wartime status correction (pass 887)
+
+[UNESCO emergency safeguarding assessment](https://www.unesco.org/en/culture-emergencies/heritage-emergency-fund/urgent-safeguarding-response-damaged-collections-sudan-national-museum) confirms severe gallery damage, systematic looting and infrastructure collapse. [2026 digital heritage research](https://www.cambridge.org/core/journals/antiquity/article/digitally-preserving-sudans-cultural-heritage/3F5A63ADF0FD10F7D1A6853BECB7CF3B) documents virtual preservation of lost or looted exhibits. Retain existing historical/intrinsic score provisionally, explicitly relabel in YAML and ranking; no claim that collection is intact, open or restored. Current experience not assessed; independent recalibration after condition assessment pending.

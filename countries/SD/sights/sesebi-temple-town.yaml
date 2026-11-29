@@ -1,0 +1,16 @@
+id: sight-sd-sesebi-temple-town
+name: "Sesebi Temple Town"
+location:
+  country_code: SD
+  latitude: 20.1102
+  longitude: 30.54197
+scores:
+  impact: 7.8
+  uniqueness: 8.6
+  significance: 9.0
+  experience: 7.5
+  depth: 8.0
+  categories:
+    history: 9.1
+    architecture: 8.5
+    photography: 8.2

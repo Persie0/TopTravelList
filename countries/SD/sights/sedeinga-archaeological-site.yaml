@@ -1,0 +1,16 @@
+id: sight-sd-sedeinga-archaeological-site
+name: "Sedeinga Archaeological Site"
+location:
+  country_code: SD
+  latitude: 20.5531
+  longitude: 30.2938
+scores:
+  impact: 8.0
+  uniqueness: 8.9
+  significance: 9.2
+  experience: 7.5
+  depth: 8.3
+  categories:
+    history: 9.3
+    architecture: 8.6
+    photography: 8.5
