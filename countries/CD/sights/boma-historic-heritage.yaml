@@ -1,0 +1,16 @@
+id: sight-cd-boma-historic-heritage
+name: "Boma Historic Centre and Colonial Heritage Circuit"
+location:
+  country_code: CD
+  latitude: -5.85
+  longitude: 13.05
+scores:
+  impact: 8.2
+  uniqueness: 8.5
+  significance: 9.0
+  experience: 8.0
+  depth: 8.2
+  categories:
+    history: 9.4
+    architecture: 8.8
+    culture: 8.7

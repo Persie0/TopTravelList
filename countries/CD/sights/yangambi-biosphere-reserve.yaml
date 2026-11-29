@@ -1,0 +1,16 @@
+id: sight-cd-yangambi-biosphere-reserve
+name: "Yangambi Biosphere Reserve and Botanical Research Heritage"
+location:
+  country_code: CD
+  latitude: 0.8
+  longitude: 24.48
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 9.1
+  experience: 7.7
+  depth: 8.6
+  categories:
+    nature: 9.3
+    history: 8.8
+    wildlife: 9.0
