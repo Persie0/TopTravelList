@@ -1,0 +1,17 @@
+id: sight-st-barco-do-arroz-wreck-diving
+name: "Barco do Arroz Shipwreck Diving"
+location:
+  country_code: ST
+  latitude: 0.33654
+  longitude: 6.72732
+scores:
+  impact: 7.6
+  uniqueness: 8.2
+  significance: 7.2
+  experience: 8.3
+  depth: 7.2
+  categories:
+    adventure: 8.7
+    photography: 8.4
+    history: 8.1
+    nature: 7.9
