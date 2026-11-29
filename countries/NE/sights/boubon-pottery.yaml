@@ -1,0 +1,16 @@
+id: sight-ne-boubon-pottery
+name: "Boubon Traditional Pottery Village"
+location:
+  country_code: NE
+  latitude: 13.6026
+  longitude: 1.92737
+scores:
+  impact: 7.6
+  uniqueness: 8.4
+  significance: 8.2
+  experience: 8.1
+  depth: 7.8
+  categories:
+    culture: 8.9
+    photography: 8.2
+    history: 8
