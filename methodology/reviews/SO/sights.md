@@ -414,3 +414,44 @@
 
 [UNESCO country inventory](https://whc.unesco.org/en/statesparties/so) lists zero inscribed and three tentative properties; all three represented. Laas Geel is not on this official list despite promotional claims. Additional rock art (Dhagah Nabi Galay, Karin Hagane, Haadh, Jilib Rihin), historic Zeila sites, southern heritage and coastal islands remain research backlog; no exhaustive inventory claimed.
 
+
+
+## sight-so-hargeysa-international-book-fair — Hargeysa International Book Fair — 2026-11-29 (pass 894)
+
+- [YAML](../../../countries/SO/sights/hargeysa-international-book-fair.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: Distinct annual literary festival. [Organizer](https://www.hargeysabookfair.com/), [2026 opening report](https://www.geeska.com/en/hargeisa-book-fair-opens-eswatini-guest-country), [programme history](https://www.hargeysaculturalcenter.org/hargeysa-international-book-fair/), [venue reference](https://somalia.worldplaces.me/view-place/25570852-hargeysa-cultural-center.html). 19th edition opened July 25 2026; no future schedule or access assurance.
+- Coordinates 9.55502, 44.04941: representative point, not visitor access instructions.
+- Comparison anchors: [derik-cultural-festival (SS)](../../../countries/SS/sights/derik-cultural-festival.yaml); [juba-film-festival (SS)](../../../countries/SS/sights/juba-film-festival.yaml); [maitisong-festival (BW)](../../../countries/BW/sights/maitisong-festival.yaml); [mtn-bushfire-festival (SZ)](../../../countries/SZ/sights/mtn-bushfire-festival.yaml). More established international literary programme than Derik and Juba Film Festival; comparable to Maitisong and Bushfire in cultural prominence, less varied entertainment scope. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.5 / 8.9 / 9.1 / 8.6 / 8.9; overall 87.75/100. Current safety and access not assessed.
+
+
+## sight-so-hargeysa-cultural-centre — Hargeysa Cultural Centre — 2026-11-29 (pass 894)
+
+- [YAML](../../../countries/SO/sights/hargeysa-cultural-centre.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: Permanent institution since 2014; ordinary public programmes distinct from annual book fair. [Institution](https://www.hargeysaculturalcenter.org/about-us/), [November 2026 programme](https://www.hargeysaculturalcenter.org/), [mapped venue](https://mapcarta.com/N4901743423), [coordinate reference](https://somalia.worldplaces.me/view-place/25570852-hargeysa-cultural-center.html). No present opening or admission guarantee.
+- Coordinates 9.55502, 44.04941: representative point, not visitor access instructions.
+- Comparison anchors: [nyakuron-cultural-centre (SS)](../../../countries/SS/sights/nyakuron-cultural-centre.yaml); [yebo-contemporary-art-gallery (SZ)](../../../countries/SZ/sights/yebo-contemporary-art-gallery.yaml); [northern-red-sea-regional-museum (ER)](../../../countries/ER/sights/northern-red-sea-regional-museum.yaml); [botswana-national-museum (BW)](../../../countries/BW/sights/botswana-national-museum.yaml). Broader recurring public arts programme than Nyakuron, more educational breadth than Yebo, narrower collection scope than regional museum. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.4 / 8.2 / 8.6 / 8.1 / 8.3; overall 80.35/100. Current safety and access not assessed.
+
+
+## sight-so-national-theatre-somalia — National Theatre of Somalia (Mogadishu) — 2026-11-29 (pass 894)
+
+- [YAML](../../../countries/SO/sights/national-theatre-somalia.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: Historic theatre restored and reopened 2020, public film screenings documented 2021. [UN Somalia](https://somalia.un.org/en/88366-somalia%E2%80%99s-national-theatre-rebuilt-renovated-and-helping-renew-rich-cultural-sector), [VOA](https://www.voanews.com/amp/somalia-national-theater-reopens-for-screening-after-three-decades-/6243177.html), [2026 ministry rehabilitation announcement](https://mail.moi.gov.so/news-detail.php?slug=the-minister-of-information-inspects-the-national-theatre-and-praises-the-role-of-national-artists-in-public-awareness), [representative location](https://somalia.worldplaces.me/places-in-mogadishu/59132680-national-theatre-of-somalia.html). Current programme and access unknown; no credit for future modernization.
+- Coordinates 2.03817, 45.33999: representative point, not visitor access instructions.
+- Comparison anchors: [nyakuron-cultural-centre (SS)](../../../countries/SS/sights/nyakuron-cultural-centre.yaml); [maitisong-festival (BW)](../../../countries/BW/sights/maitisong-festival.yaml); [national-arts-festival (ZA)](../../../countries/ZA/sights/national-arts-festival.yaml); [juba-film-festival (SS)](../../../countries/SS/sights/juba-film-festival.yaml). Greater national historical role than Nyakuron, less documented current programming than Maitisong or Makhanda; distinct performing arts institution rather than seasonal film festival. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.8 / 8.5 / 9 / 7.8 / 8.2; overall 82.55/100. Current safety and access not assessed.
+
+
+## sight-so-mogadishu-historic-quarters — Mogadishu Historic Quarters (Hamar Weyne and Shangani) — 2026-11-29 (pass 894)
+
+- [YAML](../../../countries/SO/sights/mogadishu-historic-quarters.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: Medieval coral-stone architectural heritage and historic quarters; group historic mosques, exclude existing Secondo-Lido lighthouse. [Archnet](https://next.archnet.org/sites/3781), [2026 architectural field account](https://www.dailysabah.com/arts/reviving-somalias-vanishing-past-mogadishus-sacred-heritage/news), [heritage documentation](https://soliaheritage.org/), [representative mosque-area reference](https://dhaxalreeb.org/heritage-map/mosque-of-fakr-ad-din). Historical/intrinsic scope, damaged and threatened heritage, no current visit or interior access asserted.
+- Coordinates 2.0333, 45.3405: representative point, not visitor access instructions.
+- Comparison anchors: [massawa-old-town (ER)](../../../countries/ER/sights/massawa-old-town.yaml); [harar-jugol (ET)](../../../countries/ET/sights/harar-jugol.yaml); [old-berbera (SO)](../../../countries/SO/sights/old-berbera.yaml); [as-salt-historic-core (JO)](../../../countries/JO/sights/as-salt-historic-core.yaml). Comparable historic Islamic architecture to Massawa and Harar; greater historical breadth than Old Berbera, less intact interpreted experience than As-Salt. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.3 / 9 / 9.3 / 7.4 / 8.5; overall 85.60/100. Current safety and access not assessed.
+
+
+## Pass 894 reconciliation
+
+Existing SO classification retained, including Somaliland-administered locations without implying common administration. [UNESCO register](https://whc.unesco.org/en/statesparties/so) consulted; no new inscription claimed. [UNESCO museum recovery](https://www.unesco.org/en/node/195122?hub=195868) distinguishes restored building and collection rebuilding; verify actual exhibition scope before revising existing museum rating. [FCDO](https://www.gov.uk/foreign-travel-advice/somalia) and [Australia](https://www.smartraveller.gov.au/destinations/africa/somalia) warn against travel; no current visitor safety assessed. Existing scores unchanged. Saryan Museum, Zeila, coastal historic settlements, Mogadishu Book Fair and other candidate rock art sites remain for next review.

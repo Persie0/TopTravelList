@@ -1,0 +1,15 @@
+id: sight-so-hargeysa-international-book-fair
+name: "Hargeysa International Book Fair"
+location:
+  country_code: SO
+  latitude: 9.55502
+  longitude: 44.04941
+scores:
+  impact: 8.5
+  uniqueness: 8.9
+  significance: 9.1
+  experience: 8.6
+  depth: 8.9
+  categories:
+    culture: 9.4
+    history: 8.6

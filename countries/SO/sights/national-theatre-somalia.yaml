@@ -1,0 +1,16 @@
+id: sight-so-national-theatre-somalia
+name: "National Theatre of Somalia (Mogadishu)"
+location:
+  country_code: SO
+  latitude: 2.03817
+  longitude: 45.33999
+scores:
+  impact: 7.8
+  uniqueness: 8.5
+  significance: 9.0
+  experience: 7.8
+  depth: 8.2
+  categories:
+    culture: 9.2
+    history: 9.0
+    architecture: 8.3
