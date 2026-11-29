@@ -1,0 +1,16 @@
+id: sight-ma-sidi-ifni-art-deco-quarter
+name: "Sidi Ifni Art Deco Quarter"
+location:
+  country_code: MA
+  latitude: 29.3797
+  longitude: -10.173
+scores:
+  impact: 8.0
+  uniqueness: 8.7
+  significance: 8.5
+  experience: 8.1
+  depth: 8.1
+  categories:
+    architecture: 9.0
+    history: 8.8
+    photography: 8.6
