@@ -1,0 +1,16 @@
+id: sight-it-villa-jovis
+name: "Villa Jovis Archaeological Site, Capri"
+location:
+  country_code: IT
+  latitude: 40.55812
+  longitude: 14.26232
+scores:
+  impact: 8.8
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 8.5
+  depth: 8.3
+  categories:
+    history: 9.2
+    architecture: 8.8
+    photography: 9.1

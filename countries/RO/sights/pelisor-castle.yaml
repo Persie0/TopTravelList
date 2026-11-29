@@ -1,0 +1,17 @@
+id: sight-ro-pelisor-castle
+name: "Pelișor Castle"
+location:
+  country_code: RO
+  latitude: 45.36046
+  longitude: 25.53908
+scores:
+  impact: 8.6
+  uniqueness: 8.5
+  significance: 8.4
+  experience: 8.6
+  depth: 8.1
+  categories:
+    architecture: 8.9
+    history: 8.7
+    culture: 8.7
+    photography: 8.6

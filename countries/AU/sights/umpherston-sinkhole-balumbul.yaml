@@ -1,0 +1,16 @@
+id: sight-au-umpherston-sinkhole-balumbul
+name: "Umpherston Sinkhole / Balumbul"
+location:
+  country_code: AU
+  latitude: -37.8388
+  longitude: 140.80852
+scores:
+  impact: 8.5
+  uniqueness: 8.6
+  significance: 7.6
+  experience: 8.4
+  depth: 7.3
+  categories:
+    nature: 8.5
+    photography: 9.0
+    relaxation: 8.2
