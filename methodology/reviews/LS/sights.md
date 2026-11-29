@@ -813,3 +813,39 @@
 - GPS -29.869, 28.051: representative point.
 - Worldwide ranking-row peers: [tamarind-falls-seven-cascades (MU)](../../../countries/MU/sights/tamarind-falls-seven-cascades.yaml); [batoka-gorge-rafting (ZM)](../../../countries/ZM/sights/batoka-gorge-rafting.yaml); [moremi-gorge (BW)](../../../countries/BW/sights/moremi-gorge.yaml); [liechtensteinklamm (AT)](../../../countries/AT/sights/liechtensteinklamm.yaml). Uniqueness +0.1, experience +0.2, depth +0.3 recognize documented distinctive adventure, category adventure +0.2; less canyoning breadth than Tamarind Falls and Batoka Gorge, greater vertical spectacle than Moremi and Liechtensteinklamm. Adventure 9.5 is exceptional, not world benchmark 10; supported by documented commercial 204 m single-drop scope, below Batoka's 9.9 and Tamarind's 9.7. Independent peer YAML verification pending.
 - I/U/S/E/D: 9.6 / 9.3 / 7.6 / 9.3 / 8; overall 89.20/100. Categories provisional.
+
+
+## sight-ls-lesotho-sky-mountain-bike-stage-race — Lesotho Sky Mountain Bike Stage Race — 2026-11-29 (pass 883)
+
+- [YAML](../../../countries/LS/sights/lesotho-sky-mountain-bike-stage-race.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Recurring high-altitude cycling event, not ordinary Malealea hiking or pony trekking. [Organizer history](https://www.skyadventures.net/), [official 2027 programme](https://www.skyadventures.net/lesotho-sky/) confirms 14–16 October 2027; [entry listing](https://bikehub.co.za/events/1804-lesotho-sky-2026) carries outdated 2026 title but 2027 dates and Malealea Lodge; [mapped lodge](https://mapcarta.com/W159396868) used as representative historical/event-listing proxy, not confirmed 2027 start. 2026 occurrence not established. Current three-day format, not historical six-day UCI format.
+- GPS -29.82789, 27.60024: representative point.
+- Worldwide ranking-row peers: [cape-epic (ZA)](../../../countries/ZA/sights/cape-epic.yaml); [khawa-dune-challenge (BW)](../../../countries/BW/sights/khawa-dune-challenge.yaml); [makgadikgadi-epic (BW)](../../../countries/BW/sights/makgadikgadi-epic.yaml); [roof-of-africa-hard-enduro (LS)](../../../countries/LS/sights/roof-of-africa-hard-enduro.yaml). Below Cape Epic for competition scale and international significance; comparable to Khawa and Makgadikgadi in specialist adventure, less historical standing than Roof of Africa. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.5 / 8.9 / 8.5 / 8.8 / 8.7; overall 86.65/100. Categories provisional.
+
+
+## sight-ls-mount-moorosi-historic-battlefield — Mount Moorosi Historic Battlefield — 2026-11-29 (pass 883)
+
+- [YAML](../../../countries/LS/sights/mount-moorosi-historic-battlefield.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Historic mountain fortress and Senqu landscape, not Tsatsane rock paintings or whole Quthing valley. [Tourism authority](https://www.visitlesotho.org.ls/explore/places-to-visit/mount-moorosi), [national route](https://www.visitlesotho.org.ls/place-to-visit/quthing-valley-4x4), [historical context](https://seelesotho.com/south-west-lesotho/), [mapped summit coordinates](https://en.wikipedia.org/wiki/Mount_Moorosi). No guaranteed guide, summit access or intact fortifications.
+- GPS -30.27861, 27.87222: representative point.
+- Worldwide ranking-row peers: [thaba-bosiu-national-monument (LS)](../../../countries/LS/sights/thaba-bosiu-national-monument.yaml); [domboshaba-ruins (BW)](../../../countries/BW/sights/domboshaba-ruins.yaml); [mahamba-gorge (SZ)](../../../countries/SZ/sights/mahamba-gorge.yaml); [moremi-gorge (BW)](../../../countries/BW/sights/moremi-gorge.yaml). Below Thaba Bosiu and Domboshaba in documented heritage breadth, comparable landscape to Mahamba and Moremi but stronger specific historical significance. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.9 / 8.3 / 8.8 / 7.7 / 7.6; overall 81.20/100. Categories provisional.
+
+
+## sight-ls-ketane-falls — Ketane Falls — 2026-11-29 (pass 883)
+
+- [YAML](../../../countries/LS/sights/ketane-falls.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Distinct waterfall west of Maletsunyane, [national tourism authority](https://www.visitlesotho.org.ls/discover-the-hidden-beauty-of-ketane-waterfall-lesothos-secret-gem), [mapped waterfall](https://mapcarta.com/14211268), [GeoNames](https://www.geonames.org/932795). Waterfall coordinate not access route; no height claim or guaranteed guided excursion, current tourism page intermittently unavailable.
+- GPS -29.88214, 27.90764: representative point.
+- Worldwide ranking-row peers: [maletsunyane-falls (LS)](../../../countries/LS/sights/maletsunyane-falls.yaml); [tamarind-falls-seven-cascades (MU)](../../../countries/MU/sights/tamarind-falls-seven-cascades.yaml); [chamarel-waterfall (MU)](../../../countries/MU/sights/chamarel-waterfall.yaml); [mantenga-falls (SZ)](../../../countries/SZ/sights/mantenga-falls.yaml). Lower scale and organized adventure than Maletsunyane and Tamarind, similar focused landscape to Chamarel and Mantenga with less developed visitor access. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.4 / 8.1 / 6.9 / 7.7 / 7; overall 77.80/100. Categories provisional.
+
+
+## sight-ls-tsikoane-dinosaur-footprints — Tsikoane Dinosaur Footprints — 2026-11-29 (pass 883)
+
+- [YAML](../../../countries/LS/sights/tsikoane-dinosaur-footprints.yaml) · Action: new · source-linked provisional.
+- Scope and sources: Distinct mountainside track locality south of Leribe, [scientific literature](https://doi.org/10.1080/08912963.2022.2117042) confirms historical site references, [2025 review](https://link.springer.com/article/10.1007/s12371-025-01191-5), [visitor guide](https://www.lonelyplanet.com/points-of-interest/tsikoane-village-dinosaur-footprints/1510955), [mapped mountain proxy](https://mapcarta.com/14209574). No precise fossil panel location or species identification; local access unverified.
+- GPS -28.91121, 28.01121: representative point.
+- Worldwide ranking-row peers: [quthing-dinosaur-footprints (LS)](../../../countries/LS/sights/quthing-dinosaur-footprints.yaml); [subeng-dinosaur-footprints (LS)](../../../countries/LS/sights/subeng-dinosaur-footprints.yaml); [morija-dinosaur-footprints (LS)](../../../countries/LS/sights/morija-dinosaur-footprints.yaml); [karoo-national-park (ZA)](../../../countries/ZA/sights/karoo-national-park.yaml). Comparable to Quthing and Subeng, greater documented breadth than Morija's current rating but less developed interpretation than Karoo National Park. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.5 / 8.5 / 8.3 / 7.5 / 7.1; overall 78.70/100. Categories provisional.
