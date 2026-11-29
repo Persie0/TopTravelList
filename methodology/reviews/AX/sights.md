@@ -399,3 +399,7 @@ No numerical score or evidence-status changes made by this pass.
 - Final decision: provisional worldwide V2 assessment of specified visitor scope.
 - Earlier decision: none.
 - Verification still needed: independent source, coordinate and visitor scope checks.
+
+## Pass 1069 additions
+
+- [Individual decisions](sights-pass-1069.md)

@@ -777,3 +777,7 @@
 - Station-specific worldwide comparison: [Tartu Observatory (EE)](../../../countries/EE/sights/tartu-observatory.yaml) 7.7/8.7/9.1/8.0/7.7, stronger scientific interpretation and building; [Simuna (EE)](../../../countries/EE/sights/simuna-struve-station.yaml) 6.7/8.0/8.6/null/null and [Võivere (EE)](../../../countries/EE/sights/voivere-struve-station.yaml) 6.8/8.0/8.6/null/null, directly comparable partial profiles, visitor scores not assumed; [Sé Cathedral ruins (CV)](../../../countries/CV/sights/se-cathedral-ruins-cidade-velha.yaml) 7.2/8.1/8.6/7.6/6.0, comparable limited-depth heritage stop but more visible fabric; [Aqaba Fort (JO)](../../../countries/JO/sights/aqaba-fort.yaml) 7.2/7.4/8.1/7.5/6.9, more substantial built visitor experience. No credit for distant stations. Coordinates and category scores retained.
 
 All 18 settlement and 38 sight core profiles screened. Remaining category-specific and factual/GPS verification still required; these are provisional editorial assessments. No scoring weight or perfect-score changes.
+
+## Pass 1069 additions
+
+- [Individual decisions](sights-pass-1069.md)

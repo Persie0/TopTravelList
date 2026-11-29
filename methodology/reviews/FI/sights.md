@@ -1109,3 +1109,7 @@ Compare each against current [Villa Tugendhat (CZ)](../../../countries/CZ/sights
 ## Pass 1068 additions
 
 - [Individual decisions](sights-pass-1068.md)
+
+## Pass 1069 additions
+
+- [Individual decisions](sights-pass-1069.md)

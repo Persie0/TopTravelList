@@ -753,3 +753,7 @@ Action: assess; **source-linked-unverified** editorial scores. [UNESCO component
 Current worldwide peers for each: [Jēkabpils (LV)](../../../countries/LV/sights/jekabpils-struve-station.yaml) 6.7/8.0/8.6/7.0/5.8, equivalent marker-scale heritage; [Sestu-kalns (LV)](../../../countries/LV/sights/sestu-kalns-struve-station.yaml) 6.9/8.1/8.6/7.1/6.0, similar hill visit; [Tartu Observatory (EE)](../../../countries/EE/sights/tartu-observatory.yaml) 7.7/8.7/9.1/8.0/7.7, broader museum and scientific heritage; [Sé Cathedral ruins (CV)](../../../countries/CV/sights/se-cathedral-ruins-cidade-velha.yaml) 7.2/8.1/8.6/7.6/6.0, compact heritage with more visible fabric. No credit for the whole international arc, no change to significance or categories. Coordinates retained as UNESCO representative points, not entrances.
 
 All 18 city and 37 sight core vectors screened. Further independent factual, category-specific and high-score calibration remains outstanding. No weights or perfect-score changes.
+
+## Pass 1069 additions
+
+- [Individual decisions](sights-pass-1069.md)

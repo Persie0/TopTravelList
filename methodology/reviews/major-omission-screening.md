@@ -134,3 +134,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1068 — Nordic and Arctic
 
 - IS, NO, SJ follow-up; DK, SE, FI fresh UNESCO inventory and short experience screen: [report](worldwide-major-omission-pass-1068.md). Seven additions. Fresh screened count 69/250 upon publication. Not exhaustive.
+
+## Pass 1069 — Baltic and Nordic follow-up
+
+- DK, FI follow-up; AX, EE, LV, LT fresh short screening: [report](worldwide-major-omission-pass-1069.md). Nine additions. Fresh screened count 73/250 upon publication. Not exhaustive.

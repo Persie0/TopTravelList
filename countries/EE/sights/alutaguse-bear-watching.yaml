@@ -1,0 +1,16 @@
+id: sight-ee-alutaguse-bear-watching
+name: "Alutaguse Brown Bear Watching"
+location:
+  country_code: EE
+  latitude: 59.1
+  longitude: 27.5
+scores:
+  impact: 8.6
+  uniqueness: 8.6
+  significance: 8.3
+  experience: 8.9
+  depth: 8.0
+  categories:
+    wildlife: 9.2
+    nature: 8.9
+    photography: 9.1

@@ -1,0 +1,16 @@
+id: sight-dk-ribe-viking-centre
+name: "Ribe Viking Centre Living History Museum"
+location:
+  country_code: DK
+  latitude: 55.310688
+  longitude: 8.768137
+scores:
+  impact: 8.4
+  uniqueness: 8.6
+  significance: 8.6
+  experience: 9.0
+  depth: 8.6
+  categories:
+    history: 9.1
+    culture: 9.0
+    family: 9.2

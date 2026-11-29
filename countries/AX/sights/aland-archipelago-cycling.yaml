@@ -1,0 +1,16 @@
+id: sight-ax-aland-archipelago-cycling
+name: "Åland Archipelago Cycling and Ferry Trail"
+location:
+  country_code: AX
+  latitude: 60.03
+  longitude: 20.389
+scores:
+  impact: 8.4
+  uniqueness: 8.5
+  significance: 8.0
+  experience: 8.9
+  depth: 9.0
+  categories:
+    nature: 8.9
+    adventure: 8.9
+    relaxation: 9.0

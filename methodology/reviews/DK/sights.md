@@ -883,3 +883,7 @@ All ten Danish mainland inscribed properties and four tentative nominations repr
 ## Pass 1068 additions
 
 - [Individual decisions](sights-pass-1068.md)
+
+## Pass 1069 additions
+
+- [Individual decisions](sights-pass-1069.md)

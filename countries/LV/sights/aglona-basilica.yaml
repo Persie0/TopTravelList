@@ -1,0 +1,16 @@
+id: sight-lv-aglona-basilica
+name: "Aglona Basilica and Pilgrimage Shrine"
+location:
+  country_code: LV
+  latitude: 56.126
+  longitude: 27.015
+scores:
+  impact: 8.3
+  uniqueness: 8.4
+  significance: 9.0
+  experience: 8.5
+  depth: 8.2
+  categories:
+    architecture: 8.9
+    history: 9.0
+    culture: 9.1

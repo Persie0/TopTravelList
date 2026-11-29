@@ -1,0 +1,16 @@
+id: sight-lt-devils-museum
+name: "Kaunas Devils' Museum"
+location:
+  country_code: LT
+  latitude: 54.90088
+  longitude: 23.91057
+scores:
+  impact: 8.0
+  uniqueness: 9.0
+  significance: 8.4
+  experience: 8.4
+  depth: 8.0
+  categories:
+    culture: 9.0
+    history: 8.5
+    family: 8.4

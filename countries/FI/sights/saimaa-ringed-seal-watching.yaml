@@ -1,0 +1,16 @@
+id: sight-fi-saimaa-ringed-seal-watching
+name: "Lake Saimaa Ringed Seal Watching"
+location:
+  country_code: FI
+  latitude: 62.12
+  longitude: 28.5
+scores:
+  impact: 8.8
+  uniqueness: 9.4
+  significance: 9.0
+  experience: 8.8
+  depth: 8.3
+  categories:
+    wildlife: 9.5
+    nature: 9.2
+    photography: 9.0

@@ -841,3 +841,7 @@
 - High-score challenge: Not applicable. No approved 10.
 - Evidence: No site-specific source checked.
 - Verification still needed: site-specific corroboration, public access, category calibration and exact GPS except specified UNESCO reference coordinates.
+
+## Pass 1069 additions
+
+- [Individual decisions](sights-pass-1069.md)
