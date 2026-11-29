@@ -1,0 +1,16 @@
+id: sight-ne-temet-dunes
+name: "Témet Dunes and Gréboun Mountain Desert Scenery"
+location:
+  country_code: NE
+  latitude: 19.96389
+  longitude: 8.65417
+scores:
+  impact: 9.5
+  uniqueness: 9.3
+  significance: 8.8
+  experience: 8.8
+  depth: 8.5
+  categories:
+    nature: 9.6
+    photography: 9.8
+    adventure: 9.3
