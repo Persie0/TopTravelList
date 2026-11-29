@@ -1,0 +1,17 @@
+id: sight-qa-al-shaheen-whale-shark-boat-encounters
+name: Al Shaheen Whale Shark Boat Encounters
+location:
+  country_code: QA
+  latitude: 26.5806
+  longitude: 51.8931
+scores:
+  impact: 9.5
+  uniqueness: 9.5
+  significance: 9.2
+  experience: 9
+  depth: 8.4
+  categories:
+    wildlife: 9.5
+    nature: 9.4
+    photography: 9.2
+    adventure: 8.9

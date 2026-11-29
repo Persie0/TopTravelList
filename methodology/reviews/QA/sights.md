@@ -1388,3 +1388,24 @@ Peer links and dimensions matched to current ranking rows; individual YAML check
 - Approved 10 registry: none.
 - Final decision: provisional independent-scope V2 editorial assessment; earlier decision: none.
 - Verification still needed: independent corroboration and current access.
+
+## sight-qa-al-shaheen-whale-shark-boat-encounters — Al Shaheen Whale Shark Boat Encounters — 2026-11-29
+
+- [YAML](../../../countries/QA/sights/al-shaheen-whale-shark-boat-encounters.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Seasonal boat-based observation of whale shark feeding aggregations offshore, not swimming, touching or feeding sharks. Approximate aggregation reference from Regional Whale Shark Conservation Centre 2023 annual report https://www.researchgate.net/publication/399563094_Regional_Whale_Shark_Conservation_Centre; sightings and exact boat routes vary. 26.5806, 51.8931.
+- Evidence: [primary source](https://visitqatar.com/intl-en/about-qatar/wildlife/whale-sharks) and [additional source](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0058255), source links for named scope and representative location; Tourism and cultural authority sources and marine research linked; map precision limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Dominica Sperm Whale Reserve Watching and Authorized In-Water Encounters (DM)](../../../countries/DM/sights/sperm-whale-encounters.yaml) — 9.8 / 9.8 / 9.5 / 9.7 / 9.3 (96.75/100). Greater immersion and broader expedition depth.
+  - [Arta Beach and Whale Shark Encounters (DJ)](../../../countries/DJ/sights/arta-beach.yaml) — 9.0 / 9.0 / 8.7 / 9.2 / 8.2 (88.90/100). Same species but different encounter setting and scale.
+  - [Samaná Bay Humpback Whale Watching (DO)](../../../countries/DO/sights/samana-bay-whale-watching.yaml) — 9.5 / 9.2 / 9.2 / 9.2 / 8.2 (91.90/100). Comparable boat-based seasonal marine wildlife phenomenon.
+  - [Darwin and Wolf Islands Liveaboard Diving Circuit (EC)](../../../countries/EC/sights/darwin-wolf-liveaboard-diving.yaml) — 9.6 / 9.7 / 9.3 / 8.9 / 9.1 (94.10/100). Exceptional broader diving ecosystem and species diversity.
+- Impact 9.5: Potential observation of numerous large whale sharks feeding together creates exceptional visual impact.
+- Uniqueness 9.5: Research documents a major aggregation with unusual mature-animal composition.
+- Significance 9.2: Internationally important feeding habitat supports strong conservation and scientific significance.
+- Experience 9: Expert-guided boat observation provides a meaningful encounter without claiming in-water access.
+- Depth 8.4: A focused seasonal wildlife excursion offers substantive but bounded discovery.
+- Categories: wildlife:9.5, nature:9.4, photography:9.2, adventure:8.9. Wildlife and nature reflect the major feeding aggregation; photography potential observations; adventure offshore boat journey.
+- Computed overall: 92.55/100.
+- High-score challenge: Impact, uniqueness and wildlife 9.5 reflect the documented concentration of whale sharks, not a guaranteed encounter or current access. Dominica offers more immersive in-water experiences; no 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1112](../worldwide-major-omission-pass-1112.md).

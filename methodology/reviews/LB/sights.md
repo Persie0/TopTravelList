@@ -743,3 +743,24 @@ These are intrinsic long-term ratings, not current opening or safety advice. [FC
 - Current peers: [Cricova (MD)](../../../countries/MD/sights/cricova-underground-wine-cellars.yaml) 8.7/9.1/8.6/8.8/8.3, much greater underground scale; [Hallstatt salt mine (AT)](../../../countries/AT/sights/hallstatt-salt-mine.yaml) 8.7/8.9/8.9/8.9/8.1, more varied underground heritage interpretation; [Melk Abbey (AT)](../../../countries/AT/sights/melk-abbey.yaml) 9.0/9.2/9.3/9.2/8.7, stronger monumental heritage; [Abila (JO)](../../../countries/JO/sights/abila-archaeological-site.yaml) 7.3/7.9/8.3/7.1/7.2, less developed interpretation. Other scores and GPS unchanged.
 
 All 13 city and 37 sight profiles screened; remaining unresolved visitor fields and security warnings retained pending site-specific evidence. No formula changes. This targeted assessment is not a comprehensive independent factual or coordinate audit.
+
+## sight-lb-baalbeck-international-festival — Baalbeck International Festival Performing Arts — 2026-11-29
+
+- [YAML](../../../countries/LB/sights/baalbeck-international-festival.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Historical normal programme of international performances at Roman temples, distinct from archaeological visitation. Representative venue pin inherited from Baalbek complex; no assertion about currently scheduled performances. 34.006667, 36.204167.
+- Evidence: [primary source](https://www.baalbeck.org.lb/history/993/) and [additional source](https://www.baalbeck.org.lb/news/baalbek-international-festival-and-holy-spirit-university-agreement/), source links for named scope and representative location; Tourism and cultural authority sources and marine research linked; map precision limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Reggae Sumfest Music Festival (JM)](../../../countries/JM/sights/reggae-sumfest.yaml) — 9.3 / 9.3 / 9.4 / 9.4 / 9.1 (93.15/100). Comparable international music programme, different venue and genre.
+  - [Barranquilla Carnival Grand Parades Music and Dance (CO)](../../../countries/CO/sights/barranquilla-carnival.yaml) — 9.5 / 9.4 / 9.5 / 9.5 / 9.3 (94.55/100). Greater street spectacle and living carnival tradition.
+  - [Sainte-Anne Festival de Gwoka Traditional Music Dance and Workshops (GP)](../../../countries/GP/sights/gwoka-festival.yaml) — 9.0 / 9.4 / 9.5 / 9.1 / 9.2 (92.35/100). Comparable distinctive cultural programming, more locally rooted tradition.
+  - [Baalbek Archaeological Complex (LB)](../../../countries/LB/sights/baalbek-archaeological-complex.yaml) — 9.7 / 9.6 / 9.7 / 9.3 / 8.9 (95.35/100). Same venue; permanent archaeological significance is separately scored.
+- Impact 9.2: Live performances in monumental ancient architecture create striking impact.
+- Uniqueness 9.3: Combination of international performing arts and Roman temple venue is unusual.
+- Significance 9.2: Long-running festival founded in 1956 has important Lebanese and regional artistic significance.
+- Experience 9.3: Varied music, dance and theatrical programming offers immersive experience.
+- Depth 8.8: Multi-event festival programme provides substantive but bounded depth.
+- Categories: culture:9.4, nightlife:9.2, photography:9.2. Culture reflects international performance programme; nightlife evening artistic events; photography the performance setting.
+- Computed overall: 92.00/100.
+- High-score challenge: 90+ reflects the distinctive venue and artistic programme; no field reaches 9.5, and no score inherited from the archaeological complex. No 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1114](../worldwide-major-omission-pass-1114.md).

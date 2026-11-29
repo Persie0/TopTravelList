@@ -1172,3 +1172,24 @@
 - [Mount Gerizim](../../../countries/PS/sights/mount-gerizim.yaml): **source-linked-unverified** supersedes unassessed. [Park operator](https://en.parks.org.il/reserve-park/mount-gerizim/) publishes ordinary entry and describes the Samaritan heritage and archaeological summit; [operator interpretation](https://en.parks.org.il/new/mosaic-family-ceremonies-at-the-mountain-of-blessing/) documents visitor interpretation. Retain I/U/S 8.4/9.0/9.1, experience 8.2 and depth 7.8 for bounded summit archaeology and views, excluding private worship areas and the whole surrounding city. Overall 86.00. Current main peers: [Mount Nebo (JO)](../../../countries/JO/sights/mount-nebo.yaml) 8.4/8.8/9.2/8.6/7.8, comparable sacred hill and interpreted remains; [Jvari (GE)](../../../countries/GE/sights/jvari-monastery.yaml) 8.7/8.5/9.0/8.3/7.1, stronger monumental setting but shorter visit; [Khor Virap (AM)](../../../countries/AM/sights/khor-virap-monastery.yaml) 8.9/8.8/9.1/8.7/7.0, stronger monastery views but narrower physical scope; [Jerash (JO)](../../../countries/JO/sights/jerash-archaeological-city.yaml) 9.5/9.3/9.5/9.4/9.3, much larger excavated city. Published site hours are not assurance of reaching the site or personal eligibility; regional travel restrictions apply independently.
 
 [UNESCO national inventory](https://whc.unesco.org/en/statesparties/ps/) confirms all six inscribed and 22 tentative entries represented at property level. All 46 records now have supporting sources, with 15 scored and 31 unassessed. Zero fully independently fact-checked. No new perfect ten, no change to pre-existing assessed vectors, GPS, categories or global weighting. Jerusalem Old City and component-level expansion remain separate inventory gaps; no safety endorsement.
+
+## sight-ps-bethlehem-christmas-celebrations — Bethlehem Christmas Celebrations and Sacred Processions — 2026-11-29
+
+- [YAML](../../../countries/PS/sights/bethlehem-christmas-celebrations.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Christmas-time processions, music, public festivities and worship centred on Manger Square, distinct from the permanent Church of the Nativity and pilgrimage route; inherited representative venue reference. 31.7043, 35.2076.
+- Evidence: [primary source](https://visitpalestine.ps/experiences/experiences-festivals-and-cultural-events/christmas-in-bethlehem-2/) and [additional source](https://visitpalestine.ps/bethlehem-manger-square/), source links for named scope and representative location; Tourism and cultural authority sources and marine research linked; map precision limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Higüey Basilica of La Altagracia and National Pilgrimage (DO)](../../../countries/DO/sights/higuey-altagracia-pilgrimage.yaml) — 9.1 / 9.2 / 9.5 / 9.1 / 9.0 (91.95/100). Comparable major pilgrimage, differing global religious association.
+  - [Mompox Holy Week Historic Religious Processions (CO)](../../../countries/CO/sights/mompox-holy-week.yaml) — 9.0 / 9.2 / 9.3 / 9.0 / 8.8 (90.90/100). Comparable public sacred processions, different ritual tradition.
+  - [Church of the Nativity and Pilgrimage Route, Bethlehem (PS)](../../../countries/PS/sights/nativity-pilgrimage-route.yaml) — 9.0 / 9.2 / 9.4 / 8.7 / 8.4 (90.25/100). Permanent monument and pilgrimage route, not seasonal festivities.
+  - [Kolkata Durga Puja Pandal Art and Religious Festival (IN)](../../../countries/IN/sights/kolkata-durga-puja.yaml) — 9.5 / 9.5 / 9.5 / 9.5 / 9.3 (94.80/100). More extensive temporary arts installations and neighbourhood programme.
+- Impact 9.1: Public celebrations and processions in the historic setting provide strong impact.
+- Uniqueness 9.3: Birthplace-associated Christmas observance is a distinctive living tradition.
+- Significance 9.6: Global Christian significance of the setting and recurring sacred ceremonies supports 9.6 significance.
+- Experience 9.1: Music, parades and public ceremonies provide a rewarding festival experience.
+- Depth 8.8: Multiple ceremonies and community celebrations offer depth within a bounded festive period.
+- Categories: culture:9.5, history:9.4, photography:9.1. Culture reflects living Christmas tradition; history the historic religious association; photography the festive urban setting.
+- Computed overall: 92.20/100.
+- High-score challenge: Significance 9.6 and culture 9.5 refer to the global religious association and living traditions, not inherited architecture. No 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1114](../worldwide-major-omission-pass-1114.md).

@@ -1287,3 +1287,24 @@ Worldwide v2 · 2026-11-25. Individual provisional editorial assessments, not ve
 - [YAML](../../../countries/JO/sights/burqu-nature-reserve.yaml) · **editorial-only** · wildlife null → 7.8/10. Desert-steppe and water-associated fauna potential, modest compared with extensive wildlife-rich arid reserves; no historical populations assumed current.
 - Comparative context: Aïr and Ténéré (8.0), Etosha (9.8), Zakouma (9.7), Serengeti (9.9): compare specialized dryland fauna with documented concentrations. Desk-based editorial estimate; no independent source or population verification.
 - Core ratings and other fields unchanged; access restrictions not a penalty.
+
+## sight-jo-jordan-trail-thru-hike — Jordan Trail Long-Distance Traverse — 2026-11-29
+
+- [YAML](../../../countries/JO/sights/jordan-trail-thru-hike.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: 675 km national trail from Umm Qais to Aqaba, not the sum of the separately scored sites along it. Representative northern start-area pin inherited from Gadara record; not a surveyed trailhead. 32.653, 35.6796.
+- Evidence: [primary source](https://www.jordantrail.org/about/) and [additional source](https://www.jordantrail.org/discover-the-jordan-trail/), source links for named scope and representative location; Tourism and cultural authority sources and marine research linked; map precision limited by scope.
+- Worldwide peers (I/U/S/E/D):
+  - [Annapurna Circuit Trek (NP)](../../../countries/NP/sights/annapurna-circuit-trek.yaml) — 9.6 / 9.5 / 8.9 / 9.5 / 9.6 (94.20/100). More dramatic alpine scenery and altitude; Jordan offers desert and cultural transitions.
+  - [Inca Trail to Machu Picchu (PE)](../../../countries/PE/sights/inca-trail-to-machu-picchu.yaml) — 9.4 / 9.3 / 9.4 / 9.1 / 9.2 (93.10/100). Greater concentration of archaeological significance but a shorter route.
+  - [Milford Track Multi-Day Fiordland Trek (NZ)](../../../countries/NZ/sights/milford-track.yaml) — 9.4 / 9.3 / 9.1 / 9.3 / 9.4 (93.00/100). Comparable high-quality trek with different natural emphasis and more compact scope.
+  - [Waitukubuli National Trail 184 km Long-Distance Traverse (DM)](../../../countries/DM/sights/waitukubuli-national-trail.yaml) — 9.4 / 9.4 / 9.0 / 9.3 / 9.7 (93.35/100). Comparable national traverse combining natural and cultural landscapes.
+- Impact 9.3: Dramatic transitions between northern hills, canyons and southern deserts create sustained visual impact.
+- Uniqueness 9.4: Cross-country desert and village traverse combines landscapes and living heritage unusually well.
+- Significance 9: Connection of historic regions and communities gives substantial cultural significance.
+- Experience 9.3: Multi-day walking and community encounters form a rewarding coherent journey.
+- Depth 9.5: 675 km and approximately 35 walking days across varied terrain provide exceptional route depth.
+- Categories: adventure:9.5, nature:9.3, culture:9.2, photography:9.3. Adventure reflects the multi-day traverse; nature diverse landscapes; culture encounters with settlements; photography desert and canyon scenery.
+- Computed overall: 92.85/100.
+- High-score challenge: Depth and adventure 9.5 reflect the sustained multi-region journey through roughly 75 settlements, not simply distance or inherited landmark quality. Annapurna has greater alpine spectacle; Milford offers a concentrated natural landscape; no 10.
+- Remaining gaps: property-wide visitor experience remains an editorial judgement; exact festival routes not geocoded. No current access or safety deductions.
+- Earlier provisional decision: [pass 1114](../worldwide-major-omission-pass-1114.md).
