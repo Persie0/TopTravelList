@@ -1,0 +1,16 @@
+id: sight-bf-siao
+name: "Ouagadougou International African Handicrafts Fair (SIAO)"
+location:
+  country_code: BF
+  latitude: 12.36566
+  longitude: -1.53388
+scores:
+  impact: 8.8
+  uniqueness: 9.1
+  significance: 9.2
+  experience: 9.3
+  depth: 9.2
+  categories:
+    culture: 9.6
+    photography: 8.9
+    food: 8.5

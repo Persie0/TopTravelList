@@ -1,0 +1,16 @@
+id: sight-bf-festima
+name: "Dédougou International Festival of Masks and Arts (FESTIMA)"
+location:
+  country_code: BF
+  latitude: 12.4636
+  longitude: -3.46075
+scores:
+  impact: 9.3
+  uniqueness: 9.7
+  significance: 9.4
+  experience: 9.1
+  depth: 8.9
+  categories:
+    culture: 9.8
+    photography: 9.6
+    history: 9.2

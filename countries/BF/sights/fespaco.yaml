@@ -1,0 +1,16 @@
+id: sight-bf-fespaco
+name: "FESPACO Pan-African Film Festival"
+location:
+  country_code: BF
+  latitude: 12.36566
+  longitude: -1.53388
+scores:
+  impact: 9.2
+  uniqueness: 9.3
+  significance: 9.7
+  experience: 9.2
+  depth: 9.4
+  categories:
+    culture: 9.8
+    history: 9.2
+    nightlife: 8.7

@@ -1,0 +1,16 @@
+id: sight-bf-national-culture-week
+name: "Bobo-Dioulasso National Culture Week"
+location:
+  country_code: BF
+  latitude: 11.18064
+  longitude: -4.29489
+scores:
+  impact: 9
+  uniqueness: 9.2
+  significance: 9.3
+  experience: 9.1
+  depth: 9
+  categories:
+    culture: 9.7
+    photography: 9.3
+    food: 8.6
