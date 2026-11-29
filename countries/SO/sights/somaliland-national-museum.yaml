@@ -1,0 +1,16 @@
+id: sight-so-somaliland-national-museum
+name: "Somaliland National Museum (Hargeisa)"
+location:
+  country_code: SO
+  latitude: 9.561528
+  longitude: 44.066
+scores:
+  impact: 7.8
+  uniqueness: 8.4
+  significance: 8.9
+  experience: 8.1
+  depth: 8.4
+  categories:
+    history: 9.1
+    culture: 9.0
+    architecture: 8.3

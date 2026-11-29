@@ -455,3 +455,44 @@
 ## Pass 894 reconciliation
 
 Existing SO classification retained, including Somaliland-administered locations without implying common administration. [UNESCO register](https://whc.unesco.org/en/statesparties/so) consulted; no new inscription claimed. [UNESCO museum recovery](https://www.unesco.org/en/node/195122?hub=195868) distinguishes restored building and collection rebuilding; verify actual exhibition scope before revising existing museum rating. [FCDO](https://www.gov.uk/foreign-travel-advice/somalia) and [Australia](https://www.smartraveller.gov.au/destinations/africa/somalia) warn against travel; no current visitor safety assessed. Existing scores unchanged. Saryan Museum, Zeila, coastal historic settlements, Mogadishu Book Fair and other candidate rock art sites remain for next review.
+
+
+## sight-so-zeila-historic-port — Zeila Historic Port and Mosque Ruins — 2026-11-29 (pass 895)
+
+- [YAML](../../../countries/SO/sights/zeila-historic-port.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: Historic coastal settlement including Qiblatayn mosque ruins and other surviving architecture; no separate mosque score. [Peer-reviewed archaeological survey](https://link.springer.com/article/10.1007/s10437-015-9184-9), [long-distance trade field research](https://www.academia.edu/37582516/Exploring_long_distance_trade_in_Somaliland_1000_1900_AD_Preliminary_results_of_the_2015_2016_field_seasons), [2026 visitor account](https://gosomaliland.com/zeila-somaliland/), [gazetteer town coordinate](https://geographic.org/geographic_names/name.php?c=somalia&fid=5771&uni=-4577232). Do not claim precise mosque construction date or current access.
+- Coordinates 11.353889, 43.473889: representative point, not visitor access instructions.
+- Comparison anchors: [old-berbera (SO)](../../../countries/SO/sights/old-berbera.yaml); [mogadishu-historic-quarters (SO)](../../../countries/SO/sights/mogadishu-historic-quarters.yaml); [massawa-old-town (ER)](../../../countries/ER/sights/massawa-old-town.yaml); [harar-jugol (ET)](../../../countries/ET/sights/harar-jugol.yaml). Greater medieval trade significance than Old Berbera, comparable to Mogadishu and Massawa, lower intact built heritage and interpreted experience than Harar. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.2 / 9.1 / 9.4 / 7.4 / 8.5; overall 85.75/100. Current safety and access not assessed.
+
+
+## sight-so-somaliland-national-museum — Somaliland National Museum (Hargeisa) — 2026-11-29 (pass 895)
+
+- [YAML](../../../countries/SO/sights/somaliland-national-museum.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: Distinct from Saryan and Mogadishu National Museum. [Museum website](https://slnmuseum.org/), [2026 heritage management account](https://heritagemanagement.org/somaliland-impact-on-the-management-of-its-heritage/), [October 2026 visit](https://gosomaliland.com/somaliland-national-museum/), [coordinate reference](https://commons.wikimedia.org/wiki/Category:National_Museum_of_Somaliland). Inaugurated 2024, recently opened galleries documented in 2026; no guaranteed admission or hours.
+- Coordinates 9.561528, 44.066: representative point, not visitor access instructions.
+- Comparison anchors: [national-museum-somalia (SO)](../../../countries/SO/sights/national-museum-somalia.yaml); [national-history-museum-mahebourg (MU)](../../../countries/MU/sights/national-history-museum-mahebourg.yaml); [botswana-national-museum (BW)](../../../countries/BW/sights/botswana-national-museum.yaml); [northern-red-sea-regional-museum (ER)](../../../countries/ER/sights/northern-red-sea-regional-museum.yaml). Broader documented exhibition scope and recent interpretation than the existing Mogadishu museum rating, Mahebourg, Botswana National Museum and Northern Red Sea regional museum; provisional pending collection depth verification. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.8 / 8.4 / 8.9 / 8.1 / 8.4; overall 82.75/100. Current safety and access not assessed.
+
+
+## sight-so-saryan-museum — Saryan Museum (Hargeisa) — 2026-11-29 (pass 895)
+
+- [YAML](../../../countries/SO/sights/saryan-museum.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: Private museum, historical photographs and artefacts; distinct from cultural centre's programmes and national museum. [2018 reporting](https://www.horndiplomat.com/somalilandhargeisas-saryan-museum-a-small-wonder/), [2019 cultural heritage profile](https://www.queenofshebainternational.org/post/saryan-museum-the-home-of-the-arts-culture-and-heritage-of-somaliland), [museum directory coordinate](https://atthemuseum.org/museums/saryan-museum), [second map](https://maps.me/maps/country-soomaaliya/city-hargeysa-4298140251/). No current hours verified; map sources vary, coordinate representative.
+- Coordinates 9.563581, 44.049146: representative point, not visitor access instructions.
+- Comparison anchors: [botswana-national-museum (BW)](../../../countries/BW/sights/botswana-national-museum.yaml); [northern-red-sea-regional-museum (ER)](../../../countries/ER/sights/northern-red-sea-regional-museum.yaml); [hargeisa-war-memorial (SO)](../../../countries/SO/sights/hargeisa-war-memorial.yaml); [somaliland-national-museum (SO)](../../../countries/SO/sights/somaliland-national-museum.yaml). Focused regional history, comparable to Botswana and Northern Red Sea museums, broader object-based interpretation than war memorial, smaller than Somaliland National Museum. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.2 / 8.1 / 8.7 / 7.9 / 7.8; overall 78.90/100. Current safety and access not assessed.
+
+
+## sight-so-mogadishu-book-fair — Mogadishu Book Fair (Future Dates Unconfirmed) — 2026-11-29 (pass 895)
+
+- [YAML](../../../countries/SO/sights/mogadishu-book-fair.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: Distinct literary festival; eighth edition November 2024 confirmed by [SONNA](https://sonna.so/en/article/deputy-pm-inaugurates-the-8th-annual-mogadishu-book-fair), [independent event report](https://www.ftlsomalia.com/8th-mogadishu-book-fair-kicks-off/), [academic literary research](https://www.academia.edu/75457588/_Bookfairs_New_old_media_and_the_digital_politics_of_Somali_literary_promotion). Existing Mogadishu National Museum city proxy, not event venue. 2025/2026 editions and future dates unverified.
+- Coordinates 2.04, 45.34: representative point, not visitor access instructions.
+- Comparison anchors: [hargeysa-international-book-fair (SO)](../../../countries/SO/sights/hargeysa-international-book-fair.yaml); [derik-cultural-festival (SS)](../../../countries/SS/sights/derik-cultural-festival.yaml); [juba-film-festival (SS)](../../../countries/SS/sights/juba-film-festival.yaml); [maitisong-festival (BW)](../../../countries/BW/sights/maitisong-festival.yaml). Below Hargeysa Book Fair for documented international breadth and continuity, comparable to Derik and Juba Film Festival, narrower programme than Maitisong. Independent peer YAML verification pending.
+- I/U/S/E/D: 8 / 8.5 / 8.8 / 8 / 8.3; overall 83.15/100. Current safety and access not assessed.
+
+
+## Pass 895 reconciliation
+
+Dhagah Nabi Galay: [Horn Heritage](https://www.hornheritage.org/3d-scanning-of-somaliland-rock-art/) and [Open Heritage 3D](https://www.openheritage3d.org/project.php?id=r518-1t94) confirm distinct documented rock art; defer normal visitor scope and conservation-safe representative location. Merca and Barawa historical trading settlements remain candidates pending built heritage condition and visitor evidence; [Somali Beacon overview](https://somalibeacon.com/coastal-cities-trade-somali-heritage-museum/). Existing SO classification retained. Current travel safety not assessed.

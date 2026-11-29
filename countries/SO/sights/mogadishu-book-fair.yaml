@@ -1,0 +1,15 @@
+id: sight-so-mogadishu-book-fair
+name: "Mogadishu Book Fair (Future Dates Unconfirmed)"
+location:
+  country_code: SO
+  latitude: 2.04
+  longitude: 45.34
+scores:
+  impact: 8.0
+  uniqueness: 8.5
+  significance: 8.8
+  experience: 8.0
+  depth: 8.3
+  categories:
+    culture: 9.2
+    history: 8.5
