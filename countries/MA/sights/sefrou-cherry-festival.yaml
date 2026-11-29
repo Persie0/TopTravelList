@@ -1,0 +1,17 @@
+id: sight-ma-sefrou-cherry-festival
+name: "Sefrou Cherry Festival"
+location:
+  country_code: MA
+  latitude: 33.8249
+  longitude: -4.8333
+scores:
+  impact: 8.2
+  uniqueness: 8.6
+  significance: 8.9
+  experience: 8.5
+  depth: 8.0
+  categories:
+    culture: 9.2
+    photography: 8.7
+    food: 8.1
+    family: 8.4
