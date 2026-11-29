@@ -1,0 +1,17 @@
+id: sight-ao-ilha-do-cabo
+name: "Ilha do Cabo Beaches and Waterfront"
+location:
+  country_code: AO
+  latitude: -8.79165
+  longitude: 13.23717
+scores:
+  impact: 7.9
+  uniqueness: 7.6
+  significance: 7.4
+  experience: 8.5
+  depth: 7.4
+  categories:
+    beaches: 8.6
+    food: 8.5
+    relaxation: 8.5
+    photography: 8.3
