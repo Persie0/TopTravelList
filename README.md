@@ -95,7 +95,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Algeria](countries/DZ/) (`DZ`) | [11](countries/DZ/cities.md) | [204](countries/DZ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Algeria) |
 | [American Samoa](countries/AS/) (`AS`) | [7](countries/AS/cities.md) | [16](countries/AS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=American%20Samoa) |
 | [Andorra](countries/AD/) (`AD`) | [21](countries/AD/cities.md) | [47](countries/AD/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Andorra) |
-| [Angola](countries/AO/) (`AO`) | [8](countries/AO/cities.md) | [101](countries/AO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Angola) |
+| [Angola](countries/AO/) (`AO`) | [8](countries/AO/cities.md) | [105](countries/AO/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Angola) |
 | [Anguilla](countries/AI/) (`AI`) | [3](countries/AI/cities.md) | [35](countries/AI/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Anguilla) |
 | [Antarctica](countries/AQ/) (`AQ`) | [0](countries/AQ/cities.md) | [46](countries/AQ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Antarctica) |
 | [Antigua and Barbuda](countries/AG/) (`AG`) | [10](countries/AG/cities.md) | [61](countries/AG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Antigua%20and%20Barbuda) |
@@ -240,7 +240,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Morocco](countries/MA/) (`MA`) | [12](countries/MA/cities.md) | [119](countries/MA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Morocco) |
 | [Mozambique](countries/MZ/) (`MZ`) | [7](countries/MZ/cities.md) | [45](countries/MZ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Mozambique) |
 | [Myanmar](countries/MM/) (`MM`) | [12](countries/MM/cities.md) | [39](countries/MM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Myanmar) |
-| [Namibia](countries/NA/) (`NA`) | [7](countries/NA/cities.md) | [65](countries/NA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Namibia) |
+| [Namibia](countries/NA/) (`NA`) | [7](countries/NA/cities.md) | [67](countries/NA/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Namibia) |
 | [Nauru](countries/NR/) (`NR`) | [6](countries/NR/cities.md) | [6](countries/NR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Nauru) |
 | [Nepal](countries/NP/) (`NP`) | [49](countries/NP/cities.md) | [123](countries/NP/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Nepal) |
 | [Netherlands](countries/NL/) (`NL`) | [20](countries/NL/cities.md) | [51](countries/NL/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Netherlands) |
@@ -338,7 +338,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Western Sahara](countries/EH/) (`EH`) | [4](countries/EH/cities.md) | [5](countries/EH/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Western%20Sahara) |
 | [Yemen](countries/YE/) (`YE`) | [10](countries/YE/cities.md) | [34](countries/YE/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Yemen) |
 | [Zambia](countries/ZM/) (`ZM`) | [5](countries/ZM/cities.md) | [55](countries/ZM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Zambia) |
-| [Zimbabwe](countries/ZW/) (`ZW`) | [6](countries/ZW/cities.md) | [54](countries/ZW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Zimbabwe) |
+| [Zimbabwe](countries/ZW/) (`ZW`) | [6](countries/ZW/cities.md) | [55](countries/ZW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Zimbabwe) |
 | [Åland Islands](countries/AX/) (`AX`) | [3](countries/AX/cities.md) | [10](countries/AX/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=%C3%85land%20Islands) |
 
 ### Not done (0)

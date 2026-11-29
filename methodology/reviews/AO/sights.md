@@ -566,3 +566,5 @@
 Removed unsupported shopping category (8.9); remaining category and core values unchanged. Schema correction, not a new assessment.
 
 Original assessment retained above. [Validation run](https://github.com/Persie0/Playground/actions/runs/46238207515).
+
+- [Pass 1061 individual reviews](sights-pass-1061.md)

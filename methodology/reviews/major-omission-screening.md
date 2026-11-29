@@ -102,3 +102,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1060 — Sahel and São Tomé
 
 - ML, BF, NE, ST: [four-country short screening](worldwide-major-omission-pass-1060.md). Six new records; Ounsolo coordinate conflict resolved provisionally with geotagged shoreline evidence. All inscribed properties represented; BF individual mosque components and protected-area aggregate, ST volcanic islands aggregate remain unresolved. Fresh screened count 43/250 upon publication. Not exhaustive.
+
+## Pass 1061 — Southern Africa
+
+- AO, NA, BW, ZW: [four-country short screening](worldwide-major-omission-pass-1061.md). Seven new records including four Angolan parks, Namibian tentative Okavango aggregate and Daan Viljoen, and Zimbabwe Mana Pools–Sapi–Chewore ensemble. Further tentative and local scopes remain open. Fresh screened count 47/250 upon publication. Not exhaustive.
