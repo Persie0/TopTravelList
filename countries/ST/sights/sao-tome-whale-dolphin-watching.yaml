@@ -1,0 +1,16 @@
+id: sight-st-sao-tome-whale-dolphin-watching
+name: "São Tomé Whale and Dolphin Watching"
+location:
+  country_code: ST
+  latitude: 0.33654
+  longitude: 6.72732
+scores:
+  impact: 8.9
+  uniqueness: 8.8
+  significance: 8.7
+  experience: 8.8
+  depth: 8.1
+  categories:
+    wildlife: 9.4
+    nature: 9.1
+    photography: 9
