@@ -1,0 +1,16 @@
+id: sight-cv-estrada-da-corda
+name: "Estrada da Corda Mountain Road and Delgadinho"
+location:
+  country_code: CV
+  latitude: 17.15101
+  longitude: -25.08479
+scores:
+  impact: 9
+  uniqueness: 8.7
+  significance: 7.9
+  experience: 8.8
+  depth: 8
+  categories:
+    nature: 9.1
+    photography: 9.4
+    adventure: 8.7

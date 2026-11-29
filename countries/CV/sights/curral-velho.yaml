@@ -1,0 +1,17 @@
+id: sight-cv-curral-velho
+name: "Curral Velho Ruins and Coastal Wetlands"
+location:
+  country_code: CV
+  latitude: 16.003889
+  longitude: -22.758889
+scores:
+  impact: 8.1
+  uniqueness: 8.6
+  significance: 8.7
+  experience: 8
+  depth: 8.3
+  categories:
+    wildlife: 9.1
+    nature: 8.8
+    history: 8.5
+    photography: 8.7
