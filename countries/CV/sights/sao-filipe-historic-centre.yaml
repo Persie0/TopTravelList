@@ -1,0 +1,16 @@
+id: sight-cv-sao-filipe-historic-centre
+name: "São Filipe Historic Centre (Fogo)"
+location:
+  country_code: CV
+  latitude: 14.89559
+  longitude: -24.49911
+scores:
+  impact: 8.4
+  uniqueness: 8.6
+  significance: 9
+  experience: 8.4
+  depth: 8.5
+  categories:
+    architecture: 9.2
+    history: 9.1
+    culture: 8.8

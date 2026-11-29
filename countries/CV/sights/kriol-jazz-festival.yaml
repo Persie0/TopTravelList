@@ -1,0 +1,16 @@
+id: sight-cv-kriol-jazz-festival
+name: "Praia Kriol Jazz Festival"
+location:
+  country_code: CV
+  latitude: 14.93152
+  longitude: -23.51254
+scores:
+  impact: 8.7
+  uniqueness: 8.8
+  significance: 8.8
+  experience: 9
+  depth: 8.8
+  categories:
+    culture: 9.4
+    nightlife: 8.9
+    photography: 8.6
