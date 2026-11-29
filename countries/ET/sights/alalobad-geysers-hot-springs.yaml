@@ -1,0 +1,15 @@
+id: sight-et-alalobad-geysers-hot-springs
+name: "Alalobad Geysers and Hot Springs"
+location:
+  country_code: ET
+  latitude: 11.6439
+  longitude: 41.0135
+scores:
+  impact: 8.6
+  uniqueness: 9.0
+  significance: 8.5
+  experience: 6.8
+  depth: 8.0
+  categories:
+    nature: 9.2
+    photography: 9.0

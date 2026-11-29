@@ -1,0 +1,16 @@
+id: sight-et-lake-afdera-salt-landscapes
+name: "Lake Afdera and Salt Landscapes"
+location:
+  country_code: ET
+  latitude: 13.26664
+  longitude: 40.90335
+scores:
+  impact: 8.6
+  uniqueness: 8.7
+  significance: 8.4
+  experience: 7.6
+  depth: 8.0
+  categories:
+    nature: 9.0
+    photography: 9.1
+    culture: 8.3
