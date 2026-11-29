@@ -1,0 +1,15 @@
+id: sight-td-lake-fitri
+name: "Lake Fitri Wetland"
+location:
+  country_code: TD
+  latitude: 12.8333
+  longitude: 17.5
+scores:
+  impact: 8.0
+  uniqueness: 8.5
+  significance: 8.9
+  experience: 7.7
+  depth: 8.3
+  categories:
+    nature: 9.2
+    wildlife: 9.1

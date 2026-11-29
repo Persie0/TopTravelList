@@ -1,0 +1,16 @@
+id: sight-td-dary-national-festival
+name: "N'Djamena Dary National Arts and Culture Festival"
+location:
+  country_code: TD
+  latitude: 12.112
+  longitude: 15.038
+scores:
+  impact: 8.7
+  uniqueness: 8.9
+  significance: 9.1
+  experience: 9.0
+  depth: 8.8
+  categories:
+    culture: 9.6
+    history: 9.0
+    food: 8.9
