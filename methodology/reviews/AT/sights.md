@@ -41,3 +41,87 @@ New records only; existing historical review files remain authoritative for thei
 ## Pass 1074 additions
 
 - [Individual decisions](sights-pass-1074.md)
+
+## sight-at-tiergarten-schonbrunn — Tiergarten Schönbrunn Vienna Zoo — 2026-11-29
+
+- [YAML](../../../countries/AT/sights/tiergarten-schonbrunn.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: The 17-hectare historic zoo founded in 1752 within Schönbrunn Palace Gardens, with around 500 animal species, endangered-species breeding and historic Baroque menagerie structures. Distinct visitor attraction from Schönbrunn Palace and gardens, though geographically within the UNESCO property. Representative Hietzing entrance point, not full-site centroid. 48.18379, 16.30203.
+- Evidence: [primary source](https://www.zoovienna.at/en/zoo-and-visitors/faq-en/) and [additional source](https://www.zoovienna.at/en/zoo-and-visitors/trip-schonbrunn-zoo/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Bronx Zoo New York (US)](../../../countries/US/sights/bronx-zoo.yaml) — 9.0 / 8.9 / 9.1 / 9.2 / 9.3 (90.55/100). Bronx is larger and has stronger broad species scale, but lacks Schönbrunn's historic continuity.
+  - [San Diego Zoo (US)](../../../countries/US/sights/san-diego-zoo.yaml) — 9.0 / 8.9 / 8.5 / 9.3 / 9.4 (89.60/100). San Diego has major habitat innovation and collection scale; Schönbrunn has stronger historic fabric.
+  - [Singapore Zoo (SG)](../../../countries/SG/sights/singapore-zoo.yaml) — 9.0 / 8.9 / 8.1 / 9.2 / 9.2 (88.45/100). Singapore Zoo has internationally acclaimed open habitats and tropical scope; Schönbrunn offers stronger European historic context.
+  - [Taronga Zoo Sydney (AU)](../../../countries/AU/sights/taronga-zoo.yaml) — 8.8 / 8.7 / 8.7 / 9.1 / 9.0 (88.20/100). Taronga has striking harbour location and a larger contemporary visitor landscape; Schönbrunn has deeper historic setting.
+- Impact 9.1: Historic imperial pavilion and varied modern habitats provide a visually rich visit.
+- Uniqueness 9: Oldest surviving zoo worldwide, blending Baroque menagerie structures and modern zoological displays.
+- Significance 9.3: Long institutional history and documented conservation and breeding programmes.
+- Experience 9.2: Around 500 animal species, themed habitats and interpretive experiences across a large site.
+- Depth 9.1: Extensive animal and habitat range plus historic structures support a full-day visit.
+- Categories: wildlife:9.4, family:9.4, history:9.2, nature:9.1. Wildlife and family reflect zoological and educational experience; history reflects continuous institutional heritage; nature reflects habitat interpretation.
+- Computed overall: 91.30/100.
+- High-score challenge: Extended 90+ review: zoo operator documents 1752 founding, 17 hectares, approximately 500 species and 2025 visitors; city/context distinction preserved. No 9.5+ or 10.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
+
+## sight-at-alpenzoo-innsbruck — Alpenzoo Innsbruck Alpine Wildlife Zoo — 2026-11-29
+
+- [YAML](../../../countries/AT/sights/alpenzoo-innsbruck.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Specialist alpine-fauna zoo on the Innsbruck hillside, around 2,000 animals from approximately 150 species indigenous to the Alpine region, including alpine mammals, birds, reptiles, amphibians and fish. Not a general-purpose global zoo. Representative site location; the zoo address is Weiherburggasse 37a, Innsbruck. 47.2766, 11.3969.
+- Evidence: [primary source](https://alpenzoo.at/en/zoo/) and [additional source](https://www.innsbruck.info/en/sightseeing/i/alpine-zoo.html), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Tiergarten Schönbrunn Vienna Zoo (AT)](../../../countries/AT/sights/tiergarten-schonbrunn.yaml) — 9.1 / 9 / 9.3 / 9.2 / 9.1 (91.30/100). Schönbrunn broader and more historically significant, but less specialized in Alpine fauna.
+  - [San Diego Zoo (US)](../../../countries/US/sights/san-diego-zoo.yaml) — 9.0 / 8.9 / 8.5 / 9.3 / 9.4 (89.60/100). San Diego has much broader global collection and habitat breadth.
+  - [Taronga Zoo Sydney (AU)](../../../countries/AU/sights/taronga-zoo.yaml) — 8.8 / 8.7 / 8.7 / 9.1 / 9.0 (88.20/100). Taronga offers broader world fauna and harbour landscape.
+  - [Singapore Zoo (SG)](../../../countries/SG/sights/singapore-zoo.yaml) — 9.0 / 8.9 / 8.1 / 9.2 / 9.2 (88.45/100). Singapore has larger global animal range; Alpenzoo is more focused on regional alpine biodiversity.
+- Impact 8.5: Mountain setting and close observation of rare alpine fauna.
+- Uniqueness 9.1: Focused collection of Alpine species and ecological interpretation.
+- Significance 8.6: Important regional conservation and breeding work for native alpine species.
+- Experience 8.7: Compact but varied alpine habitats, aquaria, terraria and farm exhibits.
+- Depth 8.6: Concentrated range of alpine vertebrates and habitats, less extensive than large global zoos.
+- Categories: wildlife:9.2, nature:9.2, family:8.9, photography:8.7. Wildlife and nature reflect Alpine-fauna specialization; family reflects accessible interpretive exhibits.
+- Computed overall: 87.10/100.
+- High-score challenge: Below 90; niche regional zoological value does not imply global collection breadth.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
+
+## sight-at-zotter-erlebniswelt — Zotter Chocolate Experience World and Edible Animal Garden — 2026-11-29
+
+- [YAML](../../../countries/AT/sights/zotter-erlebniswelt.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: Guided/structured chocolate production and tasting journey through the Bean-to-Bar factory, tasting stations, cocoa-sourcing interpretation, edible animal garden and organic food culture. Distinct from Riegersburg Castle and general Austrian confectionery retail. Official address Bergl 56, Riegersburg; coordinate converted from operator's published N46°59′30″ E15°54′28″. 46.9916667, 15.9077778.
+- Evidence: [primary source](https://www.zotter.at/zotter-erlebniswelt) and [additional source](https://www.zotter.at/en/zotter-experience-world/directions), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Former Menier chocolate factory Noisiel (FR)](../../../countries/FR/sights/menier-factory.yaml) — 8.5 / 8.9 / 9.0 / 8.6 / 8.7 (87.35/100). Menier preserves industrial chocolate-factory history and architecture; Zotter offers more participatory production and tasting.
+  - [Hameau Dubœuf Beaujolais Wine Heritage Museum (FR)](../../../countries/FR/sights/hameau-duboeuf.yaml) — 8.5 / 8.9 / 8.6 / 8.9 / 8.7 (87.00/100). Hameau Dubœuf offers broad wine heritage and visitor experiences; Zotter is more focused and hands-on.
+  - [Guinness Storehouse (IE)](../../../countries/IE/sights/guinness-storehouse.yaml) — 8.3 / 8.5 / 8.1 / 8.9 / 8.6 (84.30/100). Guinness Storehouse is a larger branded production and tasting visitor experience, with greater global cultural reach.
+  - [Diamond Jouvay Chocolate Factory Farmer Owned Cacao Production Tour (GD)](../../../countries/GD/sights/diamond-chocolate-factory.yaml) — 8.0 / 8.4 / 8.5 / 8.7 / 8.4 (83.45/100). Diamond Chocolate Factory similarly interprets cocoa and local chocolate production; Zotter has a larger structured tasting circuit.
+- Impact 8.5: Unusual production theatre and immersive tasting route.
+- Uniqueness 9.2: More than 40 tasting stations, extensive sample variety and transparent Bean-to-Bar production make the visit distinctive.
+- Significance 8.2: Cocoa sourcing and organic production interpretation add cultural and agricultural context.
+- Experience 9.2: Structured tasting route and edible garden support a highly engaging multi-hour visit.
+- Depth 8.6: Multiple production stages, tasting stations and outdoor exhibits provide depth.
+- Categories: food:9.5, culture:9.1, family:9.3, photography:8.7. Food reflects tasting and chocolate craft; culture cocoa provenance; family participatory factory and garden experience.
+- Computed overall: 87.30/100.
+- High-score challenge: Below 90; tasting count does not translate directly to cultural significance. Score excludes retail-only purchases.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).
+
+## sight-at-wurstelprater-amusement-park — Wurstelprater Vienna Historic Amusement Park — 2026-11-29
+
+- [YAML](../../../countries/AT/sights/wurstelprater-amusement-park.yaml) · Action: new · **source-linked-unverified** (source-linked identity and scope; representative coordinates rather than surveyed routes; scores editorial).
+- Scope and location: The Wurstelprater amusement area, its more than 250 attractions, historic and modern rides, show booths and traditional leisure culture. Excludes the wider Green Prater landscape. The existing Giant Ferris Wheel record remains a separately rated landmark component, not the whole park. Representative OSM park point. 48.21563, 16.39979.
+- Evidence: [primary source](https://www.praterwien.com/en/attractions/) and [additional source](https://www.praterwien.com/en/prater/geschichte/), source links for named scope and representative location; Institutional, governmental and tourism sources linked; representative location points and limitations noted.
+- Worldwide peers (I/U/S/E/D):
+  - [Tivoli Gardens (DK)](../../../countries/DK/sights/tivoli.yaml) — 8.8 / 8.8 / 8.6 / 9.3 / 8.6 (88.15/100). Tivoli has stronger designed-garden integration and long-established curated park identity.
+  - [Europa-Park Theme Park (DE)](../../../countries/DE/sights/europa-park.yaml) — 8.9 / 8.6 / 8.0 / 9.5 / 9.4 (87.85/100). Europa-Park has greater scale, thematic coherence and ride development.
+  - [PortAventura World Theme Parks (ES)](../../../countries/ES/sights/portaventura-world.yaml) — 9.1 / 8.9 / 7.9 / 9.4 / 9.3 (88.75/100). PortAventura has more integrated resort and major coaster inventory.
+  - [Hersheypark Pennsylvania (US)](../../../countries/US/sights/hersheypark.yaml) — 8.8 / 8.7 / 8.5 / 9.2 / 8.9 (87.85/100). Hersheypark has stronger integrated theming and large-scale ride portfolio.
+- Impact 8.8: Dense amusement-park skyline and variety of historic and modern rides.
+- Uniqueness 8.5: Distinctive long-lived Viennese popular-entertainment district with historic rides and fairground culture.
+- Significance 8.3: Opened as public leisure landscape from 1766, with Wurstelprater amusement culture developing through the nineteenth century.
+- Experience 9.1: More than 250 attractions, from nostalgic rides to modern thrill rides, support varied visitor experiences.
+- Depth 8.8: Extensive ride, food and entertainment choices, though individual quality varies by operator.
+- Categories: family:9.4, adventure:9.2, culture:8.8, photography:8.7. Family and adventure reflect ride selection; culture reflects long Viennese fairground history; photography reflects historic rides and skyline.
+- Computed overall: 86.70/100.
+- High-score challenge: Below 90; individual rides, especially Ferris Wheel, are not double-counted as separate overall park value.
+- Remaining gaps: scores remain editorial; coordinate anchor represents the named monument, not a complete route. No current access or safety deductions.
+- Historical candidate: [discovery backlog](../../missing-sights-backlog.md).

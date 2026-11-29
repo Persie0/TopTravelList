@@ -1,0 +1,17 @@
+id: sight-at-alpenzoo-innsbruck
+name: Alpenzoo Innsbruck Alpine Wildlife Zoo
+location:
+  country_code: AT
+  latitude: 47.2766
+  longitude: 11.3969
+scores:
+  impact: 8.5
+  uniqueness: 9.1
+  significance: 8.6
+  experience: 8.7
+  depth: 8.6
+  categories:
+    wildlife: 9.2
+    nature: 9.2
+    family: 8.9
+    photography: 8.7

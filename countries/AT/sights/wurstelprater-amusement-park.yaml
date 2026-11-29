@@ -1,0 +1,17 @@
+id: sight-at-wurstelprater-amusement-park
+name: Wurstelprater Vienna Historic Amusement Park
+location:
+  country_code: AT
+  latitude: 48.21563
+  longitude: 16.39979
+scores:
+  impact: 8.8
+  uniqueness: 8.5
+  significance: 8.3
+  experience: 9.1
+  depth: 8.8
+  categories:
+    family: 9.4
+    adventure: 9.2
+    culture: 8.8
+    photography: 8.7

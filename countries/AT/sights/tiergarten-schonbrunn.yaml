@@ -1,0 +1,17 @@
+id: sight-at-tiergarten-schonbrunn
+name: Tiergarten Schönbrunn Vienna Zoo
+location:
+  country_code: AT
+  latitude: 48.18379
+  longitude: 16.30203
+scores:
+  impact: 9.1
+  uniqueness: 9
+  significance: 9.3
+  experience: 9.2
+  depth: 9.1
+  categories:
+    wildlife: 9.4
+    family: 9.4
+    history: 9.2
+    nature: 9.1
