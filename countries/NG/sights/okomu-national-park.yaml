@@ -1,0 +1,16 @@
+id: sight-ng-okomu-national-park
+name: "Okomu National Park"
+location:
+  country_code: NG
+  latitude: 6.3229
+  longitude: 5.2368
+scores:
+  impact: 8.3
+  uniqueness: 8.9
+  significance: 9.2
+  experience: 8
+  depth: 8.4
+  categories:
+    nature: 9.2
+    wildlife: 9.1
+    adventure: 8.4

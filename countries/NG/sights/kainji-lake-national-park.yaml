@@ -1,0 +1,16 @@
+id: sight-ng-kainji-lake-national-park
+name: "Kainji Lake National Park"
+location:
+  country_code: NG
+  latitude: 9.999
+  longitude: 4.2862
+scores:
+  impact: 8.5
+  uniqueness: 8.4
+  significance: 8.8
+  experience: 8.2
+  depth: 8.6
+  categories:
+    nature: 8.9
+    wildlife: 8.9
+    photography: 8.5
