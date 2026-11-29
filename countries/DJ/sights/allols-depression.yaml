@@ -1,0 +1,16 @@
+id: sight-dj-allols-depression
+name: "Allols Depression and Hot Springs"
+location:
+  country_code: DJ
+  latitude: 12.02
+  longitude: 42.299
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 8.2
+  experience: 6.9
+  depth: 7.9
+  categories:
+    nature: 9.0
+    photography: 9.0
+    adventure: 8.3
