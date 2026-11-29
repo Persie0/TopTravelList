@@ -1,0 +1,16 @@
+id: sight-ng-eyo-festival
+name: "Lagos Eyo Masquerade Festival"
+location:
+  country_code: NG
+  latitude: 6.44722
+  longitude: 3.40139
+scores:
+  impact: 9.4
+  uniqueness: 9.7
+  significance: 9.4
+  experience: 9.2
+  depth: 9
+  categories:
+    culture: 9.8
+    history: 9.4
+    photography: 9.6

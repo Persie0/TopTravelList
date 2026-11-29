@@ -1,0 +1,16 @@
+id: sight-ng-art-x-lagos
+name: "ART X Lagos International Art Fair"
+location:
+  country_code: NG
+  latitude: 6.431413
+  longitude: 3.407049
+scores:
+  impact: 8.9
+  uniqueness: 9.1
+  significance: 9.1
+  experience: 9.2
+  depth: 9.1
+  categories:
+    culture: 9.5
+    photography: 9.1
+    history: 8.7
