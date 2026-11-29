@@ -1,0 +1,16 @@
+id: sight-sn-lompoul-desert
+name: "Lompoul Desert Dune Landscape"
+location:
+  country_code: SN
+  latitude: 15.4624
+  longitude: -16.688
+scores:
+  impact: 8.8
+  uniqueness: 8.6
+  significance: 7.8
+  experience: 8.7
+  depth: 8.1
+  categories:
+    nature: 9.0
+    photography: 9.2
+    adventure: 8.8
