@@ -1,0 +1,15 @@
+id: sight-lr-william-tubman-mansion
+name: "William Tubman Mansion"
+location:
+  country_code: LR
+  latitude: 4.37018
+  longitude: -7.72509
+scores:
+  impact: 7.6
+  uniqueness: 8.1
+  significance: 8.7
+  experience: 7.2
+  depth: 7.3
+  categories:
+    history: 9
+    architecture: 8.6

@@ -213,7 +213,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Latvia](countries/LV/) (`LV`) | [18](countries/LV/cities.md) | [38](countries/LV/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Latvia) |
 | [Lebanon](countries/LB/) (`LB`) | [13](countries/LB/cities.md) | [37](countries/LB/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Lebanon) |
 | [Lesotho](countries/LS/) (`LS`) | [16](countries/LS/cities.md) | [38](countries/LS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Lesotho) |
-| [Liberia](countries/LR/) (`LR`) | [14](countries/LR/cities.md) | [31](countries/LR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Liberia) |
+| [Liberia](countries/LR/) (`LR`) | [14](countries/LR/cities.md) | [36](countries/LR/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Liberia) |
 | [Libya](countries/LY/) (`LY`) | [11](countries/LY/cities.md) | [20](countries/LY/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Libya) |
 | [Liechtenstein](countries/LI/) (`LI`) | [15](countries/LI/cities.md) | [34](countries/LI/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Liechtenstein) |
 | [Lithuania](countries/LT/) (`LT`) | [18](countries/LT/cities.md) | [37](countries/LT/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Lithuania) |

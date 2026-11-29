@@ -1,0 +1,16 @@
+id: sight-lr-tidal-rave-liberia
+name: "Tidal Rave Liberia Beach Festival"
+location:
+  country_code: LR
+  latitude: 6.313
+  longitude: -10.804
+scores:
+  impact: 8.8
+  uniqueness: 8.6
+  significance: 8.6
+  experience: 9.2
+  depth: 8.6
+  categories:
+    nightlife: 9.5
+    culture: 9.2
+    beaches: 9
