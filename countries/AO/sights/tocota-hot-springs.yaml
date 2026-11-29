@@ -1,0 +1,16 @@
+id: sight-ao-tocota-hot-springs
+name: "Tocota Hot Springs"
+location:
+  country_code: AO
+  latitude: -11.06864
+  longitude: 14.3325
+scores:
+  impact: 7.4
+  uniqueness: 8.0
+  significance: 7.3
+  experience: 7.3
+  depth: 6.9
+  categories:
+    nature: 8.3
+    relaxation: 8.5
+    culture: 7.8

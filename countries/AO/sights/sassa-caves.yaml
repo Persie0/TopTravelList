@@ -1,0 +1,16 @@
+id: sight-ao-sassa-caves
+name: "Sassa Caves"
+location:
+  country_code: AO
+  latitude: -11.25861
+  longitude: 13.8921
+scores:
+  impact: 8.4
+  uniqueness: 8.6
+  significance: 7.8
+  experience: 7.5
+  depth: 7.6
+  categories:
+    nature: 8.9
+    adventure: 8.7
+    photography: 8.6
