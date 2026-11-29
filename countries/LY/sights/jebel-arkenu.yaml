@@ -1,0 +1,17 @@
+id: sight-ly-jebel-arkenu
+name: Jebel Arkenu
+location:
+  country_code: LY
+  latitude: 22.25
+  longitude: 24.75
+scores:
+  impact: 8.4
+  uniqueness: 8.9
+  significance: 8.2
+  experience: 8.0
+  depth: 7.9
+  categories:
+    nature: 8.9
+    adventure: 8.6
+    history: 7.8
+    photography: 8.9

@@ -1,0 +1,15 @@
+id: sight-ly-balagrae-archaeological-site
+name: Balagrae Archaeological Site
+location:
+  country_code: LY
+  latitude: 32.760409
+  longitude: 21.715948
+scores:
+  impact: 7.2
+  uniqueness: 7.6
+  significance: 8.3
+  experience: 7.4
+  depth: 7.4
+  categories:
+    history: 8.5
+    architecture: 7.8

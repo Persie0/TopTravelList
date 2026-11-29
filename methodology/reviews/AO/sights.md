@@ -560,3 +560,9 @@
 - [YAML](../../../countries/AO/sights/okavango-catchments.yaml) · **source-linked-unverified** · wildlife null → 9.0/10. The tentative catchments support elephant dispersal and wildlife corridors; do not transfer the concentrations of the downstream Okavango Delta to the Angolan headwaters.
 - Comparative context: Serengeti (9.9), Maasai Mara (9.9), Etosha (9.8), Zakouma (9.7): better documented concentrations and breadth. Indexed source reviewed 2026-11-28: https://whc.unesco.org/en/tentativelists/6899/
 - Core ratings and other fields unchanged; access restrictions not a penalty.
+
+## sight-ao-okifica-craft-market — validator correction — 2026-11-29
+
+Removed unsupported shopping category (8.9); remaining category and core values unchanged. Schema correction, not a new assessment.
+
+Original assessment retained above. [Validation run](https://github.com/Persie0/Playground/actions/runs/46238207515).

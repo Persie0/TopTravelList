@@ -766,3 +766,636 @@ Further Nafusa granaries, Jadu/Yefren/Gharyan heritage, Al Kouf National Park an
 ## Pass 899 reconciliation
 
 Al Kouf: [KBA factsheet](https://www.keybiodiversityareas.org/en/site/factsheet/6471) confirms conservation importance and broad tourism potential, but KBA extent is not park boundary; [mapped Wadi viewpoint](https://mapcarta.com/N3244990153) does not establish whole-park visitor scope. Defer park rating pending boundary and documented visitor itineraries. [Australian advisory](https://www.smartraveller.gov.au/destinations/africa/libya) and [NZ advisory](https://www.safetravel.govt.nz/Destinations/Libya), current 28 November 2026, advise against all travel. Red Castle and Medina overlap unresolved. No current safety assessed.
+
+# 2026-11-29 — Libya worldwide audit passes 925–944
+
+25 new assessments, all source-linked-unverified; zero newly fact-checked, editorial-only or unassessed records. Source references carried forward from the audit; access date 2026-11-29, claim-level verification incomplete. Representative coordinates are not entrances or confirmed boundaries. Normal/historical lawful experience assumed, not current access or safety. The 25 YAML profiles are the exact CI-validated payload. Detailed archived drafts condensed for publication; existing review history preserved.
+
+## sight-ly-jebel-uweinat — Jebel Uweinat — Libyan western sector — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/jebel-uweinat.yaml)
+- Action: new
+- Scope and location: Western Libyan sector only; geological reference is representative, not whole cross-border rock-art corpus. Representative point 21.91667, 24.91667.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://www.mindat.org/loc-227094.html
+  - https://www.persee.fr/doc/arnil_1161-0492_2009_num_19_1_977
+  - https://www.sciencedirect.com/science/article/abs/pii/S104061821631014X
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 9.1 — Prominent desert massif.
+- Uniqueness: 9.4 — isolated mountain and prehistoric imagery.
+- Significance: 9.1 — regional rock art limited to Libyan sector.
+- Experience: 8.5 — lawful landscape and art viewing.
+- Depth: 8.5 — multiple locations within bounded sector.
+- Overall: 90.25/100. Categories: nature 9.2, history 9.3, adventure 9.0, photography 9.3. Nature: mountain and desert contrast; history: prehistoric art, provisional; adventure: terrain exploration; photography: rock forms.
+
+### Worldwide peer comparisons
+- [Tassili n’Ajjer (DZ)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/DZ/sights/tassili-n-ajjer.yaml): 96.60/100 — wider rock-art landscape.
+- [Twyfelfontein /Ui-//aes UNESCO Rock Engravings and Guided Archaeological Trails (NA)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/NA/sights/twyfelfontein.yaml): 93.30/100 — stronger documented interpretation.
+- [Dabous Giraffe Rock Art (NE)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/NE/sights/dabous-giraffes.yaml): 91.75/100 — more singular engravings but less exploration.
+- [Rock-Art Sites of Tadrart Acacus (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/tadrart-acacus.yaml): 93.45/100 — wider documented corpus.
+90+ outlier review: bounded scope and above worldwide comparisons support the score; not a world-leading 95+ destination.
+
+## sight-ly-wadi-mathendous-rock-art — Wadi Mathendous Rock Art — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/wadi-mathendous-rock-art.yaml)
+- Action: new
+- Scope and location: Messak Settafet rock-art locality, distinct from Tadrart Acacus. Representative point 25.76338, 12.17039.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://mapcarta.com/N5446121388
+  - https://mondesprehistoriques.com/article/wadi-mathendous?lang=en
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 9.1 — Large animal engravings.
+- Uniqueness: 9.4 — concentrated Saharan prehistoric imagery.
+- Significance: 9.3 — evidence of former environments and occupation.
+- Experience: 8.5 — in-situ panels.
+- Depth: 8.7 — multiple panels rather than one engraving.
+- Overall: 90.85/100. Categories: history 9.3, culture 9.2, photography 9.0. History and culture: prehistoric visual traditions; photography: detailed engravings.
+
+### Worldwide peer comparisons
+- [Tassili n’Ajjer (DZ)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/DZ/sights/tassili-n-ajjer.yaml): 96.60/100 — wider scope.
+- [Twyfelfontein /Ui-//aes UNESCO Rock Engravings and Guided Archaeological Trails (NA)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/NA/sights/twyfelfontein.yaml): 93.30/100 — stronger interpretation.
+- [Dabous Giraffe Rock Art (NE)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/NE/sights/dabous-giraffes.yaml): 91.75/100 — more singular engravings.
+- [Rock-Art Sites of Tadrart Acacus (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/tadrart-acacus.yaml): 93.45/100 — wider documented art corpus.
+90+ outlier review: bounded scope and above worldwide comparisons support the score; not a world-leading 95+ destination.
+
+## sight-ly-murzuq-sea-of-sand — Murzuq Sea of Sand — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/murzuq-sea-of-sand.yaml)
+- Action: new
+- Scope and location: NASA and Copernicus distinguish this dune field from Ubari; representative regional point. Representative point 24.5, 12.0.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://esrs.jsc.nasa.gov/SearchPhotos/photo.pl?frame=14770&mission=ISS018&roll=E
+  - https://eu-space.europa.eu/components/earth-observation-copernicus/image-of-the-day/two-sand-seas-flank-dark-plateau-south-western-libya
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 9.0 — Extensive dunes.
+- Uniqueness: 8.6 — grand but comparable erg.
+- Significance: 8.1 — geomorphological interest.
+- Experience: 8.7 — normal lawful desert exploration without invented tours.
+- Depth: 8.8 — broad dune variety.
+- Overall: 86.55/100. Categories: nature 9.1, adventure 8.9, photography 9.2. Nature: scale; adventure: dune terrain; photography: contrasting forms.
+
+### Worldwide peer comparisons
+- [Sossusvlei Dune Landscape (NA)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/NA/sights/sossusvlei.yaml): 95.40/100 — more iconic dune-pan contrast.
+- [Erg Chebbi Dunes (MA)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/MA/sights/erg-chebbi.yaml): 90.25/100 — more distinctive established visit.
+- [Erg Chigaga Dunes (MA)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/MA/sights/erg-chigaga.yaml): 88.80/100 — stronger dune visitor experience.
+- [Ubari Desert Lakes and Dunes (including Gaberoun) (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/gaberoun-lake.yaml): 88.45/100 — adds desert lakes.
+
+## sight-ly-villa-silin — Villa Silin — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/villa-silin.yaml)
+- Action: new
+- Scope and location: Coastal Roman villa west of Khoms, not the entire Leptis Magna archaeological city. Representative point 32.70942, 14.17816.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://mapcarta.com/36058632
+  - https://www.cambridge.org/core/journals/libyan-studies/article/abs/topographic-research-sample-in-the-territory-of-lepcis-magna-silin/74F77A4914988102D60EBAFFA2280BCE
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 8.5 — Roman domestic architecture and decoration.
+- Uniqueness: 8.6 — substantial coastal villa.
+- Significance: 8.9 — elite Roman domestic archaeology.
+- Experience: 8.2 — bounded villa viewing.
+- Depth: 8.1 — rooms and decoration rather than city-scale exploration.
+- Overall: 85.20/100. Categories: history 9.0, architecture 8.8, culture 8.6. History: elite domestic life; architecture: layout and fabric; culture: decoration.
+
+### Worldwide peer comparisons
+- [Villa Romana del Casale (IT)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/IT/sights/villa-casale.yaml): 92.00/100 — stronger decorated villa.
+- [Pompeii Archaeological Park (IT)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/IT/sights/pompeii.yaml): 95.90/100 — whole city scale.
+- [Herculaneum Archaeological Park (IT)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/IT/sights/herculaneum.yaml): 92.80/100 — broader domestic archaeology.
+- [Leptis Magna Archaeological Site (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/leptis-magna.yaml): 96.30/100 — monumental city, not equal scope.
+
+## sight-ly-al-haruj-volcanic-field — Al Haruj Volcanic Field — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/al-haruj-volcanic-field.yaml)
+- Action: new
+- Scope and location: Smithsonian volcanic field reference; separate from Waw an Namus. Representative point 27.25, 17.5.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://volcano.si.edu/volcano.cfm?vn=225007
+  - https://www.sciencedirect.com/science/article/pii/S0377027316301810
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 8.7 — Extensive dark lava.
+- Uniqueness: 8.7 — substantial but comparable basaltic province.
+- Significance: 8.3 — geological research relevance.
+- Experience: 8.1 — landscape viewing without assumed tours or eruptions.
+- Depth: 8.5 — multiple volcanic features.
+- Overall: 85.10/100. Categories: nature 9.0, adventure 8.5, photography 8.9. Nature: volcanic diversity; adventure: terrain; photography: lava contrast.
+
+### Worldwide peer comparisons
+- [Hawaiʻi Volcanoes National Park (US)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/US/sights/hawaii-volcanoes-national-park.yaml): 92.70/100 — stronger global volcanic significance.
+- [Timanfaya National Park (ES)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/ES/sights/timanfaya.yaml): 91.40/100 — more coherent dramatic visitor landscape.
+- [Krafla volcanic area (IS)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/IS/sights/krafla.yaml): 88.65/100 — geothermal diversity.
+- [Dimmuborgir lava formations (IS)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/IS/sights/dimmuborgir.yaml): 85.70/100 — compact distinctive lava forms.
+- [Waw an Namus Volcanic Field (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/waw-an-namus.yaml): 89.75/100 — more focused crater-lake contrast.
+
+## sight-ly-al-kouf-national-park — Al Kouf National Park — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/al-kouf-national-park.yaml)
+- Action: new
+- Scope and location: Park only, not whole Jabal al Akhdar KBA. FAO historical Jarjarum coastal reference, not verified boundary. Representative point 32.78333, 21.4.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://www.fao.org/4/ag421e/ag421e07.htm
+  - https://www.keybiodiversityareas.org/en/site/factsheet/6471
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 8.5 — Coast and varied vegetation.
+- Uniqueness: 8.3 — Mediterranean forest-coast combination.
+- Significance: 8.6 — endemic flora and nesting habitat.
+- Experience: 8.1 — historical recreation without assumed facilities.
+- Depth: 8.6 — varied habitats.
+- Overall: 84.20/100. Categories: nature 8.9, wildlife 8.6, photography 8.7. Nature: diverse terrain; wildlife: nesting and bird habitat, not guaranteed sightings; photography: coastal relief.
+
+### Worldwide peer comparisons
+- [Dana Biosphere Reserve (JO)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/JO/sights/dana-biosphere-reserve.yaml): 89.40/100 — stronger relief and exploration.
+- [Shouf Biosphere Reserve (LB)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LB/sights/shouf-biosphere-reserve.yaml): 87.10/100 — distinctive cedar landscape and visitor depth.
+- [Ichkeul National Park (TN)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/TN/sights/ichkeul-national-park.yaml): 86.35/100 — greater wetland significance.
+- [Butrint National Park Wetlands (AL)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/AL/sights/butrint-national-park-wetlands.yaml): 85.00/100 — stronger wetland interpretation.
+
+## sight-ly-nalut-spring-festival — Nalut Spring Festival — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/nalut-spring-festival.yaml)
+- Action: new
+- Scope and location: Tafsout event, not granary or old town; 4–6 April 2012 documented, no recent edition verified; town anchor. Representative point 31.86848, 10.9812.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://www.geodatos.net/en/coordinates/libya/nalut
+  - https://libyaherald.com/2012/04/nalut-libyas-most-hospitable-town
+  - https://libyaherald.com/2012/04/international-tafsout-festival-april-4-6-in-nalut/
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 8.1 — Vivid live performances.
+- Uniqueness: 8.4 — Amazigh spring tradition shared regionally.
+- Significance: 8.3 — cultural expression and revival.
+- Experience: 8.5 — historical multi-day festivities and demonstrations.
+- Depth: 8.1 — several activities but limited event breadth.
+- Overall: 82.75/100. Categories: culture 9.1, food 8.3, history 8.5, photography 8.7. Culture: language and traditions; food: feast and dishes; history: cultural continuity; photography: performances.
+
+### Worldwide peer comparisons
+- [Ingall Cure Salée Pastoral and Cultural Festival (NE)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/NE/sights/cure-salee-festival.yaml): 93.15/100 — broader pastoral gathering.
+- [Nikki Gaani Royal Festival (BJ)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/BJ/sights/gaani-festival.yaml): 92.35/100 — stronger royal tradition.
+- [Luju Food and Lifestyle Festival (SZ)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/SZ/sights/luju-food-lifestyle-festival.yaml): 85.00/100 — broader designed visitor programme.
+- [Saint-Louis Fanal Lantern Festival (SN)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/SN/sights/saint-louis-fanal.yaml): 88.00/100 — more distinctive procession.
+
+## sight-ly-benghazi-historic-city-centre — Benghazi Historic City Centre — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/benghazi-historic-city-centre.yaml)
+- Action: new
+- Scope and location: Historic urban core, not entire city; preservation and surviving scope remain provisional. WMF documents heritage and recovery needs. Representative point 32.12162, 20.06156.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://www.wmf.org/monuments/benghazi-historic-city-center
+  - https://www.undp.org/libya/press-releases/benghazi-corniche-fully-renovated-enjoyment-locals-and-visitors
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 7.8 — Surviving streets and heritage fabric.
+- Uniqueness: 7.9 — regional Mediterranean port character.
+- Significance: 8.5 — layers of urban history.
+- Experience: 7.7 — bounded historic walk without assuming reconstruction.
+- Depth: 8.1 — surviving landmarks and context.
+- Overall: 79.80/100. Categories: architecture 8.3, history 8.8, culture 8.3. Architecture: historic urban fabric; history: port and civic heritage; culture: urban traditions.
+
+### Worldwide peer comparisons
+- [Historic Cairo (EG)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/EG/sights/historic-cairo.yaml): 93.75/100 — far wider monumental fabric.
+- [Medina of Tunis (TN)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/TN/sights/medina-tunis.yaml): 91.35/100 — more intact urban ensemble.
+- [Island of Saint-Louis (SN)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/SN/sights/saint-louis-island.yaml): 88.95/100 — coherent historic island.
+- [Old Jaffa (IL)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/IL/sights/jaffa-old-town.yaml): 84.50/100 — more legible compact heritage experience.
+
+## sight-ly-jebel-arkenu — Jebel Arkenu — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/jebel-arkenu.yaml)
+- Action: new
+- Scope and location: Mountain massif, not the separate Arkenu ring structures farther west; representative geographic point. Representative point 22.25, 24.75.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://www.geonames.org/88673
+  - https://science.nasa.gov/earth/earth-observatory/rings-of-rock-in-the-sahara/
+  - https://www.jpl.nasa.gov/images/pia22283-jebels-awenat-and-arkenu-libya/
+  - https://www.fjexpeditions.com/expeditions/past/past.htm
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 8.4 — Isolated desert relief.
+- Uniqueness: 8.9 — distinctive geological forms.
+- Significance: 8.2 — geological and regional historical interest.
+- Experience: 8.0 — terrain exploration under lawful conditions.
+- Depth: 7.9 — bounded mountain landscape.
+- Overall: 83.75/100. Categories: nature 8.9, adventure 8.6, history 7.8, photography 8.9. Nature: massif and relief; adventure: terrain; history: regional context, not foreign or neighboring art sites; photography: desert landforms.
+
+### Worldwide peer comparisons
+- [Tassili n’Ajjer (DZ)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/DZ/sights/tassili-n-ajjer.yaml): 96.60/100 — broader rock-art landscape.
+- [Dabous Giraffe Rock Art (NE)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/NE/sights/dabous-giraffes.yaml): 91.75/100 — more singular cultural significance.
+- [Dimmuborgir lava formations (IS)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/IS/sights/dimmuborgir.yaml): 85.70/100 — focused distinctive formations.
+- [Krafla volcanic area (IS)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/IS/sights/krafla.yaml): 88.65/100 — greater geothermal diversity.
+- [Waw an Namus Volcanic Field (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/waw-an-namus.yaml): 89.75/100 — more concentrated crater spectacle.
+
+## sight-ly-zuwarah-awessu-festival — Zuwarah Awessu Festival — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/zuwarah-awessu-festival.yaml)
+- Action: new
+- Scope and location: Separate seasonal Amazigh coastal festival; 2025 documented edition, town anchor rather than fixed entrance. Representative point 32.9312, 12.08199.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://www.geonames.org/2208425
+  - https://www.culture.gov.ly/events/
+  - https://alwasat.ly/news/art-culture/485638
+  - https://ncrss.gov.ly/news_info.php?IDInfo=47
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 8.0 — Colorful public celebration.
+- Uniqueness: 8.7 — distinctive coastal tradition.
+- Significance: 8.2 — living Amazigh heritage.
+- Experience: 8.2 — performances and cultural gatherings.
+- Depth: 7.8 — bounded festival programme.
+- Overall: 82.25/100. Categories: culture 9.2, history 8.4, photography 8.6. Culture: traditional celebration; history: continuity; photography: festivities.
+
+### Worldwide peer comparisons
+- [Lagos Eyo Masquerade Festival (NG)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/NG/sights/eyo-festival.yaml): 94.05/100 — more singular ritual pageantry.
+- [Iférouane Festival de l’Aïr (NE)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/NE/sights/air-festival.yaml): 90.20/100 — broader Saharan programme.
+- [Saint-Louis Fanal Lantern Festival (SN)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/SN/sights/saint-louis-fanal.yaml): 88.00/100 — distinctive lantern procession.
+- [Luju Food and Lifestyle Festival (SZ)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/SZ/sights/luju-food-lifestyle-festival.yaml): 85.00/100 — broader documented visitor activities.
+
+## sight-ly-museum-of-libya — Museum of Libya (Qasr al-Khuld Palace and Cultural Exhibitions) — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/museum-of-libya.yaml)
+- Action: new
+- Scope and location: Qasr al-Khuld former palace, distinct from Red Castle. July 2026 art exhibition documented; future cultural-centre facilities not presumed operating. Representative point 32.887786, 13.189408.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://www.culture.gov.ly/انطلاق-معرض-رؤى-معاصرة-بطرابلس/
+  - https://www.culture.gov.ly/تكريم-المشاركين-يختتم-أكبر-تظاهرة-للف/
+  - https://www.culture.gov.ly/قصر-الخلد-قصر-للثقافة/
+  - https://mapcarta.com/W102548344
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 8.1 — Historic palace setting.
+- Uniqueness: 7.8 — comparable palace exhibition spaces.
+- Significance: 8.5 — national cultural and architectural relevance.
+- Experience: 8.2 — documented exhibitions rather than assumed permanent galleries.
+- Depth: 8.0 — limited verified programme breadth.
+- Overall: 81.10/100. Categories: architecture 8.6, culture 8.7, history 8.8, photography 8.3. Architecture: palace; culture: exhibitions; history: historic building; photography: architectural detail.
+
+### Worldwide peer comparisons
+- [Museum of Islamic Art (QA)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/QA/sights/museum-of-islamic-art.yaml): 92.95/100 — far larger permanent collection.
+- [Bardo National Museum (TN)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/TN/sights/bardo-national-museum.yaml): 91.95/100 — exceptional archaeology.
+- [Al Batha Museum of Islamic Arts (MA)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/MA/sights/al-batha-museum.yaml): 87.20/100 — established palace museum.
+- [Beiteddine Palace (LB)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LB/sights/beiteddine-palace.yaml): 86.50/100 — stronger architecture.
+- [Red Castle National Museum (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/red-castle-museum.yaml): 88.25/100 — distinct established museum.
+
+## sight-ly-bazima-oasis-and-salt-lake — Bazima Oasis and Salt Lake — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/bazima-oasis-and-salt-lake.yaml)
+- Action: new
+- Scope and location: Bazimah lake and surrounding desert, distinct from Kufra settlements; geographic sources only, visitor scope uncertain. Representative point 24.91352, 22.03861.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://mapcarta.com/12521974
+  - https://mapcarta.com/12521972
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 8.3 — Salt lake and desert contrast.
+- Uniqueness: 8.3 — isolated oasis setting but comparable desert lakes.
+- Significance: 7.6 — geographic rather than major heritage significance.
+- Experience: 7.8 — conservative landscape viewing.
+- Depth: 7.4 — bounded lake and surrounding terrain.
+- Overall: 79.95/100. Categories: nature 8.6, photography 8.7. Nature: saline landscape; photography: lake-desert contrast.
+
+### Worldwide peer comparisons
+- [Chott El Jerid (TN)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/TN/sights/chott-el-jerid.yaml): 85.80/100 — larger distinctive salt landscape.
+- [Sossusvlei Dune Landscape (NA)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/NA/sights/sossusvlei.yaml): 95.40/100 — greater iconic contrast.
+- [Erg Chebbi Dunes (MA)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/MA/sights/erg-chebbi.yaml): 90.25/100 — broader dune experience.
+- [Ubari Desert Lakes and Dunes (including Gaberoun) (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/gaberoun-lake.yaml): 88.45/100 — stronger multi-lake landscape.
+
+## sight-ly-gurgi-mosque — Gurgi Mosque — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/gurgi-mosque.yaml)
+- Action: new
+- Scope and location: Individual 1834 mosque within Tripoli Medina; ICESCO and Archnet document decorative fabric. Representative point 32.89944, 13.17556.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://iwh.icesco.org/jami-gurgi-mosque/
+  - https://next.archnet.org/sites/3515
+  - https://en.wikipedia.org/wiki/Gurgi_Mosque
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 8.2 — Marble, tiles and ornament.
+- Uniqueness: 8.3 — European-Islamic blend.
+- Significance: 8.6 — late Ottoman religious heritage.
+- Experience: 7.9 — compact lawful viewing without guaranteed interior access.
+- Depth: 7.2 — limited building scope.
+- Overall: 81.60/100. Categories: architecture 8.8, history 8.6, culture 8.3. Architecture: decoration and plan; history: Ottoman-era heritage; culture: religious craftsmanship.
+
+### Worldwide peer comparisons
+- [Selimiye Mosque and Social Complex (TR)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/TR/sights/selimiye.yaml): 90.85/100 — monumental ensemble.
+- [Sidi Boumediene Mosque and Heritage Complex (DZ)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/DZ/sights/sidi-boumediene-mosque.yaml): 85.50/100 — broader heritage complex.
+- [Mosque of Ibn Tulun (EG)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/EG/sights/ibn-tulun-mosque.yaml): 89.95/100 — greater early Islamic significance.
+- [Al Fateh Grand Mosque (BH)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/BH/sights/al-fateh-grand-mosque.yaml): 79.50/100 — larger modern mosque but less historic fabric.
+
+## sight-ly-ajdabiya-fatimid-palace-and-mosque — Ajdabiya Fatimid Palace and Mosque — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/ajdabiya-fatimid-palace-and-mosque.yaml)
+- Action: new
+- Scope and location: Two distinct nearby Fatimid ruins assessed together; excavation abstracts document both, complete texts unavailable. Representative point 30.757695, 20.220012.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://www.cambridge.org/core/journals/libyan-studies/article/abs/excavations-at-ajdabiyah-an-interim-report/EEFB11CB5CC37B07630F59BE29FBB9C5
+  - https://www.cambridge.org/core/journals/libyan-studies/article/abs/excavations-at-ajdabiyah-second-interim-report/73068DF199E56C88F85EB62B614B5804
+  - https://nabataea.net/explore/cities_and_sites/ajdabiya-palace/
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 7.4 — Fragmentary ruins.
+- Uniqueness: 8.7 — rare regional Fatimid ensemble.
+- Significance: 9.0 — substantial medieval dynastic archaeology.
+- Experience: 7.3 — focused ruins visit.
+- Depth: 7.7 — two monuments and their context.
+- Overall: 80.60/100. Categories: history 9.1, architecture 8.1. History: Fatimid archaeology; architecture: foundations and plan.
+
+### Worldwide peer comparisons
+- [Quseir Amra (JO)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/JO/sights/quseir-amra.yaml): 86.90/100 — stronger surviving decoration.
+- [Bahla Fort (OM)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/OM/sights/bahla-fort.yaml): 88.20/100 — greater preserved architecture.
+- [Butrint Archaeological Site (AL)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/AL/sights/butrint-archaeological-site.yaml): 91.90/100 — larger multi-period site.
+- [Shisr (Ubar) Archaeological Site (OM)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/OM/sights/shisr-ubar-archaeological-site.yaml): 75.45/100 — similarly fragmentary but different tradition.
+
+## sight-ly-zuwila-archaeological-complex — Zuwila Archaeological Complex — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/zuwila-archaeological-complex.yaml)
+- Action: new
+- Scope and location: Medieval oasis town, walls and archaeological context; wall reference is representative. Not all buried structures visible. Representative point 26.16806, 15.12861.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://www.cambridge.org/core/journals/libyan-studies/article/walls-of-medieval-zuwila/C5F31A0364D90A65B53C725CAF490041
+  - https://www.tandfonline.com/doi/full/10.1080/0067270X.2014.980126
+  - https://durham-repository.worktribe.com/output/1346315/the-origins-and-development-of-zuwila-libyan-sahara-an-archaeological-and-historical-overview-of-an-ancient-oasis-town-and-caravan-centre
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 7.8 — Earthen fortifications.
+- Uniqueness: 8.5 — unusual Saharan walled settlement.
+- Significance: 8.8 — trans-Saharan trade and Banu Khattab history.
+- Experience: 7.6 — conservative surviving ruins viewing.
+- Depth: 8.3 — walls and settlement archaeology.
+- Overall: 81.95/100. Categories: history 9.0, architecture 8.3, culture 8.4. History: caravan and dynastic heritage; architecture: earthen fortifications; culture: oasis urban traditions.
+
+### Worldwide peer comparisons
+- [Ksar of Ait-Ben-Haddou (MA)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/MA/sights/ait-ben-haddou.yaml): 91.85/100 — more intact earthen settlement.
+- [Bahla Fort (OM)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/OM/sights/bahla-fort.yaml): 88.20/100 — greater preserved fortress.
+- [Butrint Archaeological Site (AL)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/AL/sights/butrint-archaeological-site.yaml): 91.90/100 — broader archaeological ensemble.
+- [Shisr (Ubar) Archaeological Site (OM)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/OM/sights/shisr-ubar-archaeological-site.yaml): 75.45/100 — similarly bounded trade-route ruins.
+- [Tocra Archaeological Site and Museum (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/tocra-archaeological-site-museum.yaml): 84.60/100 — larger visible ensemble.
+
+## sight-ly-ahmed-pasha-karamanli-mosque — Ahmed Pasha Karamanli Mosque — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/ahmed-pasha-karamanli-mosque.yaml)
+- Action: new
+- Scope and location: Individual mosque and tomb complex; use Archnet point, conflicting geographic references remain unresolved. Representative point 32.89529, 13.179533.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://next.archnet.org/sites/3773
+  - https://www.wikidata.org/wiki/Q17636705
+  - https://www.wikidata.org/wiki/Q12204176
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 8.1 — Domed prayer hall and marble.
+- Uniqueness: 8.1 — distinctive local Ottoman complex.
+- Significance: 8.7 — Karamanli family and religious heritage.
+- Experience: 7.8 — compact lawful viewing.
+- Depth: 7.5 — mosque, tombs and school within bounded scope.
+- Overall: 81.15/100. Categories: architecture 8.6, history 8.8, culture 8.3. Architecture: domes and stucco; history: dynastic heritage; culture: religious craftsmanship.
+
+### Worldwide peer comparisons
+- [Selimiye Mosque and Social Complex (TR)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/TR/sights/selimiye.yaml): 90.85/100 — larger monumental complex.
+- [Mosque of Ibn Tulun (EG)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/EG/sights/ibn-tulun-mosque.yaml): 89.95/100 — older and greater historical significance.
+- [Sidi Boumediene Mosque and Heritage Complex (DZ)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/DZ/sights/sidi-boumediene-mosque.yaml): 85.50/100 — broader heritage ensemble.
+- [Al Fateh Grand Mosque (BH)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/BH/sights/al-fateh-grand-mosque.yaml): 79.50/100 — more expansive modern mosque.
+
+## sight-ly-slonta-rock-sanctuary — Slonta Rock Sanctuary — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/slonta-rock-sanctuary.yaml)
+- Action: new
+- Scope and location: Indigenous rock sanctuary, mapped archaeological locality; precise chronology and purpose disputed. Representative point 32.592312, 21.714148.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://www.livius.org/articles/place/slonta
+  - https://ora.uniurb.it/handle/11576/2747931
+  - https://vici.org/vici/11396/
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 7.9 — Unusual carved sculptures.
+- Uniqueness: 8.9 — distinctive indigenous sanctuary.
+- Significance: 8.5 — ancient local religious archaeology.
+- Experience: 7.5 — compact in-situ viewing.
+- Depth: 6.7 — limited surviving sculptural area.
+- Overall: 80.90/100. Categories: history 8.9, culture 8.5, photography 8.0. History: archaeological cult context; culture: indigenous imagery; photography: sculptures.
+
+### Worldwide peer comparisons
+- [Dambulla Cave Temple (LK)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LK/sights/dambulla-cave-temple.yaml): 92.80/100 — larger preserved religious art.
+- [Udayagiri and Khandagiri Caves (IN)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/IN/sights/udayagiri-and-khandagiri-caves.yaml): 92.15/100 — broader cave ensemble.
+- [Dabous Giraffe Rock Art (NE)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/NE/sights/dabous-giraffes.yaml): 91.75/100 — more singular engravings.
+- [Al Athrun Byzantine Churches (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/al-athrun-byzantine-churches.yaml): 82.15/100 — more legible built heritage.
+- [Tassili n’Ajjer (DZ)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/DZ/sights/tassili-n-ajjer.yaml): 96.60/100 — vast art landscape.
+
+## sight-ly-janzur-archaeological-museum-and-tombs — Janzur Archaeological Museum and Tombs — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/janzur-archaeological-museum-and-tombs.yaml)
+- Action: new
+- Scope and location: Roman burial chamber, frescoes and associated museum; no assumed broader collection or access. Representative point 32.828197, 13.027646.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://www.livius.org/articles/place/janzur/
+  - https://vici.org/vici/18317/
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 7.8 — Preserved painted tomb.
+- Uniqueness: 8.3 — distinctive mythological frescoes.
+- Significance: 8.5 — Roman funerary archaeology.
+- Experience: 7.8 — focused tomb and museum viewing.
+- Depth: 7.3 — compact exhibit scope.
+- Overall: 80.15/100. Categories: history 8.8, culture 8.5, architecture 8.1. History: Roman burial; culture: mythological art; architecture: tomb fabric.
+
+### Worldwide peer comparisons
+- [Valley of the Kings (EG)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/EG/sights/valley-of-the-kings.yaml): 96.45/100 — vast and exceptional tomb corpus.
+- [Etruscan Necropolises of Cerveteri and Tarquinia (IT)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/IT/sights/etruscan-necropolises.yaml): 90.95/100 — broader burial heritage.
+- [Villa Romana del Casale (IT)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/IT/sights/villa-casale.yaml): 92.00/100 — greater decorative breadth.
+- [Tocra Archaeological Site and Museum (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/tocra-archaeological-site-museum.yaml): 84.60/100 — broader settlement.
+- [Shisr (Ubar) Archaeological Site (OM)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/OM/sights/shisr-ubar-archaeological-site.yaml): 75.45/100 — limited ruins with less painted fabric.
+
+## sight-ly-murzuq-castle — Murzuq Castle — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/murzuq-castle.yaml)
+- Action: new
+- Scope and location: Fortress northwest of Murzuq; low-confidence representative map pin, not surveyed entrance. Substantially ruined. Representative point 25.91548, 13.9105.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://iwh.icesco.org/murzuq-castle/
+  - https://de.aroundus.com/p/174813354-ql-mrzq-murzuq-castil
+  - https://mapcarta.com/W396743169
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 7.8 — Historic fortress silhouette.
+- Uniqueness: 8.2 — regional earthen defensive architecture.
+- Significance: 8.7 — dynastic and Ottoman history.
+- Experience: 7.4 — bounded surviving ruins.
+- Depth: 7.5 — limited preserved fabric.
+- Overall: 79.90/100. Categories: architecture 8.4, history 8.9. Architecture: fortification; history: regional political heritage.
+
+### Worldwide peer comparisons
+- [Bahla Fort (OM)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/OM/sights/bahla-fort.yaml): 88.20/100 — more preserved monumental fabric.
+- [Nizwa Fort (OM)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/OM/sights/nizwa-fort.yaml): 87.15/100 — greater visitor depth.
+- [Ksar of Ait-Ben-Haddou (MA)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/MA/sights/ait-ben-haddou.yaml): 91.85/100 — more intact settlement.
+- [Qasr al-Haj Granary (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/qasr-al-haj.yaml): 87.30/100 — more distinctive preserved granary.
+- [Shisr (Ubar) Archaeological Site (OM)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/OM/sights/shisr-ubar-archaeological-site.yaml): 75.45/100 — similarly limited ruins.
+
+## sight-ly-farwa-island-and-lagoon — Farwa Island and Lagoon — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/farwa-island-and-lagoon.yaml)
+- Action: new
+- Scope and location: Island and lagoon ecosystem; conservation visit documents nesting and turtle rescue, no public access assumed. Representative point 33.08806, 11.76028.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://birds.ly/en/field-visit-to-farwa-island-to-support-environmental-protection-efforts/
+  - https://www.bissida.org.ly/blog-single.php?lang=en&slug=launch-of-the-winter-census-of-migratory-waterbirds-in-libya
+  - https://cdn.climatepolicyradar.org/navigator/LBY/2025/libya-national-biodiversity-strategy-and-action-plan-nbsap-2025_e7d294ad1aabd0ec486e5734b1b43898.pdf
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 7.8 — Coastal island and lagoon.
+- Uniqueness: 8.2 — distinctive regional habitat combination.
+- Significance: 8.7 — breeding and migratory wildlife conservation.
+- Experience: 7.8 — conservative lawful nature viewing.
+- Depth: 8.0 — island and lagoon habitat variety.
+- Overall: 81.00/100. Categories: nature 8.6, wildlife 8.8, photography 8.4. Nature: coastal ecosystems; wildlife: documented conservation not guaranteed sightings; photography: lagoon and shore.
+
+### Worldwide peer comparisons
+- [Ichkeul National Park (TN)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/TN/sights/ichkeul-national-park.yaml): 86.35/100 — stronger international wetland significance.
+- [Djoudj National Bird Sanctuary (SN)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/SN/sights/djoudj-bird-sanctuary.yaml): 91.50/100 — exceptional bird concentrations.
+- [Somone Lagoon Community Reserve (SN)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/SN/sights/somone-lagoon.yaml): 84.75/100 — more developed lagoon experience.
+- [Butrint National Park Wetlands (AL)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/AL/sights/butrint-national-park-wetlands.yaml): 85.00/100 — broader habitat interpretation.
+- [Al Reem Biosphere Reserve (QA)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/QA/sights/al-reem-biosphere-reserve.yaml): 82.60/100 — different arid conservation landscape.
+
+## sight-ly-tounine-archaeological-village — Tounine Archaeological Village — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/tounine-archaeological-village.yaml)
+- Action: new
+- Scope and location: Distinct earthen village near Ghadamès, not UNESCO old town; representative location. Representative point 30.13825, 9.46706.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://n.alecso.org/observatory/monument/99-%D9%82%D8%B1%D9%8A%D8%A9-%D8%AA%D9%88%D9%86%D9%8A%D9%86
+  - https://libyaobserver.ly/culture/tounin-village-added-arab-architectural-heritage-register
+  - https://mapcarta.com/16765424
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 7.7 — Traditional earthen houses.
+- Uniqueness: 8.4 — regional vernacular architecture.
+- Significance: 8.2 — historic village heritage.
+- Experience: 7.6 — focused surviving streets and buildings.
+- Depth: 7.5 — bounded settlement.
+- Overall: 79.40/100. Categories: architecture 8.5, history 8.5, culture 8.3. Architecture: earthen and palm construction; history: settlement heritage; culture: traditional building techniques.
+
+### Worldwide peer comparisons
+- [Ksar of Ait-Ben-Haddou (MA)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/MA/sights/ait-ben-haddou.yaml): 91.85/100 — broader preserved ksar.
+- [Old Town of Ghadamès (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/ghadames-old-town.yaml): 92.45/100 — far more extensive ensemble.
+- [Gharyan Troglodyte Houses (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/gharyan-troglodyte-houses.yaml): 85.10/100 — more distinctive underground dwellings.
+- [Ksar Nalut (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/nalut-granary.yaml): 85.15/100 — more legible communal architecture.
+- [Shisr (Ubar) Archaeological Site (OM)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/OM/sights/shisr-ubar-archaeological-site.yaml): 75.45/100 — limited surviving archaeological scope.
+
+## sight-ly-ashaafean-biosphere-reserve — Ashaafean Biosphere Reserve — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/ashaafean-biosphere-reserve.yaml)
+- Action: new
+- Scope and location: 2021 UNESCO biosphere reserve west of Msallata; research-area coordinate, full boundary match uncertain. Representative point 32.589128, 13.865004.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://www.unesco.org/en/articles/unesco-steps-efforts-biodiversity-conservation-designation-20-new-biosphere-reserves
+  - https://journalajee.com/index.php/AJEE/article/view/956
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 7.7 — Mountain woodland and steppe.
+- Uniqueness: 7.6 — regional habitat combination.
+- Significance: 8.3 — UNESCO recognition and threatened fauna.
+- Experience: 7.8 — provisional nature exploration without assumed trails.
+- Depth: 8.0 — varied ecological themes.
+- Overall: 78.40/100. Categories: nature 8.5, wildlife 8.3, photography 8.2. Nature: woodland and steppe; wildlife: conservation significance; photography: landscape variety.
+
+### Worldwide peer comparisons
+- [Dana Biosphere Reserve (JO)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/JO/sights/dana-biosphere-reserve.yaml): 89.40/100 — greater relief and nature routes.
+- [Shouf Biosphere Reserve (LB)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LB/sights/shouf-biosphere-reserve.yaml): 87.10/100 — distinctive cedar forests.
+- [Al Reem Biosphere Reserve (QA)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/QA/sights/al-reem-biosphere-reserve.yaml): 82.60/100 — stronger arid reserve profile.
+- [Ichkeul National Park (TN)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/TN/sights/ichkeul-national-park.yaml): 86.35/100 — international wetland bird habitat.
+
+## sight-ly-karabolli-national-park — Karabolli National Park — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/karabolli-national-park.yaml)
+- Action: new
+- Scope and location: Coastal park and KBA, representative location not an entrance; no commercial facilities presumed. Representative point 32.7831, 13.7717.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://www.keybiodiversityareas.org/en/site/factsheet/6470
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 7.7 — Dunes, beaches and low cliffs.
+- Uniqueness: 7.5 — comparable Mediterranean shores.
+- Significance: 8.1 — KBA and migratory bird habitat.
+- Experience: 7.4 — conservative beach and landscape experience.
+- Depth: 7.5 — streams and coastal habitat variety.
+- Overall: 76.65/100. Categories: nature 8.1, wildlife 8.2, beaches 7.9, photography 8.0. Nature: mixed coastal habitats; wildlife: migrant birds; beaches: sand shores; photography: dune and cliff scenery.
+
+### Worldwide peer comparisons
+- [Ichkeul National Park (TN)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/TN/sights/ichkeul-national-park.yaml): 86.35/100 — stronger wetland identity.
+- [Djoudj National Bird Sanctuary (SN)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/SN/sights/djoudj-bird-sanctuary.yaml): 91.50/100 — exceptional bird concentrations.
+- [Butrint National Park Wetlands (AL)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/AL/sights/butrint-national-park-wetlands.yaml): 85.00/100 — broader interpreted habitats.
+- [Somone Lagoon Community Reserve (SN)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/SN/sights/somone-lagoon.yaml): 84.75/100 — stronger lagoon experience.
+
+## sight-ly-balagrae-archaeological-site — Balagrae Archaeological Site — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/balagrae-archaeological-site.yaml)
+- Action: new
+- Scope and location: Ancient sanctuary of Asclepius and theatre; findspot reference, artefacts held elsewhere not assumed on site. Representative point 32.760409, 21.715948.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://chre.ashmus.ox.ac.uk/hoard/4951
+  - https://vici.org/vici/2453/?lang=en
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 7.2 — Low foundations and fragments.
+- Uniqueness: 7.6 — regional sanctuary-theatre combination.
+- Significance: 8.3 — important ancient cult context.
+- Experience: 7.4 — focused ruins viewing.
+- Depth: 7.4 — limited surviving structures.
+- Overall: 75.70/100. Categories: history 8.5, architecture 7.8. History: ancient sanctuary; architecture: foundations and fragments.
+
+### Worldwide peer comparisons
+- [Butrint Archaeological Site (AL)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/AL/sights/butrint-archaeological-site.yaml): 91.90/100 — broader preserved ensemble.
+- [Cyrene Archaeological Site (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/cyrene.yaml): 93.25/100 — outstanding monumental city.
+- [Tocra Archaeological Site and Museum (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/tocra-archaeological-site-museum.yaml): 84.60/100 — larger settlement and museum.
+- [Shisr (Ubar) Archaeological Site (OM)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/OM/sights/shisr-ubar-archaeological-site.yaml): 75.45/100 — similarly bounded ruins.
+- [Al Athrun Byzantine Churches (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/al-athrun-byzantine-churches.yaml): 82.15/100 — more legible religious architecture.
+
+## sight-ly-euesperides-archaeological-site — Euesperides Archaeological Site — 2026-11-29
+- YAML: [source](../../../countries/LY/sights/euesperides-archaeological-site.yaml)
+- Action: new
+- Scope and location: Original Sidi Abeid settlement, not later Berenice; eastern archaeological point provisional. Excavation abstracts document workshops and mosaics, full texts unavailable. Representative point 32.14567, 20.09602.
+- Evidence status: **source-linked-unverified**
+- Sources (2026-11-29; linked evidence, not fully verified):
+  - https://www.cambridge.org/core/journals/libyan-studies/article/abs/urbanism-and-economy-at-euesperides-benghazi-preliminary-report-on-the-1999-season/15C509989BBBCA9CC071B6482F9AD145
+  - https://doi.org/10.1017/S0263718900002181
+  - https://araratpetrosyan.com/place/euesperides-02776ce45e/
+- Missing/uncertain facts: precise boundaries, material claim triangulation, and actual current access; no additional visitor infrastructure assumed.
+
+### Five core dimensions
+- Impact: 7.1 — Fragmentary urban archaeology.
+- Uniqueness: 7.7 — early Greek settlement but comparable sites.
+- Significance: 8.7 — early Cyrenaican urbanism and trade.
+- Experience: 6.5 — conservative surviving remains viewing.
+- Depth: 7.1 — limited visible discovery.
+- Overall: 74.80/100. Categories: history 8.9, architecture 7.1. History: early urban archaeology and trade; architecture: foundations and walls.
+
+### Worldwide peer comparisons
+- [Butrint Archaeological Site (AL)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/AL/sights/butrint-archaeological-site.yaml): 91.90/100 — greater surviving fabric.
+- [Cyrene Archaeological Site (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/cyrene.yaml): 93.25/100 — greater monumental preservation.
+- [Apollonia Archaeological Site (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/apollonia.yaml): 87.20/100 — broader visible coastal archaeology.
+- [Ptolemais Archaeological Site (LY)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/LY/sights/ptolemais.yaml): 87.40/100 — more substantial urban remains.
+- [Shisr (Ubar) Archaeological Site (OM)](https://github.com/Persie0/TopTravelList/blob/798b02f1ca0c0bc8ed00eb76163d4989fd929678/countries/OM/sights/shisr-ubar-archaeological-site.yaml): 75.45/100 — similarly limited visible ruins.

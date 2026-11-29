@@ -1,0 +1,16 @@
+id: sight-ly-benghazi-historic-city-centre
+name: Benghazi Historic City Centre
+location:
+  country_code: LY
+  latitude: 32.12162
+  longitude: 20.06156
+scores:
+  impact: 7.8
+  uniqueness: 7.9
+  significance: 8.5
+  experience: 7.7
+  depth: 8.1
+  categories:
+    architecture: 8.3
+    history: 8.8
+    culture: 8.3

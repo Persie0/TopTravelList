@@ -629,3 +629,9 @@ No numerical score or evidence-status changes made by this pass.
 - Final decision: Provisional worldwide V2 editorial rating for the specified visitor scope.
 - Earlier decision: none.
 - Verification still needed: additional independent source triangulation and current conditions, not a claim of guaranteed access.
+
+## sight-aq-south-pole — validator correction — 2026-11-29
+
+Uniqueness 10.0 to 9.9 pending explicit worldwide anchor approval. Total 96.95 to 96.70. Provisional editorial correction, not independent factual verification.
+
+Original assessment retained above. [Validation run](https://github.com/Persie0/Playground/actions/runs/46238207515).

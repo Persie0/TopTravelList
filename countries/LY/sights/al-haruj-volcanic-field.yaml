@@ -1,0 +1,16 @@
+id: sight-ly-al-haruj-volcanic-field
+name: Al Haruj Volcanic Field
+location:
+  country_code: LY
+  latitude: 27.25
+  longitude: 17.5
+scores:
+  impact: 8.7
+  uniqueness: 8.7
+  significance: 8.3
+  experience: 8.1
+  depth: 8.5
+  categories:
+    nature: 9.0
+    adventure: 8.5
+    photography: 8.9

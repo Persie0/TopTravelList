@@ -1,0 +1,15 @@
+id: sight-ly-euesperides-archaeological-site
+name: Euesperides Archaeological Site
+location:
+  country_code: LY
+  latitude: 32.14567
+  longitude: 20.09602
+scores:
+  impact: 7.1
+  uniqueness: 7.7
+  significance: 8.7
+  experience: 6.5
+  depth: 7.1
+  categories:
+    history: 8.9
+    architecture: 7.1

@@ -1,0 +1,16 @@
+id: sight-ly-villa-silin
+name: Villa Silin
+location:
+  country_code: LY
+  latitude: 32.70942
+  longitude: 14.17816
+scores:
+  impact: 8.5
+  uniqueness: 8.6
+  significance: 8.9
+  experience: 8.2
+  depth: 8.1
+  categories:
+    history: 9.0
+    architecture: 8.8
+    culture: 8.6
