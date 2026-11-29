@@ -1,0 +1,16 @@
+id: sight-ma-sijilmassa-archaeological-site
+name: "Sijilmassa Archaeological Site"
+location:
+  country_code: MA
+  latitude: 31.28528
+  longitude: -4.27618
+scores:
+  impact: 7.8
+  uniqueness: 8.9
+  significance: 9.4
+  experience: 7.4
+  depth: 8.0
+  categories:
+    history: 9.4
+    culture: 8.8
+    architecture: 7.7
