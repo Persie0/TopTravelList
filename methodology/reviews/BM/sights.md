@@ -529,3 +529,7 @@ No numerical score or evidence-status changes made by this pass.
 - Final decision: provisional worldwide V2 editorial assessment of named visitor scope.
 - Earlier decision: none.
 - Verification still needed: independent GPS, material claims and current access.
+
+## Pass 1096 additions
+
+- [Individual decisions](sights-pass-1096.md)

@@ -9408,3 +9408,7 @@ Ranking rows and allowed categories checked; independent factual, coordinate, pe
 - Indexed source excerpts reviewed 2026-11-28: https://whc.unesco.org/en/tentativelists/6340/
 - Qualitative comparison leads for the primary category (not individually recalibrated): Galapagos (Ecuador), Namib Sand Sea (Namibia), Plitvice (Croatia), Cocos Island (Costa Rica).
 - Core overall 90.95/100 retained; all other fields unchanged. Unselected categories are not asserted applicable. No current access or encounter guarantee.
+
+## Pass 1096 additions
+
+- [Individual decisions](sights-pass-1096.md)

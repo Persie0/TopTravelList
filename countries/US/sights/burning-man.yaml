@@ -1,0 +1,16 @@
+id: sight-us-burning-man
+name: "Burning Man (Black Rock City)"
+location:
+  country_code: US
+  latitude: 40.753842
+  longitude: -119.277
+scores:
+  impact: 9.4
+  uniqueness: 9.7
+  significance: 9.0
+  experience: 9.4
+  depth: 9.2
+  categories:
+    culture: 9.6
+    photography: 9.6
+    nightlife: 9.5

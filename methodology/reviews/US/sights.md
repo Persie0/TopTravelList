@@ -14137,3 +14137,7 @@ Ranking rows checked; independent factual, coordinate, peer YAML, international 
 NPS 64 designated national parks inventory (https://www.nps.gov/aboutus/national-park-system.htm) checked against ranking; all 62 in the 50 states represented; American Samoa and US Virgin Islands belong to separate territory queues. Not a check of every one of 434 NPS units. Ford's Theatre confirmed part of NAMA administrative umbrella (https://www.nps.gov/foth/planyourvisit/index.htm); no duplicate pending experiential scope. Tracy Arm remains deferred: USGS documents lasting 2025 landslide and glacier-related damage (https://www.usgs.gov/programs/landslide-hazards/science/2025-tracy-arm-landslide-generated-tsunami), NOAA 2026 reassessment (https://www.nesdis.noaa.gov/news/noaa-scientists-gain-key-insights-alaska-tsunami-one-year-later) and 2026 cruise diversions (https://alaskapublic.org/news/alaska-desk/2026-04-10/after-last-years-historic-tsunami-some-cruise-lines-say-theyll-avoid-tracy-arm-this-year); no assumption of restored condition or safe passage. Recurring-event policy and legacy overlaps remain unresolved. Long-distance trails rated for continuous journey, not individual park hikes. Current US queue PAUSED, not DONE; remaining known candidates include Continental Divide Trail and other heritage sites; move to other underrepresented areas before another US expansion. No quota.
 
 - [Pass 1047 grouped-backlog individual review](sights-pass-1047.md)
+
+## Pass 1096 additions
+
+- [Individual decisions](sights-pass-1096.md)

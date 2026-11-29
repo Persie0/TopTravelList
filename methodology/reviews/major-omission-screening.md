@@ -242,3 +242,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1095 — Australia, New Zealand and Antarctic territories
 
 - AU, NZ, AQ, TF fresh short screening: [report](worldwide-major-omission-pass-1095.md). Five additions; no forced additions for TF. Fresh screened count 168/250.
+
+## Pass 1096 — North America and Bermuda
+
+- CA, US, MX, BM fresh short screening: [report](worldwide-major-omission-pass-1096.md). Eight additions. Fresh screened count 172/250. Full heritage reconciliation not exhaustive.

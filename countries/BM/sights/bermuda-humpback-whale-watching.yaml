@@ -1,0 +1,16 @@
+id: sight-bm-bermuda-humpback-whale-watching
+name: "Bermuda Seasonal Humpback Whale Watching"
+location:
+  country_code: BM
+  latitude: 32.325
+  longitude: -64.833
+scores:
+  impact: 8.8
+  uniqueness: 8.6
+  significance: 8.5
+  experience: 8.8
+  depth: 8.3
+  categories:
+    wildlife: 9.4
+    nature: 9.1
+    photography: 9.0

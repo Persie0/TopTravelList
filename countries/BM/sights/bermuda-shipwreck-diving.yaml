@@ -1,0 +1,17 @@
+id: sight-bm-bermuda-shipwreck-diving
+name: "Bermuda Historic Shipwreck Diving"
+location:
+  country_code: BM
+  latitude: 32.325
+  longitude: -64.833
+scores:
+  impact: 9.1
+  uniqueness: 9.3
+  significance: 9.0
+  experience: 9.1
+  depth: 9.1
+  categories:
+    adventure: 9.5
+    history: 9.3
+    nature: 9.1
+    wildlife: 9.0
