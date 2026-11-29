@@ -649,3 +649,5 @@ Follow-up 2026-11-25: four formerly editorial-only records now have sources; no 
 - [YAML](../../../countries/SL/sights/gola-tiwai-complex-serial-world-heritage-property.yaml) · **source-linked-unverified** · wildlife null → 9.6/10. UNESCO documents up to 448 bird species and strong recovering primate populations. Exceptional mixed primate/bird interest, below Bwindi 9.8 and Volcanoes 9.9 for concentrated primate encounters; above Lopé 9.3.
 - Comparative context: Bwindi (9.8), Volcanoes (9.9), Lopé (9.3), Loango (9.7): compare animal diversity and documented observation potential. Indexed source reviewed 2026-11-28: https://whc.unesco.org/en/list/1746
 - Core ratings and other fields unchanged; access restrictions not a penalty.
+
+- [Pass 1058 individual reviews](sights-pass-1058.md)

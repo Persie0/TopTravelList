@@ -147,7 +147,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Curaçao](countries/CW/) (`CW`) | [2](countries/CW/cities.md) | [42](countries/CW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Cura%C3%A7ao) |
 | [Cyprus](countries/CY/) (`CY`) | [16](countries/CY/cities.md) | [38](countries/CY/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Cyprus) |
 | [Czechia](countries/CZ/) (`CZ`) | [61](countries/CZ/cities.md) | [145](countries/CZ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Czechia) |
-| [Côte d'Ivoire](countries/CI/) (`CI`) | [10](countries/CI/cities.md) | [46](countries/CI/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=C%C3%B4te%20d%27Ivoire) |
+| [Côte d'Ivoire](countries/CI/) (`CI`) | [10](countries/CI/cities.md) | [48](countries/CI/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=C%C3%B4te%20d%27Ivoire) |
 | [Denmark](countries/DK/) (`DK`) | [18](countries/DK/cities.md) | [43](countries/DK/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Denmark) |
 | [Djibouti](countries/DJ/) (`DJ`) | [10](countries/DJ/cities.md) | [38](countries/DJ/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Djibouti) |
 | [Dominica](countries/DM/) (`DM`) | [14](countries/DM/cities.md) | [69](countries/DM/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Dominica) |
@@ -182,7 +182,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Guam](countries/GU/) (`GU`) | [5](countries/GU/cities.md) | [17](countries/GU/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guam) |
 | [Guatemala](countries/GT/) (`GT`) | [12](countries/GT/cities.md) | [142](countries/GT/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guatemala) |
 | [Guernsey](countries/GG/) (`GG`) | [4](countries/GG/cities.md) | [22](countries/GG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guernsey) |
-| [Guinea](countries/GN/) (`GN`) | [14](countries/GN/cities.md) | [52](countries/GN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guinea) |
+| [Guinea](countries/GN/) (`GN`) | [14](countries/GN/cities.md) | [53](countries/GN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guinea) |
 | [Guinea-Bissau](countries/GW/) (`GW`) | [13](countries/GW/cities.md) | [38](countries/GW/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guinea-Bissau) |
 | [Guyana](countries/GY/) (`GY`) | [18](countries/GY/cities.md) | [85](countries/GY/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Guyana) |
 | [Haiti](countries/HT/) (`HT`) | [12](countries/HT/cities.md) | [74](countries/HT/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Haiti) |
@@ -287,7 +287,7 @@ Every registered country has a linked folder below. The status is determined fro
 | [Senegal](countries/SN/) (`SN`) | [8](countries/SN/cities.md) | [53](countries/SN/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Senegal) |
 | [Serbia](countries/RS/) (`RS`) | [18](countries/RS/cities.md) | [43](countries/RS/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Serbia) |
 | [Seychelles](countries/SC/) (`SC`) | [14](countries/SC/cities.md) | [70](countries/SC/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Seychelles) |
-| [Sierra Leone](countries/SL/) (`SL`) | [13](countries/SL/cities.md) | [47](countries/SL/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Sierra%20Leone) |
+| [Sierra Leone](countries/SL/) (`SL`) | [13](countries/SL/cities.md) | [48](countries/SL/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Sierra%20Leone) |
 | [Singapore](countries/SG/) (`SG`) | [1](countries/SG/cities.md) | [99](countries/SG/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Singapore) |
 | [Sint Maarten (Dutch part)](countries/SX/) (`SX`) | [2](countries/SX/cities.md) | [35](countries/SX/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Sint%20Maarten%20%28Dutch%20part%29) |
 | [Slovakia](countries/SK/) (`SK`) | [15](countries/SK/cities.md) | [61](countries/SK/sights.md) | [Map](https://www.google.com/maps/search/?api=1&query=Slovakia) |

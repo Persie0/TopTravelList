@@ -584,3 +584,5 @@ Follow-up 2026-11-25: [UNESCO country inventory](https://whc.unesco.org/en/state
 - [YAML](../../../countries/GN/sights/bossou-forest-reserve.yaml) · **source-linked-unverified** · wildlife null → 8.9/10. Scientifically important tool-using chimpanzees, but a very small population and narrow scope limit wildlife breadth; no current population count inferred from the older atlas estimate.
 - Comparative context: Bwindi (9.8), Volcanoes (9.9), Lopé (9.3), Loango (9.7): compare animal diversity and documented observation potential. Indexed source reviewed 2026-11-28: https://apesatlas.iucnapesportal.org/index.php/Bossou
 - Core ratings and other fields unchanged; access restrictions not a penalty.
+
+- [Pass 1058 individual reviews](sights-pass-1058.md)

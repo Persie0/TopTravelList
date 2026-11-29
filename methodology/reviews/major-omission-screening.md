@@ -90,3 +90,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1057 — West Africa
 
 - NG, BJ, TG, GH: [four-country short screening](worldwide-major-omission-pass-1057.md). Four new sights; all inscribed UNESCO properties represented. CRIKOT aggregate and named follow-up candidates remain open. Fresh screened count 31/250 upon publication. Not exhaustive.
+
+## Pass 1058 — West Africa
+
+- CI, LR, SL, GN: [four-country short screening](worldwide-major-omission-pass-1058.md). Four new sights; all inscribed UNESCO properties represented, including eight-mosque serial ensemble. Named local follow-up candidates remain open. Fresh screened count 35/250 upon publication. Not exhaustive.
