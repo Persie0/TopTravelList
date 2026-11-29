@@ -1,0 +1,16 @@
+id: sight-et-st-george-cathedral
+name: "St George's Cathedral and Museum"
+location:
+  country_code: ET
+  latitude: 9.036691
+  longitude: 38.751415
+scores:
+  impact: 8.0
+  uniqueness: 8.4
+  significance: 8.9
+  experience: 8.0
+  depth: 8.2
+  categories:
+    history: 9.1
+    architecture: 8.9
+    culture: 8.9

@@ -1,0 +1,16 @@
+id: sight-et-gambella-national-park
+name: "Gambella National Park"
+location:
+  country_code: ET
+  latitude: 7.8667
+  longitude: 34
+scores:
+  impact: 8.5
+  uniqueness: 9.0
+  significance: 9.3
+  experience: 6.5
+  depth: 8.5
+  categories:
+    nature: 9.3
+    wildlife: 9.3
+    photography: 8.6
