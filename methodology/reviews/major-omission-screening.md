@@ -170,3 +170,7 @@ All 250 geographies checked against 427 distinct historical Git snapshots. See [
 ## Pass 1077 — Southern Europe
 
 - ES, PT, GI, IT: [report](worldwide-major-omission-pass-1077.md). Eight additions. Fresh screened count 104/250 upon publication. Not exhaustive.
+
+## Pass 1078 — Mediterranean Europe
+
+- VA, SM, MT, GR: [report](worldwide-major-omission-pass-1078.md). Seven additions; no forced additions for VA or SM. Fresh screened count 108/250 upon publication. Not exhaustive.

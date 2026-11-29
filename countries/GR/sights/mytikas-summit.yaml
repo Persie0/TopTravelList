@@ -1,0 +1,16 @@
+id: sight-gr-mytikas-summit
+name: "Mount Olympus Mytikas Summit Hike"
+location:
+  country_code: GR
+  latitude: 40.085
+  longitude: 22.358
+scores:
+  impact: 9.0
+  uniqueness: 8.8
+  significance: 8.8
+  experience: 9.1
+  depth: 8.8
+  categories:
+    adventure: 9.4
+    nature: 9.2
+    photography: 9.3

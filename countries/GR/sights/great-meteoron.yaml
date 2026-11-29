@@ -1,0 +1,16 @@
+id: sight-gr-great-meteoron
+name: "Great Meteoron Monastery"
+location:
+  country_code: GR
+  latitude: 39.726
+  longitude: 21.626
+scores:
+  impact: 9.0
+  uniqueness: 9.0
+  significance: 9.2
+  experience: 8.8
+  depth: 8.5
+  categories:
+    architecture: 9.3
+    history: 9.3
+    culture: 9.2

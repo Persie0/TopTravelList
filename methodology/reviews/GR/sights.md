@@ -4076,3 +4076,7 @@ Peer profiles matched to ranking rows; individual YAML checks pending.
 - Approved 10 registry: none.
 - Final decision: provisional independent-scope V2 editorial assessment; earlier decision: none.
 - Verification still needed: independent corroboration.
+
+## Pass 1078 additions
+
+- [Individual decisions](sights-pass-1078.md)
