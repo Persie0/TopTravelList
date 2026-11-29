@@ -1,0 +1,15 @@
+id: sight-cm-deng-deng-national-park
+name: "Deng-Deng National Park"
+location:
+  country_code: CM
+  latitude: 5.153806
+  longitude: 13.634405
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 9.1
+  experience: 7.8
+  depth: 8.6
+  categories:
+    nature: 9.4
+    wildlife: 9.4

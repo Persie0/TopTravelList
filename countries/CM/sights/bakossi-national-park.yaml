@@ -1,0 +1,15 @@
+id: sight-cm-bakossi-national-park
+name: "Bakossi National Park"
+location:
+  country_code: CM
+  latitude: 5.069109
+  longitude: 9.586158
+scores:
+  impact: 8.3
+  uniqueness: 8.8
+  significance: 9.0
+  experience: 7.8
+  depth: 8.5
+  categories:
+    nature: 9.4
+    wildlife: 9.0
