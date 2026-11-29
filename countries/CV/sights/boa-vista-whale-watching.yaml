@@ -1,0 +1,16 @@
+id: sight-cv-boa-vista-whale-watching
+name: "Boa Vista Humpback Whale Watching"
+location:
+  country_code: CV
+  latitude: 16.176111
+  longitude: -22.917222
+scores:
+  impact: 9
+  uniqueness: 8.8
+  significance: 8.8
+  experience: 9
+  depth: 8.2
+  categories:
+    wildlife: 9.5
+    nature: 9.2
+    photography: 9.1

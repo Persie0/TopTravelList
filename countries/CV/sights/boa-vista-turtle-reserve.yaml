@@ -1,0 +1,16 @@
+id: sight-cv-boa-vista-turtle-reserve
+name: "Boa Vista Sea Turtle Nature Reserve"
+location:
+  country_code: CV
+  latitude: 16.176111
+  longitude: -22.917222
+scores:
+  impact: 9.1
+  uniqueness: 9.3
+  significance: 9.4
+  experience: 8.8
+  depth: 8.5
+  categories:
+    wildlife: 9.7
+    nature: 9.3
+    adventure: 8.8

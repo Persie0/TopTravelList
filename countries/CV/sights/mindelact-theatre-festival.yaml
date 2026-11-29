@@ -1,0 +1,15 @@
+id: sight-cv-mindelact-theatre-festival
+name: "Mindelact International Theatre Festival"
+location:
+  country_code: CV
+  latitude: 16.89014
+  longitude: -24.98042
+scores:
+  impact: 8.6
+  uniqueness: 8.9
+  significance: 8.9
+  experience: 8.8
+  depth: 8.9
+  categories:
+    culture: 9.5
+    history: 8.5

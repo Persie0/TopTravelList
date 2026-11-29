@@ -1,0 +1,15 @@
+id: sight-cv-cesaria-evora-museum
+name: "Cesária Évora Museum"
+location:
+  country_code: CV
+  latitude: 16.88479
+  longitude: -24.9865
+scores:
+  impact: 8.2
+  uniqueness: 8.8
+  significance: 9.1
+  experience: 8.2
+  depth: 8.7
+  categories:
+    culture: 9.5
+    history: 9.1
