@@ -1,0 +1,17 @@
+id: sight-dz-senalba-forest
+name: "Sénalba Forest and Mountain Landscape"
+location:
+  country_code: DZ
+  latitude: 34.6354
+  longitude: 3.1649
+scores:
+  impact: 8.1
+  uniqueness: 8.0
+  significance: 8.2
+  experience: 8.0
+  depth: 7.9
+  categories:
+    nature: 8.8
+    photography: 8.5
+    adventure: 8.2
+    relaxation: 8.3

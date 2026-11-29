@@ -1,0 +1,15 @@
+id: sight-dz-khenchela-national-museum
+name: "Khenchela National Museum (Frères Martyrs Boulaâziz)"
+location:
+  country_code: DZ
+  latitude: 35.43235
+  longitude: 7.13614
+scores:
+  impact: 8.0
+  uniqueness: 8.0
+  significance: 8.5
+  experience: 7.5
+  depth: 8.1
+  categories:
+    history: 8.9
+    culture: 8.5

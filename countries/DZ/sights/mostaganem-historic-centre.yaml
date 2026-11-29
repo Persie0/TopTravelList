@@ -1,0 +1,17 @@
+id: sight-dz-mostaganem-historic-centre
+name: "Mostaganem Historic Centre and Tigditt"
+location:
+  country_code: DZ
+  latitude: 35.93632
+  longitude: 0.09294
+scores:
+  impact: 8.3
+  uniqueness: 8.3
+  significance: 8.8
+  experience: 7.8
+  depth: 8.3
+  categories:
+    architecture: 8.7
+    history: 8.9
+    culture: 8.6
+    photography: 8.5

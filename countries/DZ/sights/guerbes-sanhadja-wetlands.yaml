@@ -1,0 +1,16 @@
+id: sight-dz-guerbes-sanhadja-wetlands
+name: "Guerbes-Sanhadja Wetland Complex"
+location:
+  country_code: DZ
+  latitude: 36.87972
+  longitude: 7.30056
+scores:
+  impact: 8.2
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 7.4
+  depth: 8.2
+  categories:
+    nature: 9.1
+    wildlife: 9.2
+    photography: 8.6

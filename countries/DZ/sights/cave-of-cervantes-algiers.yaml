@@ -1,0 +1,16 @@
+id: sight-dz-cave-of-cervantes-algiers
+name: "Cave of Cervantes, Algiers"
+location:
+  country_code: DZ
+  latitude: 36.74735
+  longitude: 3.06853
+scores:
+  impact: 7.5
+  uniqueness: 8.6
+  significance: 8.7
+  experience: 7.0
+  depth: 7.0
+  categories:
+    history: 8.8
+    culture: 8.7
+    photography: 7.2

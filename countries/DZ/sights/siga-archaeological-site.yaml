@@ -1,0 +1,16 @@
+id: sight-dz-siga-archaeological-site
+name: "Siga Archaeological Site"
+location:
+  country_code: DZ
+  latitude: 35.26645
+  longitude: -1.45288
+scores:
+  impact: 8.0
+  uniqueness: 8.6
+  significance: 9.0
+  experience: 6.7
+  depth: 7.5
+  categories:
+    history: 9.2
+    culture: 8.6
+    architecture: 7.6

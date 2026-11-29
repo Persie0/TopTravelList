@@ -1,0 +1,16 @@
+id: sight-dz-tamanrasset-saharan-handicrafts-fair
+name: "Tamanrasset National Saharan Handicrafts Fair"
+location:
+  country_code: DZ
+  latitude: 22.78926
+  longitude: 5.5246
+scores:
+  impact: 7.8
+  uniqueness: 8.3
+  significance: 8.4
+  experience: 8.5
+  depth: 7.8
+  categories:
+    culture: 9.0
+    photography: 8.4
+    family: 8.1

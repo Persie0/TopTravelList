@@ -1,0 +1,17 @@
+id: sight-dz-chellala-dahrania-ksar
+name: "Chellala Dahrania Historic Ksar"
+location:
+  country_code: DZ
+  latitude: 33.0327
+  longitude: 0.0587
+scores:
+  impact: 8.3
+  uniqueness: 8.5
+  significance: 8.5
+  experience: 7.7
+  depth: 7.8
+  categories:
+    architecture: 8.9
+    culture: 8.7
+    history: 8.7
+    photography: 8.5

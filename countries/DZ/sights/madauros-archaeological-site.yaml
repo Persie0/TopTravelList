@@ -1,0 +1,17 @@
+id: sight-dz-madauros-archaeological-site
+name: "Madauros Archaeological Site"
+location:
+  country_code: DZ
+  latitude: 36.07716
+  longitude: 7.90235
+scores:
+  impact: 8.5
+  uniqueness: 8.8
+  significance: 9.1
+  experience: 8.1
+  depth: 8.6
+  categories:
+    history: 9.3
+    architecture: 8.8
+    culture: 8.7
+    photography: 8.6

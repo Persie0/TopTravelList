@@ -1,0 +1,16 @@
+id: sight-dz-ouargla-saharan-museum
+name: "Ouargla Saharan Museum"
+location:
+  country_code: DZ
+  latitude: 31.962109
+  longitude: 5.339808
+scores:
+  impact: 8.1
+  uniqueness: 8.7
+  significance: 9.0
+  experience: 8.3
+  depth: 8.6
+  categories:
+    culture: 9.2
+    history: 9.2
+    architecture: 8.5

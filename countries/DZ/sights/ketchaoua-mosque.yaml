@@ -1,0 +1,17 @@
+id: sight-dz-ketchaoua-mosque
+name: "Ketchaoua Mosque"
+location:
+  country_code: DZ
+  latitude: 36.785058
+  longitude: 3.060831
+scores:
+  impact: 8.6
+  uniqueness: 8.7
+  significance: 9.1
+  experience: 8.0
+  depth: 7.9
+  categories:
+    architecture: 9.1
+    history: 9.2
+    culture: 8.9
+    photography: 8.7

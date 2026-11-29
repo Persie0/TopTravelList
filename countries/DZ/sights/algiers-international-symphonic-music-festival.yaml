@@ -1,0 +1,15 @@
+id: sight-dz-algiers-international-symphonic-music-festival
+name: "Algiers International Symphonic Music Festival"
+location:
+  country_code: DZ
+  latitude: 36.7538
+  longitude: 3.0588
+scores:
+  impact: 8.4
+  uniqueness: 8.1
+  significance: 8.6
+  experience: 8.7
+  depth: 8.5
+  categories:
+    culture: 9.1
+    family: 7.8

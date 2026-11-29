@@ -1,0 +1,16 @@
+id: sight-dz-maadna-talemzane-crater
+name: "Maâdna (Talemzane) Crater"
+location:
+  country_code: DZ
+  latitude: 33.314722
+  longitude: 4.034444
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 8.4
+  experience: 6.9
+  depth: 7.3
+  categories:
+    nature: 8.9
+    photography: 8.8
+    adventure: 8.0

@@ -1,0 +1,16 @@
+id: sight-dz-sigus-megalithic-necropolis
+name: "Sigus Megalithic Necropolis (Sefia)"
+location:
+  country_code: DZ
+  latitude: 36.123611
+  longitude: 6.785833
+scores:
+  impact: 8.0
+  uniqueness: 8.8
+  significance: 8.8
+  experience: 6.5
+  depth: 7.7
+  categories:
+    history: 9.0
+    culture: 8.5
+    photography: 8.3

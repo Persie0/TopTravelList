@@ -1,0 +1,16 @@
+id: sight-dz-ghardaia-carpet-festival
+name: "Ghardaïa Carpet Festival"
+location:
+  country_code: DZ
+  latitude: 32.4856
+  longitude: 3.6772
+scores:
+  impact: 8.1
+  uniqueness: 8.4
+  significance: 8.6
+  experience: 8.2
+  depth: 7.8
+  categories:
+    culture: 9.1
+    history: 8.3
+    photography: 8.5

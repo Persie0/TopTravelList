@@ -1,0 +1,15 @@
+id: sight-dz-annaba-mediterranean-film-festival
+name: "Annaba Mediterranean Film Festival"
+location:
+  country_code: DZ
+  latitude: 36.9
+  longitude: 7.77
+scores:
+  impact: 8.3
+  uniqueness: 8.2
+  significance: 8.5
+  experience: 8.4
+  depth: 8.5
+  categories:
+    culture: 9.0
+    family: 7.6

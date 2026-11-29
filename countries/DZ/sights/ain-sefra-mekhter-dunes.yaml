@@ -1,0 +1,16 @@
+id: sight-dz-ain-sefra-mekhter-dunes
+name: "Aïn Sefra Mekhter Dunes"
+location:
+  country_code: DZ
+  latitude: 32.741
+  longitude: -0.58
+scores:
+  impact: 8.6
+  uniqueness: 8.1
+  significance: 7.8
+  experience: 8.3
+  depth: 7.6
+  categories:
+    nature: 8.7
+    photography: 9.0
+    adventure: 8.5

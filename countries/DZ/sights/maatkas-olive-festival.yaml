@@ -1,0 +1,16 @@
+id: sight-dz-maatkas-olive-festival
+name: "Maâtkas Olive Festival"
+location:
+  country_code: DZ
+  latitude: 36.60785
+  longitude: 3.97653
+scores:
+  impact: 7.8
+  uniqueness: 8.1
+  significance: 8.3
+  experience: 8.4
+  depth: 7.7
+  categories:
+    culture: 8.8
+    food: 8.8
+    photography: 8.1

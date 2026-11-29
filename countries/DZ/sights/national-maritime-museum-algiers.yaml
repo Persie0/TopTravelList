@@ -1,0 +1,16 @@
+id: sight-dz-national-maritime-museum-algiers
+name: "National Maritime Museum and Kheireddine Vaults, Algiers"
+location:
+  country_code: DZ
+  latitude: 36.78683
+  longitude: 3.06689
+scores:
+  impact: 8.4
+  uniqueness: 8.8
+  significance: 8.8
+  experience: 8.4
+  depth: 8.5
+  categories:
+    history: 9.1
+    culture: 8.8
+    architecture: 8.7

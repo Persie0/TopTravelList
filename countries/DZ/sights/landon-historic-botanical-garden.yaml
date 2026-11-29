@@ -1,0 +1,17 @@
+id: sight-dz-landon-historic-botanical-garden
+name: "Landon Historic Botanical Garden"
+location:
+  country_code: DZ
+  latitude: 34.84542
+  longitude: 5.73326
+scores:
+  impact: 8.0
+  uniqueness: 8.0
+  significance: 8.2
+  experience: 8.3
+  depth: 7.7
+  categories:
+    nature: 8.7
+    history: 8.4
+    relaxation: 8.7
+    photography: 8.5

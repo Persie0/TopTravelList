@@ -1,0 +1,17 @@
+id: sight-dz-djebel-aissa-national-park
+name: "Djebel Aissa National Park"
+location:
+  country_code: DZ
+  latitude: 32.7506
+  longitude: -0.3927
+scores:
+  impact: 8.3
+  uniqueness: 8.4
+  significance: 8.7
+  experience: 7.9
+  depth: 8.4
+  categories:
+    nature: 8.9
+    wildlife: 8.4
+    photography: 8.6
+    adventure: 8.3

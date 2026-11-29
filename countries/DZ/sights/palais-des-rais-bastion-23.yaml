@@ -1,0 +1,17 @@
+id: sight-dz-palais-des-rais-bastion-23
+name: "Palais des Raïs (Bastion 23)"
+location:
+  country_code: DZ
+  latitude: 36.78833
+  longitude: 3.06417
+scores:
+  impact: 8.8
+  uniqueness: 8.8
+  significance: 9.1
+  experience: 8.7
+  depth: 8.6
+  categories:
+    architecture: 9.3
+    history: 9.2
+    culture: 9.1
+    photography: 9.0

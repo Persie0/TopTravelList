@@ -1,0 +1,17 @@
+id: sight-dz-mazouna-historic-centre
+name: "Mazouna Historic Centre"
+location:
+  country_code: DZ
+  latitude: 36.1224
+  longitude: 0.89874
+scores:
+  impact: 8.1
+  uniqueness: 8.6
+  significance: 8.7
+  experience: 7.6
+  depth: 8.0
+  categories:
+    history: 8.9
+    architecture: 8.7
+    culture: 8.7
+    photography: 8.3

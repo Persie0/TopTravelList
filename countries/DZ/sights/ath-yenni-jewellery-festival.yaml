@@ -1,0 +1,16 @@
+id: sight-dz-ath-yenni-jewellery-festival
+name: "Ath Yenni Jewellery Festival"
+location:
+  country_code: DZ
+  latitude: 36.5829
+  longitude: 4.1965
+scores:
+  impact: 8.0
+  uniqueness: 8.6
+  significance: 8.5
+  experience: 8.3
+  depth: 7.8
+  categories:
+    culture: 9.2
+    history: 8.4
+    photography: 8.7

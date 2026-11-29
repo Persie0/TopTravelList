@@ -1,0 +1,16 @@
+id: sight-dz-tin-hinan-tomb
+name: "Tomb of Tin Hinan at Abalessa"
+location:
+  country_code: DZ
+  latitude: 22.88553
+  longitude: 4.86808
+scores:
+  impact: 8.0
+  uniqueness: 9.0
+  significance: 9.2
+  experience: 7.7
+  depth: 7.8
+  categories:
+    history: 9.4
+    culture: 9.2
+    architecture: 8.6

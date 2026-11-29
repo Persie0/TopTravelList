@@ -1,0 +1,16 @@
+id: sight-dz-essendilene-canyon
+name: "Essendilène Canyon and Guelta"
+location:
+  country_code: DZ
+  latitude: 24.95147
+  longitude: 9.00178
+scores:
+  impact: 8.9
+  uniqueness: 8.9
+  significance: 8.4
+  experience: 8.7
+  depth: 8.4
+  categories:
+    nature: 9.2
+    adventure: 9.0
+    photography: 9.2

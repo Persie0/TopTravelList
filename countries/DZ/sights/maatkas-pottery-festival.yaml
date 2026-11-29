@@ -1,0 +1,16 @@
+id: sight-dz-maatkas-pottery-festival
+name: "Maâtkas Pottery Festival"
+location:
+  country_code: DZ
+  latitude: 36.60785
+  longitude: 3.97653
+scores:
+  impact: 8.0
+  uniqueness: 8.4
+  significance: 8.5
+  experience: 8.3
+  depth: 7.8
+  categories:
+    culture: 9.1
+    history: 8.3
+    photography: 8.6
