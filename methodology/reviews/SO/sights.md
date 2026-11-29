@@ -496,3 +496,35 @@ Existing SO classification retained, including Somaliland-administered locations
 ## Pass 895 reconciliation
 
 Dhagah Nabi Galay: [Horn Heritage](https://www.hornheritage.org/3d-scanning-of-somaliland-rock-art/) and [Open Heritage 3D](https://www.openheritage3d.org/project.php?id=r518-1t94) confirm distinct documented rock art; defer normal visitor scope and conservation-safe representative location. Merca and Barawa historical trading settlements remain candidates pending built heritage condition and visitor evidence; [Somali Beacon overview](https://somalibeacon.com/coastal-cities-trade-somali-heritage-museum/). Existing SO classification retained. Current travel safety not assessed.
+
+
+## sight-so-naasa-hablood-twin-hills — Naasa Hablood Twin Hills — 2026-11-29 (pass 896)
+
+- [YAML](../../../countries/SO/sights/naasa-hablood-twin-hills.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: Twin natural hills and cultural landscape near Hargeisa; [Horn Heritage impact assessment](https://www.hornheritage.org/naaso-hablood-heritage-site/) and [2026 visitor profile](https://gosomaliland.com/naasa-hablood/) establish significance, not completion of proposed recreational park. [Representative coordinates](https://latitude.to/articles-by-country/so/somalia/110299/naasa-hablood). No summit access, trails or artificial-pyramid claim.
+- Coordinates 9.6, 44.1167: representative point, not access instructions.
+- Comparison anchors: [daallo-mountain (SO)](../../../countries/SO/sights/daallo-mountain.yaml); [sibebe-rock (SZ)](../../../countries/SZ/sights/sibebe-rock.yaml); [sheikh-mountain-pass (SO)](../../../countries/SO/sights/sheikh-mountain-pass.yaml); [shebas-breast-hiking-trail (SZ)](../../../countries/SZ/sights/shebas-breast-hiking-trail.yaml). Less extensive than Daallo and Sibebe; comparable to Sheikh Pass and Sheba's Breast, with distinctive local cultural identity and less established recreation. Independent peer YAML verification pending.
+- I/U/S/E/D: 8 / 8.2 / 7.8 / 7.4 / 7; overall 78.20/100. Current safety and access not assessed.
+
+
+## sight-so-abasa-medieval-archaeological-site — Abasa Medieval Archaeological Site — 2026-11-29 (pass 896)
+
+- [YAML](../../../countries/SO/sights/abasa-medieval-archaeological-site.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: Ruined medieval settlement distinct from Zeila; [peer-reviewed 2024 study](https://doi.org/10.1007/s10761-023-00721-7), [archaeological project](https://statehorn.com/portfolio/abasa/), [investment portal](https://investsomaliland.org/investment-opportunities/tourism), [published mapped ruins](https://mapcarta.com/N1401885110). Historic/intrinsic scope; no current admission, active archaeological access or completed visitor infrastructure asserted.
+- Coordinates 10.1241, 43.07024: representative point, not access instructions.
+- Comparison anchors: [pella-archaeological-site (JO)](../../../countries/JO/sights/pella-archaeological-site.yaml); [gadara-archaeological-site-umm-qais (JO)](../../../countries/JO/sights/gadara-archaeological-site-umm-qais.yaml); [zeila-historic-port (SO)](../../../countries/SO/sights/zeila-historic-port.yaml); [sedeinga-archaeological-site (SD)](../../../countries/SD/sights/sedeinga-archaeological-site.yaml). More historical depth than Pella's current rating, less visible monumental architecture than Gadara and Zeila; comparable focused archaeological interpretation to Sedeinga, but lower verified visitor scope. Independent peer YAML verification pending.
+- I/U/S/E/D: 7.8 / 8.8 / 9.2 / 7 / 8.3; overall 82.60/100. Current safety and access not assessed.
+
+
+## sight-so-saad-ad-din-aibat-islands — Sa'ad ad-Din and Aibat Islands (Zeila Archipelago) — 2026-11-29 (pass 896)
+
+- [YAML](../../../countries/SO/sights/saad-ad-din-aibat-islands.yaml) · new · provisional historical/intrinsic assessment.
+- Scope and sources: Offshore archipelago and historical boat excursions, distinct from terrestrial Zeila heritage. [Bradt guide](https://www.bradtguides.com/destinations/africa-travel-guides/somaliland/), [tourism portal](https://visitsomaliland.net/), [UK mission tourism overview](https://www.somalilandukmission.com/tourism), [archipelago reference point](https://en.wikipedia.org/wiki/Zeila_Archipelago). Historical marine visitor scope, not current diving or boat service; no precise protected-area boundary, sensitive wildlife locations or current legal designation claimed.
+- Coordinates 11.45389, 43.47306: representative point, not access instructions.
+- Comparison anchors: [moucha-and-maskali-islands (DJ)](../../../countries/DJ/sights/moucha-and-maskali-islands.yaml); [ile-aux-cocos-rodrigues (MU)](../../../countries/MU/sights/ile-aux-cocos-rodrigues.yaml); [seven-brothers-islands-sawabi (DJ)](../../../countries/DJ/sights/seven-brothers-islands-sawabi.yaml); [shaab-rumi-conshelf-ii (SD)](../../../countries/SD/sights/shaab-rumi-conshelf-ii.yaml). Comparable island biodiversity to Moucha and Maskali and Ile aux Cocos; less developed visitor experience than those and narrower specialist adventure than Seven Brothers; below Sha'ab Rumi in underwater heritage. Independent peer YAML verification pending.
+- I/U/S/E/D: 8.6 / 8.7 / 8.5 / 7.6 / 8.1; overall 84.05/100. Current safety and access not assessed.
+
+
+## Pass 896 reconciliation and deferrals
+
+Dhagah Nabi Galay: [CyArk](https://www.cyark.org/projects/rock-art-sites-of-somaliland/in-depth) documents distinct rock art and preservation threats, defer visitor scope and conservation-safe location; no unverified claims of earliest writing. [Investment portal](https://investsomaliland.org/investment-opportunities/tourism) describes Xiis, Maydh and other coastal potential, not established ordinary visitor access. Merca and Barawa remain historical candidates pending built heritage condition. Berbera reef snorkeling historically documented but separate site boundaries and overlap with Batalaale Beach unresolved; defer rather than duplicate. Existing SO code retained, including Somaliland-administered destinations without implying common administration. [FCDO](https://www.gov.uk/foreign-travel-advice/somalia) and [Australia](https://www.smartraveller.gov.au/destinations/africa/somalia) travel warnings apply. PAUSED after three passes, known candidates remain.
