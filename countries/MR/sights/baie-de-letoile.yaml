@@ -1,0 +1,16 @@
+id: sight-mr-baie-de-letoile
+name: "Baie de l’Étoile Nature Reserve"
+location:
+  country_code: MR
+  latitude: 21.033333
+  longitude: -17.016667
+scores:
+  impact: 8.4
+  uniqueness: 8.5
+  significance: 8.6
+  experience: 8.6
+  depth: 8.2
+  categories:
+    nature: 9.1
+    wildlife: 9
+    photography: 8.8
