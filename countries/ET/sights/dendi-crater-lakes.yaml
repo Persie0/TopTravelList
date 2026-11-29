@@ -1,0 +1,16 @@
+id: sight-et-dendi-crater-lakes
+name: "Dendi Crater Lakes"
+location:
+  country_code: ET
+  latitude: 8.8363
+  longitude: 38.0162
+scores:
+  impact: 8.5
+  uniqueness: 8.6
+  significance: 7.9
+  experience: 7.5
+  depth: 7.8
+  categories:
+    nature: 9.0
+    photography: 9.1
+    adventure: 8.4

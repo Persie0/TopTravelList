@@ -1,0 +1,17 @@
+id: sight-et-borana-national-park-el-sod
+name: "Borana National Park and El Sod Salt Crater"
+location:
+  country_code: ET
+  latitude: 4.2078
+  longitude: 38.3956
+scores:
+  impact: 8.7
+  uniqueness: 9.0
+  significance: 9.0
+  experience: 7.4
+  depth: 8.7
+  categories:
+    nature: 9.1
+    wildlife: 9.2
+    culture: 8.9
+    photography: 9.0
