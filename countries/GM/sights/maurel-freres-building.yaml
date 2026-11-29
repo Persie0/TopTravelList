@@ -1,14 +1,16 @@
 id: sight-gm-maurel-freres-building
-name: "Maurel Frères Building"
+name: "Maurel Frères Building and Slave Trade Museum"
 location:
   country_code: GM
   latitude: 13.336311
   longitude: -16.382361
 scores:
-  impact: 7.1
-  uniqueness: 8.3
-  significance: 8.5
+  impact: 8.2
+  uniqueness: 8.7
+  significance: 9.3
   experience: 8.2
-  depth: 7.0
+  depth: 8.6
   categories:
-    history: 8.9
+    history: 9.5
+    culture: 9.1
+    architecture: 8.3
