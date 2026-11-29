@@ -1,0 +1,16 @@
+id: sight-ma-mount-mgoun
+name: "Mount M’Goun"
+location:
+  country_code: MA
+  latitude: 31.50909
+  longitude: -6.44415
+scores:
+  impact: 9.0
+  uniqueness: 8.5
+  significance: 8.4
+  experience: 9.0
+  depth: 8.9
+  categories:
+    nature: 9.2
+    adventure: 9.3
+    photography: 9.1
